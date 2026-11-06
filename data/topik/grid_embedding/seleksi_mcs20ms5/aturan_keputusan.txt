@@ -1,0 +1,17 @@
+Aturan keputusan uji embedding, ditulis 2026-10-16 07:32 SEBELUM penilaian manual.
+Alur: dosbing2_mcs20ms5
+
+1. Skor manual per kandidat = rata-rata nilai topik (1-3) terbobot jumlah paper, dan % topik bernilai 1.
+   Kalau penilai > 1: rata-rata antar-penilai; kesepakatan dilaporkan (Krippendorff's alpha ordinal,
+   kappa berbobot kuadratik per pasangan penilai).
+2. Pasangan yang dibandingkan: model manual dgn jumlah topik paling dekat (granularitas setara).
+3. SERI kalau |selisih rata-rata| < 0.2 DAN |selisih % nilai 1| < 5.0 poin.
+   - rata-rata lebih tinggi >= 0.2 -> model itu lebih baik, kecuali % nilai 1-nya juga lebih
+     tinggi >= 5.0 poin (bertentangan -> dibahas dengan pembimbing);
+   - rata-rata seri tetapi % nilai 1 berbeda >= 5.0 poin -> yang % nilai 1-nya lebih rendah.
+4. Embedding terpilih = lebih baik secara manual DAN tidak kalah secara otomatis (regresi C_v/NPMI
+   setelah jumlah topik disamakan, konsistensi di sebagian besar setting UMAP).
+5. Seri -> specter2 (model khusus publikasi ilmiah, dirancang untuk paper).
+6. Nilai menyeluruh (1-5) & topik hilang/tergabung: pendukung, dibaca bila hasil 1-3 seri/bertentangan.
+7. Kalau kesepakatan antar-penilai lemah (alpha < 0,4), selisih skor manual tidak dipakai sbg penentu;
+   hasil dianggap seri.

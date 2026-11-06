@@ -1,0 +1,11 @@
+Urutan menilai file intip (penilai ke-1 pakai nomor 1, ke-2 nomor 2, dst.; lebih dari 6 penilai:
+ulang dari nomor 1). Catat nomor urutan yang kamu pakai di kolom catatan penilaian_menyeluruh.
+
+1. intip_A -> intip_B -> intip_C -> intip_D
+2. intip_D -> intip_C -> intip_B -> intip_A
+3. intip_B -> intip_C -> intip_D -> intip_A
+4. intip_A -> intip_D -> intip_C -> intip_B
+5. intip_C -> intip_D -> intip_A -> intip_B
+6. intip_B -> intip_A -> intip_D -> intip_C
+7. intip_D -> intip_A -> intip_B -> intip_C
+8. intip_C -> intip_B -> intip_A -> intip_D

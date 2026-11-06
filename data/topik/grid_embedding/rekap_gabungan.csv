@@ -1,0 +1,4 @@
+﻿alur,kode,n_penilai,nilai_rata2_terbobot,pct_topik_nilai3,pct_topik_nilai1,nilai_menyeluruh,model,asal,umap_nn,umap_dim,konfigurasi,n_topik,outlier_pct,c_v,c_npmi,dbcv
+seleksi,A,2,2.724,81.05,3.4,,e5q,tahap A: e5q disetarakan ke ~31 topik (specter2),15,32,HDBSCAN mcs=20 ms=5,29,16.8,0.6091,0.0461,0.4787
+seleksi,B,2,2.701,58.05,1.6,,specter2,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.842), lolos syarat",10,50,HDBSCAN mcs=10 ms=None,31,14.6,0.5995,0.0449,0.5382
+seleksi,C,2,2.846,76.3,0.0,,e5q,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.858), lolos syarat",15,32,HDBSCAN mcs=10 ms=None,38,18.3,0.5908,0.0139,0.493

@@ -1,0 +1,3 @@
+﻿kode,model,asal,umap_nn,umap_dim,konfigurasi
+K02,specter2,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",10,50,HDBSCAN mcs=10 ms=None
+K01,e5,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",10,32,HDBSCAN mcs=10 ms=None

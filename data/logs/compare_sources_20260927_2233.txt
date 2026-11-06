@@ -1,0 +1,126 @@
+LAPORAN BANDING SUMBER  (2026-09-27 22:33)
+A = OpenAlex : data_publikasi_petra_enriched_scopus_sinta.csv
+B = Merged   : data_publikasi_merged.csv
+
+================================================================
+PROFIL: A) OpenAlex murni
+================================================================
+Total baris          : 2162
+Punya DOI            : 2157 (99.8%)
+Abstrak ADA          : 2068 (95.7%)
+Abstrak KOSONG       : 94 (4.3%)
+----------------------------------------------------------------
+Tier Scopus (scopus_tier_akhir):
+    Unranked    : 1683
+    Q4          : 146
+    Q1          : 132
+    Q3          : 101
+    Q2          : 100
+  -> Q1+Q2 (Panduan A6): 232 (10.7%)
+  -> ada quartile Q1-Q4: 479 (22.2%)
+----------------------------------------------------------------
+Tier SINTA (sinta_tier_historis):
+    Unranked    : 1272
+    S4          : 320
+    S3          : 231
+    S2          : 171
+    S5          : 111
+    S1          : 54
+    S6          : 3
+  -> terakreditasi S1-S6 (Panduan A4): 890 (41.2%)
+----------------------------------------------------------------
+Breakdown kolom 'sumber':
+    openalex        : 2162
+
+================================================================
+PROFIL: B) Scopus + Garuda (merged)
+================================================================
+Total baris          : 2185
+Punya DOI            : 1646 (75.3%)
+Abstrak ADA          : 2084 (95.4%)
+Abstrak KOSONG       : 101 (4.6%)
+----------------------------------------------------------------
+Tier Scopus (scopus_tier_akhir):
+    (kosong)    : 1555
+    Unranked    : 265
+    Q1          : 150
+    Q2          : 115
+    Q3          : 74
+    Q4          : 26
+  -> Q1+Q2 (Panduan A6): 265 (12.1%)
+  -> ada quartile Q1-Q4: 365 (16.7%)
+----------------------------------------------------------------
+Tier SINTA (sinta_tier_historis):
+    Unranked    : 902
+    (kosong)    : 577
+    S4          : 286
+    S3          : 143
+    S5          : 121
+    S2          : 118
+    S1          : 37
+    S6          : 1
+  -> terakreditasi S1-S6 (Panduan A4): 706 (32.3%)
+----------------------------------------------------------------
+Breakdown kolom 'sumber':
+    garuda          : 1555
+    scopus          : 577
+    scopus+garuda   : 53
+
+================================================================
+IRISAN ANTAR FILE
+================================================================
+Baris A (OpenAlex)              : 2162
+Baris B (Merged)               : 2185
+Beririsan (A cocok ke B)        : 1405 baris A  /  1379 baris B
+    - via DOI                  : 1362
+    - via judul (tanpa DOI)    : 43
+Khusus A saja (tak ada di B)    : 757
+Khusus B saja (tak ada di A)    : 806
+UNION (kalau digabung, unik)    : 2942
+
+Catatan: selisih 'baris A cocok' vs 'baris B cocok' bisa terjadi kalau
+ada judul/DOI duplikat dalam satu file. Cek CSV output kalau angkanya beda jauh.
+
+================================================================
+NILAI TAMBAH KALAU DIGABUNG (fokus Kriteria 1: tier jurnal)
+================================================================
+Yang HANYA ada di A (hilang kalau pilih B saja):
+    Q1+Q2: 11 | ada quartile: 33 | SINTA S1-S6: 263
+Yang HANYA ada di B (hilang kalau pilih A saja):
+    Q1+Q2: 45 | ada quartile: 72 | SINTA S1-S6: 147
+
+Interpretasi:
+  - B unik biasanya = publikasi lokal (Garuda) yg ber-SINTA tapi tak ber-DOI/tak di OpenAlex.
+  - A unik biasanya = publikasi ber-DOI internasional yg tak tertangkap Scopus-mu.
+  - Kalau gsi_m (SINTA tambahan dari B) besar, itu alasan kuat GABUNG (Panduan A4 pakai SINTA).
+
+================================================================
+SANITY CHECK: konsistensi tier Scopus di paper beririsan
+================================================================
+Keduanya punya quartile & SAMA : 280
+Keduanya punya quartile & BEDA : 10
+Contoh beda (maks 15):
+    Q2 vs Q1  | Culinary and destination experiences on behavioral intentions: an insi
+    Q3 vs Q2  | The contribution of perceived food consumption value on destination at
+    Q3 vs Q2  | House purchase intention during pandemic COVID-19 in Surabaya, Indones
+    Q2 vs Q1  | Impact of the Russia–Ukraine War: evidence from G20 countries
+    Q2 vs Q1  | Voluntary intellectual capital disclosure and earnings forecast in Ind
+    Q3 vs Q2  | Why can some entrepreneurs restart after businesses failure while othe
+    Q3 vs Q2  | Do female independent directors reduce corporate risk taking during CO
+    Q1 vs Q2  | The influence of project managing capability, IT integration, supply c
+    Q4 vs Q3  | The Effect of Information Technology Implementation on Supply Chain Pe
+    Q2 vs Q1  | Design and Development of a Portable Hybrid Solar-Wind Power Generatio
+
+================================================================
+RINGKAS (bahan keputusan)
+================================================================
+                         A(OpenAlex)     B(Merged)     UNION
+Total paper                     2162          2185      2942
+Abstrak ada                     2068          2084         -
+Q1+Q2                            232           265       277
+ada quartile Q1-4                479           365       551
+SINTA S1-S6                      890           706      1037
+
+(Kolom UNION = A + yang unik dari B; angka sitasi sengaja tak jadi patokan
+ karena Panduan PUI menilai academic excellence dari indeksasi jurnal.)
+================================================================

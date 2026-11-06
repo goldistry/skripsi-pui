@@ -1,0 +1,8 @@
+﻿kelompok,varian,n_topik,outlier_pct,ARI_semua,AMI_semua,ARI_tanpa_outlier,topik_baseline_stabil
+n_neighbors,nn=10,31,14.0,0.607,0.784,0.925,21/29
+n_neighbors,nn=30,26,15.5,0.578,0.795,0.715,22/29
+n_components,dim=10,23,7.8,0.501,0.781,0.705,20/29
+seed,seed=7,34,18.3,0.615,0.807,0.883,21/29
+seed,seed=2024,26,15.3,0.553,0.805,0.734,23/29
+min_cluster_size,mcs=15,40,23.9,0.626,0.879,0.851,26/29
+min_cluster_size,mcs=30,18,12.0,0.718,0.866,0.909,15/29

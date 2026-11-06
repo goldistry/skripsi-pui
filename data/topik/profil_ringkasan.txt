@@ -1,0 +1,71 @@
+PROFIL 10 BIDANG / 29 TOPIK (N_BIDANG=10); nama bidang SEMENTARA, beri nama manual
+
+====================================================================================================
+BIDANG 1: media, social / intention, perceived
+  1081 paper | 212 dosen | prodi: Sastra Inggris 16%; Business Management 14%; Finance And Investment 10%
+  Q1-Q2 79 | Q3-Q4 22 | SINTA 776 (internal 55.0%) | tidak terindeks 204 | tren datar (124/190/182/246/220) | lintas prodi 13.0%
+    T0    379 paper | 115 dosen (teratas 6%) | Q1-Q2  18 SINTA 311 | datar | stabil 100% | media, social, communication, theory, brand, language
+    T1    223 paper |  76 dosen (teratas 13%) | Q1-Q2  29 SINTA 140 | datar | stabil 20% | intention, perceived, brand, customer, purchase, quality
+    T2    202 paper | 111 dosen (teratas 7%) | Q1-Q2  17 SINTA 132 | naik  | stabil 100% | learning, students, teachers, children, education, school
+    T3    121 paper |  48 dosen (teratas 21%) | Q1-Q2   8 SINTA  78 | datar | stabil 100% | leadership, employee, work, job, organizational, employees
+    T8     78 paper |  27 dosen (teratas 26%) | Q1-Q2   3 SINTA  55 | datar | stabil 80% | financial, financial literacy, literacy, investment, behavio
+    T13    46 paper |  24 dosen (teratas 20%) | Q1-Q2   4 SINTA  28 | naik  | stabil 100% | entrepreneurial, entrepreneurship, business, orientation, en
+    T26    32 paper |  14 dosen (teratas 59%) | Q1-Q2   0 SINTA  32 | naik  | stabil 80% | financial, financial literacy, literacy, students, community
+====================================================================================================
+BIDANG 7: design, architecture / building, apartment
+  486 paper | 136 dosen | prodi: Arsitektur 35%; Desain Interior 17%; Teknik Sipil 13%
+  Q1-Q2 38 | Q3-Q4 19 | SINTA 255 (internal 38.0%) | tidak terindeks 174 | tren datar (62/67/95/90/108) | lintas prodi 11.0%
+    T6    103 paper |  27 dosen (teratas 24%) | Q1-Q2   5 SINTA  75 | naik  | stabil 80% | design, architecture, spatial, architectural, urban, element
+    T15    71 paper |  34 dosen (teratas 17%) | Q1-Q2   7 SINTA  43 | datar | stabil 40% | building, apartment, residential, spaces, housing, design
+    T10    61 paper |  54 dosen (teratas 10%) | Q1-Q2   3 SINTA  35 | datar | stabil 80% | design, fashion, waste, products, community, product
+    T9     60 paper |  22 dosen (teratas 18%) | Q1-Q2   1 SINTA  22 | naik  | stabil 100% | project, construction, safety, projects, professionalism, et
+    T22    57 paper |  31 dosen (teratas 12%) | Q1-Q2   3 SINTA  31 | datar | stabil 20% | design, interior, interior design, comfort, furniture, space
+    T19    49 paper |  23 dosen (teratas 24%) | Q1-Q2  16 SINTA  12 | datar | stabil 60% | temperature, properties, composites, fuel, waste, strength
+    T18    43 paper |  40 dosen (teratas 30%) | Q1-Q2   3 SINTA  25 | naik  | stabil 80% | water, waste, clean, clean water, organic, compost
+    T17    42 paper |  26 dosen (teratas 29%) | Q1-Q2   0 SINTA  12 | naik  | stabil 80% | water, robot, control, testing, hydroponic, farming
+====================================================================================================
+BIDANG 5: blood, model / supply, supply chain
+  226 paper | 72 dosen | prodi: Doktor Ilmu Manajemen 35%; Teknik Industri 28%; Magister Manajemen 25%
+  Q1-Q2 54 | Q3-Q4 15 | SINTA 66 (internal 53.0%) | tidak terindeks 91 | tren datar (36/36/46/48/39) | lintas prodi 34.0%
+    T4    131 paper |  59 dosen (teratas 11%) | Q1-Q2   6 SINTA  44 | datar | stabil 60% | blood, model, process, time, business, management
+    T5     95 paper |  26 dosen (teratas 78%) | Q1-Q2  48 SINTA  22 | datar | stabil 100% | supply, supply chain, chain, integration, performance, manag
+====================================================================================================
+BIDANG 2: esg, firm / stock, profitability
+  164 paper | 39 dosen | prodi: Business Accounting 46%; Doktor Ilmu Manajemen 23%; Tax Accounting 14%
+  Q1-Q2 29 | Q3-Q4 17 | SINTA 72 (internal 35.0%) | tidak terindeks 46 | tren datar (24/29/29/29/36) | lintas prodi 23.0%
+    T7     88 paper |  30 dosen (teratas 36%) | Q1-Q2  17 SINTA  36 | datar | stabil 0% | esg, firm, performance, companies, corporate, value
+    T14    50 paper |  25 dosen (teratas 20%) | Q1-Q2   7 SINTA  30 | datar | stabil 0% | stock, profitability, financial, liquidity, companies, prope
+    T28    26 paper |  13 dosen (teratas 50%) | Q1-Q2   5 SINTA   6 | datar | stabil 0% | market, acquisition, financial, financial performance, inves
+====================================================================================================
+BIDANG 4: concrete, columns / fly, ash
+  78 paper | 19 dosen | prodi: Teknik Sipil 88%; Arsitektur 4%; Finance And Investment 4%
+  Q1-Q2 12 | Q3-Q4 14 | SINTA 20 (internal 80.0%) | tidak terindeks 32 | tren datar (11/6/24/14/16) | lintas prodi 1.0%
+    T11    48 paper |  15 dosen (teratas 38%) | Q1-Q2   8 SINTA  17 | naik  | stabil 100% | concrete, columns, shear, element, beam, beams
+    T25    30 paper |  10 dosen (teratas 67%) | Q1-Q2   4 SINTA   3 | datar | stabil 100% | fly, ash, fly ash, concrete, strength, mixture
+====================================================================================================
+BIDANG 6: optimization, sos / energy, power
+  76 paper | 37 dosen | prodi: Teknik Elektro 49%; Teknik Sipil 37%; Informatika 18%
+  Q1-Q2 19 | Q3-Q4 7 | SINTA 22 (internal 68.0%) | tidak terindeks 28 | tren datar (21/7/13/13/14) | lintas prodi 21.0%
+    T16    39 paper |  19 dosen (teratas 62%) | Q1-Q2   9 SINTA  17 | turun | stabil 100% | optimization, sos, algorithm, scheduling, metaheuristic, sea
+    T24    37 paper |  23 dosen (teratas 38%) | Q1-Q2  10 SINTA   5 | naik  | stabil 60% | energy, power, voltage, solar, electrical, electricity
+====================================================================================================
+BIDANG 3: tax, taxpayers / tax, tax avoidance
+  61 paper | 17 dosen | prodi: Tax Accounting 90%; Magister Manajemen 8%; Business Accounting 5%
+  Q1-Q2 2 | Q3-Q4 3 | SINTA 32 (internal 12.0%) | tidak terindeks 24 | tren datar (7/7/19/16/7) | lintas prodi 13.0%
+    T20    31 paper |  10 dosen (teratas 58%) | Q1-Q2   1 SINTA  19 | datar | stabil 100% | tax, taxpayers, compliance, tax compliance, taxpayer, author
+    T23    30 paper |  15 dosen (teratas 20%) | Q1-Q2   1 SINTA  13 | datar | stabil 100% | tax, tax avoidance, avoidance, aggressiveness, firm, firm va
+====================================================================================================
+BIDANG 10: engine, combustion
+  45 paper | 23 dosen | prodi: Teknik Mesin 82%; Teknik Elektro 13%; Teknik Industri 4%
+  Q1-Q2 11 | Q3-Q4 2 | SINTA 19 (internal 68.0%) | tidak terindeks 13 | tren datar (12/7/5/10/5) | lintas prodi 4.0%
+    T12    45 paper |  23 dosen (teratas 31%) | Q1-Q2  11 SINTA  19 | datar | stabil 100% | engine, combustion, flow, ammonia, fuel, vehicle
+====================================================================================================
+BIDANG 9: treatment, patients
+  37 paper | 29 dosen | prodi: Kedokteran Gigi 35%; Kedokteran 27%; Teknik Mesin 11%
+  Q1-Q2 9 | Q3-Q4 8 | SINTA 4 (internal 25.0%) | tidak terindeks 16 | tren naik (1/1/1/5/6) | lintas prodi 0.0%
+    T21    37 paper |  29 dosen (teratas 19%) | Q1-Q2   9 SINTA   4 | naik  | stabil 100% | treatment, patients, smile, patient, therapy, clinical
+====================================================================================================
+BIDANG 8: daylight, shading
+  29 paper | 13 dosen | prodi: Arsitektur 86%; Teknik Mesin 10%; Teknik Industri 3%
+  Q1-Q2 5 | Q3-Q4 1 | SINTA 14 (internal 50.0%) | tidak terindeks 9 | tren naik (2/3/3/8/9) | lintas prodi 3.0%
+    T27    29 paper |  13 dosen (teratas 41%) | Q1-Q2   5 SINTA  14 | naik  | stabil 100% | daylight, shading, light, glare, lighting, office

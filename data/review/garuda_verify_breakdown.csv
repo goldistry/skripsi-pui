@@ -1,0 +1,35 @@
+﻿_status,alasan_akhir,jalur_nama,sinyal_jurnal_petra,n
+BUANG,OpenAlex: tak ada nama dosen,tak ada,False,10
+BUANG,TAK BISA DICEK (tak ada di OpenAlex),tak ada,False,157
+BUANG,TERBUKTI bukan Petra (OpenAlex),tak ada,False,289
+BUANG,terkonfirmasi OpenAlex,satu_kata,False,1
+PETRA,PETRA_langsung (afiliasi Petra),alias,False,10
+PETRA,PETRA_langsung (afiliasi Petra),alias; nama_lengkap,False,10
+PETRA,PETRA_langsung (afiliasi Petra),nama_lengkap,False,1342
+PETRA,PETRA_langsung (afiliasi Petra),satu_kata,False,119
+REVIEW_LAIN,OpenAlex: tak ada nama dosen,nama_lengkap,False,3
+REVIEW_LAIN,TAK BISA DICEK (tak ada di OpenAlex),nama_lengkap,False,43
+REVIEW_LAIN,TAK BISA DICEK (tak ada di OpenAlex),nama_lengkap,True,83
+REVIEW_LAIN,TAK BISA DICEK (tak ada di OpenAlex),satu_kata,True,3
+REVIEW_LAIN,TERBUKTI bukan Petra (OpenAlex),nama_lengkap,False,118
+REVIEW_LAIN,TERBUKTI bukan Petra (OpenAlex),nama_lengkap,True,4
+REVIEW_LAIN,terkonfirmasi OpenAlex,nama_lengkap,False,2
+REVIEW_LAIN,terkonfirmasi OpenAlex,nama_lengkap,True,1
+REVIEW_LAIN,terkonfirmasi OpenAlex,nama_lengkap; satu_kata,True,1
+REVIEW_UNKNOWN,OpenAlex: tak ada nama dosen,nama_lengkap,False,16
+REVIEW_UNKNOWN,OpenAlex: tak ada nama dosen,nama_lengkap,True,2
+REVIEW_UNKNOWN,OpenAlex: tak ada nama dosen,satu_kata,False,21
+REVIEW_UNKNOWN,OpenAlex: tak ada nama dosen,satu_kata,True,1
+REVIEW_UNKNOWN,TAK BISA DICEK (tak ada di OpenAlex),nama_lengkap,False,273
+REVIEW_UNKNOWN,TAK BISA DICEK (tak ada di OpenAlex),nama_lengkap,True,22
+REVIEW_UNKNOWN,TAK BISA DICEK (tak ada di OpenAlex),satu_kata,False,233
+REVIEW_UNKNOWN,TAK BISA DICEK (tak ada di OpenAlex),satu_kata,True,14
+REVIEW_UNKNOWN,TERBUKTI bukan Petra (OpenAlex),nama_lengkap,False,398
+REVIEW_UNKNOWN,TERBUKTI bukan Petra (OpenAlex),nama_lengkap,True,17
+REVIEW_UNKNOWN,TERBUKTI bukan Petra (OpenAlex),satu_kata,False,384
+REVIEW_UNKNOWN,terkonfirmasi OpenAlex,alias; nama_lengkap,False,1
+REVIEW_UNKNOWN,terkonfirmasi OpenAlex,nama_lengkap,False,73
+REVIEW_UNKNOWN,terkonfirmasi OpenAlex,nama_lengkap,True,51
+REVIEW_UNKNOWN,terkonfirmasi OpenAlex,nama_lengkap; satu_kata,True,3
+REVIEW_UNKNOWN,terkonfirmasi OpenAlex,satu_kata,False,2
+REVIEW_UNKNOWN,terkonfirmasi OpenAlex,satu_kata,True,2

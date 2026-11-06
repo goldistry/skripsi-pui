@@ -1,0 +1,140 @@
+Lalu untuk terjemahan ini kan ada dua evaluasi nya, satu nya itu yang manual jadinya ke dosen chinese/english sih. Nah saya butuh itu untuk kt ambil sample, per jurusan (dosennya) harusnya? Lalu juga saya mau anda buatkan kode untuk yang evaluasi otomatis, nah saya mikirnya pakai comet kiwi (berubah dari proposal karena sepertinya lebih baik untuk kasus kita), tapi ini kan butuh gpu, dan gpu laptop saya tidak mencukupi, kalau kita jalanin di google collab atau kaggle apakah memungkinkan ya?
+
+============================================================
+ALUR DETECT LANG:
+============================================================
+INPUT: data_publikasi_cleaned.csv
+   │
+   ├─ Muat model fastText (untuk pre-filter, lokal, tanpa API)
+   │
+   ├─ DETEKSI BAHASA JUDUL (semua baris)
+   │     → batch 20 ke Gemini → kolom: bahasa_judul_asli
+   │
+   └─ DETEKSI BAHASA ABSTRAK (2 jalur)
+         │
+         ├─ PRE-FILTER (fastText, lokal): tiap abstrak dicek "suspect bilingual?"
+         │     3 sinyal (kena salah satu → suspect):
+         │       A. ada marker header di TENGAH teks (ABSTRAK/ABSTRACT/摘要/Kata Kunci)
+         │       B. ada karakter Mandarin
+         │       C. bahasa 1/4-awal ≠ 1/4-akhir
+         │
+         ├─ Jalur NORMAL (bukan suspect) → batch 20 ke Gemini (efisien)
+         │
+         └─ Jalur SUSPECT → per-item ke Gemini, prompt fokus bilingual (teliti)
+                            → kolom: bahasa_abstrak_asli,
+                                     bilingual_duplicate_abstrak,
+                                     duplicate_langs_abstrak
+   │
+   └─ Koreksi otomatis: bilingual tapi 2 bahasa sama (id;id) → set False
+   │
+OUTPUT: data_publikasi_dengan_deteksi_bahasa.csv
+============================================================
+
+[abstrak-suspect] 1/82 W4293086987 bil=True (saved)
+  [abstrak-suspect] 2/82 W4293086934 bil=True (saved)
+  [abstrak-suspect] 3/82 W4295537149 bil=True (saved)
+  [abstrak-suspect] 4/82 W3198873698 bil=True (saved)
+  [abstrak-suspect] 5/82 W4223538863 bil=True (saved)
+  [abstrak-suspect] 6/82 W4327715696 bil=False (saved)
+  [abstrak-suspect] 7/82 W4295537120 bil=True (saved)
+  [abstrak-suspect] 8/82 W3201436502 bil=True (saved)
+  [abstrak-suspect] 9/82 W4313055059 bil=True (saved)
+  [abstrak-suspect] 10/82 W4387514647 bil=True (saved)
+  [abstrak-suspect] 11/82 W4387514653 bil=True (saved)
+  [abstrak-suspect] 12/82 W4404939730 bil=True (saved)
+  [abstrak-suspect] 13/82 W4223412555 bil=True (saved)
+  [abstrak-suspect] 14/82 W4223519116 bil=True (saved)
+  [abstrak-suspect] 15/82 W4295538058 bil=True (saved)
+  [abstrak-suspect] 16/82 W4295538042 bil=True (saved)
+  [abstrak-suspect] 17/82 W4285318768 bil=True (saved)
+  [abstrak-suspect] 18/82 W3187901858 bil=False (saved)
+  [abstrak-suspect] 19/82 W4317931961 bil=True (saved)
+  [abstrak-suspect] 20/82 W4389480028 bil=False (saved)
+  [abstrak-suspect] 21/82 W4223510842 bil=True (saved)
+  [abstrak-suspect] 22/82 W4223608973 bil=True (saved)
+  [abstrak-suspect] 23/82 W4395086938 bil=True (saved)
+  [abstrak-suspect] 24/82 W4399351428 bil=True (saved)
+  [abstrak-suspect] 25/82 W4400055955 bil=True (saved)
+  [abstrak-suspect] 26/82 W3197144893 bil=True (saved)
+  [abstrak-suspect] 27/82 W4383000843 bil=False (saved)
+  [abstrak-suspect] 28/82 W3185250513 bil=False (saved)
+  [abstrak-suspect] 29/82 W3187513141 bil=True (saved)
+  [abstrak-suspect] 30/82 W3189378963 bil=False (saved)
+  [abstrak-suspect] 31/82 W3197859852 bil=True (saved)
+  [abstrak-suspect] 32/82 W3209396106 bil=False (saved)
+  [abstrak-suspect] 33/82 W4206842926 bil=False (saved)
+  [abstrak-suspect] 34/82 W4220883843 bil=False (saved)
+  [abstrak-suspect] 35/82 W4223542408 bil=True (saved)
+  [abstrak-suspect] 36/82 W4293086885 bil=True (saved)
+  [abstrak-suspect] 37/82 W4296083219 bil=True (saved)
+  [abstrak-suspect] 38/82 W4297201306 bil=False (saved)
+  [abstrak-suspect] 39/82 W4391314445 bil=False (saved)
+  [abstrak-suspect] 40/82 W4399097351 bil=True (saved)
+  [abstrak-suspect] 41/82 W4402246436 bil=True (saved)
+  [abstrak-suspect] 42/82 W3133428575 bil=True (saved)
+  [abstrak-suspect] 43/82 W3170868329 bil=True (saved)
+  [abstrak-suspect] 44/82 W3187582342 bil=True (saved)
+  [abstrak-suspect] 45/82 W3198648843 bil=True (saved)
+  [abstrak-suspect] 46/82 W3199765146 bil=True (saved)
+  [abstrak-suspect] 47/82 W4205836863 bil=False (saved)
+  [abstrak-suspect] 48/82 W4210773214 bil=False (saved)
+  [abstrak-suspect] 49/82 W4221134733 bil=True (saved)
+  [abstrak-suspect] 50/82 W4281555689 bil=True (saved)
+  [abstrak-suspect] 51/82 W4293086902 bil=True (saved)
+  [abstrak-suspect] 52/82 W4295537339 bil=True (saved)
+  [abstrak-suspect] 53/82 W4297134214 bil=False (saved)
+  [abstrak-suspect] 54/82 W4301606355 bil=True (saved)
+  [abstrak-suspect] 55/82 W4307922165 bil=True (saved)
+  [abstrak-suspect] 56/82 W4319318966 bil=True (saved)
+  [abstrak-suspect] 57/82 W4382992049 bil=False (saved)
+  [abstrak-suspect] 58/82 W4383001388 bil=True (saved)
+  [abstrak-suspect] 59/82 W4386918330 bil=False (saved)
+  [abstrak-suspect] 60/82 W4387856338 bil=False (saved)
+  [abstrak-suspect] 61/82 W4387913633 bil=True (saved)
+  [abstrak-suspect] 62/82 W4396698885 bil=True (saved)
+  [abstrak-suspect] 63/82 W4399273873 bil=True (saved)
+  [abstrak-suspect] 64/82 W4399296478 bil=True (saved)
+  [abstrak-suspect] 65/82 W4399296581 bil=True (saved)
+  [abstrak-suspect] 66/82 W4399333399 bil=True (saved)
+  [abstrak-suspect] 67/82 W4399445078 bil=False (saved)
+  [abstrak-suspect] 68/82 W4400263565 bil=True (saved)
+  [abstrak-suspect] 69/82 W4403469386 bil=True (saved)
+  [abstrak-suspect] 70/82 W4404014662 bil=False (saved)
+  [abstrak-suspect] 71/82 W4404879176 bil=True (saved)
+  [abstrak-suspect] 72/82 W4408211961 bil=True (saved)
+  [abstrak-suspect] 73/82 W4409438579 bil=False (saved)
+  [abstrak-suspect] 74/82 W4410015904 bil=True (saved)
+  [abstrak-suspect] 75/82 W4413993322 bil=True (saved)
+  [abstrak-suspect] 76/82 W4414309049 bil=True (saved)
+  [abstrak-suspect] 77/82 W4415121131 bil=True (saved)
+  [abstrak-suspect] 78/82 W4416120391 bil=True (saved)
+  [abstrak-suspect] 79/82 W7146987280 bil=True (saved)
+  [abstrak-suspect] 80/82 W7154968135 bil=False (saved)
+  [abstrak-suspect] 81/82 W7155563029 bil=True (saved)
+  [abstrak-suspect] 82/82 W7160262567 bil=False (saved)
+============================================================
+lang_detection
+============================================================
+--- Distribusi bahasa ABSTRAK ---
+bahasa_abstrak_asli
+en    1876
+id     697
+fr       3
+zh       3
+ms       1
+pt       1
+Name: count, dtype: int64
+
+--- bilingual_duplicate ---
+bilingual_duplicate_abstrak
+False    2521
+True       60
+Name: count, dtype: int64
+
+--- duplicate_langs ---
+duplicate_langs_abstrak
+en;id    40
+id;en    15
+id;zh     3
+zh;en     2
+Name: count, dtype: int64

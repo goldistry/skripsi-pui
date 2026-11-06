@@ -1,0 +1,5 @@
+﻿model,nama,konfigurasi_terbaik,lolos_syarat_dasar,n_topik,outlier_pct,topik_terbesar_pct,ukuran_median,silhouette,c_v,c_npmi,diversity,topik_label_dobel,slot_dobel,outlier_pct_informatika,pct_topik_stabil_seed,AMI_seed_rata2,cos_acak_rata2,cos_acak_p5,cos_acak_p95,detik_total
+specter2,SPECTER2 proximity (dipakai sekarang),HDBSCAN mcs=20 ms=None,True,17,15.7,16.0,55,0.6176,0.7064,0.1098,0.9706,0,0,42.9,47.0,0.617,0.834,0.776,0.889,54.0
+scincl,SciNCL,HDBSCAN mcs=20 ms=None,True,16,11.4,17.4,80,0.5204,0.7113,0.1143,0.9747,0,0,9.1,75.0,0.847,0.708,0.6,0.827,38.0
+mpnet,all-mpnet-base-v2,HDBSCAN mcs=20 ms=None,True,26,23.5,9.1,43,0.6406,0.6747,0.074,0.9302,0,0,49.4,87.0,0.857,0.187,-0.007,0.443,39.0
+bge,bge-base-en-v1.5,HDBSCAN mcs=15 ms=None,True,28,23.5,14.2,34,0.6191,0.6374,0.0356,0.9527,0,0,39.0,88.0,0.801,0.57,0.461,0.696,38.0

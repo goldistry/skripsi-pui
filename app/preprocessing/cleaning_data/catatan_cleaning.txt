@@ -1,0 +1,53 @@
+Urutan cek mana paper dibuang kalau abstract terdetect sim tinggi:
+1. sitasi tertinggi          (tetap prioritas #1 -- kualitas/dampak)
+2. tanggal publikasi terbaru (untuk time decay yang benar) - tgl lbh baru biasanya yg diakui resmi
+3. bukan repo/preprint       (jurnal > Zenodo)
+4. judul lebih panjang
+
+
+Corpus awal: 2661 baris
+============================================================
+LANGKAH 1: Hapus tipe publikasi non-artikel-riset
+============================================================
+tipe_publikasi
+conference-abstract    9
+peer-review            5
+dataset                4
+dissertation           2
+erratum                2
+paratext               1
+Total dihapus: 23 | Sisa: 2638
+
+============================================================
+LANGKAH 2: Hapus preprint duplikat
+============================================================
+Ditemukan & dihapus: 3 dari 3 target
+Sisa: 2635
+
+============================================================
+LANGKAH 3: Hapus abstract sampah
+============================================================
+Ditemukan & dihapus: 4 dari 4 target
+Sisa: 2631
+
+============================================================
+LANGKAH 4: Hapus duplikat konten (dari CSV auto+manual)
+============================================================
+Ditemukan & dihapus: 49 dari 51 target
+Target tidak ditemukan (cek manual): {'W7169785354', 'W7165173539'}
+Sisa: 2582
+
+============================================================
+LANGKAH 5: Dedup DOI identik persis
+============================================================
+DOI kosong (dikecualikan): 9
+DOI unik: 2571
+Terlibat duplikat: 2 baris (1 DOI)
+Dibuang dari dedup: 1 | Sisa: 2581
+
+============================================================
+SELESAI. 2661 -> 2581 baris (total dibuang: 80)
+Output: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\data_publikasi_cleaned.csv
+============================================================
+
+

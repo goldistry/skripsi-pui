@@ -1,0 +1,8 @@
+﻿model,asal,umap_nn,umap_dim,konfigurasi
+specter2,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.887), lolos syarat",15,10,HDBSCAN mcs=20 ms=None
+e5q,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.877), lolos syarat",10,50,HDBSCAN mcs=20 ms=None
+mpnet,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",50,32,HDBSCAN mcs=20 ms=None
+bge,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",10,20,HDBSCAN mcs=20 ms=None
+scincl,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",15,20,HDBSCAN mcs=20 ms=None
+e5,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",10,32,HDBSCAN mcs=20 ms=None
+e5q,tahap A: e5q disetarakan ke ~18 topik (specter2),10,50,HDBSCAN mcs=40 ms=5

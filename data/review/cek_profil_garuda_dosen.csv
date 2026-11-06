@@ -1,0 +1,125 @@
+﻿dosen,prodi,n_terverifikasi,n_garuda_saja,n_garuda_jauh,proporsi_jauh,sim_median_garuda,acuan,sudah_dicek,curiga
+Meilinda,Program Studi Sastra Inggris,3,4,3,0.75,0.887,paper terverifikasi dosen sendiri,True,False
+Ratih Indriyani,Program Business Management,24,8,2,0.25,0.923,paper terverifikasi dosen sendiri,True,False
+Rudy Setiawan,Program Creative Tourism; Program Studi Arsitektur; Program ,4,1,1,1.0,0.874,paper terverifikasi dosen sendiri,True,False
+I Gede Agus Widyadana,Program Studi Kedokteran; Program Studi Teknik Industri,19,1,1,1.0,0.881,paper terverifikasi dosen sendiri,False,False
+Paravita Sri Wulandari,Program Studi Teknik Sipil,11,1,1,1.0,0.889,paper terverifikasi dosen sendiri,False,False
+Aniendya Christianna,Program Studi Desain Komunikasi Visual,9,1,1,1.0,0.877,paper terverifikasi dosen sendiri,False,False
+Devie,Program Studi Doktor Ilmu Manajemen,14,1,1,1.0,0.875,paper terverifikasi dosen sendiri,False,False
+Luri Renaningtyas,Program Studi Desain Komunikasi Visual,8,1,1,1.0,0.879,paper terverifikasi dosen sendiri,False,False
+Daniel Tjandra,Program Studi Teknik Sipil,9,2,1,0.5,0.871,paper terverifikasi dosen sendiri,False,False
+Adi Santosa,Program Studi Desain Interior,3,2,1,0.5,0.902,paper terverifikasi dosen sendiri,False,False
+Resmana Lim,Program Studi Teknik Elektro,19,5,1,0.2,0.923,paper terverifikasi dosen sendiri,False,False
+Agung Harianto,Program Hotel Management,6,1,0,0.0,0.934,paper terverifikasi dosen sendiri,False,False
+Zeplin Jiwa Husada Tarigan,Program Studi Doktor Ilmu Manajemen,108,1,0,0.0,0.92,paper terverifikasi dosen sendiri,False,False
+Ruth Srininta Tarigan,Program International Business Management,16,1,0,0.0,0.938,paper terverifikasi dosen sendiri,False,False
+Togar Wiliater Soaloon Panjaitan,Program Studi Teknik Elektro; Program Studi Teknik Industri;,12,1,0,0.0,0.932,paper terverifikasi dosen sendiri,False,False
+Bramasta Putra Redyantanu,Program Studi Arsitektur,27,4,0,0.0,0.949,paper terverifikasi dosen sendiri,False,False
+Lilianny Sigit Arifin,Program Studi Arsitektur,32,2,0,0.0,0.959,paper terverifikasi dosen sendiri,False,False
+Wong Foek Tjong,Program Studi Teknik Sipil,11,1,0,0.0,0.944,paper terverifikasi dosen sendiri,False,False
+Agustinus Noertjahyana,Program Studi Informatika,15,2,0,0.0,0.92,paper terverifikasi dosen sendiri,False,False
+Alexander Setiawan,Program Studi Informatika,11,5,0,0.0,0.908,paper terverifikasi dosen sendiri,False,False
+Andreas Handojo,Program Studi Informatika; Program Studi Teknik Industri,21,1,0,0.0,0.935,paper terverifikasi dosen sendiri,False,False
+Luciana Kristanto,Program Studi Arsitektur,9,1,0,0.0,0.967,paper terverifikasi dosen sendiri,False,False
+Hariyo Priambudi Setyo Pratomo,Program Studi Teknik Elektro; Program Studi Teknik Industri;,8,1,0,0.0,0.917,paper terverifikasi dosen sendiri,False,False
+Indar Sugiarto,Program Studi Teknik Elektro,29,7,0,0.0,0.921,paper terverifikasi dosen sendiri,False,False
+Yusak Tanoto,Program Studi Teknik Elektro,17,2,0,0.0,0.914,paper terverifikasi dosen sendiri,False,False
+Felix Pasila,Program Studi Teknik Elektro,12,1,0,0.0,0.936,paper terverifikasi dosen sendiri,False,False
+Eunike Kristi Julistiono,Program Studi Arsitektur,5,1,0,0.0,0.957,paper terverifikasi dosen sendiri,False,False
+Saarce Elsye Hatane,Program Business Accounting,54,1,0,0.0,0.95,paper terverifikasi dosen sendiri,False,False
+Agus Dwi Hariyanto,Program Studi Arsitektur,33,2,0,0.0,0.949,paper terverifikasi dosen sendiri,False,False
+Pamuda Pudjisuryadi,Program Studi Teknik Sipil,21,1,0,0.0,0.951,paper terverifikasi dosen sendiri,False,False
+Debora Anne Yang Aysia,Program Studi Teknik Industri,16,2,0,0.0,0.938,paper terverifikasi dosen sendiri,False,False
+Danny Santoso Mintorogo,Program Studi Arsitektur,13,1,0,0.0,0.915,paper terverifikasi dosen sendiri,False,False
+Feny Elsiana,Program Studi Arsitektur,16,1,0,0.0,0.939,paper terverifikasi dosen sendiri,False,False
+Elvina Shanggrama Wijaya,Program Studi Arsitektur,16,5,0,0.0,0.934,paper terverifikasi dosen sendiri,False,False
+Stephanus Wirawan Dharmatanna,Program Studi Arsitektur,27,9,0,0.0,0.94,paper terverifikasi dosen sendiri,False,False
+Ferry Jaolis,Program Branding and Digital Marketing; Program Studi Magist,14,1,0,0.0,0.935,paper terverifikasi dosen sendiri,False,False
+Serli Wijaya,Program Creative Tourism; Program Studi Arsitektur; Program ,38,1,0,0.0,0.927,paper terverifikasi dosen sendiri,False,False
+Mariana Ing Malelak,Program Finance And Investment,38,1,0,0.0,0.922,paper terverifikasi dosen sendiri,False,False
+Willyanto,Program Studi Teknik Mesin,32,2,0,0.0,0.919,paper terverifikasi dosen sendiri,True,False
+Hendri Kwistianus,Program Business Accounting,17,3,0,0.0,0.94,paper terverifikasi dosen sendiri,False,False
+Jani Rahardjo,Program Studi Arsitektur; Program Studi Teknik Industri,23,4,0,0.0,0.938,paper terverifikasi dosen sendiri,False,False
+Regina Jokom,Program Hotel Management,15,2,0,0.0,0.953,paper terverifikasi dosen sendiri,False,False
+Ian Hardianto Siahaan,Program Studi Teknik Mesin,29,1,0,0.0,0.912,paper terverifikasi dosen sendiri,False,False
+Njo Anastasia,Program Studi Arsitektur; Program Studi Magister Manajemen,55,1,0,0.0,0.912,paper terverifikasi dosen sendiri,False,False
+Oviliani Yenty Yuliana,Program Branding and Digital Marketing; Program Studi Magist,21,2,0,0.0,0.929,paper terverifikasi dosen sendiri,False,False
+Doddy Prayogo,Program Studi Teknik Sipil,29,7,0,0.0,0.939,paper terverifikasi dosen sendiri,False,False
+Nanik Linawati,Program Finance And Investment,49,7,0,0.0,0.921,paper terverifikasi dosen sendiri,False,False
+Gatut Priyowidodo,Program Studi Ilmu Komunikasi,16,1,0,0.0,0.924,paper terverifikasi dosen sendiri,False,False
+Yopi Yusuf Tanoto,Program Studi Teknik Mesin,16,1,0,0.0,0.951,paper terverifikasi dosen sendiri,False,False
+Hanny Hosiana Tumbelaka,Program Studi Teknik Elektro,12,2,0,0.0,0.915,paper terverifikasi dosen sendiri,False,False
+Andi,Program Studi Teknik Sipil,16,2,0,0.0,0.93,paper terverifikasi dosen sendiri,False,False
+Juniarti,Program Business Accounting,20,1,0,0.0,0.918,paper terverifikasi dosen sendiri,False,False
+Jandy Edipson Luik,Program Studi Ilmu Komunikasi,16,2,0,0.0,0.934,paper terverifikasi dosen sendiri,False,False
+Adhityawati Kusumawardhani,Program Tax Accounting,15,1,0,0.0,0.932,paper terverifikasi dosen sendiri,False,False
+Elisa Tjondro,Program Tax Accounting,20,3,0,0.0,0.938,paper terverifikasi dosen sendiri,False,False
+Lily Puspa Dewi,Program Studi Informatika,8,1,0,0.0,0.915,paper terverifikasi dosen sendiri,False,False
+Ruben Adicahya,Program Studi Teknik Sipil,2,1,0,0.0,0.918,centroid prodi (Program Studi Teknik Sipil),False,False
+Tanti Octavia,Program Studi Informatika; Program Studi Teknik Industri,25,1,0,0.0,0.914,paper terverifikasi dosen sendiri,False,False
+Deborah Christine Widjaja,Program Hotel Management,8,1,0,0.0,0.944,paper terverifikasi dosen sendiri,False,False
+Monika Kristanti,Program Branding and Digital Marketing; Program Hotel Manage,10,3,0,0.0,0.935,paper terverifikasi dosen sendiri,False,False
+Iwan Handoyo Putro,Program Studi Teknik Elektro,10,3,0,0.0,0.932,paper terverifikasi dosen sendiri,False,False
+Yenni Mangoting,Program Tax Accounting,32,1,0,0.0,0.92,paper terverifikasi dosen sendiri,False,False
+Handry Khoswanto,Program Studi Teknik Elektro,15,7,0,0.0,0.924,paper terverifikasi dosen sendiri,False,False
+Adelina Proboyo,Program International Business Management,12,1,0,0.0,0.942,paper terverifikasi dosen sendiri,False,False
+Roy Setiawan,Program Business Management,45,8,0,0.0,0.927,paper terverifikasi dosen sendiri,True,False
+Handy Wicaksono,Program Studi Teknik Elektro,9,3,0,0.0,0.924,paper terverifikasi dosen sendiri,False,False
+Petrus Santoso,Program Studi Teknik Elektro,12,3,0,0.0,0.92,paper terverifikasi dosen sendiri,False,False
+Sherly De Yong,Program Studi Desain Interior,12,1,0,0.0,0.95,paper terverifikasi dosen sendiri,False,False
+Sherly Rosalina Tanoto,Program Business Management,17,1,0,0.0,0.924,paper terverifikasi dosen sendiri,False,False
+Agusly Irawan Aritonang,Program Studi Ilmu Komunikasi,13,1,0,0.0,0.932,paper terverifikasi dosen sendiri,False,False
+Ivan Christian Hernando,Program Studi Teknik Mesin,19,2,0,0.0,0.929,paper terverifikasi dosen sendiri,False,False
+Ido Prijana Hadi,Program Studi Ilmu Komunikasi,13,1,0,0.0,0.922,paper terverifikasi dosen sendiri,False,False
+Sutrisno,Program Studi Teknik Mesin,24,1,0,0.0,0.914,paper terverifikasi dosen sendiri,False,False
+Mariana Wibowo,Program Studi Desain Interior,10,1,0,0.0,0.939,paper terverifikasi dosen sendiri,False,False
+Ninuk Jonoadji,Program Studi Teknik Mesin,19,1,0,0.0,0.905,paper terverifikasi dosen sendiri,False,False
+Anik Juniwati,Program Creative Tourism; Program Studi Arsitektur; Program ,3,4,0,0.0,0.909,paper terverifikasi dosen sendiri,False,False
+Aris Budhiyanto,Program Studi Arsitektur,12,2,0,0.0,0.929,paper terverifikasi dosen sendiri,False,False
+Fanny Lesmana,Program Studi Ilmu Komunikasi,16,2,0,0.0,0.93,paper terverifikasi dosen sendiri,False,False
+Lady Joanne Tjahyana,Program Studi Ilmu Komunikasi,15,1,0,0.0,0.932,paper terverifikasi dosen sendiri,False,False
+Roche Alimin,Program Studi Teknik Mesin,8,2,0,0.0,0.917,paper terverifikasi dosen sendiri,False,False
+Angela Jasmine Tanya Tjahyana,Program Studi Arsitektur; Program Studi Teknik Sipil,7,1,0,0.0,0.898,paper terverifikasi dosen sendiri,False,False
+Sesilya Kempa,Program Business Management,18,4,0,0.0,0.941,paper terverifikasi dosen sendiri,False,False
+Wilma Laura Sahetapy,Program Business Management,16,2,0,0.0,0.933,paper terverifikasi dosen sendiri,False,False
+Hedy Constancia Indrani,Program Studi Desain Interior,9,1,0,0.0,0.96,paper terverifikasi dosen sendiri,False,False
+Alan Darmasaputra,Program International Business Accounting,8,1,0,0.0,0.928,paper terverifikasi dosen sendiri,False,False
+Gunawan Tanuwidjaja,Program Business Accounting; Program Studi Arsitektur,8,4,0,0.0,0.95,paper terverifikasi dosen sendiri,False,False
+Rully Damayanti,Program Studi Arsitektur,8,16,0,0.0,0.942,paper terverifikasi dosen sendiri,False,False
+Timoticin Kwanda,Program Studi Arsitektur; Program Studi Magister Manajemen,13,2,0,0.0,0.941,paper terverifikasi dosen sendiri,False,False
+Fransisca Andreani,Program Hotel Management,16,2,0,0.0,0.943,paper terverifikasi dosen sendiri,False,False
+Yulius Jogi Christiawan,Program Business Accounting,12,3,0,0.0,0.951,paper terverifikasi dosen sendiri,False,False
+Dhyah Harjanti,Program Business Management,34,1,0,0.0,0.943,paper terverifikasi dosen sendiri,False,False
+Thiang,Program Studi Teknik Elektro,9,1,0,0.0,0.931,paper terverifikasi dosen sendiri,False,False
+Nony Kezia Marchyta,Program Business Management,22,4,0,0.0,0.945,paper terverifikasi dosen sendiri,False,False
+Dewi Pertiwi,Program Finance And Investment,21,1,0,0.0,0.934,paper terverifikasi dosen sendiri,True,False
+Adriana Aprilia,Program Hotel Management,12,1,0,0.0,0.935,paper terverifikasi dosen sendiri,False,False
+Evelyn,Program Finance And Investment,15,3,0,0.0,0.952,paper terverifikasi dosen sendiri,True,False
+Vido Iskandar,Program Hotel Management,11,1,0,0.0,0.932,paper terverifikasi dosen sendiri,False,False
+Marcus Remiasa,Program Hotel Management,7,1,0,0.0,0.924,paper terverifikasi dosen sendiri,False,False
+Felicia Goenawan,Program Studi Ilmu Komunikasi,15,1,0,0.0,0.921,paper terverifikasi dosen sendiri,False,False
+Grace Mulyono,Program Studi Desain Interior,5,1,0,0.0,0.945,paper terverifikasi dosen sendiri,False,False
+Ricky,Program International Business Management,10,1,0,0.0,0.956,paper terverifikasi dosen sendiri,False,False
+Elisabeth Christine Yuwono,Program Studi Desain Komunikasi Visual,8,1,0,0.0,0.939,paper terverifikasi dosen sendiri,False,False
+Vanessa Yusuf,Program Studi Desain Komunikasi Visual,15,1,0,0.0,0.945,paper terverifikasi dosen sendiri,False,False
+Daniel Budiana,Program Studi Ilmu Komunikasi,10,1,0,0.0,0.919,paper terverifikasi dosen sendiri,False,False
+Dean Charlos Padji Dogi,Program Tax Accounting,7,1,0,0.0,0.906,paper terverifikasi dosen sendiri,False,False
+Julius Sentosa Setiadji,Program Studi Teknik Elektro,14,3,0,0.0,0.908,paper terverifikasi dosen sendiri,False,False
+Cindy Muljosumarto,Program Studi Desain Komunikasi Visual,10,1,0,0.0,0.932,paper terverifikasi dosen sendiri,False,False
+Maria Nala Damajanti,Program Studi Desain Komunikasi Visual,7,1,0,0.0,0.919,paper terverifikasi dosen sendiri,False,False
+Andrian Dektisa Hagijanto,Program Studi Desain Komunikasi Visual,9,1,0,0.0,0.939,paper terverifikasi dosen sendiri,False,False
+Asthararianty,Program Studi Desain Komunikasi Visual,6,1,0,0.0,0.948,paper terverifikasi dosen sendiri,False,False
+Yohan Gunawan Henuk,Program Branding and Digital Marketing; Program Hotel Manage,6,1,0,0.0,0.948,paper terverifikasi dosen sendiri,False,False
+Linda Bustan,Departemen Mata Kuliah Umum,2,1,0,0.0,0.928,centroid prodi (Departemen Mata Kuliah Umum),False,False
+Olivia,Program Studi Bahasa Mandarin,10,1,0,0.0,0.924,paper terverifikasi dosen sendiri,False,False
+Lintu Tulistyantoro,Program Studi Desain Interior,10,2,0,0.0,0.944,paper terverifikasi dosen sendiri,False,False
+Devi Destiani Andilas,Program Creative Tourism; Program Studi Arsitektur; Program ,3,1,0,0.0,0.905,paper terverifikasi dosen sendiri,False,False
+Anang Tri Wahyudi,Program Studi Desain Komunikasi Visual,1,1,0,0.0,0.941,centroid prodi (Program Studi Desain Komunikas),False,False
+Yudianto Oentario,Program Creative Tourism,1,1,0,0.0,0.937,centroid prodi (Program Creative Tourism),False,False
+Priskila Adiasih,Program Business Accounting; Program Studi Arsitektur,3,1,0,0.0,0.946,paper terverifikasi dosen sendiri,False,False
+Nur Flora Nita Taruli Basa Sinaga,Program Studi Kedokteran,1,1,0,0.0,0.905,centroid prodi (Program Studi Kedokteran),False,False
+Lucia Pudyastuti Retnaningtyas,Program Studi Kedokteran,1,1,0,0.0,0.905,centroid prodi (Program Studi Kedokteran),False,False
+Marco Nugroho,Program Studi Ilmu Komunikasi,0,1,0,0.0,0.945,centroid prodi (Program Studi Ilmu Komunikasi),False,False
+David Christianto,Program Studi Kedokteran; Program Studi Teknik Industri,0,1,0,0.0,0.91,centroid prodi (Program Studi Kedokteran),False,False
+Eric Dino Tandoyo,Program Studi Kedokteran,0,1,0,0.0,0.893,centroid prodi (Program Studi Kedokteran),False,False
+Lili Soetjipto,Program Studi Kedokteran,0,1,0,0.0,0.905,centroid prodi (Program Studi Kedokteran),False,False

@@ -1,0 +1,5 @@
+﻿kode,model,asal,umap_nn,umap_dim,konfigurasi
+K02,specter2,K-Means terbaik (komposit silhouette+DB ruang asli),30,10,KMeans k=16
+K03,specter2,"HDBSCAN terbaik (relative validity, lolos syarat)",10,32,HDBSCAN mcs=15 ms=5
+K04,e5q,K-Means terbaik (komposit silhouette+DB ruang asli),50,50,KMeans k=21
+K01,e5q,"HDBSCAN terbaik (relative validity, lolos syarat)",10,50,HDBSCAN mcs=40 ms=5

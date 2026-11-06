@@ -1,0 +1,70 @@
+﻿model,umap_nn,umap_dim,metode,konfigurasi,k,min_cluster_size,min_samples,seleksi,n_topik,outlier_pct,topik_terbesar_pct,inertia,rel_validity,sil_umap,db_umap,sil_asli,db_asli,k_siku,cara_siku,kandidat_kmeans
+bge,30,5,kmeans,KMeans k=5,5.0,,,,5,0.0,27.8,2921.51416015625,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=6,6.0,,,,6,0.0,23.6,2350.77587890625,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=7,7.0,,,,7,0.0,23.4,1946.0899658203125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=8,8.0,,,,8,0.0,20.1,1580.859619140625,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=9,9.0,,,,9,0.0,16.5,1288.5975341796875,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=10,10.0,,,,10,0.0,16.4,1102.8682861328125,,0.5228,0.6415,0.063,3.6283,15.0,kneedle-inti,True
+bge,30,5,kmeans,KMeans k=11,11.0,,,,11,0.0,13.2,935.75439453125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=12,12.0,,,,12,0.0,13.2,838.308349609375,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=13,13.0,,,,13,0.0,12.7,769.8235473632812,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=14,14.0,,,,14,0.0,12.9,726.0845336914062,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=15,15.0,,,,15,0.0,12.2,662.1615600585938,,0.5018,0.727,0.0785,3.6975,15.0,kneedle-inti,True
+bge,30,5,kmeans,KMeans k=16,16.0,,,,16,0.0,12.2,619.0704345703125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=17,17.0,,,,17,0.0,9.8,581.3405151367188,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=18,18.0,,,,18,0.0,7.7,537.7883911132812,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=19,19.0,,,,19,0.0,7.6,499.3348388671875,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=20,20.0,,,,20,0.0,7.2,454.8580017089844,,0.4898,0.756,0.0785,3.5869,15.0,kneedle-inti,True
+bge,30,5,kmeans,KMeans k=21,21.0,,,,21,0.0,7.1,442.7768859863281,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=22,22.0,,,,22,0.0,7.3,408.53192138671875,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=23,23.0,,,,23,0.0,7.3,392.3372497558594,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=24,24.0,,,,24,0.0,7.1,372.97564697265625,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=25,25.0,,,,25,0.0,7.1,357.991455078125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=26,26.0,,,,26,0.0,7.1,339.72650146484375,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=27,27.0,,,,27,0.0,7.1,334.2427673339844,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=28,28.0,,,,28,0.0,5.5,318.7425537109375,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=29,29.0,,,,29,0.0,6.8,306.0401611328125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=30,30.0,,,,30,0.0,7.1,290.90264892578125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=31,31.0,,,,31,0.0,6.5,283.54779052734375,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=32,32.0,,,,32,0.0,5.4,271.453857421875,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=33,33.0,,,,33,0.0,7.0,264.9070129394531,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=34,34.0,,,,34,0.0,4.9,245.90032958984375,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=35,35.0,,,,35,0.0,5.1,238.89108276367188,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=36,36.0,,,,36,0.0,4.9,235.4523162841797,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=37,37.0,,,,37,0.0,4.8,225.69461059570312,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=38,38.0,,,,38,0.0,5.1,219.05398559570312,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=39,39.0,,,,39,0.0,5.0,214.7990264892578,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=40,40.0,,,,40,0.0,4.9,201.852294921875,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=41,41.0,,,,41,0.0,4.8,205.6509246826172,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=42,42.0,,,,42,0.0,4.9,194.953125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=43,43.0,,,,43,0.0,4.8,194.8316192626953,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=44,44.0,,,,44,0.0,4.8,187.257080078125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=45,45.0,,,,45,0.0,4.8,185.56256103515625,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=46,46.0,,,,46,0.0,4.1,178.1559295654297,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=47,47.0,,,,47,0.0,4.6,172.62689208984375,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=48,48.0,,,,48,0.0,4.6,171.30361938476562,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=49,49.0,,,,49,0.0,4.6,164.99391174316406,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=50,50.0,,,,50,0.0,4.6,162.16632080078125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=51,51.0,,,,51,0.0,4.3,158.08755493164062,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=52,52.0,,,,52,0.0,4.1,158.09190368652344,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=53,53.0,,,,53,0.0,4.6,153.780517578125,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=54,54.0,,,,54,0.0,4.3,150.9291534423828,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=55,55.0,,,,55,0.0,4.6,145.93997192382812,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=56,56.0,,,,56,0.0,3.6,142.6387176513672,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=57,57.0,,,,57,0.0,4.1,138.98023986816406,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=58,58.0,,,,58,0.0,4.1,137.46754455566406,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=59,59.0,,,,59,0.0,3.4,134.6897735595703,,,,,,15.0,kneedle-inti,False
+bge,30,5,kmeans,KMeans k=60,60.0,,,,60,0.0,4.6,133.26919555664062,,,,,,15.0,kneedle-inti,False
+bge,30,5,hdbscan,HDBSCAN mcs=10 ms=None,,10.0,,eom,34,26.3,6.6,,0.1439,0.5895,0.5104,0.113,2.8444,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=10 ms=5,,10.0,5.0,eom,49,26.2,4.6,,0.261,0.6069,0.5277,0.1208,2.7283,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=15 ms=None,,15.0,,eom,26,28.8,9.8,,0.2305,0.6351,0.4954,0.1135,2.9156,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=15 ms=5,,15.0,5.0,eom,37,24.4,6.7,,0.189,0.5787,0.5547,0.1074,2.9358,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=20 ms=None,,20.0,,eom,17,23.5,9.8,,0.184,0.6157,0.5075,0.1049,3.1069,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=20 ms=5,,20.0,5.0,eom,28,19.9,10.4,,0.099,0.543,0.5978,0.1077,3.0684,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=30 ms=None,,30.0,,eom,12,23.2,17.6,,0.3219,0.568,0.4837,0.091,3.1251,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=30 ms=5,,30.0,5.0,eom,19,18.0,10.4,,0.1817,0.5704,0.5736,0.0975,3.214,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=40 ms=None,,40.0,,eom,11,27.0,12.0,,0.2132,0.634,0.4836,0.1067,3.1177,,,False
+bge,30,5,hdbscan,HDBSCAN mcs=40 ms=5,,40.0,5.0,eom,15,18.1,10.4,,0.2521,0.5755,0.5696,0.0949,3.3118,,,False
+bge,30,5,hdbscan,HDBSCAN-leaf mcs=15 ms=None,,15.0,,leaf,32,37.0,4.6,,0.2011,0.6376,0.4701,0.1256,2.793,,,False
+bge,30,5,hdbscan,HDBSCAN-leaf mcs=20 ms=None,,20.0,,leaf,25,36.4,6.2,,0.1658,0.6528,0.4622,0.1231,2.8336,,,False
+bge,30,5,hdbscan,HDBSCAN-leaf mcs=30 ms=None,,30.0,,leaf,15,33.4,11.4,,0.1558,0.6514,0.4147,0.1259,2.8054,,,False

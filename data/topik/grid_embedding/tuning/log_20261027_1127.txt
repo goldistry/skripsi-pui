@@ -1,0 +1,183 @@
+MODE tuning (tahap B) | numpy 1.26.4, sklearn 1.9.0, umap 0.5.12, hdbscan ?, bertopic 0.17.4, gensim 4.4.0, torch 2.14.0+cpu, transformers 4.57.6
+Paper: 2869 | pembentuk topik: 1960 | ditempel via judul: 117 | PkM ditempel belakangan: 170 | dikecualikan: tipe 7, jurnal mahasiswa 553, atribusi/duplikat 62
+
+TAHAP B1: specter2 | 6 ruang UMAP x 13 konfigurasi = 78 run (seed 42); sudah ada 0
+  nn=10 d=50 HDBSCAN mcs=10 ms=None         topik= 31 outlier= 14.6% terbesar= 13.3% c_v=0.5995 (8 dtk)
+  nn=10 d=50 HDBSCAN mcs=10 ms=5            topik= 45 outlier= 15.7% terbesar= 11.4% c_v=0.5763 (8 dtk)
+  nn=10 d=50 HDBSCAN mcs=15 ms=None         topik= 23 outlier= 14.4% terbesar= 13.0% c_v=0.6772 (7 dtk)
+  nn=10 d=50 HDBSCAN mcs=15 ms=5            topik= 31 outlier= 11.5% terbesar= 12.5% c_v=0.5978 (7 dtk)
+  nn=10 d=50 HDBSCAN mcs=20 ms=None         topik= 18 outlier= 15.6% terbesar= 11.5% c_v=0.67 (7 dtk)
+  nn=10 d=50 HDBSCAN mcs=20 ms=5            topik= 25 outlier= 13.1% terbesar= 12.5% c_v=0.6419 (7 dtk)
+  nn=10 d=50 HDBSCAN mcs=30 ms=None         topik=  6 outlier=  1.3% terbesar= 67.4% c_v=0.6724 (6 dtk)
+  nn=10 d=50 HDBSCAN mcs=30 ms=5            topik= 16 outlier= 12.0% terbesar= 12.5% c_v=0.6196 (7 dtk)
+  nn=10 d=50 HDBSCAN mcs=40 ms=None         topik=  6 outlier=  2.4% terbesar= 66.3% c_v=0.6724 (6 dtk)
+  nn=10 d=50 HDBSCAN mcs=40 ms=5            topik= 13 outlier= 13.0% terbesar= 12.5% c_v=0.6512 (6 dtk)
+  nn=10 d=50 HDBSCAN-leaf mcs=15 ms=None    topik= 34 outlier= 36.4% terbesar=  4.5% c_v=0.6391 (7 dtk)
+  nn=10 d=50 HDBSCAN-leaf mcs=20 ms=None    topik= 25 outlier= 36.5% terbesar=  5.0% c_v=0.6568 (7 dtk)
+  nn=10 d=50 HDBSCAN-leaf mcs=30 ms=None    topik= 14 outlier= 30.2% terbesar= 11.8% c_v=0.6523 (6 dtk)
+  nn=10 d=20 HDBSCAN mcs=10 ms=None         topik= 31 outlier= 15.2% terbesar= 11.8% c_v=0.6022 (7 dtk)
+  nn=10 d=20 HDBSCAN mcs=10 ms=5            topik= 39 outlier= 15.4% terbesar= 11.4% c_v=0.5656 (7 dtk)
+  nn=10 d=20 HDBSCAN mcs=15 ms=None         topik= 22 outlier= 21.1% terbesar= 10.9% c_v=0.6828 (7 dtk)
+  nn=10 d=20 HDBSCAN mcs=15 ms=5            topik= 30 outlier= 14.2% terbesar= 11.4% c_v=0.5883 (7 dtk)
+  nn=10 d=20 HDBSCAN mcs=20 ms=None         topik= 18 outlier= 18.5% terbesar= 11.8% c_v=0.6782 (7 dtk)
+  nn=10 d=20 HDBSCAN mcs=20 ms=5            topik= 25 outlier= 14.5% terbesar= 11.4% c_v=0.6433 (7 dtk)
+  nn=10 d=20 HDBSCAN mcs=30 ms=None         topik=  6 outlier=  1.8% terbesar= 67.3% c_v=0.678 (6 dtk)
+  nn=10 d=20 HDBSCAN mcs=30 ms=5            topik= 16 outlier= 17.6% terbesar= 11.8% c_v=0.6099 (9 dtk)
+  nn=10 d=20 HDBSCAN mcs=40 ms=None         topik=  6 outlier=  3.7% terbesar= 65.4% c_v=0.678 (6 dtk)
+  nn=10 d=20 HDBSCAN mcs=40 ms=5            topik= 11 outlier=  9.1% terbesar= 18.1% c_v=0.6708 (7 dtk)
+  nn=10 d=20 HDBSCAN-leaf mcs=15 ms=None    topik= 31 outlier= 36.2% terbesar=  4.9% c_v=0.6829 (8 dtk)
+  nn=10 d=20 HDBSCAN-leaf mcs=20 ms=None    topik= 24 outlier= 39.0% terbesar=  4.9% c_v=0.6628 (7 dtk)
+  nn=10 d=20 HDBSCAN-leaf mcs=30 ms=None    topik= 14 outlier= 30.1% terbesar= 11.8% c_v=0.6163 (6 dtk)
+  nn=15 d=50 HDBSCAN mcs=10 ms=None         topik= 31 outlier= 19.9% terbesar= 10.8% c_v=0.633 (7 dtk)
+  nn=15 d=50 HDBSCAN mcs=10 ms=5            topik= 36 outlier= 16.0% terbesar= 10.9% c_v=0.5702 (9 dtk)
+  nn=15 d=50 HDBSCAN mcs=15 ms=None         topik= 24 outlier= 18.8% terbesar= 12.3% c_v=0.6522 (7 dtk)
+  nn=15 d=50 HDBSCAN mcs=15 ms=5            topik= 27 outlier= 10.4% terbesar= 15.7% c_v=0.6215 (7 dtk)
+  nn=15 d=50 HDBSCAN mcs=20 ms=None         topik= 18 outlier= 17.3% terbesar= 12.6% c_v=0.7036 (7 dtk)
+  nn=15 d=50 HDBSCAN mcs=20 ms=5            topik= 21 outlier=  8.3% terbesar= 15.7% c_v=0.6802 (7 dtk)
+  nn=15 d=50 HDBSCAN mcs=30 ms=None         topik= 14 outlier= 19.9% terbesar= 13.1% c_v=0.6675 (7 dtk)
+  nn=15 d=50 HDBSCAN mcs=30 ms=5            topik= 15 outlier=  9.0% terbesar= 15.7% c_v=0.6459 (7 dtk)
+  nn=15 d=50 HDBSCAN mcs=40 ms=None         topik= 10 outlier= 17.7% terbesar= 15.3% c_v=0.7026 (6 dtk)
+  nn=15 d=50 HDBSCAN mcs=40 ms=5            topik= 11 outlier= 11.8% terbesar= 17.8% c_v=0.654 (6 dtk)
+  nn=15 d=50 HDBSCAN-leaf mcs=15 ms=None    topik= 34 outlier= 37.6% terbesar=  4.3% c_v=0.6214 (7 dtk)
+  nn=15 d=50 HDBSCAN-leaf mcs=20 ms=None    topik= 25 outlier= 41.6% terbesar=  4.9% c_v=0.6309 (7 dtk)
+  nn=15 d=50 HDBSCAN-leaf mcs=30 ms=None    topik= 14 outlier= 19.9% terbesar= 13.1% c_v=0.6675 (6 dtk)
+  nn=10 d=10 HDBSCAN mcs=10 ms=None         topik= 39 outlier= 21.0% terbesar= 12.7% c_v=0.5765 (8 dtk)
+  nn=10 d=10 HDBSCAN mcs=10 ms=5            topik= 53 outlier= 17.9% terbesar= 11.3% c_v=0.5493 (8 dtk)
+  nn=10 d=10 HDBSCAN mcs=15 ms=None         topik= 21 outlier= 14.2% terbesar= 13.2% c_v=0.6609 (7 dtk)
+  nn=10 d=10 HDBSCAN mcs=15 ms=5            topik= 38 outlier= 17.4% terbesar= 11.3% c_v=0.5616 (8 dtk)
+  nn=10 d=10 HDBSCAN mcs=20 ms=None         topik= 17 outlier= 20.6% terbesar= 11.1% c_v=0.6723 (7 dtk)
+  nn=10 d=10 HDBSCAN mcs=20 ms=5            topik= 26 outlier= 11.2% terbesar= 12.8% c_v=0.6337 (7 dtk)
+  nn=10 d=10 HDBSCAN mcs=30 ms=None         topik=  6 outlier=  2.5% terbesar= 66.4% c_v=0.678 (6 dtk)
+  nn=10 d=10 HDBSCAN mcs=30 ms=5            topik= 15 outlier= 11.7% terbesar= 12.8% c_v=0.6374 (7 dtk)
+  nn=10 d=10 HDBSCAN mcs=40 ms=None         topik=  6 outlier=  4.4% terbesar= 64.5% c_v=0.678 (6 dtk)
+  nn=10 d=10 HDBSCAN mcs=40 ms=5            topik= 13 outlier= 13.2% terbesar= 12.8% c_v=0.6537 (6 dtk)
+  nn=10 d=10 HDBSCAN-leaf mcs=15 ms=None    topik= 33 outlier= 38.6% terbesar=  5.2% c_v=0.6498 (7 dtk)
+  nn=10 d=10 HDBSCAN-leaf mcs=20 ms=None    topik= 24 outlier= 39.4% terbesar=  4.9% c_v=0.6351 (7 dtk)
+  nn=10 d=10 HDBSCAN-leaf mcs=30 ms=None    topik= 14 outlier= 32.3% terbesar= 11.8% c_v=0.6286 (6 dtk)
+  nn=10 d=32 HDBSCAN mcs=10 ms=None         topik= 34 outlier= 17.3% terbesar= 12.0% c_v=0.6046 (7 dtk)
+  nn=10 d=32 HDBSCAN mcs=10 ms=5            topik= 54 outlier= 16.0% terbesar= 11.4% c_v=0.5302 (8 dtk)
+  nn=10 d=32 HDBSCAN mcs=15 ms=None         topik= 24 outlier= 17.3% terbesar= 11.9% c_v=0.6646 (7 dtk)
+  nn=10 d=32 HDBSCAN mcs=15 ms=5            topik= 33 outlier= 14.8% terbesar= 12.1% c_v=0.5886 (7 dtk)
+  nn=10 d=32 HDBSCAN mcs=20 ms=None         topik=  7 outlier=  0.4% terbesar= 68.6% c_v=0.7143 (6 dtk)
+  nn=10 d=32 HDBSCAN mcs=20 ms=5            topik= 29 outlier= 14.4% terbesar= 12.1% c_v=0.6223 (7 dtk)
+  nn=10 d=32 HDBSCAN mcs=30 ms=None         topik=  6 outlier=  2.2% terbesar= 66.8% c_v=0.6724 (6 dtk)
+  nn=10 d=32 HDBSCAN mcs=30 ms=5            topik=  7 outlier=  0.7% terbesar= 68.6% c_v=0.664 (6 dtk)
+  nn=10 d=32 HDBSCAN mcs=40 ms=None         topik=  6 outlier=  4.0% terbesar= 64.9% c_v=0.6724 (6 dtk)
+  nn=10 d=32 HDBSCAN mcs=40 ms=5            topik= 12 outlier= 12.2% terbesar= 12.4% c_v=0.6781 (6 dtk)
+  nn=10 d=32 HDBSCAN-leaf mcs=15 ms=None    topik= 34 outlier= 36.0% terbesar=  4.5% c_v=0.6242 (7 dtk)
+  nn=10 d=32 HDBSCAN-leaf mcs=20 ms=None    topik= 23 outlier= 41.1% terbesar=  4.9% c_v=0.6724 (7 dtk)
+  nn=10 d=32 HDBSCAN-leaf mcs=30 ms=None    topik= 14 outlier= 31.6% terbesar= 11.8% c_v=0.6348 (6 dtk)
+  nn=15 d= 5 HDBSCAN mcs=10 ms=None         topik= 34 outlier= 16.6% terbesar= 11.0% c_v=0.6107 (7 dtk)
+  nn=15 d= 5 HDBSCAN mcs=10 ms=5            topik= 48 outlier= 17.8% terbesar= 11.2% c_v=0.5802 (8 dtk)
+  nn=15 d= 5 HDBSCAN mcs=15 ms=None         topik= 26 outlier= 18.0% terbesar= 13.3% c_v=0.6479 (7 dtk)
+  nn=15 d= 5 HDBSCAN mcs=15 ms=5            topik= 36 outlier= 14.1% terbesar= 11.2% c_v=0.5967 (7 dtk)
+  nn=15 d= 5 HDBSCAN mcs=20 ms=None         topik= 17 outlier= 15.7% terbesar= 16.0% c_v=0.7064 (7 dtk)
+  nn=15 d= 5 HDBSCAN mcs=20 ms=5            topik= 27 outlier= 17.4% terbesar= 11.2% c_v=0.6392 (7 dtk)
+  nn=15 d= 5 HDBSCAN mcs=30 ms=None         topik=  6 outlier=  3.8% terbesar= 66.1% c_v=0.7238 (6 dtk)
+  nn=15 d= 5 HDBSCAN mcs=30 ms=5            topik= 15 outlier= 13.7% terbesar= 14.2% c_v=0.6732 (7 dtk)
+  nn=15 d= 5 HDBSCAN mcs=40 ms=None         topik=  9 outlier= 19.4% terbesar= 14.8% c_v=0.6844 (6 dtk)
+  nn=15 d= 5 HDBSCAN mcs=40 ms=5            topik= 12 outlier= 15.3% terbesar= 14.2% c_v=0.6621 (6 dtk)
+  nn=15 d= 5 HDBSCAN-leaf mcs=15 ms=None    topik= 32 outlier= 32.8% terbesar=  4.6% c_v=0.6734 (8 dtk)
+  nn=15 d= 5 HDBSCAN-leaf mcs=20 ms=None    topik= 25 outlier= 38.3% terbesar=  4.9% c_v=0.6851 (7 dtk)
+  nn=15 d= 5 HDBSCAN-leaf mcs=30 ms=None    topik= 13 outlier= 21.7% terbesar= 13.0% c_v=0.6491 (6 dtk)
+
+TAHAP B2: 50 konfigurasi (lolos SYARAT di seed 42 + acuan) x 4 seed lain (label saja)
+    UMAP specter2 nn=15 d=5 seed=7: 22 dtk
+    UMAP specter2 nn=15 d=5 seed=2024: 9 dtk
+    UMAP specter2 nn=15 d=5 seed=123: 9 dtk
+    UMAP specter2 nn=15 d=5 seed=777: 9 dtk
+
+--- nn15_d5_HDBSCAN_leaf_mcs_30_ms_None (daftar pendek): 13 topik, outlier 21.7%, AMI 0.9031 | topik >= 5% korpus:
+    T  0 13.0% | design, space, interior, building, spatial, architecture, architectural, urban, house, are
+    T  1 11.8% | tax, firm, company, corporate, esg, financial, stock, capital, firm value, profitability
+    T  2 10.6% | intention, perceived, consumer, customer, purchase, brand, purchase intention, tourist, de
+    T  3  7.7% | water, robot, temperature, control, pressure, sensor, fuel, oil, fiber, engine
+    T  4  7.1% | employee, entrepreneurial, work, job, organizational, leadership, job satisfaction, transf
+
+--- nn15_d50_HDBSCAN_mcs_20_ms_5 (daftar pendek): 21 topik, outlier 8.3%, AMI 0.8926 | topik >= 5% korpus:
+    T  0 15.7% | student, learning, teacher, communication, language, child, school, media, chinese, conten
+    T  1 11.0% | design, space, spatial, interior, house, architecture, urban, building, element, area
+    T  2 10.9% | intention, perceived, consumer, purchase, customer, brand, purchase intention, tourist, de
+    T  3  8.6% | firm, corporate, company, profitability, esg, capital, stock, disclosure, financial, marke
+    T  4  7.3% | water, temperature, robot, energy, solar, sensor, voltage, power, control, fiber
+
+--- nn15_d50_HDBSCAN_mcs_40_ms_5 (daftar pendek): 11 topik, outlier 11.8%, AMI 0.8921 | topik >= 5% korpus:
+    T  0 17.8% | learning, student, teacher, communication, media, language, child, school, strategy, chine
+    T  1 13.5% | design, space, interior, spatial, building, architecture, architectural, house, urban, are
+    T  2 11.8% | tax, firm, company, corporate, financial, esg, stock, capital, firm value, profitability
+    T  3 10.9% | intention, perceived, consumer, customer, purchase, brand, purchase intention, tourist, de
+    T  4  7.3% | water, temperature, robot, energy, solar, sensor, voltage, control, power, fiber
+    T  5  7.2% | employee, entrepreneurial, work, job, organizational, leadership, job satisfaction, transf
+
+--- nn10_d50_HDBSCAN_mcs_15_ms_5 (daftar pendek): 31 topik, outlier 11.5%, AMI 0.8767 | topik >= 5% korpus:
+    T  0 12.5% | space, design, interior, spatial, house, building, architecture, urban, architectural, are
+    T  1 11.4% | intention, purchase, perceived, consumer, purchase intention, customer, brand, tourist, de
+    T  2  8.9% | firm, corporate, profitability, company, esg, capital, stock, disclosure, financial perfor
+    T  3  5.1% | employee, job, organizational, leadership, work, job satisfaction, transformational, trans
+    T  4  5.1% | learning, student, child, skill, teacher, online learning, game, gamification, early, lang
+    T  5  5.0% | supply chain, chain, supply, integration, manufacturing, supplier, management, chain integ
+
+--- nn15_d50_HDBSCAN_mcs_10_ms_5 (daftar pendek): 36 topik, outlier 16.0%, AMI 0.8543 | topik >= 5% korpus:
+    T  0 10.9% | intention, perceived, consumer, purchase, customer, purchase intention, brand, tourist, de
+    T  1  8.6% | firm, corporate, profitability, esg, company, capital, stock, disclosure, financial perfor
+
+--- nn15_d5_HDBSCAN_mcs_20_ms_5 (acuan): 27 topik, outlier 17.4%, AMI 0.8551 | topik >= 5% korpus:
+    T  0 11.2% | intention, perceived, consumer, purchase, customer, brand, purchase intention, tourist, de
+    T  1  8.8% | firm, corporate, company, profitability, esg, capital, stock, disclosure, market, financia
+
+--- nn10_d50_HDBSCAN_mcs_10_ms_None (acuan): 31 topik, outlier 14.6%, AMI 0.842 | topik >= 5% korpus:
+    T  0 13.3% | design, space, interior, spatial, building, house, architecture, urban, area, architectura
+    T  1 11.4% | intention, purchase, perceived, consumer, purchase intention, customer, brand, tourist, de
+    T  2  8.9% | firm, corporate, profitability, company, esg, capital, stock, disclosure, financial perfor
+    T  3  5.0% | supply chain, chain, supply, integration, manufacturing, supplier, management, chain integ
+
+====================================================================================================
+TAHAP B: calon (lolos SYARAT di seed 42 dan >= 4 seed), urut AMI
+====================================================================================================
+                                nama  n_topik  outlier_pct  topik_terbesar_pct  ami_rata2  ami_min  pct_topik_muncul_ulang  n_seed_lolos  n_topik_min  n_topik_maks    c_v  c_npmi   dbcv  acuan  daftar_pendek
+ nn15_d5_HDBSCAN_leaf_mcs_30_ms_None       13         21.7                13.0     0.9031   0.8966                   100.0           5.0         13.0          13.0 0.6491  0.0960 0.4789  False           True
+        nn15_d50_HDBSCAN_mcs_20_ms_5       21          8.3                15.7     0.8926   0.8636                    89.3           5.0         21.0          25.0 0.6802  0.0993 0.4976  False           True
+        nn15_d50_HDBSCAN_mcs_40_ms_5       11         11.8                17.8     0.8921   0.8576                   100.0           5.0         11.0          12.0 0.6540  0.1149 0.4578  False           True
+        nn10_d50_HDBSCAN_mcs_15_ms_5       31         11.5                12.5     0.8767   0.8678                    83.1           5.0         27.0          34.0 0.5978  0.0424 0.4942  False           True
+        nn15_d50_HDBSCAN_mcs_10_ms_5       36         16.0                10.9     0.8543   0.8291                    91.0           5.0         36.0          46.0 0.5702  0.0162 0.4864  False           True
+        nn15_d50_HDBSCAN_mcs_30_ms_5       15          9.0                15.7     0.8896   0.8764                    85.0           5.0         13.0          16.0 0.6459  0.1097 0.4935  False          False
+nn15_d50_HDBSCAN_leaf_mcs_30_ms_None       14         19.9                13.1     0.8847   0.8777                    92.9           5.0         13.0          14.0 0.6675  0.0948 0.5499  False          False
+        nn10_d50_HDBSCAN_mcs_30_ms_5       16         12.0                12.5     0.8817   0.8520                    92.2           5.0         14.0          17.0 0.6196  0.0819 0.4379  False          False
+        nn10_d20_HDBSCAN_mcs_20_ms_5       25         14.5                11.4     0.8772   0.8589                    84.0           5.0         24.0          29.0 0.6433  0.0798 0.5091  False          False
+     nn10_d20_HDBSCAN_mcs_20_ms_None       18         18.5                11.8     0.8751   0.8620                    93.1           5.0         17.0          18.0 0.6782  0.1043 0.5324  False          False
+        nn15_d50_HDBSCAN_mcs_15_ms_5       27         10.4                15.7     0.8742   0.8366                    88.9           5.0         27.0          35.0 0.6215  0.0513 0.5098  False          False
+        nn10_d50_HDBSCAN_mcs_40_ms_5       13         13.0                12.5     0.8726   0.8578                    94.2           5.0         11.0          15.0 0.6512  0.1089 0.4316  False          False
+        nn10_d10_HDBSCAN_mcs_20_ms_5       26         11.2                12.8     0.8711   0.8483                    79.8           5.0         23.0          28.0 0.6337  0.0485 0.4442  False          False
+         nn15_d5_HDBSCAN_mcs_40_ms_5       12         15.3                14.2     0.8688   0.8512                    77.1           5.0         11.0          12.0 0.6621  0.1207 0.4226  False          False
+        nn10_d20_HDBSCAN_mcs_15_ms_5       30         14.2                11.4     0.8670   0.8446                    83.3           5.0         28.0          35.0 0.5883  0.0310 0.5126  False          False
+        nn10_d10_HDBSCAN_mcs_15_ms_5       38         17.4                11.3     0.8669   0.8528                    77.0           5.0         31.0          38.0 0.5616  0.0124 0.4456  False          False
+        nn10_d50_HDBSCAN_mcs_20_ms_5       25         13.1                12.5     0.8659   0.8491                    86.0           5.0         24.0          29.0 0.6419  0.0731 0.4678  False          False
+     nn10_d10_HDBSCAN_mcs_15_ms_None       21         14.2                13.2     0.8647   0.8467                    90.5           5.0         21.0          25.0 0.6609  0.0912 0.4829  False          False
+         nn15_d5_HDBSCAN_mcs_15_ms_5       36         14.1                11.2     0.8611   0.8332                    73.6           5.0         27.0          36.0 0.5967  0.0341 0.4633  False          False
+         nn15_d5_HDBSCAN_mcs_30_ms_5       15         13.7                14.2     0.8564   0.8412                    76.7           5.0         15.0          17.0 0.6732  0.1107 0.4249  False          False
+         nn15_d5_HDBSCAN_mcs_20_ms_5       27         17.4                11.2     0.8551   0.8343                    75.9           5.0         21.0          27.0 0.6392  0.0623 0.4370   True          False
+        nn10_d10_HDBSCAN_mcs_10_ms_5       53         17.9                11.3     0.8526   0.8244                    84.9           5.0         49.0          53.0 0.5493 -0.0118 0.4493  False          False
+     nn10_d50_HDBSCAN_mcs_15_ms_None       23         14.4                13.0     0.8507   0.8361                    83.7           5.0         22.0          26.0 0.6772  0.0963 0.5509  False          False
+      nn15_d5_HDBSCAN_mcs_10_ms_None       34         16.6                11.0     0.8495   0.8130                    78.7           5.0         30.0          34.0 0.6107  0.0316 0.4854  False          False
+      nn15_d5_HDBSCAN_mcs_15_ms_None       26         18.0                13.3     0.8487   0.8334                    78.8           5.0         20.0          26.0 0.6479  0.0618 0.4728  False          False
+        nn10_d32_HDBSCAN_mcs_20_ms_5       29         14.4                12.1     0.8462   0.8220                    69.8           5.0         24.0          30.0 0.6223  0.0377 0.4905  False          False
+     nn15_d50_HDBSCAN_mcs_10_ms_None       31         19.9                10.8     0.8429   0.8195                    75.0           5.0         29.0          36.0 0.6330  0.0363 0.5230  False          False
+     nn10_d50_HDBSCAN_mcs_10_ms_None       31         14.6                13.3     0.8420   0.7990                    87.1           5.0         30.0          39.0 0.5995  0.0449 0.5382   True          False
+     nn10_d32_HDBSCAN_mcs_15_ms_None       24         17.3                11.9     0.8377   0.8064                    79.2           5.0         20.0          24.0 0.6646  0.0896 0.4716  False          False
+        nn10_d50_HDBSCAN_mcs_10_ms_5       45         15.7                11.4     0.8374   0.8031                    83.3           5.0         38.0          53.0 0.5763  0.0029 0.4778  False          False
+        nn10_d32_HDBSCAN_mcs_15_ms_5       33         14.8                12.1     0.8366   0.8185                    77.3           5.0         28.0          39.0 0.5886  0.0271 0.4801  False          False
+     nn10_d20_HDBSCAN_mcs_15_ms_None       22         21.1                10.9     0.8323   0.8016                    78.4           5.0         22.0          24.0 0.6828  0.0985 0.5144  False          False
+     nn10_d10_HDBSCAN_mcs_10_ms_None       39         21.0                12.7     0.8322   0.8155                    75.0           5.0         32.0          39.0 0.5765  0.0023 0.4964  False          False
+        nn10_d20_HDBSCAN_mcs_40_ms_5       11          9.1                18.1     0.8250   0.6233                    84.1           4.0          6.0          13.0 0.6708  0.1216 0.4437  False          False
+        nn10_d32_HDBSCAN_mcs_10_ms_5       54         16.0                11.4     0.8250   0.7910                    72.7           5.0         41.0          54.0 0.5302 -0.0213 0.4738  False          False
+     nn10_d20_HDBSCAN_mcs_10_ms_None       31         15.2                11.8     0.8237   0.8073                    71.0           5.0         28.0          34.0 0.6022  0.0423 0.5339  False          False
+         nn15_d5_HDBSCAN_mcs_10_ms_5       48         17.8                11.2     0.8166   0.7772                    75.5           5.0         40.0          55.0 0.5802  0.0221 0.4492  False          False
+        nn10_d20_HDBSCAN_mcs_30_ms_5       16         17.6                11.8     0.8149   0.5863                    75.0           4.0          7.0          17.0 0.6099  0.0803 0.4408  False          False
+     nn10_d32_HDBSCAN_mcs_10_ms_None       34         17.3                12.0     0.8064   0.7918                    74.3           5.0         27.0          36.0 0.6046  0.0309 0.4857  False          False
+     nn10_d50_HDBSCAN_mcs_20_ms_None       18         15.6                11.5     0.8047   0.5712                    77.8           4.0          7.0          20.0 0.6700  0.1033 0.5621  False          False
+        nn10_d20_HDBSCAN_mcs_10_ms_5       39         15.4                11.4     0.8007   0.7562                    81.4           5.0         39.0          54.0 0.5656  0.0056 0.5367  False          False
+     nn10_d10_HDBSCAN_mcs_20_ms_None       17         20.6                11.1     0.7864   0.5464                    77.9           4.0          8.0          18.0 0.6723  0.0933 0.5141  False          False
+
+Daftar pendek (paling stabil per min_cluster_size): nn15_d50_HDBSCAN_mcs_10_ms_5, nn10_d50_HDBSCAN_mcs_15_ms_5, nn15_d50_HDBSCAN_mcs_20_ms_5, nn15_d5_HDBSCAN_leaf_mcs_30_ms_None, nn15_d50_HDBSCAN_mcs_40_ms_5
+File intip (daftar pendek + acuan): C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\tuning\intip
+Langkah berikut: baca file intip dengan aturan butir 4 di C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\tuning\aturan_tahapB.txt, lalu tulis pilihan + alasan di C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\tuning\keputusan_tahapB.txt.

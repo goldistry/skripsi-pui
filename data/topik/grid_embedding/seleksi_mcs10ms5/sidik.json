@@ -1,0 +1,12 @@
+{
+  "n_dokumen": 1960,
+  "konfig": "HDBSCAN mcs=10 ms=5",
+  "model": {
+    "specter2": "3027c99e02284265",
+    "e5q": "de72d3577f2e0fa1",
+    "mpnet": "8f953a5835aa5608",
+    "bge": "5baa2d62730a1297",
+    "scincl": "cafbda7256d3610f",
+    "e5": "b7e3c3a2b73a6037"
+  }
+}

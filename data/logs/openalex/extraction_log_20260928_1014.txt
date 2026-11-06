@@ -1,0 +1,26 @@
+================================================================
+LOG EKSTRAKSI DATA OPENALEX
+================================================================
+Waktu run          : 2026-09-28 10:14:34
+Institution ID     : I114202661
+Filter tahun       : > 2020
+----------------------------------------------------------------
+Total raw ditarik  : 2754
+Dibuang - retracted (field)             : 5
+Dibuang - retracted (judul saja)        : 0
+Dibuang - tanpa dosen aktif             : 562
+Dibuang - nama 1 kata, bukan afil Petra : 4
+Total dibuang      : 571 (20.7%)
+Total data bersih  : 2183
+  - tanpa abstrak (layak_topik=False) : 94
+  - paper multi-prodi                 : 330
+----------------------------------------------------------------
+Kecocokan dosen (dihitung per dosen per paper):
+  - nama lengkap        : 3002
+  - alias               : 52
+  - nama 1 kata + Petra : 183
+----------------------------------------------------------------
+Tanpa ISSN         : 99 (4.5%)
+  - ada nama jurnal : 18
+  - tanpa jurnal    : 81
+================================================================

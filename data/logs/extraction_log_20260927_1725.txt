@@ -1,0 +1,20 @@
+============================================================
+LOG EKSTRAKSI DATA OPENALEX
+============================================================
+Waktu run          : 2026-09-27 17:25:18
+Institution ID     : I114202661
+Filter tahun       : > 2020
+------------------------------------------------------------
+Total raw ditarik  : 2754
+Dibuang - retracted (field)          : 5
+Dibuang - retracted (judul saja)     : 0
+Dibuang - tanpa dosen aktif          : 587
+Total dibuang      : 592 (21.5%)
+Total data bersih  : 2162
+  - disimpan tanpa abstract (layak_topik=False) : 94
+  - paper multi-prodi (>1 prodi)               : 326
+------------------------------------------------------------
+Tanpa ISSN         : 98 (4.5%)
+  - ada nama jurnal : 15
+  - tanpa jurnal    : 83
+============================================================

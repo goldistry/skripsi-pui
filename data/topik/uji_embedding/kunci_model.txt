@@ -1,0 +1,2 @@
+Model A = mpnet (all-mpnet-base-v2)
+Model B = specter2 (SPECTER2 proximity (dipakai sekarang))

@@ -1,0 +1,24 @@
+INPUT : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\garuda\garuda_openalex_verified.csv
+OUTPUT: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\garuda\garuda_petra_only_2.csv
+============================================================
+EXTRACT GARUDA PETRA
+============================================================
+Total Garuda       : 3712
+_status_final
+BUANG             2090
+PETRA             1483
+PETRA_OPENALEX     139
+
+Diambil (Petra)    : 1622
+
+[i] 4 baris punya paper_id kembar (paper sama dari 2 profil):
+    GRD_5973bb2d67d5: Analisis Faktor-Faktor Yang Memengaruhi Pelanggaran Aturan Batas Kecep
+    GRD_c498e2c5bead: ANALISA KEANDALAN SUPLAI LISTRIK DAMPAK PEMASANGAN GARDU HUBUNG DAN PE
+    -> disisakan 1 per paper_id. Total sekarang: 1620
+
+Kecocokan dosen di hasil akhir:
+  - nama_lengkap: 1485
+  - alias       : 26
+  - satu_kata   : 128
+
+Output: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\garuda\garuda_petra_only_2.csv

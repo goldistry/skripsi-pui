@@ -1,0 +1,15 @@
+TAMBAHAN aturan tahap B, ditulis 2026-11-02 22:53 SEBELUM hasil grid yang diperluas keluar
+dan SEBELUM keputusan tahap B ditulis. Butir 2-6 aturan_tahapB.txt tetap berlaku.
+
+Alasan: grid awal (13 konfigurasi) bukan kombinasi penuh parameter HDBSCAN yang menentukan hasil; antara lain
+metode leaf hanya diuji dengan min_samples bawaan. Perluasan didorong cakupan parameter, bukan hasil.
+
+1'. Grid HDBSCAN (38 konfigurasi) = kombinasi penuh min_cluster_size [10, 15, 20, 30, 40] x min_samples ['None', '1', '5', '10']
+    x metode seleksi ['eom', 'leaf']; min_samples = min_cluster_size dilewati (sama dgn bawaan). Ruang UMAP sama.
+7. Parameter HDBSCAN lain tetap, dengan alasan: metric euclidean (klaster dibentuk di peta UMAP; jarak cosine
+   sudah dipakai UMAP saat mencari tetangga; susunan bawaan BERTopic); alpha 1, allow_single_cluster False,
+   max_cluster_size 0 (bawaan; topik banyak dan tanpa batas ukuran yang dibutuhkan); algorithm, leaf_size,
+   approx_min_span_tree, core_dist_n_jobs, prediction_data hanya memengaruhi kecepatan/fitur, bukan klaster.
+8. cluster_selection_epsilon diuji sebagai sensitivitas pada daftar pendek: epsilon [0.0, 0.1, 0.25, 0.5]
+   (seed 42; jumlah topik, outlier, AMI terhadap epsilon 0). Tidak dipakai memilih kecuali
+   peneliti mencatat alasannya di keputusan_tahapB.txt.

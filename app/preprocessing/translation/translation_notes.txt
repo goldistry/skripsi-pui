@@ -1,0 +1,36 @@
+--- Distribusi bahasa JUDUL (layak_topik) ---
+bahasa_judul_asli
+en    1452
+id    1293
+zh       4
+
+--- Distribusi bahasa ABSTRAK (layak_topik) ---
+bahasa_abstrak_asli
+en    1836
+id     909
+zh       4
+
+--- bilingual_duplicate: 69 ---
+duplicate_langs_abstrak
+en;id    39
+id;en    28
+zh;en     2
+
+
+--- Status (layak_topik) ---
+translate_status
+success    2749
+
+--- Jalur abstrak/judul ---
+translate_notes
+tidak perlu translate                          1427
+judul diterjemahkan                            1297
+abstrak diterjemahkan                           884
+abstrak EN diekstrak dari duplikat 2-bahasa      54
+abstrak EN dari split marker                     15
+abstrak dibersihkan dari format Word/HTML         1
+
+--- Judul saja (paper tanpa abstrak) ---
+translate_notes
+judul sudah EN (tanpa abstrak)         114
+judul diterjemahkan (tanpa abstrak)      6

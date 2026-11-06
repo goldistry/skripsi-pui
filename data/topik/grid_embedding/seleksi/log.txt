@@ -1,0 +1,28 @@
+Paper: 2869 | pembentuk topik: 1960 | ditempel via judul: 117 | PkM ditempel belakangan: 170 | dikecualikan: tipe 7, jurnal mahasiswa 553, atribusi/duplikat 62
+Tahap A: 80 run (model x UMAP) dengan HDBSCAN mcs=10 ms=None; sudah ada 80.
+
+KONSISTENSI (berapa setting UMAP specter2 lebih tinggi; metrik sebanding antar-model):
+pembanding  n_setting specter2_lebih_tinggi_c_v  selisih_median_c_v specter2_lebih_tinggi_c_npmi  selisih_median_c_npmi specter2_lebih_tinggi_diversity  selisih_median_diversity specter2_lebih_tinggi_dbcv  selisih_median_dbcv
+        e5         20                      6/20             -0.0116                        10/20                 0.0026                            7/20                   -0.0139                      12/20               0.0068
+     mpnet         20                     19/20              0.0431                        20/20                 0.0365                           14/20                    0.0084                      10/20              -0.0025
+       bge         20                     15/20              0.0157                        17/20                 0.0208                            8/20                   -0.0047                      14/20               0.0275
+Catatan: DBCV dihitung di ruang UMAP masing-masing model; C_v/NPMI/diversity dari teks yang sama.
+  kandidat 1/4 selesai (98 dtk)
+  kandidat 2/4 selesai (9 dtk)
+  kandidat 3/4 selesai (10 dtk)
+  kandidat 4/4 selesai (9 dtk)
+
+KANDIDAT UNTUK PENILAIAN MANUAL (buta):
+kode  n_topik  outlier_pct  topik_terbesar_pct    c_v  c_npmi  diversity   dbcv
+ K01       34         19.0                 9.6 0.6168  0.0246     0.9673 0.5218
+ K02       31         14.6                13.3 0.5995  0.0449     0.9547 0.5382
+
+Pembanding otomatis (tidak dinilai manual):
+model                                               asal  umap_nn  umap_dim            konfigurasi  n_topik  outlier_pct    c_v  c_npmi  diversity   dbcv
+mpnet tahap A: setting UMAP terbaik (DBCV, lolos syarat)       30        32 HDBSCAN mcs=10 ms=None       41         19.6 0.6085  0.0455     0.9484 0.5099
+  bge tahap A: setting UMAP terbaik (DBCV, lolos syarat)       10        32 HDBSCAN mcs=10 ms=None       40         22.4 0.6286  0.0501     0.9490 0.5053
+
+File intip: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\dosbing2\buta  -> isi kolom 'nilai' (1/2/3) tiap topik, lalu MODE = 'rekap'.
+JANGAN buka C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\dosbing2\_kunci sebelum selesai menilai.
+
+Tahap B/C (tuning embedding pemenang + HDBSCAN vs K-Means): pakai baris model pemenang di hasil MODE 'dosbing1' (_kunci/pilihan_per_model.csv & kandidat_terbuka.csv) setelah penilaian manual.

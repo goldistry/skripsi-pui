@@ -1,0 +1,33 @@
+Paper: 2869 | pembentuk topik: 1960 | ditempel via judul: 117 | PkM ditempel belakangan: 170 | dikecualikan: tipe 7, jurnal mahasiswa 553, atribusi/duplikat 62
+[i] Kandidat lama dipindah ke C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\dosbing1\_arsip\20261015_214605 (tidak dihapus).
+  kandidat 1/10 selesai (20 dtk)
+  kandidat 2/10 selesai (9 dtk)
+  kandidat 3/10 selesai (9 dtk)
+  kandidat 4/10 selesai (8 dtk)
+  kandidat 5/10 selesai (8 dtk)
+  kandidat 6/10 selesai (7 dtk)
+  kandidat 7/10 selesai (7 dtk)
+  kandidat 8/10 selesai (7 dtk)
+  kandidat 9/10 selesai (7 dtk)
+  kandidat 10/10 selesai (6 dtk)
+
+KANDIDAT UNTUK PENILAIAN MANUAL (buta):
+kode  n_topik  outlier_pct  topik_terbesar_pct    c_v  c_npmi  diversity    dbcv
+ K01       16         14.1                14.7 0.6385  0.0850     0.9625  0.4851
+ K02       16          0.0                12.4 0.6329  0.0845     0.9563 -0.1608
+ K03       33         14.8                12.1 0.5886  0.0271     0.9544  0.4801
+ K04       21          0.0                10.7 0.6848  0.1067     0.9333 -0.3184
+
+Pembanding otomatis (tidak dinilai manual):
+model                                                asal  umap_nn  umap_dim            konfigurasi  n_topik  outlier_pct    c_v  c_npmi  diversity    dbcv
+mpnet K-Means terbaik (komposit silhouette+DB ruang asli)       50        20            KMeans k=23       23          0.0 0.6675  0.0949     0.9391 -0.1544
+mpnet   HDBSCAN terbaik (relative validity, lolos syarat)       50        32    HDBSCAN mcs=40 ms=5       14         13.2 0.7035  0.1168     0.9786  0.4393
+  bge K-Means terbaik (komposit silhouette+DB ruang asli)       50        50            KMeans k=19       19          0.0 0.6532  0.0975     0.9577 -0.3588
+  bge   HDBSCAN terbaik (relative validity, lolos syarat)       15         5 HDBSCAN mcs=15 ms=None       28         23.5 0.6374  0.0356     0.9527  0.4482
+   e5 K-Means terbaik (komposit silhouette+DB ruang asli)       50        20            KMeans k=21       21          0.0 0.6570  0.0971     0.9476 -0.3341
+   e5   HDBSCAN terbaik (relative validity, lolos syarat)       30        32 HDBSCAN mcs=40 ms=None       12         25.5 0.6479  0.0971     0.9664  0.4141
+
+Berikan ke penilai HANYA folder: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\dosbing1\buta  (isi: file intip, penilaian_menyeluruh.csv, PETUNJUK)
+Aturan keputusan sudah ditulis: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\dosbing1\aturan_keputusan.txt
+JANGAN buka C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\dosbing1\_kunci dan kandidat_buta.csv sebelum selesai menilai. Setelah itu: MODE = 'rekap'.
+Pilihan per model x algoritma disimpan (terbuka) di C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding\dosbing1\_kunci\pilihan_per_model.csv

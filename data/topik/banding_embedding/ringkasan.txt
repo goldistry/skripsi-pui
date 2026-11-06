@@ -1,0 +1,139 @@
+Paper: 2869 | pembentuk topik: 1960 | ditempel via judul: 117 | PkM ditempel belakangan: 170 | dikecualikan: tipe 7, jurnal mahasiswa 553, atribusi/duplikat 62
+Model aktif: specter2, scincl, mpnet, bge | grid 6 konfigurasi | dokumen 1960
+
+====================================================================================================
+specter2: SPECTER2 proximity (dipakai sekarang)
+====================================================================================================
+  embedding (1960, 768) (0 dtk)
+  HDBSCAN mcs=15 ms=None     topik= 26 outlier= 18.0% terbesar=13.3% c_v=0.6479 npmi=0.0618 div=0.9651
+  HDBSCAN mcs=15 ms=5        topik= 36 outlier= 14.1% terbesar=11.2% c_v=0.5967 npmi=0.0341 div=0.9443
+  HDBSCAN mcs=20 ms=None     topik= 17 outlier= 15.7% terbesar=16.0% c_v=0.7064 npmi=0.1098 div=0.9706
+  HDBSCAN mcs=20 ms=5        topik= 27 outlier= 17.4% terbesar=11.2% c_v=0.6392 npmi=0.0623 div=0.9368
+  HDBSCAN mcs=30 ms=None     topik=  6 outlier=  3.8% terbesar=66.1% c_v=0.7238 npmi=0.168 div=0.9333
+  HDBSCAN mcs=30 ms=5        topik= 15 outlier= 13.7% terbesar=14.2% c_v=0.6732 npmi=0.1107 div=0.9662
+  -> TERBAIK: HDBSCAN mcs=20 ms=None | stabil seed 47% | AMI seed 0.617 | cos acak 0.834 (p5-p95 0.776-0.889)
+
+====================================================================================================
+scincl: SciNCL
+====================================================================================================
+  embedding (1960, 768) (0 dtk)
+  HDBSCAN mcs=15 ms=None     topik= 22 outlier= 16.8% terbesar=15.3% c_v=0.6687 npmi=0.0988 div=0.9631
+  HDBSCAN mcs=15 ms=5        topik= 35 outlier= 11.6% terbesar=16.1% c_v=0.5667 npmi=0.0156 div=0.9452
+  HDBSCAN mcs=20 ms=None     topik= 16 outlier= 11.4% terbesar=17.4% c_v=0.7113 npmi=0.1143 div=0.9747
+  HDBSCAN mcs=20 ms=5        topik= 25 outlier=  8.3% terbesar=16.1% c_v=0.6145 npmi=0.0516 div=0.9597
+  HDBSCAN mcs=30 ms=None     topik= 13 outlier= 16.3% terbesar=15.3% c_v=0.707 npmi=0.1054 div=0.9844
+  HDBSCAN mcs=30 ms=5        topik= 19 outlier= 10.3% terbesar=16.1% c_v=0.6402 npmi=0.078 div=0.9574
+  -> TERBAIK: HDBSCAN mcs=20 ms=None | stabil seed 75% | AMI seed 0.847 | cos acak 0.708 (p5-p95 0.6-0.827)
+
+====================================================================================================
+mpnet: all-mpnet-base-v2
+====================================================================================================
+  embedding (1960, 768) (0 dtk)
+  HDBSCAN mcs=15 ms=None     topik= 34 outlier= 22.8% terbesar= 6.6% c_v=0.6494 npmi=0.0683 div=0.9408
+  HDBSCAN mcs=15 ms=5        topik= 46 outlier= 14.4% terbesar= 5.0% c_v=0.5819 npmi=0.0147 div=0.9341
+  HDBSCAN mcs=20 ms=None     topik= 26 outlier= 23.5% terbesar= 9.1% c_v=0.6747 npmi=0.074 div=0.9302
+  HDBSCAN mcs=20 ms=5        topik= 35 outlier= 12.0% terbesar=14.4% c_v=0.6315 npmi=0.0473 div=0.9302
+  HDBSCAN mcs=30 ms=None     topik=  3 outlier=  1.3% terbesar=81.4% c_v=0.6048 npmi=0.0906 div=0.9333
+  HDBSCAN mcs=30 ms=5        topik= 22 outlier= 11.6% terbesar=14.4% c_v=0.6236 npmi=0.0729 div=0.9541
+  -> TERBAIK: HDBSCAN mcs=20 ms=None | stabil seed 87% | AMI seed 0.857 | cos acak 0.187 (p5-p95 -0.007-0.443)
+
+====================================================================================================
+bge: bge-base-en-v1.5
+====================================================================================================
+  embedding (1960, 768) (0 dtk)
+  HDBSCAN mcs=15 ms=None     topik= 28 outlier= 23.5% terbesar=14.2% c_v=0.6374 npmi=0.0356 div=0.9527
+  HDBSCAN mcs=15 ms=5        topik= 39 outlier= 22.8% terbesar= 4.9% c_v=0.5712 npmi=-0.0013 div=0.9453
+  HDBSCAN mcs=20 ms=None     topik= 11 outlier= 10.2% terbesar=55.4% c_v=0.6925 npmi=0.0955 div=0.9259
+  HDBSCAN mcs=20 ms=5        topik= 31 outlier= 18.7% terbesar= 6.8% c_v=0.6143 npmi=0.0437 div=0.9444
+  HDBSCAN mcs=30 ms=None     topik=  6 outlier=  5.8% terbesar=61.8% c_v=0.694 npmi=0.1564 div=0.9661
+  HDBSCAN mcs=30 ms=5        topik= 19 outlier= 14.5% terbesar=14.5% c_v=0.616 npmi=0.0673 div=0.9681
+  -> TERBAIK: HDBSCAN mcs=15 ms=None | stabil seed 88% | AMI seed 0.801 | cos acak 0.57 (p5-p95 0.461-0.696)
+
+====================================================================================================
+RINGKASAN PER MODEL (konfigurasi terbaik masing-masing, aturan pilih sama)
+====================================================================================================
+   model    konfigurasi_terbaik  n_topik  outlier_pct  topik_terbesar_pct    c_v  c_npmi  diversity  pct_topik_stabil_seed  AMI_seed_rata2  cos_acak_rata2  cos_acak_p5  cos_acak_p95  outlier_pct_informatika
+specter2 HDBSCAN mcs=20 ms=None       17         15.7                16.0 0.7064  0.1098     0.9706                   47.0           0.617           0.834        0.776         0.889                     42.9
+  scincl HDBSCAN mcs=20 ms=None       16         11.4                17.4 0.7113  0.1143     0.9747                   75.0           0.847           0.708        0.600         0.827                      9.1
+   mpnet HDBSCAN mcs=20 ms=None       26         23.5                 9.1 0.6747  0.0740     0.9302                   87.0           0.857           0.187       -0.007         0.443                     49.4
+     bge HDBSCAN mcs=15 ms=None       28         23.5                14.2 0.6374  0.0356     0.9527                   88.0           0.801           0.570        0.461         0.696                     39.0
+Catatan: silhouette tidak dibandingkan antar-model (ruang UMAP beda). c_v/NPMI/diversity sebanding (teks & tokenisasi sama).
+
+PERBANDINGAN PADA KONFIGURASI YANG SAMA (lebih adil dari 'terbaik' krn granularitas setara)
+-- n_topik
+model                   specter2  scincl  mpnet  bge
+konfigurasi                                         
+HDBSCAN mcs=15 ms=5           36      35     46   39
+HDBSCAN mcs=15 ms=None        26      22     34   28
+HDBSCAN mcs=20 ms=5           27      25     35   31
+HDBSCAN mcs=20 ms=None        17      16     26   11
+HDBSCAN mcs=30 ms=5           15      19     22   19
+HDBSCAN mcs=30 ms=None         6      13      3    6
+-- outlier_pct
+model                   specter2  scincl  mpnet   bge
+konfigurasi                                          
+HDBSCAN mcs=15 ms=5         14.1    11.6   14.4  22.8
+HDBSCAN mcs=15 ms=None      18.0    16.8   22.8  23.5
+HDBSCAN mcs=20 ms=5         17.4     8.3   12.0  18.7
+HDBSCAN mcs=20 ms=None      15.7    11.4   23.5  10.2
+HDBSCAN mcs=30 ms=5         13.7    10.3   11.6  14.5
+HDBSCAN mcs=30 ms=None       3.8    16.3    1.3   5.8
+-- c_v
+model                   specter2  scincl   mpnet     bge
+konfigurasi                                             
+HDBSCAN mcs=15 ms=5       0.5967  0.5667  0.5819  0.5712
+HDBSCAN mcs=15 ms=None    0.6479  0.6687  0.6494  0.6374
+HDBSCAN mcs=20 ms=5       0.6392  0.6145  0.6315  0.6143
+HDBSCAN mcs=20 ms=None    0.7064  0.7113  0.6747  0.6925
+HDBSCAN mcs=30 ms=5       0.6732  0.6402  0.6236  0.6160
+HDBSCAN mcs=30 ms=None    0.7238  0.7070  0.6048  0.6940
+-- c_npmi
+model                   specter2  scincl   mpnet     bge
+konfigurasi                                             
+HDBSCAN mcs=15 ms=5       0.0341  0.0156  0.0147 -0.0013
+HDBSCAN mcs=15 ms=None    0.0618  0.0988  0.0683  0.0356
+HDBSCAN mcs=20 ms=5       0.0623  0.0516  0.0473  0.0437
+HDBSCAN mcs=20 ms=None    0.1098  0.1143  0.0740  0.0955
+HDBSCAN mcs=30 ms=5       0.1107  0.0780  0.0729  0.0673
+HDBSCAN mcs=30 ms=None    0.1680  0.1054  0.0906  0.1564
+
+AMI ANTAR-MODEL (1 = pembagian dokumen identik, ~0 = tidak berhubungan)
+          specter2  scincl  mpnet    bge
+specter2     1.000   0.610  0.611  0.582
+scincl       0.610   1.000  0.594  0.546
+mpnet        0.611   0.594  1.000  0.588
+bge          0.582   0.546  0.588  1.000
+
+TOPIK SPECTER2 FINAL DI MODEL LAIN (semua model memakai HDBSCAN mcs=20 ms=5; Jaccard terbaik; >= 0.5 dianggap topik yang sama)
+ topik_final  jumlah                                    kata_kunci                                      scincl                                       mpnet                                         bge  sama  utuh
+           0     219 intention, perceived, consumer, purchase, cus                                   terp 0.26                                   sama 0.56                                   terp 0.21     1     1
+           1     173 firm, corporate, company, profitability, esg,                                   sama 0.69                                   terp 0.47                                   sama 0.72     2     2
+           2      97 supply chain, chain, supply, integration, man                                   sama 0.74                                   sama 0.57                                   sama 0.87     3     3
+           3      96 learning, student, child, teacher, skill, onl                                   sama 0.51                                   terp 0.30                                   terp 0.39     1     1
+           4      96 employee, job, work, leadership, organization                                   sama 0.66                                   sama 0.74                                   sama 0.75     3     3
+           5      93 chinese, teacher, woman, character, visual, f                                   terp 0.36                                   sama 0.53                                   terp 0.43     1     1
+           6      83 financial, financial literacy, literacy, inve                                   sama 0.72                                   terp 0.48                                   sama 0.77     2     2
+           7      80 communication, brand, ambassador, brand ambas                                   terp 0.36 terg 0.25 -> brand, intention, consumer, ma                                   terp 0.40     0     1
+           8      76 architecture, urban, spatial, house, traditio terg 0.24 -> design, space, building, inter                                   sama 0.78                                   terp 0.45     1     2
+           9      71 defect, improvement, container, transportatio terg 0.34 -> project, optimization, constru terg 0.43 -> optimization, scheduling, sos,                                   sama 0.54     1     3
+          10      56 project, construction, safety, construction p terg 0.31 -> project, optimization, constru                                   sama 0.78                                   sama 0.84     2     3
+          11      50 fiber, oil, briquette, temperature, composite terg 0.32 -> engine, combustion, fuel, pres                                   terp 0.39                                   sama 0.64     1     2
+          12      39 beam, column, shear, concrete, element, earth                                   sama 0.74                                   sama 0.95                                   sama 0.97     3     3
+          13      38 engine, vehicle, ammonia, combustion, flame,  terg 0.34 -> engine, combustion, fuel, pres                                   terp 0.31                                   terp 0.49     0     1
+          14      37 entrepreneurial, entrepreneurial intention, e                                   sama 0.73                                   sama 0.68                                   sama 0.75     3     3
+          15      32 apartment, resident, residential, space, hous terg 0.10 -> design, space, building, inter                                   terp 0.33                                   terp 0.10     0     1
+          16      32 interior, interior design, cafe, design, reta terg 0.10 -> design, space, building, inter                                   sama 0.63                                   sama 0.56     2     3
+          17      31 optimization, sos, algorithm, metaheuristic,  terg 0.22 -> project, optimization, constru terg 0.35 -> optimization, scheduling, sos, terg 0.31 -> optimization, scheduling, algo     0     3
+          18      29 tax, tax avoidance, avoidance, aggressiveness  terg 0.13 -> firm, corporate, company, esg                                   sama 0.83                                   sama 0.90     2     3
+          19      28 tax, taxpayer, compliance, tax compliance, au                                   sama 0.55                                   sama 0.93                                   sama 0.60     3     3
+          20      27     robot, sensor, egg, arduino, control, hmi                                   sama 0.56 terg 0.33 -> robot, vehicle, sensor, parkin   terg 0.26 -> robot, sensor, energy, power     1     3
+          21      26 studio, learning, architectural, design studi                                   terp 0.16 terg 0.44 -> virtual, architectural, studio                                   terp 0.32     0     1
+          22      23 patient, treatment, smile, oral, lesion, maxi                                   terp 0.05                                   terp 0.00                                   terp 0.09     0     0
+          23      23 meter, home, smart home, elder, transformer,                                    terp 0.30     terg 0.44 -> device, meter, smart, home   terg 0.20 -> robot, sensor, energy, power     0     2
+          24      22 fly, fly ash, ash, mixture, concrete, strengt                                   sama 0.79                                   sama 0.96                                   sama 0.96     3     3
+          25      21 daylight, shading, light, glare, illuminance, terg 0.07 -> design, space, building, inter                                   sama 0.80                                   sama 0.95     2     3
+          26      20 waste, interior product, fashion, cardboard,  terg 0.05 -> design, space, building, inter                                   terp 0.19                                   terp 0.02     0     1
+(sama = Jaccard >= 0.5; terg = tergabung utuh ke topik lebih besar (>= 60% paper di satu topik); terp = terpecah/jadi outlier)
+Topik SAMA di semua 3 model lain: 6 dari 27 | UTUH (sama/tergabung) di semua: 13 | terpecah di semua: 1
+
+Output: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\banding_embedding

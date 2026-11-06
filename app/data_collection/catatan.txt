@@ -1,0 +1,100 @@
+journal: 2444 (91.8%)
+conference: 62 (2.3%)
+blank/None: 105 (3.9%)
+repository: 28 (1.1%)
+book series + ebook platform: 22 (0.8%)
+
+total non-journal: 217 (8.2%)
+-- diberi skor komponen indeks jurnal brp?
+- a. skor = 0, diperlakukan sama seperti "terindeks tapi tidak terakreditasi" 
+     konsekuensinya publikasi berkualitas di konferensi bergengsi (misal IEEE tier atas) jadi dinilai setara publikasi tidak jelas
+- b. dikeluarkan total dari komponen indeks jurnal dan cuma dihitung di komponen volume+sitasi
+     konsekuensinya dosen dengan banyak publikasi konferensi kehilangan satu sub-komponen skor sepenuhnya.
+
+Detailing keseluruhan based on tipe publikasi:
+1. DISTRIBUSI tipe_publikasi -- SELURUH CORPUS
+======================================================================
+  article                   :  2347  (88.2%)
+  conference-paper          :   254  ( 9.5%)
+  book-chapter              :    22  ( 0.8%)
+  preprint                  :     9  ( 0.3%)
+  conference-abstract       :     9  ( 0.3%) - d
+  review                    :     6  ( 0.2%)
+  peer-review               :     5  ( 0.2%) - d
+  dataset                   :     4  ( 0.2%) - d 
+  dissertation              :     2  ( 0.1%) - d, blm tentu punya metode review yg jelas
+  erratum                   :     2  ( 0.1%) - d
+  paratext                  :     1  ( 0.0%) - d
+
+  Total baris: 2661
+======================================================================
+
+Detailing yg 105 based on tipe publikasi:
+- article: 5 (cek manual)
+- book-chapter: 13 (di luar cakupan tier jurnal)
+- conference-abstract: 1
+- conference-paper: 79
+- peer-review: 5
+- preprint: 2
+
+- PR: cek 142 baris conference (lihat yg tipe publikasi nya conference-paper atau conference abstract ATAU tipe sumber nya conference-proceedings)
+  cek dulu SJR CSV/yg dpt dr lppm library: apakah conference series itu terdaftar dengan tipe "Conference and Proceedings" (bukan hanya tipe "Journal"). Kalau ada, sebagian dari 62 ini sebenarnya bisa dapat skor, bukan otomatis 0.
+  masukkin jg nanti ke laporan sbg keterbatasan/metodologi laporan (8.2% & cara treatment yg dilakukan)
+  -- hasil: blm (cek jurnal nya ada ga di scopus log itu si)
+- PR: bersihin kata abstract/abstrak dalam absktrak pub 
+
+============================================================
+DOI v1
+============================================================
+Total baris ber-DOI suffix versi (.v1/.v2/dst): 6
+
+Distribusi tipe_publikasi-nya:
+tipe_publikasi
+preprint    6
+
+Detailnya:
+   paper_id tipe_publikasi                                              doi                                                                                                                                                                      judul
+W3130942144       preprint https://doi.org/10.20944/preprints202102.0359.v2                              Factors Affecting Customer Satisfaction & Loyalty in Online Food Delivery Service during COVID-19 Pandemic: Its Relation with Open Innovation
+W3130711278       preprint https://doi.org/10.20944/preprints202102.0359.v1 Factors Affecting Customer Satisfaction & Loyalty in Online Food Delivery Service during COVID-19 Pandemic in a Developing Country: An Extended Theory of Planned Behavior
+W3125359750       preprint https://doi.org/10.20944/preprints202101.0421.v1                                              Enhancement of Performance and Competency-Based on Optimization of Intellectual Capital Model: The Critical Thinking Analysis
+W4255899644       preprint    https://doi.org/10.36227/techrxiv.16649947.v1                                                                                                     Full-Page Wrapper Generation for Unsupervised Deep Web Data Extraction
+W4310905342       preprint https://doi.org/10.20944/preprints202212.0135.v1                           Hydrodynamic Model Optimization for Marine Tourism Development Suitability in Vicinity of Poso Regency Coastal Area, Central Sulawesi, Indonesia
+W4414089216       preprint https://doi.org/10.20944/preprints202509.0648.v1                      Distribution, Characterization and Risk Assessment of Microplastics in Two Rivers in West Central Scotland: The Black Cart Water and White Cart Water
+
+
+--- ABSTRACT language distribution ---
+bahasa_abstrak_asli
+en    1908
+id     717
+zh       4
+fr       3
+ms       1
+pt       1
+Name: count, dtype: int64
+
+============================================================
+LOG Tembak API SCOPUS by issn:
+============================================================
+REKAPITULASI PENARIKAN DATA SCOPUS
+============================================================
+Total Jurnal Diproses      : 816
+Berhasil Ditemukan (Q1-Q4) : 200 (24.5%)
+Tidak Ditemukan / Gagal    : 616 (75.5%)
+------------------------------------------------------------
+
+2. Final pub report status indeksasi:
+============================================================
+STATUS INDEKSASI AKHIR
+============================================================
+status_indeks_akhir
+Terindeks SINTA             1685
+Tidak Terindeks              579
+Terindeks Scopus             414
+Terindeks Scopus & SINTA      97
+Name: count, dtype: int64
+------------------------------------------------------------
+
+
+html:
+W3138505146
+

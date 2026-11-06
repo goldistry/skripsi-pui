@@ -1,0 +1,40 @@
+Paper: 2869 | pembentuk topik: 2130 | ditempel via judul: 117 | dikecualikan: tipe 7, jurnal mahasiswa 553, atribusi/duplikat 62
+
+====================================================================================================
+specter2 (Model B)
+====================================================================================================
+  knn_prodi_sama (10 tetangga, ruang asli): 0.539
+  768d   default  topik=   3 outlier=  6.1% terbesar=93.2% DBCV=nan c_v=0.7492 npmi=0.0969 (35+0 dtk)
+  768d   mcs20    topik=   6 outlier= 82.1% terbesar=4.1% DBCV=nan c_v=0.6552 npmi=0.065 (23+0 dtk)
+  umap5  default  topik=  97 outlier= 23.0% terbesar=4.6% DBCV=0.4442 c_v=0.5104 npmi=-0.0515 (15+1 dtk)
+  umap5  mcs20    topik=  27 outlier= 14.6% terbesar=9.9% DBCV=0.381 c_v=0.6294 npmi=0.0616 (10+0 dtk)
+
+====================================================================================================
+mpnet (Model A)
+====================================================================================================
+  knn_prodi_sama (10 tetangga, ruang asli): 0.576
+  UMAP mpnet: 55 dtk
+  768d   default  topik=   2 outlier=  5.3% terbesar=94.4% DBCV=nan c_v=0.6668 npmi=0.0849 (30+0 dtk)
+  768d   mcs20    topik=   4 outlier= 43.8% terbesar=53.1% DBCV=nan c_v=0.6173 npmi=0.0376 (23+0 dtk)
+  umap5  default  topik= 106 outlier= 19.7% terbesar=4.3% DBCV=0.5013 c_v=0.4937 npmi=-0.0629 (15+1 dtk)
+  umap5  mcs20    topik=  40 outlier= 14.2% terbesar=7.1% DBCV=0.395 c_v=0.6107 npmi=0.033 (11+0 dtk)
+
+====================================================================================================
+RINGKASAN UJI EMBEDDING
+====================================================================================================
+   model label_buta ruang konfigurasi  n_topik  outlier_pct  topik_terbesar_pct  ukuran_median    c_v  c_npmi  diversity   dbcv  knn_prodi_sama
+specter2          B  768d     default        3          6.1                93.2              7 0.7492  0.0969     1.0000    NaN           0.539
+specter2          B  768d       mcs20        6         82.1                 4.1             67 0.6552  0.0650     0.9825    NaN           0.539
+specter2          B umap5     default       97         23.0                 4.6             13 0.5104 -0.0515     0.9508 0.4442           0.539
+specter2          B umap5       mcs20       27         14.6                 9.9             45 0.6294  0.0616     0.9326 0.3810           0.539
+   mpnet          A  768d     default        2          5.3                94.4           1008 0.6668  0.0849     1.0000    NaN           0.576
+   mpnet          A  768d       mcs20        4         43.8                53.1             23 0.6173  0.0376     1.0000    NaN           0.576
+   mpnet          A umap5     default      106         19.7                 4.3             13 0.4937 -0.0629     0.9568 0.5013           0.576
+   mpnet          A umap5       mcs20       40         14.2                 7.1             37 0.6107  0.0330     0.9268 0.3950           0.576
+
+Cara membaca:
+  - DBCV: bandingkan antar-model di ruang umap5 (skala setara); di 768d hanya dilaporkan.
+  - C_v/NPMI/diversity: sebanding antar-model; baca bersama jumlah topik (C_v memihak topik sedikit).
+  - knn_prodi_sama: khusus embedding, sebanding antar-model; prodi bukan topik.
+  - Penentu utama: baca intip_A_*.csv dan intip_B_*.csv, isi kolom 'penilaian (1-3)', baru buka kunci_model.txt.
+Output: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\uji_embedding

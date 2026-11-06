@@ -1,0 +1,7 @@
+
+Our systems have detected unusual traffic from your computer network. Please try your request again later. Why did this happen?
+
+
+IP address: 2404:c0:b602:7487:ec98:b6c8:30d5:21bc ≠ 182.8.100.174
+Time: 2026-10-03T11:05:53Z
+URL: https://scholar.google.com/citations?user=XVYlsuUAAAAJ&hl=en&cstart=0&pagesize=100&sortby=pubdate

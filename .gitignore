@@ -1,0 +1,10 @@
+﻿skripsi/
+.venv/
+.venv-eval/
+venv/
+env/
+.env
+data/cache/
+*.npz
+*.dll
+*.pdf

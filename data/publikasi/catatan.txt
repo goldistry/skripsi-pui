@@ -1,0 +1,171 @@
+============================================================
+RINGKASAN HASIL MATCHING
+============================================================
+Total paper Bahasa Indonesia : 702
+  Exact match                : 501  (71.4%)
+  Fuzzy match (recovered)    : 26  (3.7%)
+  Tetap unmatched            : 175  (24.9%)
+
+============================================================
+DISTRIBUSI PAPER INDO PER FAKULTAS (setelah fuzzy recovery)
+============================================================
+  Business & Management                     169  (24.1%)  █████████████████████████████████
+  Industrial Technology                     127  (18.1%)  █████████████████████████
+  Civil Engineering & Planning              105  (15.0%)  █████████████████████
+  Humanities & Creative Industries           83  (11.8%)  ████████████████
+  Teacher Education                          42  ( 6.0%)  ████████
+  Medicine                                    1  ( 0.1%)  
+
+  [Unmatched — excluded]                    175  (24.9%)
+
+============================================================
+DISTRIBUSI UNMATCHED PER TAHUN
+(merata = exclusion defensible; terkonsentrasi = limitasi besar)
+============================================================
+  2021:  52  ████████████████████████████████████████████████████
+  2022:  37  █████████████████████████████████████
+  2023:  41  █████████████████████████████████████████
+  2024:  24  ████████████████████████
+  2025:  20  ████████████████████
+  2026:   1  █
+
+============================================================
+
+
+
+
+============================================================
+VERDICT: APAKAH EXCLUSION DEFENSIBLE?
+============================================================
+  BORDERLINE ⚠  — ada variasi sedang (CV=0.62). Sebutkan sebagai limitasi di metodologi, tapi masih bisa dipertahankan.
+
+  Catatan: Verdict ini hanya berbasis distribusi TAHUN.
+   tetap perlu cek manual sampel unmatched untuk pastikan
+  tidak ada konsentrasi di satu bidang/topik tertentu.
+
+============================================================
+SAMPLE 15 FUZZY MATCHES (threshold=88) — verifikasi manual
+============================================================
+  Judul    : KEPERCAYAAN DAN SIKAP KONSUMEN TERHADAP MINAT PEMESANAN HOTEL DI 
+  Penulis  : Amelia Helen Minarto, Eugenia Felita, Sienny Thio
+  → Match  : dr sienny thio  (score=88.0)
+  → Fakultas: Business & Management
+
+  Judul    : MOTIVASI DAN MINAT BERKUNJUNG KEMBALI KE DESTINASI DARK TOURISM: 
+  Penulis  : Christina Lawby, Priscilia Fedora, Sienny Thio
+  → Match  : dr sienny thio  (score=88.0)
+  → Fakultas: Business & Management
+
+  Judul    : STUDI METAFORA MAKNA DAN EKSPRESI PADA MEDIA SOSIAL GENERASI Z KE
+  Penulis  : Cindy Graciela, Rully Damayantı
+  → Match  : rully damayanti  (score=93.33333333333333)
+  → Fakultas: Civil Engineering & Planning
+
+  Judul    : Budaya Bersarung Masyarakat Kontemporer
+  Penulis  : Maria Nala Damajanti
+  → Match  : maria nala damayanti  (score=95.0)
+  → Fakultas: Humanities & Creative Industries
+
+  Judul    : Perceived playfulness, perceived usefulness, confirmation dan con
+  Penulis  : Roberto Andrew, Retno Ardianti
+  → Match  : rr retno ardianti  (score=90.32258064516128)
+  → Fakultas: Business & Management
+
+  Judul    : Continuance Intention Pelaku Usaha Mikro dan Kecil Terhadap Pengg
+  Penulis  : Arren Gavriel, Retno Ardianti
+  → Match  : rr retno ardianti  (score=90.32258064516128)
+  → Fakultas: Business & Management
+
+  Judul    : PENGARUH ELEMEN PERSISTEN TERHADAP KUALITAS STREET FRONT KAWASAN 
+  Penulis  : Georgeanne Elaine Suwondo, Rony Gunawan Sunaryo, Rully Damayantı
+  → Match  : rully damayanti  (score=93.33333333333333)
+  → Fakultas: Civil Engineering & Planning
+
+  Judul    : Penerapan Pendekatan Bioklimatik dari Kenneth Yeang terhadap Alte
+  Penulis  : Kevin Christianto, Rully Damayantı
+  → Match  : rully damayanti  (score=93.33333333333333)
+  → Fakultas: Civil Engineering & Planning
+
+  Judul    : Studi Alternatif Desain Tatanan Koridor Apartemen Melalui Aspek E
+  Penulis  : Rudy Putra Setyantara, Maria Imaculata Hidayatun, Rully Damayantı
+  → Match  : rully damayanti  (score=93.33333333333333)
+  → Fakultas: Civil Engineering & Planning
+
+  Judul    : PERCEIVED LUXURY VALUE DAN PENGARUHNYA TERHADAP MINAT MENGINAP DI
+  Penulis  : Nevia Putri Hariwijaya, Vincentia Celia Hodianto, Sienny Thio
+  → Match  : dr sienny thio  (score=88.0)
+  → Fakultas: Business & Management
+
+  Judul    : Peranan Latar Belakang Orang Tua, Pendidikan Kewirausahaan Dan Li
+  Penulis  : Valentina Sonia Risananda, Retno Ardianti
+  → Match  : rr retno ardianti  (score=90.32258064516128)
+  → Fakultas: Business & Management
+
+  Judul    : IMPLEMENTASI SENI MURAL KREATIF DALAM MENINGKATKAN KUALITAS PELAY
+  Penulis  : Andrian Dektisa, Ryan Pratama Sutanto, Mega Eklessia
+  → Match  : andrian dektisa h  (score=93.75)
+  → Fakultas: Humanities & Creative Industries
+
+  Judul    : Implementasi My Church is My Second Home pada Mural di Gereja Kri
+  Penulis  : Andrian Dektisa, Aristarchus Pranayama Kuntjara
+  → Match  : andrian dektisa h  (score=93.75)
+  → Fakultas: Humanities & Creative Industries
+
+  Judul    : Perubahan Intensitas Penggunaan Ruang Sosial di Apartemen Selama 
+  Penulis  : Steven Pintono, Rully Damayantı
+  → Match  : rully damayanti  (score=93.33333333333333)
+  → Fakultas: Civil Engineering & Planning
+
+  Judul    : ALTERNATIF MATERIAL ABSORPSI AKUSTIK DARI MODUL LIMBAH KARTON
+  Penulis  : Jocelyn Emilia Ukalvin, Rully Damayantı
+  → Match  : rully damayanti  (score=93.33333333333333)
+  → Fakultas: Civil Engineering & Planning
+
+
+============================================================
+SAMPLE 15 PAPER YANG TETAP UNMATCHED — review manual
+============================================================
+  [2022] Analisis User Flow pada Website Pendidikan: Studi Kasus Website D
+          Penulis: Ryan Pratama Sutanto
+
+  [2021] Aplikasi Teknologi Augmented Reality dalam Meningkatkan Kuantitas
+          Penulis: Jonathan Pramana, Deny Tri Ardianto, Erandaru Erandaru
+
+  [2022] Perancangan Aplikasi sebagai Wadah Penggemar Kopi di Indonesia
+          Penulis: Brillian Foedinatha, Deddi Duto Hartanto
+
+  [2022] PERANAN KEPALA SEKOLAH DALAM MENJALANKAN VISI SEKOLAH DI SDTK PEL
+          Penulis: Chetsy Leli Dian Tuwo
+
+  [2021] APLIKASI VALUE ENGINEERING PADA PEMILIHAN ELEMEN FASAD
+          Penulis: Anthony Carissa Surja, Januar Budiman, Paul Nugraha
+
+  [2022] PENGARUH SERVANT LEADERSHIP TERHADAP KINERJA KARYAWAN MELALUI EMP
+          Penulis: Sharon Cornelia Agatha, Mario Armando Bryian Go
+
+  [2021] Optimasi Penempatan Exhaust Fan dalam Rumah Dengan CFD
+          Penulis: Yonathan K. A. Sarumaha, Amelia Sugondo
+
+  [2022] Design Sprint dalam Kuliah: Eksplorasi Metode Pembelajaran Baru p
+          Penulis: Ryan Pratama Sutanto
+
+  [2022] Program Community Engagement Pengembangan Produk Ecoprint sebagai
+          Penulis: Rifqi Athallah Octaviano, Deddi Duto Hartanto
+
+  [2022] PERAN GURU DALAM MEMANFAATKAN LINGKUNGAN BELAJAR UNTUK MENOLONG M
+          Penulis: Jose Imanuel Lattu
+
+  [2021] Membaca Ambiguitas pada Ilustrasi Visual Narasi Pembelajaran Seja
+          Penulis: Andrian Dektisa Hagijanto
+
+  [2021] IMPLEMENTASI GREEN DESIGN PADA INTERIOR KANTOR FAKULTAS ILMU KOMU
+          Penulis: Renita Camelia Wijaya, Grace Margaretha
+
+  [2021] Analisis Visual Wayang Kulit Eklektik “Ananta Yudha” Karya Is Yun
+          Penulis: Vania Anjani, Andrian Dektisa Hagijanto, Asthararianty Asthararianty
+
+  [2022] STUDI META-ANALISIS HUBUNGAN MEMBACA ALKITAB DENGAN HASIL BELAJAR
+          Penulis: Darvis Arthur Tefa
+
+  [2022] Museum Reenactor Arek Ngalam: Simulakra Sejarah Perjuangan Menuju
+          Penulis: Andrian Dektisa Hagijanto

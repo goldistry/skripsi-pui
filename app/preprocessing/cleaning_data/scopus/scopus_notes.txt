@@ -1,0 +1,9 @@
+INPUT : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\scopus\scopus_final_status.csv
+OUTPUT: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\scopus\scopus_petra_only.csv
+_status_final
+PETRA    624
+BUANG     55
+
+Scopus Petra: 624
+  - tanpa dosen/prodi teridentifikasi: 0
+Output: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\scopus\scopus_petra_only.csv

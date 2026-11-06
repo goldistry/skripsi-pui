@@ -1,0 +1,169 @@
+Versi pustaka: numpy 1.26.4, sklearn 1.9.0, umap 0.5.12, hdbscan ?, bertopic 0.17.4, gensim 4.4.0, torch 2.14.0+cpu, transformers 4.57.6
+Paper: 2869 | pembentuk topik: 1960 | ditempel via judul: 117 | PkM ditempel belakangan: 170 | dikecualikan: tipe 7, jurnal mahasiswa 553, atribusi/duplikat 62
+Dokumen pembentuk topik: 1960 | model: ['specter2', 'e5q', 'mpnet', 'bge', 'scincl', 'e5'] | 120 ruang UMAP | K-Means k 5-60 + 13 konfigurasi HDBSCAN per ruang
+
+==========================================================================================
+specter2 (manual)
+==========================================================================================
+  [i] sidik embedding specter2 dicatat pertama kali (3027c99e02284265); cache yang sudah ada dianggap cocok.
+  {'model': 'specter2', 'dinilai_manual': True, 'n_dokumen': 1960, 'knn_prodi_sama': 0.543, 'knn_prodi_acak': 0.075, 'knn_prodi_rasio': 7.24, 'cos_acak_rata2': 0.834, 'cos_acak_p5': 0.776, 'cos_acak_p95': 0.889, 'sidik': '3027c99e02284265'}
+  nn=10 d= 5: k*=15 | HDBSCAN topik 6-50, rel_validity maks 0.388 (0 dtk)
+  nn=10 d=10: k*=15 | HDBSCAN topik 6-53, rel_validity maks 0.424 (0 dtk)
+  nn=10 d=20: k*=14 | HDBSCAN topik 6-39, rel_validity maks 0.387 (0 dtk)
+  nn=10 d=32: k*=14 | HDBSCAN topik 6-54, rel_validity maks 0.452 (0 dtk)
+  nn=10 d=50: k*=15 | HDBSCAN topik 6-45, rel_validity maks 0.395 (0 dtk)
+  nn=15 d= 5: k*=14 | HDBSCAN topik 6-48, rel_validity maks 0.299 (0 dtk)
+  nn=15 d=10: k*=15 | HDBSCAN topik 6-40, rel_validity maks 0.344 (0 dtk)
+  nn=15 d=20: k*=15 | HDBSCAN topik 7-47, rel_validity maks 0.342 (0 dtk)
+  nn=15 d=32: k*=16 | HDBSCAN topik 6-42, rel_validity maks 0.321 (0 dtk)
+  nn=15 d=50: k*=17 | HDBSCAN topik 10-36, rel_validity maks 0.432 (0 dtk)
+  nn=30 d= 5: k*=15 | HDBSCAN topik 9-32, rel_validity maks 0.387 (0 dtk)
+  nn=30 d=10: k*=16 | HDBSCAN topik 6-28, rel_validity maks 0.445 (0 dtk)
+  nn=30 d=20: k*=17 | HDBSCAN topik 10-31, rel_validity maks 0.302 (0 dtk)
+  nn=30 d=32: k*=15 | HDBSCAN topik 6-29, rel_validity maks 0.387 (0 dtk)
+  nn=30 d=50: k*=15 | HDBSCAN topik 7-24, rel_validity maks 0.440 (0 dtk)
+  nn=50 d= 5: k*=19 | HDBSCAN topik 9-28, rel_validity maks 0.440 (0 dtk)
+  nn=50 d=10: k*=17 | HDBSCAN topik 5-28, rel_validity maks 0.477 (0 dtk)
+  nn=50 d=20: k*=17 | HDBSCAN topik 8-27, rel_validity maks 0.476 (0 dtk)
+  nn=50 d=32: k*=16 | HDBSCAN topik 7-26, rel_validity maks 0.458 (0 dtk)
+  nn=50 d=50: k*=17 | HDBSCAN topik 6-33, rel_validity maks 0.572 (0 dtk)
+
+==========================================================================================
+e5q (manual)
+==========================================================================================
+  [i] sidik embedding e5q dicatat pertama kali (de72d3577f2e0fa1); cache yang sudah ada dianggap cocok.
+  {'model': 'e5q', 'dinilai_manual': True, 'n_dokumen': 1960, 'knn_prodi_sama': 0.56, 'knn_prodi_acak': 0.075, 'knn_prodi_rasio': 7.47, 'cos_acak_rata2': 0.79, 'cos_acak_p5': 0.747, 'cos_acak_p95': 0.84, 'sidik': 'de72d3577f2e0fa1'}
+  nn=10 d= 5: k*=15 | HDBSCAN topik 2-53, rel_validity maks 0.428 (0 dtk)
+  nn=10 d=10: k*=16 | HDBSCAN topik 2-54, rel_validity maks 0.415 (0 dtk)
+  nn=10 d=20: k*=16 | HDBSCAN topik 2-48, rel_validity maks 0.442 (0 dtk)
+  nn=10 d=32: k*=16 | HDBSCAN topik 2-55, rel_validity maks 0.418 (0 dtk)
+  nn=10 d=50: k*=15 | HDBSCAN topik 10-48, rel_validity maks 0.462 (0 dtk)
+  nn=15 d= 5: k*=16 | HDBSCAN topik 2-50, rel_validity maks 0.390 (0 dtk)
+  nn=15 d=10: k*=15 | HDBSCAN topik 11-47, rel_validity maks 0.434 (0 dtk)
+  nn=15 d=20: k*=15 | HDBSCAN topik 12-46, rel_validity maks 0.418 (0 dtk)
+  nn=15 d=32: k*=15 | HDBSCAN topik 12-41, rel_validity maks 0.380 (0 dtk)
+  nn=15 d=50: k*=15 | HDBSCAN topik 2-44, rel_validity maks 0.371 (0 dtk)
+  nn=30 d= 5: k*=16 | HDBSCAN topik 2-39, rel_validity maks 0.402 (0 dtk)
+  nn=30 d=10: k*=14 | HDBSCAN topik 2-39, rel_validity maks 0.336 (0 dtk)
+  nn=30 d=20: k*=16 | HDBSCAN topik 11-37, rel_validity maks 0.253 (0 dtk)
+  nn=30 d=32: k*=16 | HDBSCAN topik 11-36, rel_validity maks 0.327 (0 dtk)
+  nn=30 d=50: k*=15 | HDBSCAN topik 2-39, rel_validity maks 0.329 (0 dtk)
+  nn=50 d= 5: k*=14 | HDBSCAN topik 10-39, rel_validity maks 0.401 (0 dtk)
+  nn=50 d=10: k*=14 | HDBSCAN topik 2-36, rel_validity maks 0.463 (0 dtk)
+  nn=50 d=20: k*=16 | HDBSCAN topik 2-35, rel_validity maks 0.300 (0 dtk)
+  nn=50 d=32: k*=14 | HDBSCAN topik 2-36, rel_validity maks 0.270 (0 dtk)
+  nn=50 d=50: k*=16 | HDBSCAN topik 2-33, rel_validity maks 0.283 (0 dtk)
+
+==========================================================================================
+mpnet (otomatis)
+==========================================================================================
+  [i] sidik embedding mpnet dicatat pertama kali (8f953a5835aa5608); cache yang sudah ada dianggap cocok.
+  {'model': 'mpnet', 'dinilai_manual': False, 'n_dokumen': 1960, 'knn_prodi_sama': 0.582, 'knn_prodi_acak': 0.075, 'knn_prodi_rasio': 7.76, 'cos_acak_rata2': 0.187, 'cos_acak_p5': -0.007, 'cos_acak_p95': 0.443, 'sidik': '8f953a5835aa5608'}
+  nn=10 d= 5: k*=18 | HDBSCAN topik 3-74, rel_validity maks 0.306 (0 dtk)
+  nn=10 d=10: k*=17 | HDBSCAN topik 13-63, rel_validity maks 0.268 (0 dtk)
+  nn=10 d=20: k*=17 | HDBSCAN topik 11-69, rel_validity maks 0.280 (0 dtk)
+  nn=10 d=32: k*=16 | HDBSCAN topik 10-65, rel_validity maks 0.348 (0 dtk)
+  nn=10 d=50: k*=15 | HDBSCAN topik 10-71, rel_validity maks 0.473 (0 dtk)
+  nn=15 d= 5: k*=17 | HDBSCAN topik 3-67, rel_validity maks 0.307 (0 dtk)
+  nn=15 d=10: k*=16 | HDBSCAN topik 9-67, rel_validity maks 0.387 (0 dtk)
+  nn=15 d=20: k*=17 | HDBSCAN topik 10-60, rel_validity maks 0.333 (0 dtk)
+  nn=15 d=32: k*=17 | HDBSCAN topik 11-67, rel_validity maks 0.346 (0 dtk)
+  nn=15 d=50: k*=17 | HDBSCAN topik 4-56, rel_validity maks 0.237 (0 dtk)
+  nn=30 d= 5: k*=16 | HDBSCAN topik 10-57, rel_validity maks 0.373 (0 dtk)
+  nn=30 d=10: k*=17 | HDBSCAN topik 3-51, rel_validity maks 0.306 (0 dtk)
+  nn=30 d=20: k*=19 | HDBSCAN topik 9-53, rel_validity maks 0.277 (0 dtk)
+  nn=30 d=32: k*=18 | HDBSCAN topik 3-55, rel_validity maks 0.353 (0 dtk)
+  nn=30 d=50: k*=19 | HDBSCAN topik 10-51, rel_validity maks 0.265 (0 dtk)
+  nn=50 d= 5: k*=17 | HDBSCAN topik 2-53, rel_validity maks 0.372 (0 dtk)
+  nn=50 d=10: k*=17 | HDBSCAN topik 10-49, rel_validity maks 0.325 (0 dtk)
+  nn=50 d=20: k*=18 | HDBSCAN topik 8-46, rel_validity maks 0.327 (0 dtk)
+  nn=50 d=32: k*=16 | HDBSCAN topik 2-45, rel_validity maks 0.557 (0 dtk)
+  nn=50 d=50: k*=16 | HDBSCAN topik 2-46, rel_validity maks 0.363 (0 dtk)
+
+==========================================================================================
+bge (otomatis)
+==========================================================================================
+  [i] sidik embedding bge dicatat pertama kali (5baa2d62730a1297); cache yang sudah ada dianggap cocok.
+  {'model': 'bge', 'dinilai_manual': False, 'n_dokumen': 1960, 'knn_prodi_sama': 0.557, 'knn_prodi_acak': 0.075, 'knn_prodi_rasio': 7.43, 'cos_acak_rata2': 0.57, 'cos_acak_p5': 0.461, 'cos_acak_p95': 0.696, 'sidik': '5baa2d62730a1297'}
+  nn=10 d= 5: k*=16 | HDBSCAN topik 5-63, rel_validity maks 0.287 (0 dtk)
+  nn=10 d=10: k*=14 | HDBSCAN topik 4-66, rel_validity maks 0.352 (0 dtk)
+  nn=10 d=20: k*=16 | HDBSCAN topik 6-57, rel_validity maks 0.239 (0 dtk)
+  nn=10 d=32: k*=15 | HDBSCAN topik 5-52, rel_validity maks 0.644 (0 dtk)
+  nn=10 d=50: k*=16 | HDBSCAN topik 5-60, rel_validity maks 0.698 (0 dtk)
+  nn=15 d= 5: k*=15 | HDBSCAN topik 6-59, rel_validity maks 0.364 (0 dtk)
+  nn=15 d=10: k*=16 | HDBSCAN topik 5-52, rel_validity maks 0.294 (0 dtk)
+  nn=15 d=20: k*=15 | HDBSCAN topik 5-53, rel_validity maks 0.645 (0 dtk)
+  nn=15 d=32: k*=14 | HDBSCAN topik 5-52, rel_validity maks 0.629 (0 dtk)
+  nn=15 d=50: k*=14 | HDBSCAN topik 5-49, rel_validity maks 0.339 (0 dtk)
+  nn=30 d= 5: k*=15 | HDBSCAN topik 11-49, rel_validity maks 0.322 (0 dtk)
+  nn=30 d=10: k*=14 | HDBSCAN topik 5-44, rel_validity maks 0.382 (0 dtk)
+  nn=30 d=20: k*=14 | HDBSCAN topik 11-43, rel_validity maks 0.346 (0 dtk)
+  nn=30 d=32: k*=15 | HDBSCAN topik 6-43, rel_validity maks 0.229 (0 dtk)
+  nn=30 d=50: k*=14 | HDBSCAN topik 8-43, rel_validity maks 0.340 (0 dtk)
+  nn=50 d= 5: k*=15 | HDBSCAN topik 7-47, rel_validity maks 0.280 (0 dtk)
+  nn=50 d=10: k*=16 | HDBSCAN topik 10-43, rel_validity maks 0.443 (0 dtk)
+  nn=50 d=20: k*=14 | HDBSCAN topik 7-34, rel_validity maks 0.325 (0 dtk)
+  nn=50 d=32: k*=14 | HDBSCAN topik 10-37, rel_validity maks 0.335 (0 dtk)
+  nn=50 d=50: k*=14 | HDBSCAN topik 12-42, rel_validity maks 0.200 (0 dtk)
+
+==========================================================================================
+scincl (otomatis)
+==========================================================================================
+  [i] sidik embedding scincl dicatat pertama kali (cafbda7256d3610f); cache yang sudah ada dianggap cocok.
+  {'model': 'scincl', 'dinilai_manual': False, 'n_dokumen': 1960, 'knn_prodi_sama': 0.548, 'knn_prodi_acak': 0.075, 'knn_prodi_rasio': 7.31, 'cos_acak_rata2': 0.708, 'cos_acak_p5': 0.6, 'cos_acak_p95': 0.827, 'sidik': 'cafbda7256d3610f'}
+  nn=10 d= 5: k*=14 | HDBSCAN topik 7-68, rel_validity maks 0.335 (0 dtk)
+  nn=10 d=10: k*=15 | HDBSCAN topik 8-63, rel_validity maks 0.446 (0 dtk)
+  nn=10 d=20: k*=14 | HDBSCAN topik 5-62, rel_validity maks 0.456 (0 dtk)
+  nn=10 d=32: k*=14 | HDBSCAN topik 6-65, rel_validity maks 0.279 (0 dtk)
+  nn=10 d=50: k*=16 | HDBSCAN topik 12-64, rel_validity maks 0.486 (0 dtk)
+  nn=15 d= 5: k*=15 | HDBSCAN topik 5-61, rel_validity maks 0.399 (0 dtk)
+  nn=15 d=10: k*=13 | HDBSCAN topik 11-57, rel_validity maks 0.357 (0 dtk)
+  nn=15 d=20: k*=14 | HDBSCAN topik 10-49, rel_validity maks 0.487 (0 dtk)
+  nn=15 d=32: k*=13 | HDBSCAN topik 9-57, rel_validity maks 0.392 (0 dtk)
+  nn=15 d=50: k*=13 | HDBSCAN topik 10-48, rel_validity maks 0.387 (0 dtk)
+  nn=30 d= 5: k*=13 | HDBSCAN topik 7-51, rel_validity maks 0.351 (0 dtk)
+  nn=30 d=10: k*=13 | HDBSCAN topik 8-49, rel_validity maks 0.425 (0 dtk)
+  nn=30 d=20: k*=13 | HDBSCAN topik 8-44, rel_validity maks 0.330 (0 dtk)
+  nn=30 d=32: k*=12 | HDBSCAN topik 8-29, rel_validity maks 0.456 (0 dtk)
+  nn=30 d=50: k*=13 | HDBSCAN topik 8-35, rel_validity maks 0.299 (0 dtk)
+  nn=50 d= 5: k*=12 | HDBSCAN topik 9-36, rel_validity maks 0.345 (0 dtk)
+  nn=50 d=10: k*=12 | HDBSCAN topik 9-44, rel_validity maks 0.440 (0 dtk)
+  nn=50 d=20: k*=12 | HDBSCAN topik 8-29, rel_validity maks 0.398 (0 dtk)
+  nn=50 d=32: k*=12 | HDBSCAN topik 9-31, rel_validity maks 0.285 (0 dtk)
+  nn=50 d=50: k*=12 | HDBSCAN topik 8-27, rel_validity maks 0.412 (0 dtk)
+
+==========================================================================================
+e5 (otomatis)
+==========================================================================================
+  [i] sidik embedding e5 dicatat pertama kali (b7e3c3a2b73a6037); cache yang sudah ada dianggap cocok.
+  {'model': 'e5', 'dinilai_manual': False, 'n_dokumen': 1960, 'knn_prodi_sama': 0.55, 'knn_prodi_acak': 0.075, 'knn_prodi_rasio': 7.33, 'cos_acak_rata2': 0.76, 'cos_acak_p5': 0.717, 'cos_acak_p95': 0.81, 'sidik': 'b7e3c3a2b73a6037'}
+  nn=10 d= 5: k*=18 | HDBSCAN topik 4-53, rel_validity maks 0.648 (0 dtk)
+  nn=10 d=10: k*=18 | HDBSCAN topik 4-57, rel_validity maks 0.346 (0 dtk)
+  nn=10 d=20: k*=17 | HDBSCAN topik 4-54, rel_validity maks 0.740 (0 dtk)
+  nn=10 d=32: k*=17 | HDBSCAN topik 4-51, rel_validity maks 0.709 (0 dtk)
+  nn=10 d=50: k*=16 | HDBSCAN topik 10-55, rel_validity maks 0.376 (0 dtk)
+  nn=15 d= 5: k*=14 | HDBSCAN topik 4-52, rel_validity maks 0.370 (0 dtk)
+  nn=15 d=10: k*=15 | HDBSCAN topik 4-48, rel_validity maks 0.607 (0 dtk)
+  nn=15 d=20: k*=16 | HDBSCAN topik 12-47, rel_validity maks 0.291 (0 dtk)
+  nn=15 d=32: k*=18 | HDBSCAN topik 2-42, rel_validity maks 0.373 (0 dtk)
+  nn=15 d=50: k*=17 | HDBSCAN topik 11-42, rel_validity maks 0.278 (0 dtk)
+  nn=30 d= 5: k*=16 | HDBSCAN topik 11-44, rel_validity maks 0.255 (0 dtk)
+  nn=30 d=10: k*=16 | HDBSCAN topik 3-40, rel_validity maks 0.315 (0 dtk)
+  nn=30 d=20: k*=17 | HDBSCAN topik 3-43, rel_validity maks 0.376 (0 dtk)
+  nn=30 d=32: k*=14 | HDBSCAN topik 12-37, rel_validity maks 0.435 (0 dtk)
+  nn=30 d=50: k*=15 | HDBSCAN topik 3-40, rel_validity maks 0.272 (0 dtk)
+  nn=50 d= 5: k*=15 | HDBSCAN topik 3-31, rel_validity maks 0.341 (0 dtk)
+  nn=50 d=10: k*=15 | HDBSCAN topik 3-37, rel_validity maks 0.260 (0 dtk)
+  nn=50 d=20: k*=16 | HDBSCAN topik 3-32, rel_validity maks 0.293 (0 dtk)
+  nn=50 d=32: k*=14 | HDBSCAN topik 3-35, rel_validity maks 0.303 (0 dtk)
+  nn=50 d=50: k*=17 | HDBSCAN topik 3-33, rel_validity maks 0.287 (0 dtk)
+   model  knn_prodi_sama  knn_prodi_acak  knn_prodi_rasio  cos_acak_rata2
+specter2           0.543           0.075             7.24           0.834
+     e5q           0.560           0.075             7.47           0.790
+   mpnet           0.582           0.075             7.76           0.187
+     bge           0.557           0.075             7.43           0.570
+  scincl           0.548           0.075             7.31           0.708
+      e5           0.550           0.075             7.33           0.760
+
+Selesai. Output: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\topik\grid_embedding
+Langkah berikutnya: analisis_embedding.py MODE 'seleksi' (lalu 'eksplorasi' / 'kurva_k' sebagai pelengkap).

@@ -1,0 +1,317 @@
+10.31331/maristec.v2i2.2042 --> bkn paper Rudy Setiawan Petra (hrs hapus lg)
+
+[i] 553 paper jurnal mahasiswa tidak dianalisis
+[i] 62 paper salah atribusi/duplikat tidak dianalisis
+Paper dianalisis: 2247 (tanpa tipe dikecualikan & jurnal mahasiswa) | dosen di Dosen.csv: 325
+
+==========================================================================================
+0. DISTRIBUSI PER UNIT/PRODI, INDEKS, DAN TAHUN
+==========================================================================================
+
+--- Kategori indeks (seluruh korpus)
+  scopus_q1q2        292  (13.0%)
+  scopus_q3q4        113  (5.0%)
+  sinta             1157  (51.5%)
+  tidak_terindeks    685  (30.5%)
+  (terindeks Scopus DAN SINTA sekaligus: 46 -> dihitung di Scopus)
+  paper multi-prodi: 343
+
+--- Per unit/prodi (urut jumlah paper, hitung pecahan)
+                                           n_dosen  n_dosen_berpublikasi  n_paper_penuh  n_paper_pecahan  pct_korpus  pct_dosen  rasio_representasi  paper_per_dosen
+unit                                                                                                                                                                
+Arsitektur                                      20                    19            234            218.7         9.7        6.2                1.56            10.93
+Teknik Sipil                                    21                    20            196            181.3         8.1        6.5                1.25             8.63
+Business Management                             10                    10            185            171.7         7.6        3.1                2.45            17.17
+Teknik Industri                                 13                    13            168            143.1         6.4        4.0                1.60            11.01
+Finance And Investment                           7                     7            154            132.5         5.9        2.2                2.68            18.93
+Teknik Mesin                                    14                    14            147            132.0         5.9        4.3                1.37             9.43
+Teknik Elektro                                  13                    13            149            129.5         5.8        4.0                1.45             9.96
+Doktor Ilmu Manajemen                            6                     6            198            124.8         5.6        1.8                3.11            20.80
+Desain Komunikasi Visual                        23                    23            118            110.3         4.9        7.1                0.69             4.80
+Magister Manajemen                               4                     4            174            109.3         4.9        1.2                4.08            27.32
+Ilmu Komunikasi                                 13                    13            113            105.1         4.7        4.0                1.18             8.08
+Desain Interior                                 14                    14            105             96.2         4.3        4.3                1.00             6.87
+Informatika                                     19                    18            107             92.4         4.1        5.8                0.71             4.86
+Hotel Management                                13                    13            107             90.8         4.0        4.0                1.00             6.98
+Tax Accounting                                   8                     8             96             82.7         3.7        2.5                1.48            10.34
+Business Accounting                              6                     6            108             78.8         3.5        1.8                1.94            13.13
+International Business Management                7                     6             57             43.9         2.0        2.2                0.91             6.27
+Pendidikan Guru Sekolah Dasar                    7                     6             48             42.2         1.9        2.2                0.86             6.03
+Branding and Digital Marketing                   5                     5             45             33.4         1.5        1.5                1.00             6.68
+Sastra Inggris                                  16                    13             33             26.8         1.2        4.9                0.24             1.68
+Bahasa Mandarin                                  8                     6             23             22.5         1.0        2.5                0.40             2.81
+Kedokteran                                      29                    16             24             20.5         0.9        8.9                0.10             0.71
+Kedokteran Gigi                                 22                    11             15             14.5         0.6        6.8                0.09             0.66
+Pendidikan Guru Pendidikan Anak Usia Dini        5                     4             15             12.0         0.5        1.5                0.33             2.40
+Departemen Mata Kuliah Umum                      6                     4             11             10.0         0.4        1.8                0.22             1.67
+Creative Tourism                                 4                     3             11              6.9         0.3        1.2                0.25             1.72
+Teknologi Pangan                                 7                     3              5              5.0         0.2        2.2                0.09             0.71
+International Business Accounting                1                     1              9              4.7         0.2        0.3                0.67             4.70
+Magister Sastra                                  1                     1              3              2.5         0.1        0.3                0.33             2.50
+Textile and Fashion Design                       2                     2              3              1.5         0.1        0.6                0.17             0.75
+Magister Teknik Industri                         1                     1              2              1.3         0.1        0.3                0.33             1.30
+
+--- Per unit/prodi: indeks (hitung penuh)
+                                           scopus_q1q2  scopus_q3q4  sinta  tidak_terindeks  pct_terindeks  n_sinta_internal_petra  n_konferensi  n_layak_topik  pct_layak_topik
+unit                                                                                                                                                                            
+Arsitektur                                          19            8    158               49           79.1                      72            24            225             96.2
+Teknik Sipil                                        22           21     68               85           56.6                      49            55            176             89.8
+Business Management                                 17            5    120               43           76.8                      14             6            177             95.7
+Teknik Industri                                     21           13     51               83           50.6                      29            57            145             86.3
+Finance And Investment                              12            3    125               14           90.9                      24             2            154            100.0
+Teknik Mesin                                        28            5     66               48           67.3                      36            38            137             93.2
+Teknik Elektro                                      21            8     22               98           34.2                       3            25            141             94.6
+Doktor Ilmu Manajemen                               86           26     56               30           84.8                      31             9            195             98.5
+Desain Komunikasi Visual                             7            1     88               22           81.4                      49             5            115             97.5
+Magister Manajemen                                  55           11     77               31           82.2                      38            15            172             98.9
+Ilmu Komunikasi                                     10            2     79               22           80.5                      51             7            110             97.3
+Desain Interior                                      8            1     52               44           58.1                      12            11            101             96.2
+Informatika                                         19            7     16               65           39.3                       2            50             82             76.6
+Hotel Management                                     9            6     78               14           86.9                      55             3            107            100.0
+Tax Accounting                                       8            3     49               36           62.5                       6             6             96            100.0
+Business Accounting                                 24           18     33               33           69.4                       9            13            106             98.1
+International Business Management                   12            4     24               17           70.2                      19             2             57            100.0
+Pendidikan Guru Sekolah Dasar                        2            0     36               10           79.2                      24             1             48            100.0
+Branding and Digital Marketing                       4            2     32                7           84.4                      28             3             45            100.0
+Sastra Inggris                                      15            0     14                4           87.9                       6             2             28             84.8
+Bahasa Mandarin                                      1            0     19                3           87.0                      12             0             23            100.0
+Kedokteran                                           3            7      9                5           79.2                       0             0             22             91.7
+Kedokteran Gigi                                      3            2      2                8           46.7                       0             0             14             93.3
+Pendidikan Guru Pendidikan Anak Usia Dini            0            0     12                3           80.0                       9             0             15            100.0
+Departemen Mata Kuliah Umum                          0            0      7                4           63.6                       4             3             11            100.0
+Creative Tourism                                     0            0     10                1           90.9                       5             0             11            100.0
+Teknologi Pangan                                     3            0      2                0          100.0                       0             0              4             80.0
+International Business Accounting                    1            0      4                4           55.6                       3             0              9            100.0
+Magister Sastra                                      1            0      0                2           33.3                       0             2              3            100.0
+Textile and Fashion Design                           0            0      2                1           66.7                       1             0              3            100.0
+Magister Teknik Industri                             1            0      1                0          100.0                       1             0              2            100.0
+
+--- Sinyal bias
+  5 unit terbesar menyumbang 37.7% paper: Arsitektur, Teknik Sipil, Business Management, Teknik Industri, Finance And Investment
+  over-represented (porsi paper >= 1.5x porsi dosen): Arsitektur (1.56), Business Management (2.45), Teknik Industri (1.60), Finance And Investment (2.68), Doktor Ilmu Manajemen (3.11), Magister Manajemen (4.08), Business Accounting (1.94)
+  under-represented (porsi paper <= 0.5x porsi dosen): Sastra Inggris (0.24), Bahasa Mandarin (0.40), Kedokteran (0.10), Kedokteran Gigi (0.09), Pendidikan Guru Pendidikan Anak Usia Dini (0.33), Departemen Mata Kuliah Umum (0.22), Creative Tourism (0.25), Teknologi Pangan (0.09)
+  unit dgn < 50% dosen punya paper di korpus (cek: memang jarang publish, atau tidak tertangkap?):
+    Teknologi Pangan: 3.0/7.0 dosen
+
+--- Per tahun
+indeks        scopus_q1q2  scopus_q3q4  sinta  tidak_terindeks  total
+tahun_bersih                                                         
+2021                   48           14    135              107    304
+2022                   36           14    201               78    329
+2023                   45            4    225              137    411
+2024                   56           28    234              147    465
+2025                   60           30    263              112    465
+2026                   47           23     99              104    273
+Output: eda_distribusi_prodi.csv, eda_distribusi_tahun.csv
+
+==========================================================================================
+1. PER DOSEN
+==========================================================================================
+Dosen tanpa paper di korpus: 42 dari 325 (12.9%)
+Paper per dosen (yang punya paper): median 9 | rata2 11.8 | maks 109 | persentil 90: 24
+Gini (0 = merata, 1 = terpusat di sedikit dosen): 0.550
+10 dosen terproduktif menyumbang 16.6% kredit kepenulisan:
+   109  Zeplin Jiwa Husada Tarigan          Doktor Ilmu Manajemen
+    61  Hotlan Siagian                      Magister Manajemen
+    56  Nanik Linawati                      Finance And Investment
+    56  Njo Anastasia                       Magister Manajemen
+    55  Saarce Elsye Hatane                 Business Accounting
+    53  Roy Setiawan                        Business Management
+    51  Sautma Ronni Basana                 Doktor Ilmu Manajemen
+    39  Serli Wijaya                        Magister Manajemen
+    39  Mariana Ing Malelak                 Finance And Investment
+    36  Doddy Prayogo                       Teknik Sipil
+Sebaran jumlah paper per dosen:
+n_paper
+0        42
+1-2      52
+3-5      51
+6-10     59
+11-20    78
+21-50    36
+>50       7
+
+Prodi yang > 40% kredit papernya dari SATU dosen (topiknya rawan = topik 1 orang):
+  Business Accounting: Saarce Elsye Hatane 55/131 (42%)
+  Creative Tourism: Foedjiawati 5/11 (45%)
+  Bahasa Mandarin: Olivia 11/26 (42%)
+  Doktor Ilmu Manajemen: Zeplin Jiwa Husada Tarigan 109/238 (46%)
+  Pendidikan Guru Pendidikan Anak Usia Dini: Yulia Setia 8/15 (53%)
+
+==========================================================================================
+2. BAHASA ASLI (sebelum translasi)
+==========================================================================================
+Bahasa abstrak:
+bahasa_abs
+en                     1448
+id                      622
+tanpa_abstrak           109
+bilingual                65
+lain:zh                   2
+lain:tidak_diproses       1
+
+Bahasa judul:
+bahasa_judul_asli
+en                1285
+id                 848
+tidak_diproses     110
+zh                   4
+
+Bahasa abstrak x sumber:
+bahasa_abs              bilingual   en   id  lain:tidak_diproses  lain:zh  tanpa_abstrak
+sumber                                                                                  
+garuda                         14   91   84                    0        0              2
+openalex                       10  335  174                    1        0             12
+openalex+garuda                38  496  364                    0        2              0
+scopus                          0   46    0                    0        0             22
+scopus+garuda                   0    5    0                    0        0              0
+scopus+openalex                 2  419    0                    0        0             73
+scopus+openalex+garuda          1   56    0                    0        0              0
+
+Prodi dgn porsi abstrak bahasa Indonesia tertinggi (paling bergantung pada translasi):
+bahasa_abs                                 bilingual  en  id  lain:tidak_diproses  lain:zh  tanpa_abstrak  pct_id
+daftar_prodi                                                                                                     
+Pendidikan Guru Sekolah Dasar                      0  15  33                    0        0              0    69.0
+Textile and Fashion Design                         0   1   2                    0        0              0    67.0
+Pendidikan Guru Pendidikan Anak Usia Dini          0   6   9                    0        0              0    60.0
+Bahasa Mandarin                                    2   6  13                    0        2              0    57.0
+Branding and Digital Marketing                     2  19  24                    0        0              0    53.0
+Teknik Elektro                                     1  61  79                    0        0              8    53.0
+Desain Komunikasi Visual                           2  52  61                    0        0              3    52.0
+Desain Interior                                    2  51  49                    0        0              3    47.0
+Hotel Management                                  19  47  41                    0        0              0    38.0
+Teknik Mesin                                       2  83  52                    0        0             10    35.0
+
+==========================================================================================
+3. PANJANG ABSTRAK BERSIH (input embedding)
+==========================================================================================
+Paper pembentuk topik: 2130
+Jumlah kata: p5=104 | p25=146 | p50=176 | p75=209 | p95=266 | maks 1301
+Abstrak < 50 kata: 10
+Abstrak > 350 kata (kemungkinan terpotong di batas 512 token SPECTER2): 11
+
+==========================================================================================
+4. SITASI
+==========================================================================================
+[i] 191 paper hanya-Garuda: sitasinya TIDAK TERSEDIA (Garuda tidak menyediakan data sitasi), bukan nol -> dihitung sbg kosong
+Kolom: total_kutipan
+Kosong: 191 | nol: 1115 | > 0: 941 | median (>0): 2 | maks: 404
+
+Per sumber:
+                          n  kosong  nol  median
+sumber                                          
+garuda                  191     191    0     NaN
+openalex                532       0  338     0.0
+openalex+garuda         900       0  569     0.0
+scopus                   68       0   18     2.0
+scopus+garuda             5       0    3     0.0
+scopus+openalex         494       0  165     2.0
+scopus+openalex+garuda   57       0   22     1.0
+
+==========================================================================================
+4b. SITASI GOOGLE SCHOLAR
+==========================================================================================
+(belum ada sitasi_scholar.csv -> jalankan retrieve_scholar_citation.py tahap 'cocok' dulu)
+
+==========================================================================================
+5. ASAL DATA PER PRODI
+==========================================================================================
+% paper per prodi yang ada di tiap sumber (urut % 'hanya Garuda'):
+                                           di_openalex  di_garuda  di_scopus  hanya_garuda    n
+daftar_prodi                                                                                   
+Arsitektur                                        78.0       71.0       26.0          19.0  234
+Creative Tourism                                  82.0      100.0        0.0          18.0   11
+Teknik Elektro                                    77.0       53.0       34.0          18.0  149
+Kedokteran                                        71.0       54.0       38.0          12.0   24
+Business Management                               86.0       70.0       13.0          12.0  185
+International Business Accounting                 89.0       89.0       11.0          11.0    9
+Hotel Management                                  89.0       77.0        8.0          10.0  107
+Departemen Mata Kuliah Umum                       91.0       82.0        0.0           9.0   11
+Teknik Sipil                                      88.0       50.0       52.0           8.0  196
+Desain Interior                                   90.0       51.0       11.0           8.0  105
+Finance And Investment                            92.0       72.0       10.0           8.0  154
+Informatika                                       88.0       25.0       70.0           7.0  107
+Business Accounting                               89.0       41.0       39.0           6.0  108
+Ilmu Komunikasi                                   94.0       73.0       12.0           6.0  113
+Teknik Industri                                   92.0       21.0       48.0           5.0  168
+Tax Accounting                                    92.0       67.0       12.0           5.0   96
+International Business Management                 95.0       63.0       25.0           5.0   57
+Desain Komunikasi Visual                          93.0       62.0        5.0           5.0  118
+Bahasa Mandarin                                   96.0       70.0        4.0           4.0   23
+Branding and Digital Marketing                    93.0       71.0       22.0           4.0   45
+Sastra Inggris                                    88.0       15.0       45.0           3.0   33
+Teknik Mesin                                      94.0       30.0       40.0           3.0  147
+Magister Manajemen                                95.0       24.0       41.0           2.0  174
+Doktor Ilmu Manajemen                             92.0       27.0       53.0           1.0  198
+Kedokteran Gigi                                   87.0        0.0       33.0           0.0   15
+Magister Sastra                                  100.0        0.0       33.0           0.0    3
+Magister Teknik Industri                         100.0        0.0       50.0           0.0    2
+Pendidikan Guru Pendidikan Anak Usia Dini        100.0        7.0        0.0           0.0   15
+Pendidikan Guru Sekolah Dasar                    100.0       12.0        6.0           0.0   48
+Teknologi Pangan                                 100.0       20.0       60.0           0.0    5
+Textile and Fashion Design                       100.0       67.0        0.0           0.0    3
+
+==========================================================================================
+6. KOLABORASI LINTAS PRODI
+==========================================================================================
+Paper 1 prodi: 1904 | 2 prodi: 283 | >= 3 prodi: 60 | prodi kosong: 0
+15 pasangan prodi yang paling sering menulis bersama:
+    69  Doktor Ilmu Manajemen + Magister Manajemen
+    36  Business Accounting + Doktor Ilmu Manajemen
+    19  Finance And Investment + Doktor Ilmu Manajemen
+    15  International Business Management + Doktor Ilmu Manajemen
+    14  Teknik Industri + Teknik Mesin
+    14  Branding and Digital Marketing + Magister Manajemen
+    14  Business Accounting + Tax Accounting
+    13  Teknik Elektro + Teknik Mesin
+    12  Finance And Investment + Magister Manajemen
+    12  Informatika + Teknik Industri
+    11  Informatika + Teknik Elektro
+    11  Hotel Management + Magister Manajemen
+    10  Hotel Management + Doktor Ilmu Manajemen
+     9  Business Management + Magister Manajemen
+     8  Teknik Elektro + Teknik Industri
+
+==========================================================================================
+7. JURNAL TIDAK TERINDEKS TERBANYAK (cek: memang tidak terakreditasi, atau SINTA nya gagal ditemukan?)
+==========================================================================================
+Paper tidak terindeks (non-konferensi): 392
+                                                                                                                  n  ada_issn  ditandai_ragu
+jurnal                                                                                                                                      
+Jurnal Teknik Elektro                                                                                            48      True              6
+Jurnal Dimensi Insinyur Profesional                                                                              46      True              0
+International Journal of Organizational Behavior and Policy                                                      37      True              0
+Jurnal Riset Ekonomi Manajemen dan Bisnis                                                                        10      True              0
+Aletheia Christian Educators Journal                                                                              8      True              0
+International Journal of Financial and Investment Studies (IJFIS)                                                 7      True              0
+Advances in economics, business and management research/Advances in Economics, Business and Management Research   7      True              0
+Jurnal Hospitality dan Manajemen Jasa                                                                             6     False              0
+KnE Social Sciences                                                                                               6      True              0
+Dimensi Interior                                                                                                  6      True              0
+SSRN Electronic Journal                                                                                           5      True              0
+(nama jurnal kosong)                                                                                              5     False              0
+Advances in Civil Engineering and Sustainable Architecture                                                        4      True              0
+Seminar Nasional Teknik dan Manajemen Industri                                                                    4      True              0
+Jurnal Vastukara Jurnal Desain Interior Budaya dan Lingkungan Terbangun                                           3      True              0
+World Journal of Advanced Research and Reviews                                                                    3      True              0
+Jurnal Hilirisasi Pengabdian Masyarakat                                                                           3      True              0
+West Science Information System and Technology                                                                    3      True              0
+Seminar Nasional Ilmu Terapan                                                                                     3     False              0
+Jurnal Arsitektur                                                                                                 3      True              3
+JURNAL EKBIS                                                                                                      3      True              0
+Majalah Ekonomi                                                                                                   3      True              0
+Journal of Content and Engagement                                                                                 2     False              0
+Journal of Business Management Review                                                                             2      True              2
+Journal of Applied Science and Engineering                                                                        2      True              0
+JURNAL KOLABORASI UNPAND 卷 6 编号 1 (2026): Jurnal Arsitektur Kolaborasi                                            2     False              0
+International Journal for Research in Applied Science and Engineering Technology                                  2      True              0
+The Eastasouth Journal of Information System and Computer Science                                                 2      True              0
+JAFFA                                                                                                             2     False              0
+International Journal of Economics, Business and Innovation Research                                              2     False              0
+
+Per prodi (3 prodi dgn paper tidak terindeks terbanyak), 5 jurnal teratas:
+  Teknik Elektro: Jurnal Teknik Elektro (48); Jurnal Dimensi Insinyur Profesional (20); SSRN Electronic Journal (2); Fine Chemical Engineering (1); Ekobis Abdimas Jurnal Pengabdian masyarakat (1)
+  Business Management: Majalah Ekonomi (3); International Journal of Organizational Behav (3); Jurnal Hilirisasi Pengabdian Masyarakat (3); Jurnal Riset Ekonomi Manajemen dan Bisnis (3); JURNAL EKBIS (3)
+  Desain Interior: Dimensi Interior (6); Jurnal Vastukara Jurnal Desain Interior Buday (3); KnE Social Sciences (2); International Journal of Global Optimization  (2); Global Journal of Emerging Science Engineerin (2)
+
+CSV: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\review\eda

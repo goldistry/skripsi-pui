@@ -1,0 +1,8 @@
+﻿nama,peran,n_topik,outlier_pct,topik_>=5%,ami_rata2,c_v,c_npmi
+nn10_d10_HDBSCAN_leaf_mcs_40_ms_None,daftar pendek,12,25.2,6,0.9061,0.6594,0.1045
+nn15_d5_HDBSCAN_leaf_mcs_30_ms_None,daftar pendek,13,21.7,5,0.9031,0.6491,0.096
+nn15_d50_HDBSCAN_mcs_20_ms_5,daftar pendek,21,8.3,5,0.8926,0.6802,0.0993
+nn10_d50_HDBSCAN_mcs_15_ms_5,daftar pendek,31,11.5,6,0.8767,0.5978,0.0424
+nn15_d50_HDBSCAN_mcs_10_ms_5,daftar pendek,36,16.0,2,0.8543,0.5702,0.0162
+nn15_d5_HDBSCAN_mcs_20_ms_5,acuan,27,17.4,2,0.8551,0.6392,0.0623
+nn10_d50_HDBSCAN_mcs_10_ms_None,acuan,31,14.6,4,0.842,0.5995,0.0449

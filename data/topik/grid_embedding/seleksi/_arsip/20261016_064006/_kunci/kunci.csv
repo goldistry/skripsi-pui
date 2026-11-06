@@ -1,0 +1,4 @@
+﻿kode,model,asal,umap_nn,umap_dim,konfigurasi
+K02,specter2,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.842), lolos syarat",10,50,HDBSCAN mcs=10 ms=None
+K03,e5q,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.858), lolos syarat",15,32,HDBSCAN mcs=10 ms=None
+K01,e5q,tahap A: e5q disetarakan ke ~31 topik (specter2),15,32,HDBSCAN mcs=20 ms=5

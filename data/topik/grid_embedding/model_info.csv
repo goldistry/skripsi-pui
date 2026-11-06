@@ -1,0 +1,7 @@
+﻿model,dinilai_manual,n_dokumen,knn_prodi_sama,knn_prodi_acak,knn_prodi_rasio,cos_acak_rata2,cos_acak_p5,cos_acak_p95,sidik
+specter2,True,1960,0.543,0.075,7.24,0.834,0.776,0.889,3027c99e02284265
+e5q,True,1960,0.56,0.075,7.47,0.79,0.747,0.84,de72d3577f2e0fa1
+mpnet,False,1960,0.582,0.075,7.76,0.187,-0.007,0.443,8f953a5835aa5608
+bge,False,1960,0.557,0.075,7.43,0.57,0.461,0.696,5baa2d62730a1297
+scincl,False,1960,0.548,0.075,7.31,0.708,0.6,0.827,cafbda7256d3610f
+e5,False,1960,0.55,0.075,7.33,0.76,0.717,0.81,b7e3c3a2b73a6037

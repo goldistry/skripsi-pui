@@ -1,0 +1,3 @@
+﻿kode,n_topik,outlier_pct,topik_terbesar_pct,c_v,c_npmi,diversity,dbcv
+K01,34,19.0,9.6,0.6168,0.0246,0.9673,0.5218
+K02,31,14.6,13.3,0.5995,0.0449,0.9547,0.5382

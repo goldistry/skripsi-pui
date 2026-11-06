@@ -1,0 +1,30 @@
+﻿topik,jumlah,kata_kunci,jaccard_rata2,jaccard_min,pct_stabil_umap_seed,pct_varian_stabil
+0,349,"media, communication, language, theory, chinese, brand",0.679,0.181,100.0,86.0
+1,203,"intention, perceived, purchase, customer, purchase intention, brand",0.603,0.261,20.0,43.0
+2,175,"learning, students, teachers, student, children, teaching",0.912,0.847,100.0,100.0
+3,101,"leadership, employee, job, organizational, work, employees",0.955,0.86,100.0,100.0
+4,100,"blood, defects, demand, remanufacturing, maintenance, transportation",0.651,0.44,60.0,57.0
+5,93,"supply chain, chain, supply, integration, manufacturing, supplier",0.897,0.677,100.0,100.0
+6,78,"architecture, spatial, urban, architectural, elements, traditional",0.729,0.264,80.0,71.0
+7,76,"esg, firm, disclosure, corporate, firm value, csr",0.519,0.378,0.0,14.0
+8,65,"financial, financial literacy, literacy, investment, financial knowledge, investment decisions",0.633,0.415,80.0,71.0
+9,54,"project, safety, construction, professionalism, projects, ethics",0.969,0.929,100.0,100.0
+10,39,"fashion, waste, products, design, interior, upcycling",0.736,0.128,80.0,86.0
+11,39,"columns, concrete, shear, beam, beams, element",0.909,0.639,100.0,100.0
+12,39,"engine, ammonia, combustion, vehicle, torque, flame",0.856,0.223,100.0,86.0
+13,38,"entrepreneurial, entrepreneurship, entrepreneurial intention, orientation, entrepreneurs, entrepreneurial selfefficacy",0.94,0.737,100.0,100.0
+14,38,"profitability, stock, liquidity, property, cash, corporate governance",0.331,0.189,0.0,14.0
+15,35,"apartment, spaces, residential, housing, privacy, units",0.477,0.119,40.0,43.0
+16,33,"optimization, sos, scheduling, algorithm, metaheuristic, symbiotic",0.952,0.879,100.0,100.0
+17,33,"robot, hydroponic, farming, arduino, urban farming, sensor",0.678,0.189,80.0,71.0
+18,33,"water, clean, clean water, organic, waste, compost",0.753,0.0,80.0,86.0
+19,31,"composites, fibers, briquettes, bioethanol, fuel, biodiesel",0.541,0.177,60.0,57.0
+20,30,"tax, taxpayers, compliance, tax compliance, taxpayer, authorities",1.0,1.0,100.0,100.0
+21,30,"treatment, patients, smile, maxillary, therapy, clinical",0.977,0.935,100.0,100.0
+22,30,"interior, interior design, design, cafe, furniture, comfort",0.446,0.102,20.0,29.0
+23,29,"tax, tax avoidance, avoidance, tax aggressiveness, aggressiveness, tax risk",0.829,0.144,100.0,86.0
+24,24,"voltage, solar, power, transformer, energy, output",0.415,0.0,60.0,57.0
+25,22,"fly, fly ash, ash, concrete, strength, mixture",0.896,0.361,100.0,86.0
+26,22,"financial literacy, financial, literacy, high school, consumptive, students",0.661,0.175,80.0,71.0
+27,21,"daylight, shading, light, glare, illuminance, hlp",0.8,0.0,100.0,86.0
+28,21,"acquisition, capital expenditure, expenditure, corporate action, bankruptcy, financial performance",0.247,0.104,0.0,14.0

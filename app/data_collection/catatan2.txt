@@ -1,0 +1,12 @@
+[*] Melakukan Verifikasi Terbalik (Reverse Check) untuk AF-ID: 60069404...
+
+[✓] PROSES PATCHING SELESAI!
+    -> Berhasil ditarik dari OpenAlex : 585 abstrak
+    -> Gagal ditarik     : 101 abstrak
+
+Melakukan Pembersihan Data (Dropping)...
+    -> Dokumen dibuang karena tanpa abstrak : 103
+    -> DOKUMEN FINAL                        : 3276
+
+Baris dengan DOI duplikat (setelah normalisasi versi): 0
+Tidak ada DOI duplikat. Tidak ada file review yang dibuat.

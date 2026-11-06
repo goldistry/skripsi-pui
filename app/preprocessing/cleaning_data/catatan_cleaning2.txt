@@ -1,0 +1,124 @@
+berdasarkan cara AF-ID bekerja (afiliasi per-author + pengelompokan dokumen), 
+sebuah dokumen muncul di profil afiliasi Petra bila minimal satu authornya berafiliasi Petra
+
+Publikasi dihitung hanya yang berafiliasi Petra pada saat terbit, 
+ini seragam dengan penarikan Scopus by afiliasi. 
+Konsekuensinya, rekam jejak dosen yang dihasilkan di institusi lain sebelum bergabung dengan Petra tidak akan terinclude.
+Ini disengaja untuk menjaga konsistensi kriteria inklusi antar sumber data
+
+Publikasi Garuda:
+  1. Ada author terkonfirmasi Petra (OpenAlex AF-ID)?  → PETRA (apa pun penerbitnya)
+  2. Ada sinyal Petra langsung (afiliasi/penerbit/ISSN/jurnal Petra) + nama dosen? → PETRA
+  3. Tidak ada bukti author Petra di mana pun → BUANG
+
+
+limitasi publikasi yang diambil dari Garuda: 
+publikasi tanpa entri OpenAlex tidak dapat diverifikasi afiliasi per-author dan dikeluarkan.
+
+PETRA final = PETRA (filter langsung) ∪ PETRA_OPENALEX (author Petra terkonfirmasi)
+            = 1537 + 73 = 1610
+BUANG       = tidak ada bukti author Petra = 1145
+
+ALUR:
+1. filter_garuda_petra → status
+2. openalex verify → _status_final (PETRA/PETRA_OPENALEX/BUANG)
+3. extract_garuda_petra → ambil yang final PETRA
+
+SCOPUS:
+2 abstract Scopus yang tidak ada di OpenAlex berhasil dilengkapi dari Crossref (verifikasi manual, terdokumentasi); 
+103 sisanya tetap tanpa abstract → layak_topik=False.
+
+============================================================
+FILTER SCOPUS -> dosen aktif Petra
+============================================================
+Dosen aktif: 302 nama lengkap + 23 nama 1-kata
+Total Scopus: 679
+
+--- HASIL ---
+_status_scopus
+PETRA              607
+BUANG               48
+REVIEW_NOAUTHOR     24
+
+Output: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\scopus_filtered_status.csv
+Per kategori: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\review/scopus_status_*.csv
+
+Scopus (ditarik by afiliasi Petra) dijamin melibatkan afiliasi Petra, 
+sehingga publikasi yang tidak terverifikasi via OpenAlex (24) diverifikasi lebih lanjut secara manual via Google Scholar. 
+Garuda (ditarik by nama dosen) berpotensi memuat penulis bernama sama non-Petra; 
+publikasi tanpa sinyal Petra di seluruh sumber dikeluarkan tanpa verifikasi GS manual karena volume besar dan probabilitas rendah.
+
+Dari 24, 23 terbukti, salah satu author nya merupakan dosen petra (dosen.csv)
+============================================================
+STATUS SCOPUS FINAL
+============================================================
+_status_final
+PETRA    630
+BUANG     49
+
+Scopus Petra final (dipertahankan): 630
+Dibuang: 49
+
+ALUR:
+1. filter_scopus_petra.py → scopus_filtered_status.csv 
+   (status: PETRA / BUANG / REVIEW_NOAUTHOR) — SUDAH jalan
+2. apply_scopus_review.py → scopus_final_status.csv 
+   (REVIEW_NOAUTHOR yg 'y' jadi PETRA, 'n' jadi BUANG) — ini yg baru
+3. extract → ambil yang _status_final == PETRA saja → scopus_petra_only.csv
+
+
+
+Total publikasi OpenAlex: 2661
+Dosen aktif: 302 nama lengkap + 23 nama 1-kata
+
+Cocok dosen aktif (disimpan) : 2077
+TIDAK cocok (dibuang)        : 584
+
+Disimpan: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\openalex_matched_dosen.csv
+
+--- PERBANDINGAN ---
+OpenAlex cocok dosen : 2077
+Scopus+Garuda merged : 2185
+
+
+============================================================
+OPENALEX MURNI (2077 cocok dosen)
+============================================================
+Total: 2077
+  citation > 0 : 848
+  citation = 0 : 1229
+  abstract KOSONG : 0
+  abstract ADA    : 2077
+
+============================================================
+SCOPUS+GARUDA (2185)
+============================================================
+Total: 2185
+  abstract KOSONG : 102
+  abstract ADA    : 2083
+
+[Citation Scopus]
+  > 0 : 390
+  = 0 : 1795  (Garuda hardcode 0 + Scopus yg belum disitasi)
+
+[Citation OpenAlex (lookup by DOI)]
+  ada di OpenAlex     : 1303
+  TIDAK ada di OpenAlex: 882
+  di antara yg ada, citation >0: 611
+
+[SALING MELENGKAPI]
+  Scopus>0 DAN OpenAlex>0 (dua-duanya ada): 270
+  Scopus>0 TAPI OpenAlex=0/tak-ada        : 120  <- hilang kalau pakai OA murni
+  OpenAlex>0 TAPI Scopus=0                : 341  <- Garuda diselamatkan OA
+  NOL di dua-duanya                       : 1454  <- citation memang tak ada
+
+[Kalau CAMPUR (ambil terbesar Scopus vs OpenAlex)]
+  citation > 0 : 731
+  citation = 0 : 1454
+
+
+  impact factor - jurnal ini disitasi brp kali, formulasi nya cari tahu lbh jauh
+  ttp di avg aja, jangan lupa q1, s1 itu smkn, jangan pakai 0, kasih angka lain, buat hitungannya hati" 1/....
+
+
+  iniuntukproyekskripsi19

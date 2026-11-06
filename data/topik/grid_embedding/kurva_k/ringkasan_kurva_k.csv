@@ -1,0 +1,7 @@
+﻿model,umap,k_siku,jendela,k_pilihan_dosbing1,k_silhouette_asli_maks,k_db_asli_min,k_komposit_penuh,komposit_di_luar_jendela,k_silhouette_umap_maks,k_db_umap_min
+specter2,nn30-d10,16,11-21,16,16,58,17,False,10,10
+e5q,nn50-d50,16,11-21,21,21,53,21,False,19,19
+mpnet,nn50-d20,18,13-23,23,36,53,41,True,9,9
+bge,nn50-d50,14,9-19,19,53,57,53,True,12,10
+e5,nn50-d20,16,11-21,21,58,53,58,True,14,17
+scincl,nn15-d20,14,9-19,19,12,19,19,False,12,12

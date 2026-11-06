@@ -1,0 +1,44 @@
+INPUT
+  Scopus  : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\scopus\scopus_petra_only.csv
+  OpenAlex: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\openalex\data_publikasi_petra_20260928_1014_plus_alias.csv
+  Garuda  : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\garuda\garuda_petra_only_2.csv
+
+Baris per sumber: {'openalex': 2187, 'garuda': 1620, 'scopus': 624}
+[!] DOI dipakai beberapa paper berbeda dlm 1 sumber -> diabaikan: 2 DOI, 12 baris
+
+================================================================
+RINGKASAN MERGE  (2026-10-03 13:13)
+================================================================
+Total baris masuk          : 4431
+Total paper unik (keluar)  : 2869
+  digabung via DOI         : 1499 pasangan
+  digabung via judul sama  : 62 pasangan
+  digabung via judul mirip : 1 pasangan
+  kandidat review (tak digabung): 16 pasangan
+
+Kombinasi sumber:
+sumber
+openalex+garuda           900
+openalex                  690
+garuda                    655
+scopus+openalex           494
+scopus                     68
+scopus+openalex+garuda     57
+scopus+garuda               5
+
+Abstrak ada:
+  scopus   : 524/624
+  openalex : 2090/2187
+  garuda   : 1616/1620
+  GABUNGAN : 2749/2869  (layak_topik=True)
+
+Tahun beda antar sumber (pakai tahun Scopus): 138
+Gabungan dgn judul sangat berbeda (<0.6, cek DOI): 15  -> baris teratas merge_gabungan_log.csv
+Paper tanpa dosen teridentifikasi         : 0
+SINTA tier sudah terisi                   : 1617
+
+Output : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\final\corpus_gabungan.csv
+Log    : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\review\merge_gabungan_log.csv
+Review : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\review\merge_kandidat_review.csv
+
+

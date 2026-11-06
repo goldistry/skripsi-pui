@@ -1,0 +1,153 @@
+(skripsi) PS C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\app> python preprocessing/cleaning_data/mark_journal.py
+Daftar: 58 jurnal | Petra 50 | bukan Petra 8 | jurnal mahasiswa 15 | ISSN terbaca 42
+
+================================================================================
+Paper di jurnal internal Petra : 1265 (sebelumnya 0) | via: issn 813, nama 452
+  berubah internal -> BUKAN    : 0
+  berubah BUKAN -> internal    : 1265
+Paper di jurnal MAHASISWA      : 553
+Paper di jurnal yg ditandai BUKAN Petra di daftar: 1
+
+Jurnal mahasiswa (jumlah paper | yang SINTA S1-S6):
+    26 | SINTA   0 | Agora
+    23 | SINTA   0 | Business Accounting Review
+    54 | SINTA   0 | Jurnal Dimensi Pratama Teknik Sipil
+   112 | SINTA   0 | Jurnal Infra
+    31 | SINTA   0 | Jurnal Titra
+   162 | SINTA   0 | Jurnal e-Komunikasi
+   145 | SINTA 145 | Kata Kita: Journal of Language, Literature, and Teaching
+
+Prodi dgn porsi paper jurnal mahasiswa tertinggi:
+                                  n  mahasiswa  pct_mahasiswa
+_p                                                           
+Magister Sastra                  14         11           79.0
+Sastra Inggris                  190        134           71.0
+Ilmu Komunikasi                 275        162           59.0
+Informatika                     218        111           51.0
+Teknik Sipil                    283         54           19.0
+Business Accounting             131         23           18.0
+Teknik Industri                 205         37           18.0
+Business Management             209         22           11.0
+Teknik Elektro                  161         12            7.0
+Kedokteran Gigi                  16          1            6.0
+Branding and Digital Marketing   47          2            4.0
+Kedokteran                       25          1            4.0
+
+Pembentuk topik sekarang: 2741 | di antaranya jurnal mahasiswa: 552
+A4 (SINTA) total 1384 | dari jurnal mahasiswa 145 | dari jurnal internal non-mahasiswa 534
+
+Rincian perubahan: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\review\tandai_jurnal_cek.csv
+DITULIS ke C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\final\corpus_siap_topik.csv (backup .BAK_jurnal.csv)
+(skripsi) PS C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\app> python preprocessing/cleaning_data/mark_attribute.py
+[i] 10 baris 'ragu' diperlakukan sebagai 'sah'. Sebaiknya dicek dulu.
+[!] 1 paper_id di keputusan tidak ada di korpus (diabaikan): ['GRD_ac8a7ffe6c7a']
+Korpus: 2869 paper
+Paper yang dosennya dikoreksi : 59
+  -> tanpa dosen Petra tersisa : 59
+  -> masih ada dosen Petra lain: 0
+Paper duplikat                : 3
+Total atribusi_dikecualikan   : 62
+
+Per dosen (pasangan salah_atribusi):
+dosen_dicek
+Rudy Setiawan      32
+Meilinda           22
+Dewi Pertiwi        3
+Ratih Indriyani     2
+
+Contoh perubahan:
+  W4385771907        dosen dihapus: Dewi Pertiwi -> tanpa dosen Petra             | Simulation of Curvature Ductility of Reinforced Concrete Can
+  W4385771812        dosen dihapus: Dewi Pertiwi -> tanpa dosen Petra             | Structural Modelling and Assessment of RC Beam-Column Joints
+  W4385771862        dosen dihapus: Dewi Pertiwi -> tanpa dosen Petra             | Modelling of Structural Strengthening Techniques for Existin
+  W7155784792        duplikat                                                     | Effect of Theobromine from
+  W7155794573        duplikat                                                     | Apigenin Extracts from
+  W7156073665        duplikat                                                     | Improving Mangrove Restoration Efficacy Through Husk-Assiste
+  GRD_5f7435d2664c   dosen dihapus: Ratih Indriyani -> tanpa dosen Petra          | The Relationship Between Alexithymia Behavioral Symptoms and
+  GRD_f6149c105014   dosen dihapus: Ratih Indriyani -> tanpa dosen Petra          | Analysis of Cognitive Development Theory by Jean Piaget on C
+
+Disimpan: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\final\corpus_siap_topik.csv
+Backup  : C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\final\corpus_siap_topik.BAK_atribusi.csv
+(skripsi) PS C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\app> python preprocessing/cleaning_data/mark_pubType.py  
+  preprint W3172490802: judul paling mirip W4390412851 (0.52)
+  preprint W3134265338: judul paling mirip W4415352458 (0.45)
+  preprint W3209322111: judul paling mirip W4232012046 (0.50)
+  preprint W4206134604: judul paling mirip 85137366836 (0.62)
+  preprint W4392236178: judul paling mirip 105032092371 (0.44)
+  preprint W4408013743: judul paling mirip W4410104174 (0.47)
+  preprint W7204081428: judul paling mirip 85151846884 (0.52)
+
+=== Tipe (dinormalisasi) ===
+tipe_norm
+article                2531
+conference-paper        287
+book-chapter             19
+conference-abstract       9
+review                    7
+preprint                  7
+peer-review               4
+data-paper                1
+erratum                   1
+paratext                  1
+dataset                   1
+other                     1
+
+=== Tipe yang perlu dilihat judulnya ===
+
+[paratext] 1 paper
+  dipertahankan W4406838931 | layak True | The Impact of Social Media Influencer on Attitude towards Local food and Behavioral I
+      TIER: sinta_tier_historis=S2
+
+[other] 1 paper
+  DIKECUALIKAN  W7203914288 | layak False | Belajar dari gempa NTT: Kesadaran mitigasi warga memengaruhi kerusakan rumah akibat g
+
+[dataset] 1 paper
+  DIKECUALIKAN  W7165173539 | layak True | Anonymized Dataset for TOEFL-like Academic Reading Study
+
+[data-paper] 1 paper
+  dipertahankan 105042394929 | layak True | A decoupled methodology for process-aware post-harvest loss prediction
+      TIER: scopus_tier_akhir=Q1
+
+[conference-abstract] 9 paper
+  dipertahankan W3184702469 | layak True | Entrepreneurial career outcomes of women who switch to self-employment during the cri
+  dipertahankan W3203033541 | layak True | Space as a Medium for Interior Branding in Commercial and Retail Spaces Case Study: T
+  dipertahankan W3203463928 | layak True | Implementation of Service Learning Method Approach in Commercial Space Interior Desig
+  dipertahankan W4312200393 | layak True | Bankruptcy Risk and Market Reaction to Capital Expenditure
+  dipertahankan W4312216622 | layak True | Re-TexBoard: Interior Element Product Creativity from Fast Fashion Recycle Materials 
+  dipertahankan W4312216714 | layak True | Matching Fund "Kedai Reka" 2022: Link and Match Support Model for Higher Education an
+  dipertahankan W4321494149 | layak True | Is there an upper extent to systematic bias correction of climate model simulations? 
+  dipertahankan W4408286204 | layak True | Progress or Commodification: Representation of Queerness in Indonesian New-Wave Cinem
+  dipertahankan W4408306386 | layak True | The Commodification of Batak Toba Houses
+
+[review] 7 paper
+  dipertahankan 105018912345 | layak True | Microplastics and child health: A scoping review of prenatal and early-life exposure 
+      TIER: scopus_tier_akhir=Q2
+  dipertahankan 85186210021 | layak True | Designing secure hybrid living-working interior spaces in post-pandemic period: a rev
+      TIER: scopus_tier_akhir=Q2
+  dipertahankan 85211475000 | layak True | Anxiety in Pregnant Women During the Covid-19 Pandemic
+      TIER: scopus_tier_akhir=Q4
+  dipertahankan 85166568661 | layak True | Low rank coal for fuel production via microwave-assisted pyrolysis: A review
+      TIER: scopus_tier_akhir=Q3
+  dipertahankan W4415129095 | layak True | GOOGLE EARTH INTEGRATION IN LEARNING: A NARRATIVE REVIEW
+      TIER: sinta_tier_historis=S4
+  dipertahankan W7140473505 | layak True | A Systematic Literature Review: Medical Relevance and Ethical Implications of Color B
+      TIER: sinta_tier_historis=S4
+  dipertahankan W7204659984 | layak True | Radiographic characteristics, differential diagnosis, and clinical implications of ca
+
+[preprint] 7 paper
+  dipertahankan W3172490802 | layak False | The Impact of Leadership Styles on Employees Productivity in Organizations: A Compara
+  dipertahankan W3134265338 | layak True | Finding of Hard and Soft Territory in Rental Low-Cost Apartment by Using Grounded The
+  dipertahankan W3209322111 | layak False | Exploration of Eco-Print Products Through Participatory Rural Appraisal and Service-L
+  dipertahankan W4206134604 | layak False | The Effect of ERP Adoption on Operational Performance Through the Mediating Role of G
+  dipertahankan W4392236178 | layak True | Topic Modelling and Density-based Clustering for Opinion Anomaly Detection on Forum D
+  dipertahankan W4408013743 | layak False | Policy Development and Application of an Ai-Based Fitness Posture Recognition System:
+  dipertahankan W7204081428 | layak False | TOST Equivalence Testing and Cost-Resilience Modeling for Edge–Cloud Architecture Sel
+
+=== Dikecualikan: 7 paper ===
+tipe_alasan
+laporan review atas paper orang lain ('Review of: ...')    4
+ralat/corrigendum, bukan penelitian baru                   1
+dataset, bukan publikasi                                   1
+tipe tidak jelas                                           1
+layak_topik_final: 2741 -> 2740
+
+DITULIS ke C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\final\corpus_siap_topik.csv (backup .BAK_tipe.csv)

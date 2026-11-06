@@ -1,0 +1,18 @@
+{
+  "dibuat_sesi1": "2026-10-27T09:47:42",
+  "seed": 840670959,
+  "n_ulang": null,
+  "jeda_hari": 3,
+  "n_topik_per_kode": {
+    "C": 38,
+    "B": 31,
+    "A": 29
+  },
+  "sumber": [
+    "intip_A.xlsx",
+    "intip_B.xlsx",
+    "intip_C.xlsx"
+  ],
+  "dibuat_validasi": "2026-10-27T09:47:54",
+  "n_validasi": 30
+}

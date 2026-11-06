@@ -1,0 +1,31 @@
+PETUNJUK PENILAI (baca dulu sebelum membuka file intip)
+
+Tujuan: menilai apakah topik-topik riset hasil pengelompokan otomatis masuk akal. Setiap file intip_Kxx.csv
+berisi satu hasil pengelompokan (satu baris = satu topik). Kamu tidak perlu tahu cara pembuatannya.
+
+Kolom yang dibaca:
+  jumlah        : banyak paper di topik itu
+  kata_kunci    : 10 kata paling khas topik
+  prodi_teratas : 3 program studi penulis terbanyak
+  judul_khas    : 3 judul yang paling dekat dengan pusat topik (contoh TERBAIK, cenderung rapi)
+  judul_acak    : 3 judul anggota yang diambil acak (gambaran isi topik yang SEBENARNYA)
+  -> beri bobot lebih pada judul_acak: kalau judul acak tidak nyambung dengan kata kunci, topiknya campuran.
+
+Isi kolom 'nilai' tiap baris dengan 1, 2, atau 3:
+  3 = satu fokus riset yang jelas dan bisa diberi nama singkat
+  2 = sebagian besar nyambung, tetapi ada campuran
+  1 = campur aduk / tidak bisa diberi nama
+Kolom 'catatan' boleh diisi (mis. usulan nama topik, atau apa yang tercampur).
+
+Setelah SEMUA file intip selesai, isi penilaian_menyeluruh.csv:
+  nilai_menyeluruh            : 1-5, seberapa baik kumpulan topik ini menggambarkan peta riset kampus
+                                (5 = sangat baik; 1 = sangat buruk)
+  topik_hilang_atau_tergabung : bidang yang kamu harapkan muncul tetapi hilang / tergabung dengan bidang lain
+  catatan                     : bebas
+
+Aturan:
+  - Nilai tiap file sendiri-sendiri; jangan mengubah nilai file lain setelah membandingkan.
+  - Jangan mengubah kolom selain nilai/catatan (dan isi penilaian_menyeluruh.csv).
+  - Simpan tetap sebagai CSV (UTF-8). Kalau dibuka di Excel, pastikan pemisah kolom tidak berubah.
+  - Kalau penilai lebih dari satu: masing-masing menyalin folder ini menjadi buta_<inisial> (mis. buta_AB),
+    lalu mengisi salinannya sendiri tanpa melihat isian penilai lain.

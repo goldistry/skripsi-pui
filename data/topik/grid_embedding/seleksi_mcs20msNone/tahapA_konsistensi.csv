@@ -1,0 +1,6 @@
+﻿pembanding,n_setting,n_topik_median_acuan,n_topik_median_pembanding,c_v acuan menang/seri/kalah,selisih_median_c_v,c_npmi acuan menang/seri/kalah,selisih_median_c_npmi,diversity acuan menang/seri/kalah,selisih_median_diversity
+e5q,20,16.5,15.0,8/9/3,0.0122,8/7/5,0.0061,2/12/6,0.003
+mpnet,20,16.5,22.5,12/7/1,0.0277,14/4/2,0.0229,6/13/1,-0.0002
+bge,20,16.5,15.5,14/4/2,0.0401,9/6/5,-0.0019,5/6/9,-0.0057
+scincl,20,16.5,16.5,7/10/3,0.0021,2/13/5,-0.0068,2/6/12,-0.0116
+e5,20,16.5,17.0,4/11/5,-0.0021,5/7/8,-0.0023,1/10/9,-0.0071

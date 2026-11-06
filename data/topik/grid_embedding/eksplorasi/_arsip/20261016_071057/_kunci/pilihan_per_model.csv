@@ -1,0 +1,11 @@
+﻿model,metode,umap,konfigurasi,k_siku,komposit_asli,rel_validity
+specter2,kmeans,nn30-d10,KMeans k=16,16.0,0.798,
+specter2,hdbscan,nn10-d32,HDBSCAN mcs=15 ms=5,,,0.4522
+e5q,kmeans,nn50-d50,KMeans k=21,16.0,0.927,
+e5q,hdbscan,nn10-d50,HDBSCAN mcs=40 ms=5,,,0.4624
+mpnet,kmeans,nn50-d20,KMeans k=23,18.0,0.957,
+mpnet,hdbscan,nn50-d32,HDBSCAN mcs=40 ms=5,,,0.5569
+bge,kmeans,nn50-d50,KMeans k=19,14.0,0.901,
+bge,hdbscan,nn15-d5,HDBSCAN mcs=15 ms=None,,,0.3643
+e5,kmeans,nn50-d20,KMeans k=21,16.0,0.936,
+e5,hdbscan,nn30-d32,HDBSCAN mcs=40 ms=None,,,0.4348

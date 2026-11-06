@@ -1,0 +1,14 @@
+﻿alur,kode,penilai,n_topik,alpha_ordinal,kappa_berbobot,pct_sama_persis
+seleksi,A,ai_claude + ai_gemini-3.5-flash-lite + peneliti_validasi,29,0.586,,
+seleksi,A,ai_claude vs ai_gemini-3.5-flash-lite,29,,0.645,82.8
+seleksi,A,ai_claude vs peneliti_validasi,11,,0.744,90.9
+seleksi,A,ai_gemini-3.5-flash-lite vs peneliti_validasi,11,,0.744,90.9
+seleksi,B,ai_claude + ai_gemini-3.5-flash-lite + peneliti_validasi,31,0.437,,
+seleksi,B,ai_claude vs ai_gemini-3.5-flash-lite,31,,0.367,64.5
+seleksi,B,ai_claude vs peneliti_validasi,8,,1.0,100.0
+seleksi,B,ai_gemini-3.5-flash-lite vs peneliti_validasi,8,,0.5,75.0
+seleksi,C,ai_claude + ai_gemini-3.5-flash-lite + peneliti_validasi,38,0.708,,
+seleksi,C,ai_claude vs ai_gemini-3.5-flash-lite,38,,0.71,89.5
+seleksi,C,ai_claude vs peneliti_validasi,11,,0.621,81.8
+seleksi,C,ai_gemini-3.5-flash-lite vs peneliti_validasi,11,,0.814,90.9
+seleksi,SEMUA,ai_claude + ai_gemini-3.5-flash-lite + peneliti_validasi,98,0.589,,

@@ -1,0 +1,66 @@
+- PANDUAN PUI 2026
+- Kekuatan SDM: tier jurnal, tidak ada sitasi + h-index, apakah mending tidak usah dimasukkan karena mengingat sitasi ini juga 
+Itu 10 indikator resmi "Academic Excellence" yang dipakai Kemdiktisaintek menilai kinerja PUI-PT (yang sudah jalan):
+
+A1 — jadi pembicara undangan konferensi internasional
+A2 — jadi pemakalah internasional
+A3 — kunjungan lembaga internasional ke PUI
+A4 — publikasi jurnal nasional terakreditasi
+A5 — publikasi internasional bereputasi
+A6 — publikasi Q1/Q2
+A7 — paten/HKI
+A8 — lulusan S3 berbasis riset
+A9 — kelola seminar internasional
+A10 — kelola jurnal nasional
+
+Poinnya: dari 10 ini, cuma A4, A5, A6 (publikasi) yang bisa Anda hitung otomatis dari data publikasi. Sisanya (pembicara, kunjungan, paten, lulusan, seminar, kelola jurnal) tidak ada di data publikasi — butuh data internal PUI yang Anda tidak punya. Jadi Kriteria 1 Anda realistis cuma bisa menangkap A4/A5/A6 (dimensi publikasi), bukan seluruh Academic Excellence. Ini keterbatasan yang wajar — Anda memetakan kandidat dari jejak publikasi, bukan menilai PUI existing.
+
+================================================================
+LOG EKSTRAKSI DATA OPENALEX
+================================================================
+Waktu run          : 2026-09-28 10:14:34
+Institution ID     : I114202661
+Filter tahun       : > 2020
+----------------------------------------------------------------
+Total raw ditarik  : 2754
+Dibuang - retracted (field)             : 5
+Dibuang - retracted (judul saja)        : 0
+Dibuang - tanpa dosen aktif             : 562
+Dibuang - nama 1 kata, bukan afil Petra : 4
+Total dibuang      : 571 (20.7%)
+Total data bersih  : 2183
+  - tanpa abstrak (layak_topik=False) : 94
+  - paper multi-prodi                 : 330
+----------------------------------------------------------------
+Kecocokan dosen (dihitung per dosen per paper):
+  - nama lengkap        : 3002
+  - alias               : 52
+  - nama 1 kata + Petra : 183
+----------------------------------------------------------------
+Tanpa ISSN         : 99 (4.5%)
+  - ada nama jurnal : 18
+  - tanpa jurnal    : 81
+================================================================
+
+Log tersimpan: C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\logs\openalex\extraction_log_20260928_1014.txt
+
+
+
+
+-- Sinta Scopus
+=================================================================
+RINGKASAN IRISAN INDEKS PUBLIKASI (SCOPUS vs SINTA)
+=================================================================
+ Total Publikasi Diproses : 2162
+-----------------------------------------------------------------
+ [A] Hanya Terindeks SCOPUS        : 428 publikasi
+ [B] Hanya Terindeks SINTA         : 839 publikasi
+ [C] Terindeks KEDUANYA (Irisan)   : 51 publikasi
+ [D] TIDAK Terindeks Keduanya      : 844 publikasi
+-----------------------------------------------------------------
+ Total Jurnal Punya Q (Scopus)     : 479 publikasi
+ Total Jurnal Punya S (Sinta)      : 890 publikasi
+=================================================================
+[*] File hasil disimpan di:
+C:\Users\ASUS\Downloads\TA_Jessica\pcu-research-topic-mapping-main\data\publikasi\data_publikasi_petra_enriched_scopus_sinta.csv
+

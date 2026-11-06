@@ -1,0 +1,40 @@
+﻿spesifikasi,metrik,suku,koefisien,ci95_bawah,ci95_atas,n_baris
+jumlah topik,c_v,log_n_topik,-0.04,-0.0624,-0.0254,120
+jumlah topik,c_v,model=e5q,-0.008,-0.0225,0.0051,120
+jumlah topik,c_v,model=mpnet,-0.0076,-0.0197,0.0036,120
+jumlah topik,c_v,model=bge,-0.0323,-0.0472,-0.0163,120
+jumlah topik,c_v,model=scincl,-0.0013,-0.0105,0.0082,120
+jumlah topik,c_v,model=e5,0.0094,-0.0017,0.0214,120
+jumlah topik,c_npmi,log_n_topik,-0.0329,-0.0474,-0.0199,120
+jumlah topik,c_npmi,model=e5q,-0.0044,-0.0123,0.0039,120
+jumlah topik,c_npmi,model=mpnet,-0.007,-0.0178,0.0025,120
+jumlah topik,c_npmi,model=bge,-0.005,-0.0152,0.0047,120
+jumlah topik,c_npmi,model=scincl,0.0109,0.0048,0.0171,120
+jumlah topik,c_npmi,model=e5,0.0071,0.0005,0.0133,120
+jumlah topik,diversity,log_n_topik,0.0262,0.0149,0.0339,120
+jumlah topik,diversity,model=e5q,0.0005,-0.004,0.0056,120
+jumlah topik,diversity,model=mpnet,-0.0167,-0.0246,-0.0081,120
+jumlah topik,diversity,model=bge,0.005,-0.0022,0.0128,120
+jumlah topik,diversity,model=scincl,0.0095,0.0029,0.0162,120
+jumlah topik,diversity,model=e5,0.0044,-0.0003,0.01,120
+jumlah topik + % outlier,c_v,log_n_topik,-0.018,-0.0788,0.0395,120
+jumlah topik + % outlier,c_v,outlier_pct,-0.0011,-0.0035,0.0013,120
+jumlah topik + % outlier,c_v,model=e5q,-0.01,-0.0239,0.0048,120
+jumlah topik + % outlier,c_v,model=mpnet,-0.0093,-0.0228,0.0021,120
+jumlah topik + % outlier,c_v,model=bge,-0.0311,-0.0482,-0.0155,120
+jumlah topik + % outlier,c_v,model=scincl,-0.0066,-0.0221,0.0082,120
+jumlah topik + % outlier,c_v,model=e5,0.0111,-0.0011,0.0243,120
+jumlah topik + % outlier,c_npmi,log_n_topik,-0.0498,-0.0774,-0.0246,120
+jumlah topik + % outlier,c_npmi,outlier_pct,0.0009,-0.0001,0.0018,120
+jumlah topik + % outlier,c_npmi,model=e5q,-0.0029,-0.0112,0.0062,120
+jumlah topik + % outlier,c_npmi,model=mpnet,-0.0056,-0.0165,0.0061,120
+jumlah topik + % outlier,c_npmi,model=bge,-0.0059,-0.0168,0.0036,120
+jumlah topik + % outlier,c_npmi,model=scincl,0.0149,0.0073,0.0235,120
+jumlah topik + % outlier,c_npmi,model=e5,0.0058,-0.0009,0.0125,120
+jumlah topik + % outlier,diversity,log_n_topik,0.0453,0.0212,0.0641,120
+jumlah topik + % outlier,diversity,outlier_pct,-0.001,-0.0019,0.0,120
+jumlah topik + % outlier,diversity,model=e5q,-0.0013,-0.0068,0.0046,120
+jumlah topik + % outlier,diversity,model=mpnet,-0.0182,-0.0277,-0.0095,120
+jumlah topik + % outlier,diversity,model=bge,0.006,-0.0018,0.0142,120
+jumlah topik + % outlier,diversity,model=scincl,0.0049,-0.0025,0.0141,120
+jumlah topik + % outlier,diversity,model=e5,0.0059,0.0006,0.0121,120

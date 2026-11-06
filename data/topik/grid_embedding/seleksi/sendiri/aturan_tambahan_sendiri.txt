@@ -1,0 +1,17 @@
+TAMBAHAN aturan keputusan, ditulis 2026-10-27 09:47 SEBELUM penilaian manual.
+Berlaku bersama aturan_keputusan.txt; butir yang tidak disebut di sini tetap.
+
+A. Penilai: satu orang (peneliti), karena penilai lain tidak tersedia.
+B. Desain buta: semua topik dari semua kandidat digabung dalam SATU file dengan urutan acak dan id acak;
+   kode kandidat, jumlah paper, dan angka prodi disembunyikan. Penilai tidak tahu topik berasal dari
+   kandidat mana, dan jumlah topik per kandidat tidak terlihat. Penilaian menyeluruh (1-5) per kandidat
+   tidak dipakai karena tidak bisa dibuat buta dalam desain ini (aturan 6 gugur).
+C. Dua sesi: sesi 2 paling cepat 3 hari setelah sesi 1 dibuat, urutan & id baru, tanpa melihat
+   sesi 1. Sesi 2 menilai ulang SEMUA topik; skor per kandidat = rata-rata skor sesi 1 dan 2.
+D. Aturan 7 memakai kesepakatan ANTAR-SESI (Krippendorff's alpha ordinal; kappa berbobot kuadratik
+   dilaporkan): alpha < 0,4 -> selisih skor manual tidak dipakai, hasil dianggap seri.
+E. Aturan 4 'tidak kalah secara otomatis': model KALAH bila koefisien C_v atau NPMI-nya < -(2 x noise)
+   di SEMUA konfigurasi uji kekokohan (spesifikasi 'jumlah topik'). Selisih kecil yang konsisten
+   dilaporkan sebagai temuan, bukan penentu.
+F. Keterbatasan (dilaporkan): tidak ada penilai independen; kesepakatan antar-sesi mengukur konsistensi
+   penilai, bukan kebenaran penilaian.

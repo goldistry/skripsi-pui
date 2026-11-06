@@ -1,0 +1,31 @@
+﻿spesifikasi,metrik,model,tanda_sama,semua_kecil,koef_min,koef_maks
+jumlah topik,c_npmi,bge,True,True,-0.0165,-0.005
+jumlah topik,c_npmi,e5,True,True,0.0035,0.0071
+jumlah topik,c_npmi,e5q,True,True,-0.0214,-0.0044
+jumlah topik,c_npmi,mpnet,True,True,-0.0144,-0.007
+jumlah topik,c_npmi,scincl,False,True,-0.0164,0.0109
+jumlah topik,c_v,bge,False,False,-0.0323,0.0109
+jumlah topik,c_v,e5,True,True,0.0094,0.0152
+jumlah topik,c_v,e5q,True,True,-0.0216,-0.008
+jumlah topik,c_v,mpnet,True,True,-0.0145,-0.0028
+jumlah topik,c_v,scincl,True,True,-0.0278,-0.0013
+jumlah topik,diversity,bge,True,False,0.005,0.0193
+jumlah topik,diversity,e5,True,False,0.0044,0.0173
+jumlah topik,diversity,e5q,True,False,0.0005,0.0144
+jumlah topik,diversity,mpnet,False,False,-0.0167,0.0105
+jumlah topik,diversity,scincl,False,False,-0.0079,0.0168
+jumlah topik + % outlier,c_npmi,bge,True,True,-0.018,-0.005
+jumlah topik + % outlier,c_npmi,e5,True,True,0.0033,0.0058
+jumlah topik + % outlier,c_npmi,e5q,True,True,-0.0214,-0.0029
+jumlah topik + % outlier,c_npmi,mpnet,True,True,-0.0144,-0.0039
+jumlah topik + % outlier,c_npmi,scincl,False,True,-0.0164,0.0149
+jumlah topik + % outlier,c_v,bge,False,True,-0.0311,0.0096
+jumlah topik + % outlier,c_v,e5,True,True,0.0111,0.0158
+jumlah topik + % outlier,c_v,e5q,True,True,-0.0213,-0.0098
+jumlah topik + % outlier,c_v,mpnet,True,True,-0.0205,-0.0022
+jumlah topik + % outlier,c_v,scincl,True,True,-0.0268,-0.0066
+jumlah topik + % outlier,diversity,bge,True,False,0.006,0.0184
+jumlah topik + % outlier,diversity,e5,True,False,0.0059,0.0163
+jumlah topik + % outlier,diversity,e5q,False,False,-0.0013,0.0149
+jumlah topik + % outlier,diversity,mpnet,False,False,-0.0182,0.0116
+jumlah topik + % outlier,diversity,scincl,False,False,-0.0059,0.0184

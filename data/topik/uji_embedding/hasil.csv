@@ -1,0 +1,9 @@
+﻿model,label_buta,ruang,konfigurasi,n_topik,outlier_pct,topik_terbesar_pct,ukuran_median,c_v,c_npmi,diversity,dbcv,knn_prodi_sama,detik_klaster,detik_dbcv
+specter2,B,768d,default,3,6.1,93.2,7,0.7492,0.0969,1.0,,0.539,35,0
+specter2,B,768d,mcs20,6,82.1,4.1,67,0.6552,0.065,0.9825,,0.539,23,0
+specter2,B,umap5,default,97,23.0,4.6,13,0.5104,-0.0515,0.9508,0.4442,0.539,15,1
+specter2,B,umap5,mcs20,27,14.6,9.9,45,0.6294,0.0616,0.9326,0.381,0.539,10,0
+mpnet,A,768d,default,2,5.3,94.4,1008,0.6668,0.0849,1.0,,0.576,30,0
+mpnet,A,768d,mcs20,4,43.8,53.1,23,0.6173,0.0376,1.0,,0.576,23,0
+mpnet,A,umap5,default,106,19.7,4.3,13,0.4937,-0.0629,0.9568,0.5013,0.576,15,1
+mpnet,A,umap5,mcs20,40,14.2,7.1,37,0.6107,0.033,0.9268,0.395,0.576,11,0

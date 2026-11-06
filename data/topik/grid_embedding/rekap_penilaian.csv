@@ -1,0 +1,7 @@
+﻿alur,penilai,kode,topik_dinilai,nilai_rata2_terbobot,pct_topik_nilai3,pct_topik_nilai1,nilai_menyeluruh
+seleksi,ai_claude,A,29/29,2.776,82.8,3.4,
+seleksi,ai_claude,B,31/31,2.559,51.6,0.0,
+seleksi,ai_claude,C,38/38,2.889,78.9,0.0,
+seleksi,ai_gemini-3.5-flash-lite,A,29/29,2.673,79.3,3.4,
+seleksi,ai_gemini-3.5-flash-lite,B,31/31,2.843,64.5,3.2,
+seleksi,ai_gemini-3.5-flash-lite,C,38/38,2.803,73.7,0.0,

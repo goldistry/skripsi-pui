@@ -1,0 +1,8 @@
+﻿kode,model,asal,umap_nn,umap_dim,konfigurasi,n_topik,outlier_pct,topik_terbesar_pct,c_v,c_npmi,diversity,dbcv
+A,specter2,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.893), lolos syarat",15,50,HDBSCAN mcs=20 ms=5,21,8.3,15.7,0.6802,0.0993,0.9519,0.4976
+C,e5q,"tahap A: setting UMAP paling stabil antar-seed (AMI 0.886), lolos syarat",10,50,HDBSCAN mcs=20 ms=5,27,11.5,13.4,0.6668,0.0876,0.9703,0.4753
+,mpnet,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",15,20,HDBSCAN mcs=20 ms=5,31,11.6,13.5,0.6577,0.0739,0.9216,0.4528
+,bge,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",10,10,HDBSCAN mcs=20 ms=5,31,18.6,9.6,0.6073,0.0322,0.9541,0.4344
+,e5,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",15,50,HDBSCAN mcs=20 ms=5,21,11.2,13.1,0.6727,0.0912,0.9662,0.4463
+,scincl,"tahap A: setting UMAP terbaik (DBCV, lolos syarat)",15,20,HDBSCAN mcs=20 ms=5,26,9.4,16.4,0.6279,0.0693,0.9612,0.5172
+B,e5q,tahap A: e5q disetarakan ke ~21 topik (specter2),10,50,HDBSCAN mcs=30 ms=5,21,14.7,14.7,0.6446,0.0789,0.9713,0.4584

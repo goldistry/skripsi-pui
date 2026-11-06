@@ -1,0 +1,13 @@
+﻿kode,model,asal,umap_nn,umap_dim,konfigurasi,n_topik,outlier_pct,topik_terbesar_pct,c_v,c_npmi,diversity,dbcv
+B,specter2,K-Means terbaik (komposit silhouette+DB ruang asli),30,10,KMeans k=16,16,0.0,12.4,0.6329,0.0845,0.9563,-0.1608
+C,specter2,"HDBSCAN terbaik (relative validity, lolos syarat)",10,32,HDBSCAN mcs=15 ms=5,33,14.8,12.1,0.5886,0.0271,0.9544,0.4801
+D,e5q,K-Means terbaik (komposit silhouette+DB ruang asli),50,50,KMeans k=21,21,0.0,10.7,0.6848,0.1067,0.9333,-0.3184
+A,e5q,"HDBSCAN terbaik (relative validity, lolos syarat)",10,50,HDBSCAN mcs=40 ms=5,16,14.1,14.7,0.6385,0.085,0.9625,0.4851
+,mpnet,K-Means terbaik (komposit silhouette+DB ruang asli),50,20,KMeans k=23,23,0.0,7.9,0.6675,0.0949,0.9391,-0.1544
+,mpnet,"HDBSCAN terbaik (relative validity, lolos syarat)",50,32,HDBSCAN mcs=40 ms=5,14,13.2,16.1,0.7035,0.1168,0.9786,0.4393
+,bge,K-Means terbaik (komposit silhouette+DB ruang asli),50,50,KMeans k=19,19,0.0,11.7,0.6532,0.0975,0.9577,-0.3588
+,bge,"HDBSCAN terbaik (relative validity, lolos syarat)",15,5,HDBSCAN mcs=15 ms=None,28,23.5,14.2,0.6374,0.0356,0.9527,0.4482
+,e5,K-Means terbaik (komposit silhouette+DB ruang asli),50,20,KMeans k=21,21,0.0,11.0,0.657,0.0971,0.9476,-0.3341
+,e5,"HDBSCAN terbaik (relative validity, lolos syarat)",30,32,HDBSCAN mcs=40 ms=None,12,25.5,13.1,0.6479,0.0971,0.9664,0.4141
+,scincl,K-Means terbaik (komposit silhouette+DB ruang asli),15,20,KMeans k=19,19,0.0,13.8,0.6822,0.1221,0.963,-0.3659
+,scincl,"HDBSCAN terbaik (relative validity, lolos syarat)",15,20,HDBSCAN mcs=40 ms=None,10,20.1,14.1,0.6742,0.1276,0.97,0.5179
