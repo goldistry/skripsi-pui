@@ -1,0 +1,23 @@
+{
+ "no": 30,
+ "hash_spesifikasi": "fb3558c0849afeb3f27c55b7f09dafa0",
+ "status_akses": "ok",
+ "kata_total": 1301,
+ "sumber": [
+  {
+   "sumber": "https://halal.wg.ugm.ac.id/tentangkami/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 306,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://ugm.ac.id/en/news/20363-vice-president-ma-ruf-amin-reveals-indonesia-s-strategy-to-dominate-global-halal-market/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 965,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:27"
+}

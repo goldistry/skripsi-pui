@@ -1,0 +1,22 @@
+{
+ "no": 66,
+ "hash_input": "3dff3b1307f957ff1dd47d3e75d7de10",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:28:25",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center of Excellence for Patient Safety and Quality\",\n  \"bidang_fokus_en\": \"Research focuses extensively on patient safety and the quality of healthcare facilities, encompassing various clinical and organizational dimensions. Key investigations involve developing health applications to monitor chronic conditions, implementing surgical safety checklists to mitigate surgical risks, and utilizing trigger tools alongside STOPP/START criteria to detect clinical risks in elderly inpatients. Furthermore, studies explore incident reporting systems in primary healthcare settings, health policies, nursing practices, leadership and management strategies, occupational health, and public health approaches to enhance clinical outcomes and organizational safety cultures.\",\n  \"kata_kunci_en\": \"patient safety; healthcare quality; surgical safety checklist; trigger tools; STOPP/START\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Fokus riset kami memang pada keselamatan pasien dan mutu fasilitas kesehatan\",\n    \"Aplikasi Surgical Safety Checklist yang mereka kembangkan\",\n    \"penerapan trigger tools dan kriteria STOPP/START\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center of Excellence for Patient Safety and Quality",
+  "bidang_fokus_en": "Research focuses extensively on patient safety and the quality of healthcare facilities, encompassing various clinical and organizational dimensions. Key investigations involve developing health applications to monitor chronic conditions, implementing surgical safety checklists to mitigate surgical risks, and utilizing trigger tools alongside STOPP/START criteria to detect clinical risks in elderly inpatients. Furthermore, studies explore incident reporting systems in primary healthcare settings, health policies, nursing practices, leadership and management strategies, occupational health, and public health approaches to enhance clinical outcomes and organizational safety cultures.",
+  "kata_kunci_en": "patient safety; healthcare quality; surgical safety checklist; trigger tools; STOPP/START",
+  "cukup_informasi": true,
+  "bukti": [
+   "Fokus riset kami memang pada keselamatan pasien dan mutu fasilitas kesehatan",
+   "Aplikasi Surgical Safety Checklist yang mereka kembangkan",
+   "penerapan trigger tools dan kriteria STOPP/START"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "no": 72,
+ "hash_input": "1203883f0738afb85bb8327a838d08ea",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:15:15",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Skin and Cosmetic Technology Centre\",\n  \"bidang_fokus_en\": \"The research focuses on pharmaceutical sciences excellence, specifically advancing cosmetic delivery systems and evaluating preparations to meet high-quality standards. Investigations involve exploring active ingredients such as ubiquinone, resveratrol, epigallocatechin gallate, stem cell metabolite products, and natural plant extracts like candlenut oil for anti-aging formulations, sunscreens, skincare, and hair growth. Advanced formulation and penetration techniques—including nanoemulsions, solid lipid nanoparticles, nanostructured lipid carriers, microparticles, and transfersomes—are utilized to enhance active compound delivery into the skin. Furthermore, studies encompass physical stability, irritability, and in vitro permeation evaluations to develop safe, effective, and acceptable cosmetic products.\",\n  \"kata_kunci_en\": \"cosmetic delivery system; anti-aging preparations; nanoemulsion; nanostructured lipid carrier; solid lipid nanoparticles; active ingredients; hair growth\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"cosmetic delivery system and its evaluation\",\n    \"Nanoemulsion, Solid Lipid Nanoparticle (SLN), Nanostructured Lipid Carrier (NLC)\",\n    \"anti-aging preparations, sunscreens, skincare, and hair extension\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Skin and Cosmetic Technology Centre",
+  "bidang_fokus_en": "The research focuses on pharmaceutical sciences excellence, specifically advancing cosmetic delivery systems and evaluating preparations to meet high-quality standards. Investigations involve exploring active ingredients such as ubiquinone, resveratrol, epigallocatechin gallate, stem cell metabolite products, and natural plant extracts like candlenut oil for anti-aging formulations, sunscreens, skincare, and hair growth. Advanced formulation and penetration techniques—including nanoemulsions, solid lipid nanoparticles, nanostructured lipid carriers, microparticles, and transfersomes—are utilized to enhance active compound delivery into the skin. Furthermore, studies encompass physical stability, irritability, and in vitro permeation evaluations to develop safe, effective, and acceptable cosmetic products.",
+  "kata_kunci_en": "cosmetic delivery system; anti-aging preparations; nanoemulsion; nanostructured lipid carrier; solid lipid nanoparticles; active ingredients; hair growth",
+  "cukup_informasi": true,
+  "bukti": [
+   "cosmetic delivery system and its evaluation",
+   "Nanoemulsion, Solid Lipid Nanoparticle (SLN), Nanostructured Lipid Carrier (NLC)",
+   "anti-aging preparations, sunscreens, skincare, and hair extension"
+  ]
+ }
+}

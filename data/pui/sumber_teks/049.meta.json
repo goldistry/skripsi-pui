@@ -1,0 +1,16 @@
+{
+ "no": 49,
+ "hash_spesifikasi": "b0f3ec04b5141be748410313785e8eee",
+ "status_akses": "ok",
+ "kata_total": 1394,
+ "sumber": [
+  {
+   "sumber": "https://www.finder.ac.id/aboutfinder",
+   "jenis": "url",
+   "http": 200,
+   "kata": 1387,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:30"
+}

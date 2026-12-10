@@ -1,0 +1,22 @@
+{
+ "no": 11,
+ "hash_input": "2e9c77619d2e0f7c0a6771dceeb061b6",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:05:50",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Tropical Horticulture Studies\",\n  \"bidang_fokus_en\": \"Research focuses on tropical horticulture, encompassing plant breeding to enhance the competitiveness of commodities such as fruits, vegetables, and ornamental plants. Core activities involve technology development across multiple stages, including seedling, field production, and post-harvest processes. Additionally, the scope extends to market studies and partnership systems aimed at advancing agribusiness and the horticulture agro-industry. These scientific efforts provide essential production and processing technologies to strengthen the agricultural supply chain and establish robust agro-technological clusters.\",\n  \"kata_kunci_en\": \"plant breeding; tropical horticulture; seedling; field production; post-harvest; market study; partnership systems\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Pemuliaan tanaman; pengembangan teknologi; serta kajian pasar\",\n    \"komoditas hortikultura (buah, sayur, tanaman hias)\",\n    \"pembibitan, produksi lapang, pasca panen\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Tropical Horticulture Studies",
+  "bidang_fokus_en": "Research focuses on tropical horticulture, encompassing plant breeding to enhance the competitiveness of commodities such as fruits, vegetables, and ornamental plants. Core activities involve technology development across multiple stages, including seedling, field production, and post-harvest processes. Additionally, the scope extends to market studies and partnership systems aimed at advancing agribusiness and the horticulture agro-industry. These scientific efforts provide essential production and processing technologies to strengthen the agricultural supply chain and establish robust agro-technological clusters.",
+  "kata_kunci_en": "plant breeding; tropical horticulture; seedling; field production; post-harvest; market study; partnership systems",
+  "cukup_informasi": true,
+  "bukti": [
+   "Pemuliaan tanaman; pengembangan teknologi; serta kajian pasar",
+   "komoditas hortikultura (buah, sayur, tanaman hias)",
+   "pembibitan, produksi lapang, pasca panen"
+  ]
+ }
+}

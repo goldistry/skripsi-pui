@@ -1,0 +1,16 @@
+{
+ "no": 12,
+ "hash_spesifikasi": "c0f0b5487138663b02b68a618c7b7a17",
+ "status_akses": "ok",
+ "kata_total": 181,
+ "sumber": [
+  {
+   "sumber": "https://stei.itb.ac.id/en/?p=12515",
+   "jenis": "url",
+   "http": 200,
+   "kata": 172,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:33"
+}

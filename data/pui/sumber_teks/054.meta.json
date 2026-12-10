@@ -1,0 +1,16 @@
+{
+ "no": 54,
+ "hash_spesifikasi": "fcc0f3a54415cad432b4b366031e747e",
+ "status_akses": "ok",
+ "kata_total": 152,
+ "sumber": [
+  {
+   "sumber": "https://probiotics.wg.ugm.ac.id/description/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 144,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:48"
+}

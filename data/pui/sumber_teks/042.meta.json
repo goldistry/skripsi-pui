@@ -1,0 +1,15 @@
+{
+ "no": 42,
+ "hash_spesifikasi": "6ae57cccff0cc3c1fad592a65926b8a1",
+ "status_akses": "ok",
+ "kata_total": 308,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/042_Universitas Sebelas Maret_PUI PT Pusat Teknologi Keuangan dan Perbankan (University Center of Excellence for Fintech and Banking).txt",
+   "jenis": "file_lokal",
+   "kata": 286,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:03"
+}

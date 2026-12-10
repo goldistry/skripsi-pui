@@ -1,0 +1,16 @@
+{
+ "no": 23,
+ "hash_spesifikasi": "45266846796367ff68bbd86dd371af00",
+ "status_akses": "ok",
+ "kata_total": 294,
+ "sumber": [
+  {
+   "sumber": "https://www.its.ac.id/drpm/pusat/pui-moi/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 284,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:12"
+}

@@ -1,0 +1,23 @@
+{
+ "no": 16,
+ "hash_spesifikasi": "978c1f977cdd53ec4a6ac4a9cee74fa9",
+ "status_akses": "ok",
+ "kata_total": 615,
+ "sumber": [
+  {
+   "sumber": "https://pkmbrp.blogspot.com/p/profil.html",
+   "jenis": "url",
+   "http": 200,
+   "kata": 123,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://jatengprov.go.id/?p=33956",
+   "jenis": "url",
+   "http": 200,
+   "kata": 477,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T20:32:15"
+}

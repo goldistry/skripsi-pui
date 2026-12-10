@@ -1,0 +1,22 @@
+{
+ "no": 44,
+ "hash_input": "6a1fdadddc2e37fb7e52edad36cf65b8",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:10:50",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Research Center for Bio-Molecule Engineering (BIOME)\",\n  \"bidang_fokus_en\": \"The exploration, isolation, and engineering of natural and synthetic biomolecules function crucially to develop activators and inhibitors. Core scientific investigations integrate proteomics, applied microbiology, the processing technology of biological natural resources, bioinformatics, and the synthesis of bioactive compounds. These integrated research areas drive innovations directed toward biomedical fields, pharmaceutical sectors, food and feed agro-industries, and environmental processing systems to advance sustainable green industrial practices.\",\n  \"kata_kunci_en\": \"Proteomics; Microbiology; Bioactive compounds; Bioinformatics; Green industry; Biomolecules\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"eksplorasi, isolasi dan rekayasa sumber molekul hayati\",\n    \"Proteomik, (2) Mikrobiologi Terapan dan Teknologi Pengolahan Sumber Alam Hayati\",\n    \"Eksplorasi dan Sintesis Senyawa Bio-aktif\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Research Center for Bio-Molecule Engineering (BIOME)",
+  "bidang_fokus_en": "The exploration, isolation, and engineering of natural and synthetic biomolecules function crucially to develop activators and inhibitors. Core scientific investigations integrate proteomics, applied microbiology, the processing technology of biological natural resources, bioinformatics, and the synthesis of bioactive compounds. These integrated research areas drive innovations directed toward biomedical fields, pharmaceutical sectors, food and feed agro-industries, and environmental processing systems to advance sustainable green industrial practices.",
+  "kata_kunci_en": "Proteomics; Microbiology; Bioactive compounds; Bioinformatics; Green industry; Biomolecules",
+  "cukup_informasi": true,
+  "bukti": [
+   "eksplorasi, isolasi dan rekayasa sumber molekul hayati",
+   "Proteomik, (2) Mikrobiologi Terapan dan Teknologi Pengolahan Sumber Alam Hayati",
+   "Eksplorasi dan Sintesis Senyawa Bio-aktif"
+  ]
+ }
+}

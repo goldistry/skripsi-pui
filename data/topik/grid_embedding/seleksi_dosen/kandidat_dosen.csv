@@ -1,0 +1,6 @@
+﻿model,peran,nama,n_topik,outlier_pct,topik_terbesar_pct,dbcv_asli,dbcv_umap,ami_rata2,pct_topik_muncul_ulang,c_v,c_npmi,topik_>=5%
+specter2,kandidat,nn10_d50_HDBSCAN_leaf_mcs_15_ms_5,46,29.0,3.8,-0.1249,0.3674,0.7797,85.3,0.59,0.0284,0
+specter2,kandidat,nn15_d20_HDBSCAN_leaf_mcs_10_ms_1,72,25.5,3.0,-0.1402,0.3067,0.7428,70.8,0.501,-0.0353,0
+e5q,kandidat,nn30_d20_HDBSCAN_leaf_mcs_10_ms_1,72,29.1,2.9,-0.0832,0.2305,0.6854,65.6,0.5055,-0.035,0
+e5q,kandidat,nn10_d10_HDBSCAN_leaf_mcs_15_ms_5,47,28.7,4.3,-0.099,0.3683,0.786,80.9,0.5813,0.0081,0
+specter2,acuan (final tahap B),nn15_d50_HDBSCAN_mcs_10_ms_5,36,16.0,10.9,-0.2328,0.4864,0.8543,91.0,0.5696,0.0157,2

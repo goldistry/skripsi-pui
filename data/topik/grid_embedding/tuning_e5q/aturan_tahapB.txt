@@ -1,0 +1,21 @@
+Aturan tahap B (menyetel konfigurasi HDBSCAN), ditulis 2026-11-09 16:31 SEBELUM hasil.
+
+1. Embedding: e5q. Ruang UMAP (20): nn10 d32, nn15 d20, nn10 d5, nn30 d10, nn15 d32, nn15 d5, nn10 d10, nn10 d20, nn10 d50, nn15 d10, nn15 d50, nn30 d5, nn30 d20, nn30 d32, nn30 d50, nn50 d5, nn50 d10, nn50 d20, nn50 d32, nn50 d50
+   = semua ruang grid tahap A (grid yang SAMA dengan SPECTER2; saran pembimbing 9 Nov 2026).
+   Konfigurasi HDBSCAN (38): HDBSCAN mcs=10 ms=None; HDBSCAN mcs=10 ms=1; HDBSCAN mcs=10 ms=5; HDBSCAN mcs=15 ms=None; HDBSCAN mcs=15 ms=1; HDBSCAN mcs=15 ms=5; HDBSCAN mcs=15 ms=10; HDBSCAN mcs=20 ms=None; HDBSCAN mcs=20 ms=1; HDBSCAN mcs=20 ms=5; HDBSCAN mcs=20 ms=10; HDBSCAN mcs=30 ms=None; HDBSCAN mcs=30 ms=1; HDBSCAN mcs=30 ms=5; HDBSCAN mcs=30 ms=10; HDBSCAN mcs=40 ms=None; HDBSCAN mcs=40 ms=1; HDBSCAN mcs=40 ms=5; HDBSCAN mcs=40 ms=10; HDBSCAN-leaf mcs=10 ms=None; HDBSCAN-leaf mcs=10 ms=1; HDBSCAN-leaf mcs=10 ms=5; HDBSCAN-leaf mcs=15 ms=None; HDBSCAN-leaf mcs=15 ms=1; HDBSCAN-leaf mcs=15 ms=5; HDBSCAN-leaf mcs=15 ms=10; HDBSCAN-leaf mcs=20 ms=None; HDBSCAN-leaf mcs=20 ms=1; HDBSCAN-leaf mcs=20 ms=5; HDBSCAN-leaf mcs=20 ms=10; HDBSCAN-leaf mcs=30 ms=None; HDBSCAN-leaf mcs=30 ms=1; HDBSCAN-leaf mcs=30 ms=5; HDBSCAN-leaf mcs=30 ms=10; HDBSCAN-leaf mcs=40 ms=None; HDBSCAN-leaf mcs=40 ms=1; HDBSCAN-leaf mcs=40 ms=5; HDBSCAN-leaf mcs=40 ms=10.
+2. Calon = lolos SYARAT (outlier <= 30.0%, topik terbesar <= 20.0%, 10-80 topik) di seed 42 DAN di minimal 4 dari 5 seed UMAP (42, 7, 2024, 123, 777).
+3. Stabilitas = AMI rata-rata label seed lain terhadap seed 42 (outlier ikut sebagai label).
+   Daftar pendek = calon paling stabil untuk SETIAP min_cluster_size (eom dan leaf digabung). Ruang UMAP,
+   min_samples, dan eom/leaf dipilih lewat stabilitas; granularitas (min_cluster_size) dipilih lewat isi
+   topik, karena AMI cenderung lebih tinggi untuk solusi kasar.
+4. Konfigurasi final dipilih peneliti dari daftar pendek lewat isi topik (file intip):
+   a. tidak ada topik campuran besar (>= 5% korpus) yang menggabungkan bidang berbeda;
+   b. tidak ada bidang yang jelas terpisah di calon lain tetapi di sini tergabung atau hilang;
+   c. dari yang lolos a-b: AMI rata-rata tertinggi; selisih AMI < 0.02 dianggap sama -> yang topiknya
+      lebih banyak (topik yang terlalu rinci masih bisa digabung saat pelabelan, topik campuran tidak bisa
+      dipisah).
+   Alasan ditulis di keputusan_tahapB.txt (bertanggal) sebelum tahap C.
+5. C_v, NPMI, diversity, DBCV dilaporkan, TIDAK dipakai sebagai penentu (C_v bias ke topik sedikit; DBCV
+   tidak setara antar-dimensi UMAP).
+6. Acuan selalu ditampilkan walau tidak masuk daftar pendek: final lama (nn15 d5, mcs20 ms5) dan kandidat
+   seleksi (nn10 d50, mcs10).

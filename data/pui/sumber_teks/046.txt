@@ -1,0 +1,166 @@
+=== SUMBER: https://aicenter.itb.ac.id/riset-penelitian/ ===
+Riset & Penelitian
+Tiga teknologi inti, tujuh bidang penerapan
+Riset Pusat AI ITB bertumpu pada computer vision, pemrosesan bahasa alami untuk teks dan suara, serta analitik big data, yang diterapkan dari transportasi otonom hingga kesehatan.
+- Computer Vision
+- NLP Teks & Suara
+- Analitik Big Data
+Cara Kerja
+Dari data mentah ke aplikasi
+Berbagai jenis data diolah oleh mesin AI yang dikembangkan sendiri, lalu diterapkan menjadi aplikasi untuk mitra.
+01 · Jenis input
+Data yang diolah
+- Teks
+- Suara
+- Gambar & Video
+- Audio
+- Perangkat Medis
+- Data Terstruktur
+- Data Omik
+02 · Mesin AI
+Teknologi yang dikembangkan
+- Large Language Model (LLM)
+- Natural Language Processing
+- Pemrosesan suara
+- Biometrik suara
+- Peningkatan kualitas citra
+- Klasifikasi citra
+03 · Aplikasi AI
+Yang dihasilkan
+- Chatbot
+- Klasifikasi hoaks
+- Pengenalan & sintesis suara
+- Analisis wajah & pose
+- Analitik citra kendaraan
+- Pencitraan medis
+- Analitik pengalaman pelanggan
+- Deteksi plagiarisme
+- Teknologi regulasi
+- Biometrik suara
+Proyek
+Hasil riset yang sudah diuji dan dipakai
+Delapan proyek pilihan dari tujuh bidang riset. Geser untuk melihat semuanya.
+Layanan Publik
+Trem otonom
+Diuji di lingkungan terkendali dan lalu lintas campuran nyata, bersama PT INKA dan Riset.ai.
+Layanan Publik
+Kendaraan Otonom
+Testbed dengan lidar, kamera, GNSS, dan radar untuk sistem otonom modular.
+Layanan Publik
+Pengenalan pelat nomor
+Klasifikasi kendaraan dan pembacaan pelat nomor otomatis.
+Bidang 01
+AI untuk Layanan Publik
+Transportasi otonom, pengenalan kendaraan, transkripsi rapat, dan analitik untuk lembaga publik.
+- Trem otonom berbasis AI, diuji di lingkungan terkendali dan lalu lintas campuran nyata
+- Kendaraan otonom dengan deep learning dan fusi sensor kamera serta lidar
+- End-to-end deep reinforcement learning, kolaborasi dengan Prof. Daniela Rus (MIT)
+- Advanced Driver Assistance System berbasis AI
+- Deteksi parkir liar, klasifikasi kendaraan, dan pengenalan pelat nomor otomatis
+- Sistem transkripsi rapat untuk Smart Office dan Smart Government
+- Nowcasting daya beli konsumen berbasis AI
+- Klasifikasi hoaks, NetKlin Internet Sehat, dan peringkasan risalah rapat DPR
+Bidang 02
+AI untuk Pengawasan & Keamanan
+Robot bawah air, keamanan siber, dan computer vision untuk pemantauan ruang publik.
+- Autonomous Underwater Glider untuk sampling data oseanografi
+- Hybrid Autonomous Underwater Vehicle untuk pengawasan maritim
+- Deteksi objek sonar, SLAM, dan perencanaan jalur 3D bawah air
+- Deteksi anomali log dengan Transformer untuk keamanan siber
+- Deteksi kerumunan jarak jauh, deteksi objek udara, dan penghitungan kendaraan
+- Verifikasi wajah dengan anti-spoofing dan pengenalan wajah bermasker
+- Deteksi api dan asap, alat pelindung diri, serta cacat tekstil
+Bidang 03
+AI untuk Pendidikan
+Asisten belajar berbasis LLM, teknologi suara, dan pembelajaran yang dipersonalisasi.
+- Chatbot pendidikan berbasis LLM dan RAG
+- Classroom Transcription System untuk catatan kuliah otomatis
+- Text to Speech untuk ujian CPNS peserta dengan keterbatasan penglihatan, Badan Kepegawaian Negara 2019–2020
+- Personalized learning untuk pemrograman dasar dan kosakata
+- Chatbot informasi akademik
+- Platform pembelajaran AI untuk lingkungan dengan sumber daya terbatas
+Bidang 04
+AI untuk Kesehatan
+Skrining, deteksi dini, dan layanan kesehatan berbasis AI.
+- Skrining kesehatan mental dengan AI multimodal
+- Deteksi mutasi DNA kanker paru dengan deep learning, F1-score 96%
+- Prediksi stunting dari data demografi DHS, akurasi 91,2%
+- Speech recognition untuk rekam medis dokter gigi
+- Chatbot swamedikasi dan layanan kader kesehatan mitra apoteker
+- IoT OVTRAP untuk penanganan demam berdarah
+- Deteksi sepsis dan deteksi COVID-19
+Bidang 05
+AI untuk Keuangan & Ritel
+Otomatisasi proses asuransi dan analitik teks untuk e-commerce.
+- Rating Process System, otomatisasi perhitungan tarif asuransi bersama Indonesia Re
+- Analisis sentimen teks ulasan
+- Pembuatan judul produk otomatis untuk e-commerce
+- Conversational recommender system untuk e-commerce
+Bidang 06
+AI untuk Energi
+Pemantauan dan diagnosis mesin industri berbasis AI.
+- Sistem pemantauan mesin diesel besar berbasis AI yang memberi rekomendasi dari hasil diagnosis data real-time
+- Bekerja sama dengan PT Daun Biru
+Bidang 07
+AI untuk Lingkungan
+Robot udara dan darat untuk memetakan bahaya lingkungan.
+- Lokalisasi sumber gas dengan UAV, melalui simulasi dan uji eksperimen
+- Kolaborasi robot darat dan udara (UAV-UGV) untuk memetakan area terkontaminasi
+- Riset kerja sama yang dipimpin Prof. Bambang Riyanto Trilaksono
+Riset unggulan · NLP
+Membangun ekosistem AI multibahasa Indonesia
+Mengembangkan sumber daya bahasa dan model fondasi untuk bahasa Indonesia dan bahasa daerah, sekaligus mengungkap cara AI multibahasa merepresentasikan bahasa dan budaya dalam skala global. Riset analisis LLM multibahasa tim ini mencakup 76 bahasa dan meraih Google Award.
+- 2020
+IndoBERT
+Model bahasa Indonesia berbasis encoder pertama dengan kinerja state-of-the-art, beserta benchmark IndoNLU. Diunduh lebih dari 400 ribu kali.
+- 2021
+IndoGPT & IndoBART
+Model bahasa Indonesia berbasis decoder pertama, beserta benchmark IndoNLG.
+- 2022
+NusaCrowd
+Basis data kolaboratif dengan lebih dari 130 dataset bahasa daerah.
+- 2023
+NusaWrites
+Dataset dan model NLP untuk 10 bahasa daerah, untuk penulisan paragraf dan dialog.
+- 2024
+Cendol
+LLM dengan arsitektur yang dioptimalkan untuk bahasa daerah bersumber daya rendah.
+- 2025
+IndoBERT-Nusa & Nusa Dialogue
+Model interaktif multi-giliran yang berakar pada dialek dan konteks sosial budaya lokal.
+- Mengapa penting
+AI yang inklusif, melampaui bahasa Inggris dan bahasa bersumber daya besar.
+- Mengapa penting
+Pelestarian budaya melalui sumber daya bahasa digital.
+- Mengapa penting
+AI yang bertanggung jawab dan berakar pada konteks lokal.
+Pemrosesan suara
+Dua dekade riset suara bahasa Indonesia
+Dari korpus suara pertama hingga ASR end-to-end dan riset suara untuk kesehatan mental, diterapkan pada pengenalan suara, diarisasi, dan analitik percakapan.
+2004
+- Korpus suara bacaan
+- LVCSR bahasa Indonesia dengan kerangka statistik (HMM-GMM, n-gram)
+- Penanganan nama diri dan adaptasi penutur
+- Kueri lisan
+2011
+- Korpus suara spontan dan percakapan telepon
+- Korpus TTS (2 pria, 3 wanita)
+- LVCSR dengan DNN (FFNN, CNN, TDNN, LSTM)
+- Pengenalan penutur, TTS, deteksi emosi, deteksi kebohongan, pengenalan dialek
+2020
+- Verifikasi penutur bergantung teks
+- TTS emosional dan ASR end-to-end
+- Speech chain ASR dan TTS, ASR tanpa supervisi
+- Pengenalan penutur yang tangguh
+- Brain computing interface dan riset suara untuk kesehatan mental
+Riset lainnya
+Di luar tujuh bidang
+Riset fundamental dan eksploratif, dari dekode sinyal otak hingga AI yang hemat komputasi.
+Deteksi cacat industri otomatis
+Peta anomali yang menandai lokasi cacat pada produk industri, untuk penjaminan mutu.
+Generative AI
+Dataset medis sintetis, peningkat citra, image-to-video, dan pengenalan video.
+Image dehazing
+Menghilangkan kabut pada citra untuk sistem pengawasan, transportasi, dan analisis visual.
+Brain Decoding
+Merekonstruksi gambar langsung dari sinyal otak (EEG), untuk komunikasi baru dan bantuan bagi pasien dengan kesulitan berkomunikasi.

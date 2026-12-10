@@ -1,0 +1,23 @@
+{
+ "no": 61,
+ "hash_input": "30ee5f4076a26ba31f19671143da9446",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T21:28:39",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Combinatorics and Graph Research Center\",\n  \"bidang_fokus_en\": \"Research focuses on advanced theoretical and applied aspects of combinatorics, graph theory, and network topology, alongside emerging computational methods including graph neural networks. Investigations explore fundamental mathematical structures through topics such as degree-diameter problems, graph coloring, and graph labeling. Practical applications extend across diverse domains, including coding theory and cryptography, communication and electrical networks, delivery design systems, control systems, and atomic or molecular modeling. Additional studies intersect with statistical physics, quantum mechanics, thermodynamics, and machine learning to address complex large-scale data challenges.\",\n  \"kata_kunci_en\": \"Combinatorics; Graph Theory; Network Topology; Graph Coloring; Graph Labeling; Degree Diameter Problem\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Degree Diameter Problem in Graph Theory\",\n    \"Graph Labeling in Coding Theory and Cryptography\",\n    \"Graph Theory in Communication and Electrical Networks\",\n    \"Graph Coloring in Atomic and Molecular\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Combinatorics and Graph Research Center",
+  "bidang_fokus_en": "Research focuses on advanced theoretical and applied aspects of combinatorics, graph theory, and network topology, alongside emerging computational methods including graph neural networks. Investigations explore fundamental mathematical structures through topics such as degree-diameter problems, graph coloring, and graph labeling. Practical applications extend across diverse domains, including coding theory and cryptography, communication and electrical networks, delivery design systems, control systems, and atomic or molecular modeling. Additional studies intersect with statistical physics, quantum mechanics, thermodynamics, and machine learning to address complex large-scale data challenges.",
+  "kata_kunci_en": "Combinatorics; Graph Theory; Network Topology; Graph Coloring; Graph Labeling; Degree Diameter Problem",
+  "cukup_informasi": true,
+  "bukti": [
+   "Degree Diameter Problem in Graph Theory",
+   "Graph Labeling in Coding Theory and Cryptography",
+   "Graph Theory in Communication and Electrical Networks",
+   "Graph Coloring in Atomic and Molecular"
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "no": 1,
+ "hash_input": "44e03f17c50d04dca85544fe5c55c6ce",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:04:12",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Primate Research Center\",\n  \"bidang_fokus_en\": \"Research focuses on basic and applied studies in biomedicine, biology, and conservation of non-human primates. Non-human primates are utilized as vital animal models to investigate human diseases, develop treatments, and enhance preventive strategies for conditions such as dengue virus, hepatitis B, and viral gastroenteritis. Investigations employ molecular and immunological techniques, including reverse transcription-polymerase chain reaction and enzyme-linked immunosorbent assay, to evaluate viral infections and immune responses. Additionally, conservation programs emphasize breeding strategies, environmental sustainability, and animal welfare to preserve primate species and their ecosystems.\",\n  \"kata_kunci_en\": \"Biomedicine; conservation; hepatitis B; gastroenteritis; Macaca nemestrina\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Penelitian dasar dan terapan dalam bidang biomedis, biologi, dan konservasi satwa primata.\",\n    \"Hewan model yang dapat digunakan untuk menemukan pengobatan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Primate Research Center",
+  "bidang_fokus_en": "Research focuses on basic and applied studies in biomedicine, biology, and conservation of non-human primates. Non-human primates are utilized as vital animal models to investigate human diseases, develop treatments, and enhance preventive strategies for conditions such as dengue virus, hepatitis B, and viral gastroenteritis. Investigations employ molecular and immunological techniques, including reverse transcription-polymerase chain reaction and enzyme-linked immunosorbent assay, to evaluate viral infections and immune responses. Additionally, conservation programs emphasize breeding strategies, environmental sustainability, and animal welfare to preserve primate species and their ecosystems.",
+  "kata_kunci_en": "Biomedicine; conservation; hepatitis B; gastroenteritis; Macaca nemestrina",
+  "cukup_informasi": true,
+  "bukti": [
+   "Penelitian dasar dan terapan dalam bidang biomedis, biologi, dan konservasi satwa primata.",
+   "Hewan model yang dapat digunakan untuk menemukan pengobatan"
+  ]
+ }
+}

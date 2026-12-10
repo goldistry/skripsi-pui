@@ -1,0 +1,22 @@
+{
+ "no": 27,
+ "hash_input": "74fa40ffd84d4b8fbc54f3035e8d5cf6",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:08:16",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Carbon Capture and Storage/Carbon Capture Utilization and Storage\",\n  \"bidang_fokus_en\": \"Research focuses on carbon capture, utilization, and storage systems to mitigate greenhouse gas emissions and support global climate change initiatives. Investigations encompass capture technologies, oxyfuel and membrane systems, post- and pre-combustion processes, and biological approaches. Furthermore, studies involve geological, geophysical, and geochemical analyses, reservoir engineering, and CO2 injection projects for subsurface storage and enhanced hydrocarbon recovery. Efforts also address greenhouse gas abatement, risk assessment, transport mechanisms, and regulatory frameworks for large-scale implementation in the energy sector.\",\n  \"kata_kunci_en\": \"carbon capture and storage; carbon capture utilization and storage; capture technology; storage technology; reservoir engineering; greenhouse gas emissions; CO2 injection\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"CO2 injection project on the reservoir of Migas Gundih Field\",\n    \"catching carbon dioxide gas and then compressing it until it becomes liquid\",\n    \"store and utilize carbon dioxide emission gas\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Carbon Capture and Storage/Carbon Capture Utilization and Storage",
+  "bidang_fokus_en": "Research focuses on carbon capture, utilization, and storage systems to mitigate greenhouse gas emissions and support global climate change initiatives. Investigations encompass capture technologies, oxyfuel and membrane systems, post- and pre-combustion processes, and biological approaches. Furthermore, studies involve geological, geophysical, and geochemical analyses, reservoir engineering, and CO2 injection projects for subsurface storage and enhanced hydrocarbon recovery. Efforts also address greenhouse gas abatement, risk assessment, transport mechanisms, and regulatory frameworks for large-scale implementation in the energy sector.",
+  "kata_kunci_en": "carbon capture and storage; carbon capture utilization and storage; capture technology; storage technology; reservoir engineering; greenhouse gas emissions; CO2 injection",
+  "cukup_informasi": true,
+  "bukti": [
+   "CO2 injection project on the reservoir of Migas Gundih Field",
+   "catching carbon dioxide gas and then compressing it until it becomes liquid",
+   "store and utilize carbon dioxide emission gas"
+  ]
+ }
+}

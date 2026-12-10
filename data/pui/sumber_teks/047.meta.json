@@ -1,0 +1,29 @@
+{
+ "no": 47,
+ "hash_spesifikasi": "554b194261066f67984f5b173bd4ab0a",
+ "status_akses": "ok",
+ "kata_total": 992,
+ "sumber": [
+  {
+   "sumber": "https://puibaterai.uns.ac.id/penelitian/cathode-material-synthesis/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 435,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://puibaterai.uns.ac.id/penelitian/anode-material-synthesis/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 347,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/047_Universitas Sebelas Maret_PUI PT Teknologi Penyimpanan Energi Listrik (University Centre of Excellence for Electrical Energy Storage Technology).txt",
+   "jenis": "file_lokal",
+   "kata": 168,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:27"
+}

@@ -1,0 +1,22 @@
+{
+ "no": 48,
+ "hash_input": "801ab20b3002c9bace802cd975f63d16",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:11:24",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Environment and Sustainability Science\",\n  \"bidang_fokus_en\": \"Research on environment and sustainability science encompasses eco-development, rural ecology, environmental toxicology, aquatic and dam ecology, and conservation ecology. Key investigative areas involve environmental planning and management, watershed dynamics, human ecology, and the behavior of hazardous substances within ecosystems. Methodological frameworks utilize multi-, inter-, and transdisciplinary approaches, baseline data assessments, bioremediation techniques, and quality monitoring systems. Additional topics address traditional ecological knowledge, agrosystems, biodiversity conservation, and the socio-economic implications of natural resource management directed toward sustainable human well-being.\",\n  \"kata_kunci_en\": \"eco-development; environmental toxicology; watershed; human ecology; bioremediation; conservation ecology\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan perencanaan dan pengelolaan lingkungan.\",\n    \"Toksikologi Lingkungan, dan Ekologi Manusia\",\n    \"pengembangan metodologi dan aplikasinya dari pengelolaan limbah termasuk bioremediasi\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Environment and Sustainability Science",
+  "bidang_fokus_en": "Research on environment and sustainability science encompasses eco-development, rural ecology, environmental toxicology, aquatic and dam ecology, and conservation ecology. Key investigative areas involve environmental planning and management, watershed dynamics, human ecology, and the behavior of hazardous substances within ecosystems. Methodological frameworks utilize multi-, inter-, and transdisciplinary approaches, baseline data assessments, bioremediation techniques, and quality monitoring systems. Additional topics address traditional ecological knowledge, agrosystems, biodiversity conservation, and the socio-economic implications of natural resource management directed toward sustainable human well-being.",
+  "kata_kunci_en": "eco-development; environmental toxicology; watershed; human ecology; bioremediation; conservation ecology",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan perencanaan dan pengelolaan lingkungan.",
+   "Toksikologi Lingkungan, dan Ekologi Manusia",
+   "pengembangan metodologi dan aplikasinya dari pengelolaan limbah termasuk bioremediasi"
+  ]
+ }
+}

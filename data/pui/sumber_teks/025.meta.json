@@ -1,0 +1,15 @@
+{
+ "no": 25,
+ "hash_spesifikasi": "14e53c6924406fa654371dd921882795",
+ "status_akses": "ok",
+ "kata_total": 181,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/025_itb_Keselamatan Kapal dan Instalasi Laut.txt",
+   "jenis": "file_lokal",
+   "kata": 171,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:13"
+}

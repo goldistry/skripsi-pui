@@ -1,0 +1,22 @@
+{
+ "no": 30,
+ "hash_input": "4456e2083c8a75a943b850978d9536a4",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:08:47",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Institute for Halal Industry and System\",\n  \"bidang_fokus_en\": \"The research center focuses on scientific investigations into halal products, addressing issues related to food, medicine, and cosmetics. Core activities involve developing advanced detection methods to identify pork and evaluate fresh meat, ensuring product compliance and providing scientific justification for halal status. Researchers also explore innovative technological applications, such as electronic nose systems, for halal discovery and material authentication. By integrating interdisciplinary approaches, the institution aims to advance knowledge in halal science, support local product alternatives, and enhance the integrity of consumable goods through rigorous laboratory analysis and applied technological development.\",\n  \"kata_kunci_en\": \"halal products; food; medicine; cosmetics; fresh meat; pork products; detection of halal products\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"metode deteksi produk babi maupun dalam daging segarnya\",\n    \"permasalahan kehalalan baik pada produk pangan, obat maupun kosmentika\",\n    \"the E-nose technology that is being developed into GeNose is not only for halal discovery\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Institute for Halal Industry and System",
+  "bidang_fokus_en": "The research center focuses on scientific investigations into halal products, addressing issues related to food, medicine, and cosmetics. Core activities involve developing advanced detection methods to identify pork and evaluate fresh meat, ensuring product compliance and providing scientific justification for halal status. Researchers also explore innovative technological applications, such as electronic nose systems, for halal discovery and material authentication. By integrating interdisciplinary approaches, the institution aims to advance knowledge in halal science, support local product alternatives, and enhance the integrity of consumable goods through rigorous laboratory analysis and applied technological development.",
+  "kata_kunci_en": "halal products; food; medicine; cosmetics; fresh meat; pork products; detection of halal products",
+  "cukup_informasi": true,
+  "bukti": [
+   "metode deteksi produk babi maupun dalam daging segarnya",
+   "permasalahan kehalalan baik pada produk pangan, obat maupun kosmentika",
+   "the E-nose technology that is being developed into GeNose is not only for halal discovery"
+  ]
+ }
+}

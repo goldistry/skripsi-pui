@@ -1,0 +1,22 @@
+{
+ "no": 50,
+ "hash_input": "70d246c10e5847d7da13a38e67e3b6c9",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:11:49",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"PUI PT Telekomunikasi Cerdas (Advanced Intelligent Communications / AICOMS)\",\n  \"bidang_fokus_en\": \"Advanced research concentrates on the integration of Artificial Intelligence and machine learning within telecommunication networks, specifically targeting next-generation infrastructure including 5G-Advanced and 6G architectures. Core investigations involve Information Theory, Coding Theory, quantum communications, and Fast Fourier Transform concepts to enhance broadband transmission efficiency. Key technological innovations developed comprise PATRIOT-Net utilizing Mobile Cognitive Radio Base Stations for disaster response, MIMO-DSC systems for high-speed railway signaling overcoming extreme Doppler effects, 5G-MERDEKA base stations, quantum-integrated 6G frameworks, and Over The Horizon communications supporting high-speed rocket applications.\",\n  \"kata_kunci_en\": \"Artificial Intelligence; 5G-Advanced; 6G; Information Theory; Coding Theory; quantum communications; Fast Fourier Transform\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"development of Artificial Intelligence (AI) for telecommunication\",\n    \"researching 5G-Advanced (2025), and 6G (2030) with quantum and machine learning\",\n    \"Information Theory, Coding Theory, AI for telecommunications, and quantum communications\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "PUI PT Telekomunikasi Cerdas (Advanced Intelligent Communications / AICOMS)",
+  "bidang_fokus_en": "Advanced research concentrates on the integration of Artificial Intelligence and machine learning within telecommunication networks, specifically targeting next-generation infrastructure including 5G-Advanced and 6G architectures. Core investigations involve Information Theory, Coding Theory, quantum communications, and Fast Fourier Transform concepts to enhance broadband transmission efficiency. Key technological innovations developed comprise PATRIOT-Net utilizing Mobile Cognitive Radio Base Stations for disaster response, MIMO-DSC systems for high-speed railway signaling overcoming extreme Doppler effects, 5G-MERDEKA base stations, quantum-integrated 6G frameworks, and Over The Horizon communications supporting high-speed rocket applications.",
+  "kata_kunci_en": "Artificial Intelligence; 5G-Advanced; 6G; Information Theory; Coding Theory; quantum communications; Fast Fourier Transform",
+  "cukup_informasi": true,
+  "bukti": [
+   "development of Artificial Intelligence (AI) for telecommunication",
+   "researching 5G-Advanced (2025), and 6G (2030) with quantum and machine learning",
+   "Information Theory, Coding Theory, AI for telecommunications, and quantum communications"
+  ]
+ }
+}

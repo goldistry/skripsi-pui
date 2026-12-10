@@ -1,0 +1,22 @@
+{
+ "no": 39,
+ "hash_input": "4d9e06bbf5bf5c0ab99952e17a2c7648",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:10:04",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Centre for Innovation of Medical Equipment and Devices\",\n  \"bidang_fokus_en\": \"Focuses on biomedical engineering, encompassing mechanical engineering, materials science, and medical applications. Research activities involve fundamental investigations to support the innovation and development of domestic healthcare devices. Key areas include the creation and improvement of medical equipment such as osteosynthesis plates for bone healing, artificial knee and hip joints, surgical instruments, prosthetic limbs, and personal protective equipment for medical personnel. These efforts aim to fulfill domestic medical technology needs through advanced material applications and mechanical designs tailored for clinical healthcare improvement.\",\n  \"kata_kunci_en\": \"biomedical engineering; mechanical engineering; materials science; medical devices; osteosynthesis plates; prosthetic legs; fundamental research\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"penelitian di bidang teknik biomedis\",\n    \"pelat osteosintesis untuk membantu proses penyembuhan tulang patah\",\n    \"riset fundamental untuk mendukung inovasi peralatan kesehatan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Centre for Innovation of Medical Equipment and Devices",
+  "bidang_fokus_en": "Focuses on biomedical engineering, encompassing mechanical engineering, materials science, and medical applications. Research activities involve fundamental investigations to support the innovation and development of domestic healthcare devices. Key areas include the creation and improvement of medical equipment such as osteosynthesis plates for bone healing, artificial knee and hip joints, surgical instruments, prosthetic limbs, and personal protective equipment for medical personnel. These efforts aim to fulfill domestic medical technology needs through advanced material applications and mechanical designs tailored for clinical healthcare improvement.",
+  "kata_kunci_en": "biomedical engineering; mechanical engineering; materials science; medical devices; osteosynthesis plates; prosthetic legs; fundamental research",
+  "cukup_informasi": true,
+  "bukti": [
+   "penelitian di bidang teknik biomedis",
+   "pelat osteosintesis untuk membantu proses penyembuhan tulang patah",
+   "riset fundamental untuk mendukung inovasi peralatan kesehatan"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "no": 34,
+ "hash_spesifikasi": "46e5961dc9f375f36d891ee4764c71d5",
+ "status_akses": "ok",
+ "kata_total": 877,
+ "sumber": [
+  {
+   "sumber": "https://sustainability.undip.ac.id/?p=1203",
+   "jenis": "url",
+   "http": 200,
+   "kata": 237,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://undip.ac.id/?p=17284",
+   "jenis": "url",
+   "http": 200,
+   "kata": 625,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:35"
+}

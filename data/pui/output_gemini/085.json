@@ -1,0 +1,22 @@
+{
+ "no": 85,
+ "hash_input": "8c6943cfdc541bb10e09400f18057817",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:17:41",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Strategic Advancement for Key Digital Transformation Indonesia\",\n  \"bidang_fokus_en\": \"Social research forms the core of investigations dedicated to building an integrated digital business ecosystem that accelerates national digital transformation. Cutting-edge methodologies and information and telecommunication technologies drive these efforts, incorporating advanced approaches such as digital transformation, big data analytics, artificial intelligence, blockchain, and social computing. Additionally, the initiatives examine the implementation of digital technologies across business processes, governance, and public services to foster an inclusive, sustainable, and accelerated national economic transformation through strategic multi-stakeholder partnerships.\",\n  \"kata_kunci_en\": \"social research; digital transformation; big data analytics; artificial intelligence; blockchain; social computing; digital business ecosystem\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"fokus pada pengembangan penelitian sosial\",\n    \"digital transformation, big data analytics, artificial intelligence, blockchain, dan social computing\",\n    \"ekosistem bisnis digital yang inklusif dan berkelanjutan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Strategic Advancement for Key Digital Transformation Indonesia",
+  "bidang_fokus_en": "Social research forms the core of investigations dedicated to building an integrated digital business ecosystem that accelerates national digital transformation. Cutting-edge methodologies and information and telecommunication technologies drive these efforts, incorporating advanced approaches such as digital transformation, big data analytics, artificial intelligence, blockchain, and social computing. Additionally, the initiatives examine the implementation of digital technologies across business processes, governance, and public services to foster an inclusive, sustainable, and accelerated national economic transformation through strategic multi-stakeholder partnerships.",
+  "kata_kunci_en": "social research; digital transformation; big data analytics; artificial intelligence; blockchain; social computing; digital business ecosystem",
+  "cukup_informasi": true,
+  "bukti": [
+   "fokus pada pengembangan penelitian sosial",
+   "digital transformation, big data analytics, artificial intelligence, blockchain, dan social computing",
+   "ekosistem bisnis digital yang inklusif dan berkelanjutan"
+  ]
+ }
+}

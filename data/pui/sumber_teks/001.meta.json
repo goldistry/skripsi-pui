@@ -1,0 +1,23 @@
+{
+ "no": 1,
+ "hash_spesifikasi": "115b3d28177fdbc8bbc724c81bed538e",
+ "status_akses": "ok",
+ "kata_total": 1063,
+ "sumber": [
+  {
+   "sumber": "https://id.wikipedia.org/wiki/Pusat_Studi_Satwa_Primata",
+   "jenis": "url",
+   "http": 200,
+   "kata": 903,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://www.ipb.ac.id/page/pssp/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 145,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:33:33"
+}

@@ -1,6 +1,12 @@
 """
-app/topic_modeling/nilai_ai.py   v1.0 (27 Okt 2026)
+app/topic_modeling/nilai_ai.py   v1.3 (10 Nov 2026: + folder=tahapC_e5 (tahap C di ruang E5); v1.2: + folder=tahapE;
+                                  v1.1 3 Nov 2026)
 (sefolder dengan analisis_embedding.py; jalankan SETELAH  python analisis_embedding.py sendiri)
+
+v1.1: argumen folder=tahapC -> menilai file buta tahap C (HDBSCAN vs K-Means; dibuat  python tahap_c.py jalankan).
+      Tanpa argumen folder = uji embedding seperti v1.0 (tidak berubah).
+      Contoh:  python nilai_ai.py folder=tahapC
+               python nilai_ai.py folder=tahapC model=<nama-model-lain>
 
 Penilai AI untuk penilaian manual uji embedding (desain gabungan buta). Membaca file BUTA
 seleksi/sendiri/sesi1/nilai_topik (semua topik semua kandidat dicampur acak, tanpa kode kandidat, tanpa jumlah
@@ -55,8 +61,17 @@ def find_base_dir(start: Path) -> Path:
 BASE_DIR = find_base_dir(Path(__file__).resolve())
 load_dotenv(dotenv_path=BASE_DIR / ".env")
 
-DIR_SENDIRI = BASE_DIR / "data" / "topik" / "grid_embedding" / "seleksi" / "sendiri"
+FOLDER_PENILAIAN = {
+    "embedding": BASE_DIR / "data" / "topik" / "grid_embedding" / "seleksi" / "sendiri",   # uji embedding (v1.0)
+    "tahapC": BASE_DIR / "data" / "topik" / "tahapC",                                     # HDBSCAN vs K-Means
+    "tahapE": BASE_DIR / "data" / "topik" / "tahapE",                                     # SPECTER2 vs E5 (v1.2)
+    "tahapC_e5": BASE_DIR / "data" / "topik" / "tahapC_e5",                               # tahap C ruang E5 (v1.3)
+}
+FOLDER = "embedding"                   # diganti lewat argumen folder=...
+DIR_SENDIRI = FOLDER_PENILAIAN[FOLDER]
 DIR_SESI1 = DIR_SENDIRI / "sesi1"
+SKRIP_ASAL = {"embedding": "analisis_embedding.py", "tahapC": "tahap_c.py", "tahapE": "tahap_c.py banding=embedding",
+              "tahapC_e5": "tahap_c.py ruang=e5"}
 
 MODEL_NAME = "gemini-3.5-flash-lite"   # penilai 1; penilai 2 lewat argumen model=...
 THINKING_LEVEL = "medium"              # None = tanpa thinking_config (kalau model menolak, otomatis dimatikan)
@@ -66,7 +81,7 @@ SLEEP_BETWEEN_CALLS = 4.5
 SAVE_EVERY_N = 10
 TUNGGU_LIMIT_MENIT = 65
 MAKS_PUTARAN_LIMIT = 5
-MAKS_SIBUK = 4
+MAKS_SIBUK = 10
 KOLOM_ISI = ["kata_kunci", "prodi_teratas", "judul_khas", "judul_acak"]
 
 SYSTEM_PROMPT = """Kamu menilai kualitas topik riset hasil pengelompokan otomatis publikasi dosen sebuah universitas.
@@ -269,7 +284,8 @@ def baca_input() -> pd.DataFrame:
             if kurang:
                 raise SystemExit(f"{f}: kolom {kurang} tidak ada.")
             return t[["id"] + KOLOM_ISI].copy()          # kolom nilai/catatan peneliti (kalau ada) diabaikan
-    raise SystemExit(f"File buta belum ada di {DIR_SESI1} -> jalankan  python analisis_embedding.py sendiri  dulu.")
+    raise SystemExit(f"File buta belum ada di {DIR_SESI1} -> jalankan  python {SKRIP_ASAL[FOLDER]} "
+                     f"{'sendiri' if FOLDER == 'embedding' else 'jalankan'}  dulu.")
 
 
 def sidik(df: pd.DataFrame) -> str:
@@ -284,7 +300,8 @@ def tulis_aturan(model):
     f = DIR_SENDIRI / "aturan_tambahan_ai.txt"
     if not f.exists():
         teks = (f"TAMBAHAN aturan keputusan (penilai AI), ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM hasil penilai AI\n"
-                f"pertama keluar. Menggantikan butir A dan C di aturan_tambahan_sendiri.txt; butir lain tetap.\n\n"
+                + ("pertama keluar. Menggantikan butir A dan C di aturan_tambahan_sendiri.txt; butir lain tetap.\n\n"
+                   if FOLDER == "embedding" else "pertama keluar. Berlaku bersama aturan_tahapC.txt.\n\n") +
                 f"A'. Penilai: model bahasa (AI) lewat API, karena penilai manusia lain tidak tersedia. Penilai 1 = {model}.\n"
                 f"    Penilai 2 (kalau ada) = model lain dengan prompt yang sama; dicatat di bawah saat dimulai.\n"
                 f"B'. Input = file gabungan buta yang sama dengan penilai manusia (sesi1/nilai_topik). Satu panggilan API per\n"
@@ -292,10 +309,10 @@ def tulis_aturan(model):
                 f"C'. Prompt sistem tetap (lihat di bawah); thinking_level={THINKING_LEVEL}; temperature="
                 f"{'bawaan model' if TEMPERATURE is None else TEMPERATURE}. Setiap topik dinilai {ULANGAN}x; nilai\n"
                 f"    yang dipakai = ulangan 1, ulangan lain hanya untuk konsistensi model.\n"
-                f"D'. Validasi: peneliti menilai sampel acak topik (MODE 'validasi') TANPA melihat nilai AI. Kesepakatan\n"
+                f"D'. Validasi: peneliti menilai sampel acak topik ({SKRIP_ASAL[FOLDER]} validasi) TANPA melihat nilai AI. Kesepakatan\n"
                 f"    peneliti vs AI dan antar-AI (Krippendorff's alpha ordinal, kappa berbobot kuadratik) dilaporkan;\n"
                 f"    aturan 7 (alpha < 0,4 -> seri) memakai alpha gabungan semua penilai.\n"
-                f"E'. Skor per kandidat = rata-rata skor penilai AI. Hasil yang sudah keluar tidak dihapus/diulang untuk\n"
+                f"E'. Skor per kandidat/metode = rata-rata skor penilai AI. Hasil yang sudah keluar tidak dihapus/diulang untuk\n"
                 f"    mendapat hasil lain; hanya topik yang GAGAL dinilai yang dilanjutkan.\n"
                 f"F'. Keterbatasan (dilaporkan): penilai AI bukan pengganti penuh penilaian pakar; kesesuaiannya dengan\n"
                 f"    manusia hanya diperiksa pada sampel validasi.\n\n"
@@ -325,12 +342,18 @@ def simpan(hasil: pd.DataFrame, f_out: Path):
 # 3. MAIN
 # ─────────────────────────────────────────────
 def baca_argumen():
-    global MODEL_NAME
+    global MODEL_NAME, FOLDER, DIR_SENDIRI, DIR_SESI1
     for x in sys.argv[1:]:
         if x.startswith("model="):
             MODEL_NAME = x[len("model="):].strip()
+        elif x.startswith("folder="):
+            FOLDER = x[len("folder="):].strip()
+            if FOLDER not in FOLDER_PENILAIAN:
+                raise SystemExit(f"folder={FOLDER} tidak dikenal (pilihan: {', '.join(FOLDER_PENILAIAN)})")
+            DIR_SENDIRI = FOLDER_PENILAIAN[FOLDER]
+            DIR_SESI1 = DIR_SENDIRI / "sesi1"
         else:
-            raise SystemExit(f"Argumen tidak dikenal: {x} (pakai: [model=<nama-model>])")
+            raise SystemExit(f"Argumen tidak dikenal: {x} (pakai: [folder=tahapC|tahapE|tahapC_e5] [model=<nama-model>])")
 
 
 def ringkas(hasil: pd.DataFrame):
@@ -356,7 +379,8 @@ def ringkas(hasil: pd.DataFrame):
 def main():
     baca_argumen()
     if not (DIR_SENDIRI / "_kunci_sendiri").exists():
-        raise SystemExit("File gabungan belum dibuat -> jalankan  python analisis_embedding.py sendiri  dulu.")
+        raise SystemExit(f"File gabungan belum dibuat di {DIR_SENDIRI} -> jalankan  python {SKRIP_ASAL[FOLDER]} "
+                         f"{'sendiri' if FOLDER == 'embedding' else 'jalankan'}  dulu.")
     inp = baca_input()
     out_dir = DIR_SENDIRI / nama_folder(MODEL_NAME)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -390,6 +414,7 @@ def main():
     kol = [("nilai", "catatan")] + ([("nilai_ulang", "catatan_ulang")] if ULANGAN >= 2 else [])
     todo = [(i, u) for u, (kn, _) in enumerate(kol, start=1) for i in hasil.index
             if hasil.at[i, kn] not in ("1", "2", "3")]
+    print(f"Folder : {FOLDER} ({DIR_SENDIRI})")
     print(f"Penilai: {MODEL_NAME} | {len(inp)} topik x {ULANGAN} ulangan | belum dinilai: {len(todo)}")
     print(f"Output : {f_out}")
     if not todo:
@@ -440,7 +465,7 @@ def main():
     elif sisa:
         print("Ada topik yang gagal dinilai -> jalankan ulang skrip ini untuk melanjutkan.")
     else:
-        print("Selesai. Berikutnya: python analisis_embedding.py validasi  (kalau belum), isi, lalu cek & rekap.\n"
+        print(f"Selesai. Berikutnya: python {SKRIP_ASAL[FOLDER]} validasi  (kalau belum), isi, lalu cek & rekap.\n"
               "JANGAN membuka nilai_topik.csv penilai AI sebelum sampel validasi selesai kamu isi.")
 
 

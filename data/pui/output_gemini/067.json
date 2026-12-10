@@ -1,0 +1,22 @@
+{
+ "no": 67,
+ "hash_input": "d241da4632fd8e9dabaedaa71211b030",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:14:29",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Intelligent Sensing-IoT Research Center\",\n  \"bidang_fokus_en\": \"The research focuses on the development of intelligent sensing and Internet of Things systems to support economic, environmental, social, and human sustainability dimensions. Intelligent sensing technology gathers data from various physical phenomena and transforms it into critical and accurate information. The technological framework integrates physical sensors, data collection platforms like wireless sensor networks, intelligent processing technologies such as artificial intelligence, and information systems including monitoring dashboards and decision support systems. The four core competencies encompass sensor device development, data collection platforms, intelligent processors, and information systems aimed at driving technological advancement and addressing contemporary industrial challenges.\",\n  \"kata_kunci_en\": \"intelligent sensing; IoT; Wireless Sensor Network; Artificial Intelligence; Decision Support System\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan sistem intelligent sensing dan IoT\",\n    \"teknologi yang mengumpulkan data dari berbagai fenomena fisik\",\n    \"pengembangan perangkat sensor, platform pengumpul data, pengolah cerdas, dan sistem informasi\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Intelligent Sensing-IoT Research Center",
+  "bidang_fokus_en": "The research focuses on the development of intelligent sensing and Internet of Things systems to support economic, environmental, social, and human sustainability dimensions. Intelligent sensing technology gathers data from various physical phenomena and transforms it into critical and accurate information. The technological framework integrates physical sensors, data collection platforms like wireless sensor networks, intelligent processing technologies such as artificial intelligence, and information systems including monitoring dashboards and decision support systems. The four core competencies encompass sensor device development, data collection platforms, intelligent processors, and information systems aimed at driving technological advancement and addressing contemporary industrial challenges.",
+  "kata_kunci_en": "intelligent sensing; IoT; Wireless Sensor Network; Artificial Intelligence; Decision Support System",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan sistem intelligent sensing dan IoT",
+   "teknologi yang mengumpulkan data dari berbagai fenomena fisik",
+   "pengembangan perangkat sensor, platform pengumpul data, pengolah cerdas, dan sistem informasi"
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+﻿dasar,selisih_rata2_K-Means_min_HDBSCAN,selisih_pct_nilai1_K-Means_min_HDBSCAN,alpha_semua,keputusan
+gabungan penilai AI (PENENTU),-0.078,1.5,0.591,seri -> HDBSCAN (aturan seri)
+ai_claude saja (pembanding),-0.05,3.0,,seri -> HDBSCAN (aturan seri)
+ai_gemini-3.5-flash-lite saja (pembanding),-0.106,0.0,,seri -> HDBSCAN (aturan seri)

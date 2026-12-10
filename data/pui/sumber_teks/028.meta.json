@@ -1,0 +1,16 @@
+{
+ "no": 28,
+ "hash_spesifikasi": "81a6eeba5f30ab3bdaa32d89543fe756",
+ "status_akses": "ok",
+ "kata_total": 1309,
+ "sumber": [
+  {
+   "sumber": "https://piat.ugm.ac.id/?p=316",
+   "jenis": "url",
+   "http": 200,
+   "kata": 1301,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:21"
+}

@@ -1,0 +1,22 @@
+{
+ "no": 12,
+ "hash_input": "fd011e4ffc2d37d710f4ac060d9d944e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:06:00",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Microelectronics Center\",\n  \"bidang_fokus_en\": \"Research activities concentrate on the exploration and development of microelectronic systems, electronic materials, and advanced electronic instrumentation utilizing computer-aided design tools. Core investigations involve digital and analog integrated circuits, radio frequency integrated circuits, device technology, and embedded systems. Specific areas encompass electronic system architecture design, very-large-scale integration design, hardware-software co-design, and algorithm optimization for hardware implementation. Furthermore, the studies target advanced applications including baseband chips for wireless communication, smart cards, security engines, wireless sensor networks, and silicon nanowires.\",\n  \"kata_kunci_en\": \"Microelectronic System; Application Specific Integrated Circuits (ASIC); System-on-a-Chip (SoC); Digital ICs; Analog ICs; VLSI design; Embedded Systems\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Design and Implementation of Application Specific Integrated Circuits (ASIC)\",\n    \"Digital ICs, Analog ICs, IC processing, RF ICs\",\n    \"VLSI design, hardware-software co-design\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Microelectronics Center",
+  "bidang_fokus_en": "Research activities concentrate on the exploration and development of microelectronic systems, electronic materials, and advanced electronic instrumentation utilizing computer-aided design tools. Core investigations involve digital and analog integrated circuits, radio frequency integrated circuits, device technology, and embedded systems. Specific areas encompass electronic system architecture design, very-large-scale integration design, hardware-software co-design, and algorithm optimization for hardware implementation. Furthermore, the studies target advanced applications including baseband chips for wireless communication, smart cards, security engines, wireless sensor networks, and silicon nanowires.",
+  "kata_kunci_en": "Microelectronic System; Application Specific Integrated Circuits (ASIC); System-on-a-Chip (SoC); Digital ICs; Analog ICs; VLSI design; Embedded Systems",
+  "cukup_informasi": true,
+  "bukti": [
+   "Design and Implementation of Application Specific Integrated Circuits (ASIC)",
+   "Digital ICs, Analog ICs, IC processing, RF ICs",
+   "VLSI design, hardware-software co-design"
+  ]
+ }
+}

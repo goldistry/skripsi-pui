@@ -1,0 +1,14 @@
+Aturan kriteria Tren Minat Riset, ditulis 2026-11-10 20:47 SEBELUM data OpenAlex diambil.
+
+1. Sumber: OpenAlex. Topik pembanding = primary_topic OpenAlex dari paper UKP (bukan kata kunci).
+2. Periode 2021-2025; jenis karya article|review|book-chapter (pembilang dan pembagi sama).
+3. Porsi = (jumlah publikasi topik + 0,5) / jumlah seluruh publikasi pada tahun yang sama.
+   Pertumbuhan = kemiringan regresi kuadrat terkecil ln(porsi) terhadap tahun.
+4. Tren topik UKP = rata-rata pertumbuhan topik OpenAlex, dibobot jumlah paper UKP di tiap topik OpenAlex.
+   Yang dipakai: paper RISET dengan topik akhir (termasuk outlier & tanpa abstrak yang ditempel).
+   Tidak dipakai: paper dikecualikan (tipe bukan penelitian, jurnal mahasiswa, salah atribusi/duplikat)
+   dan PkM (laporan pengabdian, bukan arah riset). Paper tanpa primary_topic tidak ikut; cakupannya
+   dilaporkan per topik.
+5. Skor utama = GLOBAL. Indonesia (authorships.countries:ID) = analisis sensitivitas;
+   dilaporkan bila peringkat kandidat teratas berubah. Skor dinormalisasi peringkat (persentil) sebelum AHP.
+6. Hasil tidak diulang dengan pengaturan lain untuk mendapat hasil berbeda.

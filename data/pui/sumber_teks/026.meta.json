@@ -1,0 +1,15 @@
+{
+ "no": 26,
+ "hash_spesifikasi": "b1a019a397eada528962954f3fb36469",
+ "status_akses": "ok",
+ "kata_total": 641,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/026_undip_Membran Research Centre for Waste-Water Treatment.txt",
+   "jenis": "file_lokal",
+   "kata": 629,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:13"
+}

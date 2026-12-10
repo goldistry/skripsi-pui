@@ -1,0 +1,7 @@
+﻿penilai,metode,untuk_skor,n_topik,nilai_rata2_terbobot,pct_topik_nilai3,pct_topik_nilai1
+ai_claude,HDBSCAN,True,36,2.689,63.9,0.0
+ai_claude,K-Means,True,36,2.683,72.2,5.6
+ai_gemini-3.5-flash-lite,HDBSCAN,True,36,2.81,69.4,2.8
+ai_gemini-3.5-flash-lite,K-Means,True,36,2.804,77.8,5.6
+peneliti_validasi,HDBSCAN,False,10,2.36,50.0,0.0
+peneliti_validasi,K-Means,False,10,2.684,70.0,0.0

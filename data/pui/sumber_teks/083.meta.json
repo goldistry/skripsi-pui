@@ -1,0 +1,23 @@
+{
+ "no": 83,
+ "hash_spesifikasi": "692fbc040a54527e5d3b39efdb09648b",
+ "status_akses": "ok",
+ "kata_total": 763,
+ "sumber": [
+  {
+   "sumber": "https://senibudaya.unesa.ac.id/post/puisbm-wajah-baru-pui-seni-budaya-unesa-siap-menyebarluaskan-warisan-nusantara",
+   "jenis": "url",
+   "http": 200,
+   "kata": 340,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://jatim.antaranews.com/berita/978828/unesa-raih-pengakuan-kemendiktisaintek-atas-tiga-bidang-unggulan",
+   "jenis": "url",
+   "http": 200,
+   "kata": 390,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:41"
+}

@@ -1,0 +1,5 @@
+﻿umap_dim,n_topik,outlier_pct,topik_terbesar_pct,lolos_seed42,n_seed_lolos,ami_rata2,ami_min,pct_topik_muncul_ulang,n_topik_min,n_topik_maks,c_v,c_npmi,diversity,detik,kandidat_pindah
+32,42,18.3,11.0,True,5,0.8522,0.8323,81.0,37,42,0.5684,0.0126,0.9542,13,False
+50,36,16.0,10.9,True,5,0.8543,0.8291,91.0,36,46,0.5702,0.0162,0.9443,12,False
+64,34,10.7,16.8,True,5,0.8249,0.7635,77.9,34,47,0.5656,0.023,0.9552,117,False
+100,39,15.8,11.2,True,5,0.8478,0.8179,81.4,37,45,0.5665,0.0036,0.9636,113,False

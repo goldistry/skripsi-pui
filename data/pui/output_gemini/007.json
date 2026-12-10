@@ -1,0 +1,23 @@
+{
+ "no": 7,
+ "hash_input": "c79357690c0368a5059817b3e8903d89",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:05:13",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Ma Chung Research Center for Photosynthetic Pigments\",\n  \"bidang_fokus_en\": \"Research focuses on exploring and discovering natural pigments as active materials and pigment-protein complexes. Investigations involve metabolomics, structural analysis, photobiology, and photochemistry, alongside chemical modification and integration with metal nanoparticles, semiconductor nanocrystals, smart nanocomposites, and catalysts to optimize light absorption. Fundamental findings are applied to develop functional food colorants, health supplements, light-harvesting materials for solar energy, photometric plant chlorophyll detection devices, and seaweed-derived products. Additionally, the scope extends to multispectral satellite and unmanned aerial vehicle remote sensing to construct vegetation databases supporting sustainable ecological agriculture and mangrove forestry.\",\n  \"kata_kunci_en\": \"pigments; metabolomics; photobiology; photochemistry; nanocomposites; solar energy; remote sensing\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"focus research on the field of pigments as active materials\",\n    \"exploration, discovery and determination of pigments, including metabolomics\",\n    \"develop the pigments for use as functional food colorants\",\n    \"multispectral satellite and UAV remote sensing\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Ma Chung Research Center for Photosynthetic Pigments",
+  "bidang_fokus_en": "Research focuses on exploring and discovering natural pigments as active materials and pigment-protein complexes. Investigations involve metabolomics, structural analysis, photobiology, and photochemistry, alongside chemical modification and integration with metal nanoparticles, semiconductor nanocrystals, smart nanocomposites, and catalysts to optimize light absorption. Fundamental findings are applied to develop functional food colorants, health supplements, light-harvesting materials for solar energy, photometric plant chlorophyll detection devices, and seaweed-derived products. Additionally, the scope extends to multispectral satellite and unmanned aerial vehicle remote sensing to construct vegetation databases supporting sustainable ecological agriculture and mangrove forestry.",
+  "kata_kunci_en": "pigments; metabolomics; photobiology; photochemistry; nanocomposites; solar energy; remote sensing",
+  "cukup_informasi": true,
+  "bukti": [
+   "focus research on the field of pigments as active materials",
+   "exploration, discovery and determination of pigments, including metabolomics",
+   "develop the pigments for use as functional food colorants",
+   "multispectral satellite and UAV remote sensing"
+  ]
+ }
+}

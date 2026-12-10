@@ -1,0 +1,29 @@
+Aturan tahap C (HDBSCAN vs K-Means), ditulis 2026-11-08 19:48 SEBELUM hasil keluar.
+
+1. Ruang: SPECTER2 -> UMAP nn15 d50 (sama dengan tahap B), seed 42.
+   HDBSCAN = HDBSCAN mcs=10 ms=5 (keputusan tahap B).
+   K-Means = k-means++ (n_init 10), k = jumlah topik HDBSCAN di seed 42.
+2. Kondisi akhir: outlier HDBSCAN ditempel ke topik terdekat bila kemiripan cosine (ruang SPECTER2 768 d)
+   >= persentil 10 kemiripan anggota asli ke centroid topiknya (sama dengan MODE final).
+   Sisanya tetap tanpa topik dan persentasenya dilaporkan. K-Means memasukkan semua paper ke topik.
+3. Penentu = penilaian buta per topik dengan rubrik 1/2/3 yang sama dengan uji embedding. Topik kedua metode
+   dicampur acak dalam satu file, tanpa kode metode dan tanpa jumlah paper.
+   Penilai: penilai AI (Gemini lewat nilai_ai.py; Claude lewat chat) + validasi peneliti pada
+   20 topik acak (10 per metode) tanpa melihat nilai AI.
+   Skor per metode = rata-rata antar-penilai AI dari: rata-rata nilai terbobot jumlah paper, dan % topik
+   bernilai 1. Sampel validasi hanya untuk kesepakatan, bukan skor.
+4. SERI kalau |selisih rata-rata| < 0.2 DAN |selisih % nilai 1| < 5 poin -> HDBSCAN
+   (bisa membiarkan paper yang tidak cocok ke topik mana pun tetap tanpa topik, sehingga topik tidak
+   tercampur paper yang dipaksa masuk).
+   - rata-rata lebih tinggi >= 0.2 -> metode itu lebih baik, kecuali % nilai 1-nya juga lebih tinggi
+     >= 5 poin (bertentangan -> dibahas dengan pembimbing);
+   - rata-rata seri tetapi % nilai 1 lebih rendah >= 5 poin -> metode itu lebih baik.
+   Krippendorff's alpha ordinal semua penilai (AI + validasi) < 0.4 -> kesepakatan lemah, hasil
+   dianggap seri.
+5. Metrik otomatis (C_v, NPMI, diversity, silhouette, ukuran topik, kohesi) dan konsistensi 5 seed UMAP
+   (AMI terhadap seed 42; % topik muncul ulang = Jaccard >= 0.5) DILAPORKAN, tidak menentukan:
+   C_v cenderung lebih tinggi untuk topik lebar, silhouette memihak klaster bulat (bentuk K-Means), dan K-Means
+   dengan k tetap tidak setara dengan HDBSCAN yang jumlah topiknya ikut berubah antar-seed.
+   Di uji seed, paper yang tetap tanpa topik dihitung sebagai satu label (sama dengan tahap B); K-Means
+   memakai random_state = seed itu.
+6. Hasil yang sudah keluar tidak diulang dengan pengaturan lain untuk mendapat hasil berbeda.

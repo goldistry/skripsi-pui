@@ -1,0 +1,15 @@
+{
+ "no": 29,
+ "hash_spesifikasi": "e2c65cf7ce6f43362032978f565a87d0",
+ "status_akses": "ok",
+ "kata_total": 384,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/029_unpad_Inovasi Pelayanan Kefarmasian.txt",
+   "jenis": "file_lokal",
+   "kata": 376,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:21"
+}

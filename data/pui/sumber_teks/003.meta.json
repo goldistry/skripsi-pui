@@ -1,0 +1,22 @@
+{
+ "no": 3,
+ "hash_spesifikasi": "8a7411056b6a92133872614406f62a6a",
+ "status_akses": "ok",
+ "kata_total": 642,
+ "sumber": [
+  {
+   "sumber": "https://sbrc.ipb.ac.id/profile/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 393,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/003_IPB_Pusat Penelitian Surfaktan dan Bioenergi.txt",
+   "jenis": "file_lokal",
+   "kata": 232,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:33:40"
+}

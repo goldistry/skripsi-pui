@@ -1,0 +1,23 @@
+{
+ "no": 63,
+ "hash_input": "5c9f374af64f68f8ef28199ece12276a",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:13:53",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Indonesian Porang Research and Development\",\n  \"bidang_fokus_en\": \"Research focuses on the comprehensive multidisciplinary exploration of porang commodities, spanning from upstream cultivation practices to downstream processing technologies. Investigations prioritize the optimization of tuber quality through proper agricultural treatments and the extraction of glucomannan flour. Furthermore, studies develop various derivative food products such as bakso, sausages, and ice cream, alongside innovative health-oriented applications like glucomannan-based hydrolysates designed to support food security and mitigate inflammatory responses associated with viral infections.\",\n  \"kata_kunci_en\": \"porang; cultivation; glucomannan; flour; derivative products; food security; processing\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Penelitian dan pengkajian terhadap komoditas porang\",\n    \"tepung porang yang memiliki kandungan glukomanan\",\n    \"inovasi produk turunan porang\",\n    \"budidaya porang harus dilakukan dengan baik\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Indonesian Porang Research and Development",
+  "bidang_fokus_en": "Research focuses on the comprehensive multidisciplinary exploration of porang commodities, spanning from upstream cultivation practices to downstream processing technologies. Investigations prioritize the optimization of tuber quality through proper agricultural treatments and the extraction of glucomannan flour. Furthermore, studies develop various derivative food products such as bakso, sausages, and ice cream, alongside innovative health-oriented applications like glucomannan-based hydrolysates designed to support food security and mitigate inflammatory responses associated with viral infections.",
+  "kata_kunci_en": "porang; cultivation; glucomannan; flour; derivative products; food security; processing",
+  "cukup_informasi": true,
+  "bukti": [
+   "Penelitian dan pengkajian terhadap komoditas porang",
+   "tepung porang yang memiliki kandungan glukomanan",
+   "inovasi produk turunan porang",
+   "budidaya porang harus dilakukan dengan baik"
+  ]
+ }
+}

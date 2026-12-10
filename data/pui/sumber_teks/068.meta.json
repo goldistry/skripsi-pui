@@ -1,0 +1,22 @@
+{
+ "no": 68,
+ "hash_spesifikasi": "64ba5b7fd0b11a6c529e9ec5468b93a8",
+ "status_akses": "ok",
+ "kata_total": 1211,
+ "sumber": [
+  {
+   "sumber": "https://sdgscenter.unesa.ac.id/post/serc-unesa-himpun-pakar-dunia-nutrimove-2025-bahas-masa-depan-sport-science#gsc.tab=0",
+   "jenis": "url",
+   "http": 200,
+   "kata": 571,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/068_universitas negeri surabaya_Sport & Exercise Research Center (SERC).txt",
+   "jenis": "file_lokal",
+   "kata": 606,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:42"
+}

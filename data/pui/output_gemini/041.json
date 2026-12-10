@@ -1,0 +1,22 @@
+{
+ "no": 41,
+ "hash_input": "abb45451ad2f1bd533e50c93876cbf05",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:10:21",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for HIV-AIDS Research (PPH) Center of Excellence for Health Policy and Social Innovation\",\n  \"bidang_fokus_en\": \"Addressing issues related to HIV, AIDS, and substance addiction through comprehensive policy and social-behavioral research. Key investigations encompass reproductive health, reproductive and sexual education, mental health, and the active participation of civil society in health sector development. By generating inclusive scientific evidence, the research aims to provide vital recommendations for the formulation of equitable health policies and programs, with a particular focus on marginalized groups and public health advancement.\",\n  \"kata_kunci_en\": \"HIV; AIDS; reproductive health; mental health; health policy; social behavior\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"penelitian kebijakan dan sosial perilaku tentang HIV dan AIDS\",\n    \"kesehatan reproduksi, pendidikan reproduksi dan seksual, kesehatan mental\",\n    \"berpihak pada kelompok termarjinalkan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for HIV-AIDS Research (PPH) Center of Excellence for Health Policy and Social Innovation",
+  "bidang_fokus_en": "Addressing issues related to HIV, AIDS, and substance addiction through comprehensive policy and social-behavioral research. Key investigations encompass reproductive health, reproductive and sexual education, mental health, and the active participation of civil society in health sector development. By generating inclusive scientific evidence, the research aims to provide vital recommendations for the formulation of equitable health policies and programs, with a particular focus on marginalized groups and public health advancement.",
+  "kata_kunci_en": "HIV; AIDS; reproductive health; mental health; health policy; social behavior",
+  "cukup_informasi": true,
+  "bukti": [
+   "penelitian kebijakan dan sosial perilaku tentang HIV dan AIDS",
+   "kesehatan reproduksi, pendidikan reproduksi dan seksual, kesehatan mental",
+   "berpihak pada kelompok termarjinalkan"
+  ]
+ }
+}

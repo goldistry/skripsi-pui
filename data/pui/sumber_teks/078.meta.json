@@ -1,0 +1,30 @@
+{
+ "no": 78,
+ "hash_spesifikasi": "dc7e0e35219d58d5a42aec7c01980b34",
+ "status_akses": "ok",
+ "kata_total": 509,
+ "sumber": [
+  {
+   "sumber": "https://dacrc.ners.unair.ac.id/vision-mission/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 74,
+   "status": "tipis"
+  },
+  {
+   "sumber": "https://dacrc.ners.unair.ac.id/?p=1131",
+   "jenis": "url",
+   "http": 200,
+   "kata": 74,
+   "status": "tipis"
+  },
+  {
+   "sumber": "https://dacrc.ners.unair.ac.id/?p=2080",
+   "jenis": "url",
+   "http": 200,
+   "kata": 334,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:47:19"
+}

@@ -1,0 +1,29 @@
+{
+ "no": 61,
+ "hash_spesifikasi": "dd275e8eb421fb43340bb9256941360d",
+ "status_akses": "ok",
+ "kata_total": 668,
+ "sumber": [
+  {
+   "sumber": "https://cgant-unej.id/misi-cgant/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 170,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://atlantis-press.com/proceedings/iccgant-22/preface",
+   "jenis": "url",
+   "http": 200,
+   "kata": 364,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/061_Universitas Jember_Kombinatorika dan Graf.txt",
+   "jenis": "file_lokal",
+   "kata": 109,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T21:28:38"
+}

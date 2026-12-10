@@ -1,0 +1,23 @@
+{
+ "no": 43,
+ "hash_spesifikasi": "fbe2178969ed2afb1d6304631c9bf660",
+ "status_akses": "ok",
+ "kata_total": 599,
+ "sumber": [
+  {
+   "sumber": "https://javanologi.uns.ac.id/en/1928-2/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 118,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://javanologi.uns.ac.id/en/homepage-en/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 463,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:11"
+}

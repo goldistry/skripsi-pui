@@ -1,10 +1,38 @@
-﻿skripsi/
+﻿# === Rahasia & environment ===
+.env
 .venv/
 .venv-eval/
 venv/
 env/
-.env
+
+# === Cache Python ===
+__pycache__/
+*.pyc
+*.bak*
+
+# === Folder lokal ===
+skripsi/
 data/cache/
+
+# === File besar / hasil antara (bisa dibuat ulang dari kode) ===
+*.npy
 *.npz
-*.dll
+*.safetensors
+*.zip
+umap_*
+intip_*
+nn*_HDBSCAN*
+log_*.txt
+*.log
+nama_topik_2026*
+
+# === Dokumen & binari ===
 *.pdf
+*.dll
+*.docx
+~$*
+
+# === Sampah OS ===
+Thumbs.db
+desktop.ini
+.DS_Store

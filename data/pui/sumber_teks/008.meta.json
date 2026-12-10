@@ -1,0 +1,23 @@
+{
+ "no": 8,
+ "hash_spesifikasi": "696e5d5f19dcd84ec3bbd016ea135b08",
+ "status_akses": "ok",
+ "kata_total": 1192,
+ "sumber": [
+  {
+   "sumber": "https://tdmrc.usk.ac.id/geohazards-mitigation/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 689,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://sites.google.com/unsyiah.ac.id/sdgs13climateaction/research-center",
+   "jenis": "url",
+   "http": 200,
+   "kata": 484,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:12"
+}

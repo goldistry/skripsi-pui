@@ -1,0 +1,30 @@
+{
+ "no": 6,
+ "hash_spesifikasi": "7d058b6a35be3bbe350f9f9ba73d3b3c",
+ "status_akses": "ok",
+ "kata_total": 1269,
+ "sumber": [
+  {
+   "sumber": "https://phlb.ulm.ac.id/sejarah/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 830,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://phlb.ulm.ac.id/visi-misi/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 64,
+   "status": "tipis"
+  },
+  {
+   "sumber": "https://kalsel.antaranews.com/berita/388038/ulm-kelola-629-hektare-mangrove-kembangkan-hutan-pendidikan-lahan-basah",
+   "jenis": "url",
+   "http": 200,
+   "kata": 343,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:02"
+}

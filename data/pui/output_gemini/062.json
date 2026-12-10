@@ -1,0 +1,23 @@
+{
+ "no": 62,
+ "hash_input": "d1a15c78cb2ad0afbe711c8b7d86d90f",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:13:44",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Mangrove Center of Excellence\",\n  \"bidang_fokus_en\": \"The research focus centers on mangrove forest restoration, integrated management, and policy frameworks responding to climate change agreements. Key activities involve technological innovation and community empowerment to enhance coastal economic potential through mangrove tourism development. Furthermore, the initiatives emphasize formulating strategic policy briefs and recommendations to accelerate national mangrove rehabilitation efforts. By integrating ecological preservation with socio-economic development, the scientific scope addresses environmental risks and opportunities, supporting climate resilience and sustainable coastal ecosystem management.\",\n  \"kata_kunci_en\": \"mangrove forest restoration; mangrove forest management; mangrove tourism; climate change; policy brief; mangrove rehabilitation\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"restorasi hutan mangrove\",\n    \"pengelolaan hutan mangrove\",\n    \"wisata mangrove\",\n    \"policy brief restorasi hutan mangrove\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Mangrove Center of Excellence",
+  "bidang_fokus_en": "The research focus centers on mangrove forest restoration, integrated management, and policy frameworks responding to climate change agreements. Key activities involve technological innovation and community empowerment to enhance coastal economic potential through mangrove tourism development. Furthermore, the initiatives emphasize formulating strategic policy briefs and recommendations to accelerate national mangrove rehabilitation efforts. By integrating ecological preservation with socio-economic development, the scientific scope addresses environmental risks and opportunities, supporting climate resilience and sustainable coastal ecosystem management.",
+  "kata_kunci_en": "mangrove forest restoration; mangrove forest management; mangrove tourism; climate change; policy brief; mangrove rehabilitation",
+  "cukup_informasi": true,
+  "bukti": [
+   "restorasi hutan mangrove",
+   "pengelolaan hutan mangrove",
+   "wisata mangrove",
+   "policy brief restorasi hutan mangrove"
+  ]
+ }
+}

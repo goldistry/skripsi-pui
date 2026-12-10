@@ -1,0 +1,22 @@
+{
+ "no": 60,
+ "hash_input": "646b60c8a979bee0c521094474f548f4",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:28:05",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Technical and Vocational Education and Training Research Center (TVET RC)\",\n  \"bidang_fokus_en\": \"Research focuses on the transformation of vocational learning driven by digital technology and the COVID-19 pandemic, emphasizing blended and flexible learning delivery models. Investigations center on integrating pedagogical frameworks such as SAMR, TPACK, and the STEAMV approach to foster critical components like creativity, critical thinking, communication, and collaboration. Additionally, studies evaluate vocational teacher competencies—encompassing pedagogic, social, personality, and professional dimensions—to align educator readiness with evolving industry demands and independent learning paradigms, highlighting essential soft skills, managerial capabilities, and self-leadership for sustainable educational quality.\",\n  \"kata_kunci_en\": \"vocational learning; blended learning; digital technology; teacher competence; STEAMV approach; industry needs; soft skills\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Vocational Learning During and After the COVID-19 Pandemic\",\n    \"blended learning activities that combine online and offline learning experiences\",\n    \"pedagogic competence, social competence, personality competence, and professional competence\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Technical and Vocational Education and Training Research Center (TVET RC)",
+  "bidang_fokus_en": "Research focuses on the transformation of vocational learning driven by digital technology and the COVID-19 pandemic, emphasizing blended and flexible learning delivery models. Investigations center on integrating pedagogical frameworks such as SAMR, TPACK, and the STEAMV approach to foster critical components like creativity, critical thinking, communication, and collaboration. Additionally, studies evaluate vocational teacher competencies—encompassing pedagogic, social, personality, and professional dimensions—to align educator readiness with evolving industry demands and independent learning paradigms, highlighting essential soft skills, managerial capabilities, and self-leadership for sustainable educational quality.",
+  "kata_kunci_en": "vocational learning; blended learning; digital technology; teacher competence; STEAMV approach; industry needs; soft skills",
+  "cukup_informasi": true,
+  "bukti": [
+   "Vocational Learning During and After the COVID-19 Pandemic",
+   "blended learning activities that combine online and offline learning experiences",
+   "pedagogic competence, social competence, personality competence, and professional competence"
+  ]
+ }
+}

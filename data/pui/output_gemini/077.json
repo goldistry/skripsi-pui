@@ -1,0 +1,22 @@
+{
+ "no": 77,
+ "hash_input": "6363e2ddecc162aa7921cc2fab8aa945",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:16:19",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Sustainable Business Center of Excellence\",\n  \"bidang_fokus_en\": \"The research focus centers on integrating environmental, social, and governance (ESG) principles into national business strategies and corporate financial performance. Key areas of investigation encompass the alignment of climate-related risks and disclosures with corporate finance, the economic implications of biodiversity conservation, and the measurement of social inequalities against financial outcomes. Additional inquiries explore sustainable finance, carbon emissions management, circular economy models, corporate social responsibility, and governance frameworks to foster long-term sustainability and green economic transitions within the corporate sector.\",\n  \"kata_kunci_en\": \"ESG; climate-related financial disclosures; biodiversity; corporate governance; sustainable finance; carbon emissions; circular economy\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"menghubungkan praktik ESG dengan strategi bisnis nasional\",\n    \"menghubungkan kondisi dan risiko iklim dengan keuangan perusahaan\",\n    \"hubungan antara biodiversitas dan keuangan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Sustainable Business Center of Excellence",
+  "bidang_fokus_en": "The research focus centers on integrating environmental, social, and governance (ESG) principles into national business strategies and corporate financial performance. Key areas of investigation encompass the alignment of climate-related risks and disclosures with corporate finance, the economic implications of biodiversity conservation, and the measurement of social inequalities against financial outcomes. Additional inquiries explore sustainable finance, carbon emissions management, circular economy models, corporate social responsibility, and governance frameworks to foster long-term sustainability and green economic transitions within the corporate sector.",
+  "kata_kunci_en": "ESG; climate-related financial disclosures; biodiversity; corporate governance; sustainable finance; carbon emissions; circular economy",
+  "cukup_informasi": true,
+  "bukti": [
+   "menghubungkan praktik ESG dengan strategi bisnis nasional",
+   "menghubungkan kondisi dan risiko iklim dengan keuangan perusahaan",
+   "hubungan antara biodiversitas dan keuangan"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "no": 81,
+ "hash_spesifikasi": "0b28191905cf57a967f37dedf19b8475",
+ "status_akses": "ok",
+ "kata_total": 694,
+ "sumber": [
+  {
+   "sumber": "https://cospice.id/en/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 689,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:27"
+}

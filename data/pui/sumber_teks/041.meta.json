@@ -1,0 +1,16 @@
+{
+ "no": 41,
+ "hash_spesifikasi": "139cba5edab609c8766146a573d1987f",
+ "status_akses": "ok",
+ "kata_total": 548,
+ "sumber": [
+  {
+   "sumber": "https://pph.atmajaya.ac.id/tentang-kami/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 540,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:03"
+}

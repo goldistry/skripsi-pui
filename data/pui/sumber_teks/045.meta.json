@@ -1,0 +1,16 @@
+{
+ "no": 45,
+ "hash_spesifikasi": "b1ecdd0f30428e1f7779a30251b41799",
+ "status_akses": "ok",
+ "kata_total": 457,
+ "sumber": [
+  {
+   "sumber": "https://bbrc.itb.ac.id/puipt-nutrasetikal/profile-2/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 447,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:17"
+}

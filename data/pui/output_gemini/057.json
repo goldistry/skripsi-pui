@@ -1,0 +1,23 @@
+{
+ "no": 57,
+ "hash_input": "c9075d3afa1a5b1416f2d2b256634791",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:12:59",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Research Center on Global Emerging and Re-emerging Infectious Diseases\",\n  \"bidang_fokus_en\": \"Research centers on global emerging and re-emerging infectious diseases focus heavily on investigating viral and bacterial pathogens, tracing pathogen origins, and understanding transmission dynamics within human populations. Advanced methodologies such as bioinformatics analysis, phylogenetic techniques, and maximum clade credibility tree construction are integrated with epidemiological and social data to evaluate evolutionary histories and control the spread of infectious threats. Additional areas of investigation include zoonotic diseases, antimicrobial resistance, and the mechanisms driving the evolution of drug-resistant strains that complicate global public health responses.\",\n  \"kata_kunci_en\": \"emerging and re-emerging infectious diseases; bioinformatics; phylogenetic methods; transmission; zoonotic diseases; antimicrobial resistance; pathogen origins\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"trace the origin of pathogens\",\n    \"phylogenetic methods/techniques\",\n    \"zoonotic diseases that originate from animals\",\n    \"rapid evolution of viral and bacterial pathogens\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Research Center on Global Emerging and Re-emerging Infectious Diseases",
+  "bidang_fokus_en": "Research centers on global emerging and re-emerging infectious diseases focus heavily on investigating viral and bacterial pathogens, tracing pathogen origins, and understanding transmission dynamics within human populations. Advanced methodologies such as bioinformatics analysis, phylogenetic techniques, and maximum clade credibility tree construction are integrated with epidemiological and social data to evaluate evolutionary histories and control the spread of infectious threats. Additional areas of investigation include zoonotic diseases, antimicrobial resistance, and the mechanisms driving the evolution of drug-resistant strains that complicate global public health responses.",
+  "kata_kunci_en": "emerging and re-emerging infectious diseases; bioinformatics; phylogenetic methods; transmission; zoonotic diseases; antimicrobial resistance; pathogen origins",
+  "cukup_informasi": true,
+  "bukti": [
+   "trace the origin of pathogens",
+   "phylogenetic methods/techniques",
+   "zoonotic diseases that originate from animals",
+   "rapid evolution of viral and bacterial pathogens"
+  ]
+ }
+}

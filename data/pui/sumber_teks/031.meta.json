@@ -1,0 +1,15 @@
+{
+ "no": 31,
+ "hash_spesifikasi": "68c54f36d23e1afb7bb3706a7302e532",
+ "status_akses": "ok",
+ "kata_total": 258,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/031_universitas jember_PUI-PT Bioteknologi Tanaman Industri.txt",
+   "jenis": "file_lokal",
+   "kata": 247,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:27"
+}

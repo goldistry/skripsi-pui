@@ -1,0 +1,22 @@
+{
+ "no": 10,
+ "hash_input": "6a6d9d0be5bd5a58655bc72d917c7037",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T21:54:24",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Institute of Tropical Disease\",\n  \"bidang_fokus_en\": \"Research focuses on tropical and infectious diseases, particularly hepatitis, malaria, chronic diarrhea, perinatalogy, dengue, influenza, tuberculosis, and HIV. Investigations encompass basic and applied sciences, integrating microbiology, clinical virology, infectious disease control, pathology, and therapeutics. Methodological approaches involve molecular biology, genetics, and molecular epidemiology to understand etiology, pathophysiology, and disease transmission. Furthermore, studies extend to the development of bioproducts and advanced diagnostic reference services utilizing modern technology to address public health needs and support disease prevention strategies in tropical regions.\",\n  \"kata_kunci_en\": \"hepatitis; malaria; molecular biology; molecular epidemiology; bioproduct; tuberculosis; HIV\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"hepatitis, malaria, chronic diarrhea and perinatalogy\",\n    \"molecular biology, and genetics\",\n    \"Bio-product is the ITD featured intent\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Institute of Tropical Disease",
+  "bidang_fokus_en": "Research focuses on tropical and infectious diseases, particularly hepatitis, malaria, chronic diarrhea, perinatalogy, dengue, influenza, tuberculosis, and HIV. Investigations encompass basic and applied sciences, integrating microbiology, clinical virology, infectious disease control, pathology, and therapeutics. Methodological approaches involve molecular biology, genetics, and molecular epidemiology to understand etiology, pathophysiology, and disease transmission. Furthermore, studies extend to the development of bioproducts and advanced diagnostic reference services utilizing modern technology to address public health needs and support disease prevention strategies in tropical regions.",
+  "kata_kunci_en": "hepatitis; malaria; molecular biology; molecular epidemiology; bioproduct; tuberculosis; HIV",
+  "cukup_informasi": true,
+  "bukti": [
+   "hepatitis, malaria, chronic diarrhea and perinatalogy",
+   "molecular biology, and genetics",
+   "Bio-product is the ITD featured intent"
+  ]
+ }
+}

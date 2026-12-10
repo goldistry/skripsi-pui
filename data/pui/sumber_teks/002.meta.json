@@ -1,0 +1,22 @@
+{
+ "no": 2,
+ "hash_spesifikasi": "b90f32566ad862af037506744b26d170",
+ "status_akses": "ok",
+ "kata_total": 890,
+ "sumber": [
+  {
+   "sumber": "https://lri.ipb.ac.id/?p=4695",
+   "jenis": "url",
+   "http": 200,
+   "kata": 811,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/002_IPB_Keamanan Pangan SEAFAST Center.txt",
+   "jenis": "file_lokal",
+   "kata": 62,
+   "status": "tipis"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:33:37"
+}

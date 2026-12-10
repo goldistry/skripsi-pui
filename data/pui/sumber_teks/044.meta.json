@@ -1,0 +1,16 @@
+{
+ "no": 44,
+ "hash_spesifikasi": "cb6fd80000e6e25446672f79f43fd27b",
+ "status_akses": "ok",
+ "kata_total": 267,
+ "sumber": [
+  {
+   "sumber": "https://biome.unair.ac.id/id/index.php/profil-organisasi/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 256,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:15"
+}

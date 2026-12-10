@@ -1,0 +1,15 @@
+{
+ "no": 22,
+ "hash_spesifikasi": "53a7b542b23364fdf67fdb364665dbcd",
+ "status_akses": "ok",
+ "kata_total": 2117,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/022_ui_Pusat Riset Rekayasa Biomedis.pdf",
+   "jenis": "file_lokal",
+   "kata": 2108,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:10"
+}

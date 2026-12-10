@@ -1,0 +1,22 @@
+{
+ "no": 81,
+ "hash_input": "c959b8d2082f2fcd8f2d4ad02b2f67a1",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:17:05",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Coffee and Spices Postharvest Center of Excellence\",\n  \"bidang_fokus_en\": \"Research focuses on advancing post-harvest management, processing optimization, and product diversification of coffee and spices. Utilizing applied research and rigorous quality assurance, investigations are directed toward improving drying, fermentation, storage, and packaging techniques. The core objective is to enhance value addition, extend shelf life, and ensure strict standardization and safety protocols. Through prototype development, pilot-scale trials, and process formulation, scalable technological solutions are engineered to strengthen the agricultural value chain, increase market competitiveness, and foster resilient agri-food systems.\",\n  \"kata_kunci_en\": \"post-harvest handling; processing optimization; product diversification; quality assurance; applied research; drying; fermentation\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"post-harvest handling, processing optimization, product diversification\",\n    \"applied research and product development\",\n    \"drying, fermentation, storage, and packaging\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Coffee and Spices Postharvest Center of Excellence",
+  "bidang_fokus_en": "Research focuses on advancing post-harvest management, processing optimization, and product diversification of coffee and spices. Utilizing applied research and rigorous quality assurance, investigations are directed toward improving drying, fermentation, storage, and packaging techniques. The core objective is to enhance value addition, extend shelf life, and ensure strict standardization and safety protocols. Through prototype development, pilot-scale trials, and process formulation, scalable technological solutions are engineered to strengthen the agricultural value chain, increase market competitiveness, and foster resilient agri-food systems.",
+  "kata_kunci_en": "post-harvest handling; processing optimization; product diversification; quality assurance; applied research; drying; fermentation",
+  "cukup_informasi": true,
+  "bukti": [
+   "post-harvest handling, processing optimization, product diversification",
+   "applied research and product development",
+   "drying, fermentation, storage, and packaging"
+  ]
+ }
+}

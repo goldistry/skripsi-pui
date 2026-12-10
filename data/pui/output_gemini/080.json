@@ -1,0 +1,22 @@
+{
+ "no": 80,
+ "hash_input": "049a76279680dad2fed40ac37160b588",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:16:52",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Indonesian Gastronomy Research Center\",\n  \"bidang_fokus_en\": \"The research focuses on Indonesian gastronomy through a transdisciplinary approach, integrating food history, landscape and agrobiodiversity, and culinary culture. Key areas include the scientific and molecular phenomena of cooking, culinology, food service management, and product development based on local ingredients. Furthermore, the studies encompass food branding, marketing strategies, gastrodiplomacy, and food tourism to preserve culinary heritage and support creative economy initiatives.\",\n  \"kata_kunci_en\": \"gastronomy; food history; food culture; Kulinologi; Food service; food tourism; gastrodiplomacy\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Gastronomi merupakan cabang ilmu transdisipliner yang mengintegrasikan berbagai disiplin ilmu\",\n    \"Civilization and Food History\",\n    \"Food tourism\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Indonesian Gastronomy Research Center",
+  "bidang_fokus_en": "The research focuses on Indonesian gastronomy through a transdisciplinary approach, integrating food history, landscape and agrobiodiversity, and culinary culture. Key areas include the scientific and molecular phenomena of cooking, culinology, food service management, and product development based on local ingredients. Furthermore, the studies encompass food branding, marketing strategies, gastrodiplomacy, and food tourism to preserve culinary heritage and support creative economy initiatives.",
+  "kata_kunci_en": "gastronomy; food history; food culture; Kulinologi; Food service; food tourism; gastrodiplomacy",
+  "cukup_informasi": true,
+  "bukti": [
+   "Gastronomi merupakan cabang ilmu transdisipliner yang mengintegrasikan berbagai disiplin ilmu",
+   "Civilization and Food History",
+   "Food tourism"
+  ]
+ }
+}

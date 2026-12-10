@@ -1,0 +1,16 @@
+{
+ "no": 56,
+ "hash_spesifikasi": "619dd8e92364b34520b97f56034cfa76",
+ "status_akses": "ok",
+ "kata_total": 615,
+ "sumber": [
+  {
+   "sumber": "https://itb.ac.id/news/again-itb-held-research-activities-on-digital-transformation-ratings-and-indonesian-smart-cities-2021/58050",
+   "jenis": "url",
+   "http": 200,
+   "kata": 594,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:57"
+}

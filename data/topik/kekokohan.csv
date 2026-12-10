@@ -1,0 +1,35 @@
+﻿topik,nama,campuran,skor_ahp,peringkat,topik_s2,jaccard,keterangan_pasangan,peringkat_s2,anak_s2,peringkat_terbaik_anak_s2,induk_s2,status_10,status_25,status_50
+1,Perilaku Konsumen dan Keputusan Pembelian,tidak,0.9028,1,8,0.3557,"terpecah ke T8 (38%), T12 (32%)",,S2 T12 #1 (79% di dalam) | S2 T8 #5 (84% di dalam),1.0,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+4,Perilaku Organisasi dan Kinerja Karyawan,tidak,0.7628,2,1,0.6545,berpasangan,3.0,S2 T47 #45 (93% di dalam),45.0,,kokoh,kokoh,kokoh
+6,Literasi Keuangan dan Keputusan Investasi,tidak,0.7288,3,15,0.5714,berpasangan,11.0,S2 T32 #14 (100% di dalam),14.0,,tidak kokoh,kokoh,kokoh
+7,Teknologi Digital dan Inovasi Pembelajaran,tidak,0.6932,4,10,0.2857,"tidak ada padanan (terbanyak ke T10, 36%)",,S2 T10 #8 (63% di dalam) | S2 T23 #22 (60% di dalam),8.0,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+0,"Keuangan Korporat, Tata Kelola, dan ESG",tidak,0.6886,5,6,0.3231,"tidak ada padanan (terbanyak ke T6, 33%)",,S2 T6 #16 (95% di dalam) | S2 T21 #23 (100% di dalam) | S2 T42 #26 (100% di dalam) | S2 T25 #31 (100% di dalam) | S2 T44 #38 (94% di dalam) | S2 T45 #47 (83% di dalam),16.0,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+11,Penerapan Machine Learning untuk Deteksi dan Prediksi,tidak,0.6704,6,36,0.2568,"tidak ada padanan (terbanyak ke T36, 27%)",,S2 T46 #30 (85% di dalam) | S2 T36 #35 (83% di dalam) | S2 T39 #41 (57% di dalam),30.0,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+24,Adopsi Teknologi dan Perilaku Konsumen,tidak,0.6684,7,9,0.5079,berpasangan,2.0,,,,tidak kokoh,kokoh,kokoh
+2,Manajemen Rantai Pasok dan Kinerja Perusahaan,tidak,0.6682,8,3,0.6,berpasangan,12.0,S2 T33 #44 (88% di dalam),44.0,,tidak kokoh,kokoh,kokoh
+9,Komunikasi Digital dan Media Sosial,tidak,0.6623,9,22,0.4512,"tidak ada padanan (terbanyak ke T22, 51%)",,S2 T22 #9 (84% di dalam),9.0,S2 T22 #9 (54% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+5,"Sistem Kendali, Robotika, dan Otomasi",tidak,0.5988,10,19,0.3294,"tidak ada padanan (terbanyak ke T19, 34%)",,S2 T19 #32 (93% di dalam) | S2 T29 #46 (68% di dalam),32.0,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+10,Analisis Semiotika dan Budaya Visual,tidak,0.5871,11,7,0.6234,berpasangan,10.0,,,,tidak kokoh,tidak kokoh,kokoh
+8,Pendidikan Kristen dan Pembelajaran Sekolah Dasar,tidak,0.5822,12,28,0.3939,"tidak ada padanan (terbanyak ke T28, 39%)",,S2 T28 #25 (100% di dalam),25.0,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+13,Intensi dan Orientasi Kewirausahaan,tidak,0.5695,13,14,0.78,berpasangan,6.0,,,,tidak kokoh,tidak kokoh,kokoh
+23,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur,tidak,0.5675,14,24,0.3833,"tidak ada padanan (terbanyak ke T24, 53%)",,S2 T24 #20 (62% di dalam),20.0,S2 T24 #20 (70% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+18,"Perbaikan Proses, Kualitas, dan Logistik Industri",tidak,0.5563,15,2,0.5556,berpasangan,7.0,,,,tidak kokoh,tidak kokoh,kokoh
+16,Desain Interior dan Produk Furnitur,tidak,0.5172,16,34,0.1127,"tidak ada padanan (terbanyak ke T0, 59%)",,,,S2 T0 #4 (59% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+17,Desain Interior Ruang Publik dan Komersial,tidak,0.5043,17,0,0.2901,"tidak ada padanan (terbanyak ke T0, 79%)",,,,S2 T0 #4 (79% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+27,Perancangan Media Edukasi dan Komunikasi Visual,tidak,0.4614,18,17,0.2364,"terpecah ke T17 (50%), T7 (27%)",,,,S2 T17 #13 (57% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+20,Desain Fasad Bangunan dan Ventilasi Alami,tidak,0.4535,19,40,0.3462,"tidak ada padanan (terbanyak ke T40, 41%)",,S2 T40 #24 (72% di dalam),24.0,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+12,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3",tidak,0.4472,20,5,0.7812,berpasangan,15.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+15,Manajemen Pariwisata dan Perilaku Wisatawan,tidak,0.4462,21,16,0.6792,berpasangan,17.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+22,Kepatuhan Pajak dan Administrasi Perpajakan,tidak,0.4405,22,20,0.8235,berpasangan,28.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+21,Optimisasi Metaheuristik dalam Rekayasa,tidak,0.4382,23,18,0.9211,berpasangan,18.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+26,Teknologi Beton dan Campuran Aspal,tidak,0.4178,24,27,0.8286,berpasangan,27.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+33,Efektivitas Brand Ambassador dalam Pemasaran,tidak,0.4115,25,43,0.4074,"tidak ada padanan (terbanyak ke T43, 69%)",,S2 T43 #21 (55% di dalam),21.0,S2 T43 #21 (69% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+14,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur,tidak,0.3929,26,11,0.8936,berpasangan,39.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+3,"Arsitektur Vernakular, Pusaka, dan Ruang Kota",tidak,0.389,27,4,0.5556,berpasangan,29.0,S2 T35 #33 (88% di dalam),33.0,,tidak kokoh,tidak kokoh,tidak kokoh
+25,Pencahayaan Alami dan Sistem Peneduh Bangunan,tidak,0.3408,28,30,0.7931,berpasangan,37.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+31,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti,ya,0.3371,29,,0.0,"tidak ada padanan (terbanyak ke T0, 68%)",,,,S2 T0 #4 (85% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+19,Komposit Serat Alam dan Bahan Bakar Biomassa,tidak,0.2543,30,31,0.5946,berpasangan,42.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+32,Rekayasa Air Pesisir dan Potensi Energi Terbarukan,ya,0.2394,31,37,0.0732,"tidak ada padanan (terbanyak ke T37, 15%)",,,,,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+29,Pembakaran dan Kinerja Mesin Pembakaran Dalam,tidak,0.2072,32,13,0.4419,"tidak ada padanan (terbanyak ke T13, 95%)",,,,S2 T13 #34 (100% anggota E5),tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1,tidak dapat dibandingkan 1:1
+30,Bahasa dan Budaya Tionghoa Indonesia,tidak,0.204,33,41,0.7391,berpasangan,43.0,,,,tidak kokoh,tidak kokoh,tidak kokoh
+28,Kedokteran Gigi dan Kedokteran Klinis,ya,0.1905,34,26,0.6061,berpasangan,48.0,,,,tidak kokoh,tidak kokoh,tidak kokoh

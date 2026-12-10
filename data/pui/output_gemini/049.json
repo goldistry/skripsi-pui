@@ -1,0 +1,22 @@
+{
+ "no": 49,
+ "hash_input": "4e7fcb958fdbd24852fa2386fca73437",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:27:55",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Functional Nano Powder University Center of Excellence FiNder U-CoE\",\n  \"bidang_fokus_en\": \"Research focuses on nanoscience and nanotechnology, emphasizing the interdisciplinary exploration of functional nanomaterials. Core activities involve the synthesis, design, and advanced characterization of nanoparticles, graphene, and perovskite materials. Investigators examine material processing, luminescence properties, and optoelectronic behaviors to engineer innovative nano powders. By integrating physics, chemistry, and engineering principles, the center develops diverse nano-based applications across various industrial sectors while advancing fundamental understanding in nanoengineering and nanomaterial science.\",\n  \"kata_kunci_en\": \"nanotechnology; nanoscience; nanoparticles; nanomaterials; graphene; synthesis; characterization\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"sintesis serta karakterisasi nanopartikel\",\n    \"Pemrosesan nanomaterial untuk berbagai aplikasi\",\n    \"Kajian sifat optoelektronik dari material perovskite\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Functional Nano Powder University Center of Excellence FiNder U-CoE",
+  "bidang_fokus_en": "Research focuses on nanoscience and nanotechnology, emphasizing the interdisciplinary exploration of functional nanomaterials. Core activities involve the synthesis, design, and advanced characterization of nanoparticles, graphene, and perovskite materials. Investigators examine material processing, luminescence properties, and optoelectronic behaviors to engineer innovative nano powders. By integrating physics, chemistry, and engineering principles, the center develops diverse nano-based applications across various industrial sectors while advancing fundamental understanding in nanoengineering and nanomaterial science.",
+  "kata_kunci_en": "nanotechnology; nanoscience; nanoparticles; nanomaterials; graphene; synthesis; characterization",
+  "cukup_informasi": true,
+  "bukti": [
+   "sintesis serta karakterisasi nanopartikel",
+   "Pemrosesan nanomaterial untuk berbagai aplikasi",
+   "Kajian sifat optoelektronik dari material perovskite"
+  ]
+ }
+}

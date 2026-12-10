@@ -1,0 +1,49 @@
+﻿bidang,topik,nama,jumlah_paper,campuran,cos_ke_pusat_bidang
+B1,43,Brand Ambassador dan Strategi Branding,32,tidak,0.9835
+B1,22,Komunikasi Strategis dan Politik di Media Digital,47,tidak,0.9828
+B1,12,Pemasaran Media Sosial dan Niat Beli,63,tidak,0.9824
+B1,16,Citra Destinasi dan Perilaku Wisatawan,46,tidak,0.9814
+B1,7,Analisis Visual dan Representasi Budaya,68,tidak,0.9812
+B1,17,Desain Media Pembelajaran Anak,53,tidak,0.9792
+B1,10,Inovasi dan Teknologi Pembelajaran,80,tidak,0.9764
+B1,8,Kualitas Layanan dan Kepuasan Konsumen,63,tidak,0.9763
+B1,41,Bahasa dan Budaya Tionghoa Indonesia,21,tidak,0.975
+B1,9,Perilaku Konsumen dan Adopsi Teknologi Digital,62,tidak,0.9741
+B1,23,Metode dan Teknologi Pembelajaran Desain,41,tidak,0.967
+B1,28,Pendidikan Karakter dan Kepemimpinan Kristen,30,tidak,0.9645
+B2,0,Perancangan Ruang dan Desain Interior,126,tidak,0.9931
+B2,34,Desain Produk Interior Berkelanjutan dan Upcycling,48,tidak,0.9878
+B2,40,Kenyamanan Termal dan Ventilasi Bangunan,26,tidak,0.985
+B2,35,Arsitektur Vernakular dan Rumah Tradisional,27,tidak,0.9831
+B2,4,Regionalisme Arsitektur dan Pusaka Kota,72,tidak,0.9817
+B2,5,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3",58,tidak,0.9799
+B2,2,"Perbaikan Proses, Kualitas, dan Logistik Industri",89,tidak,0.9695
+B2,30,Pencahayaan Alami dan Sistem Peneduh Bangunan,25,tidak,0.9674
+B3,6,Kinerja Keuangan dan Pasar Modal,66,tidak,0.9885
+B3,42,Pengungkapan Modal Intelektual dan Manajemen Laba,21,tidak,0.9863
+B3,45,Kinerja dan Pengungkapan Tanggung Jawab Sosial Perusahaan,20,tidak,0.9859
+B3,44,Keberagaman Dewan dan Kinerja Perusahaan,17,tidak,0.9848
+B3,25,"Kinerja ESG, Akuntansi Hijau, dan Nilai Perusahaan",32,tidak,0.9817
+B3,32,Perilaku Investor dan Keputusan Investasi,27,tidak,0.9784
+B3,15,Literasi dan Perilaku Keuangan,74,tidak,0.9759
+B4,1,"Kepemimpinan, Kepuasan Kerja, dan Kinerja Karyawan",89,tidak,0.9863
+B4,47,Perilaku Kerja Inovatif dan Knowledge Sharing,14,tidak,0.9826
+B4,3,Kinerja Rantai Pasok dan Integrasi Sistem,69,tidak,0.9818
+B4,14,Intensi dan Orientasi Kewirausahaan,46,tidak,0.9793
+B4,33,Manajemen Rantai Pasok Hijau dan Kinerja Perusahaan,26,tidak,0.9781
+B5,29,Sistem Rumah Pintar dan Meteran Listrik,27,tidak,0.9866
+B5,19,Sistem Otomasi dan Robotika Terapan,32,tidak,0.985
+B5,13,Teknik Otomotif dan Pembakaran Mesin,42,tidak,0.9783
+B5,37,Sistem Energi Surya dan Terbarukan,24,tidak,0.974
+B6,31,Komposit Serat Alam dan Bahan Bakar Biomassa,22,tidak,0.99
+B6,24,"Manufaktur Aditif, Daur Ulang Plastik, dan Sains Material",40,ya,0.9886
+B6,27,Teknologi Beton dan Campuran Aspal,32,tidak,0.9831
+B7,39,Teknologi Pencegahan Narkoba dan Deteksi Intrusi Jaringan,19,ya,0.986
+B7,38,Pemodelan Prediktif untuk Rantai Pasok Darah dan Pandemi,23,tidak,0.985
+B7,36,Pemrosesan Bahasa dan Suara serta Studi Komunitas Kripto,23,ya,0.9812
+B8,20,Kepatuhan Pajak dan Administrasi Perpajakan,30,tidak,0.9915
+B8,21,Strategi Penghindaran Pajak Korporat,29,tidak,0.9915
+B9,18,Optimisasi Metaheuristik dalam Rekayasa,37,tidak,1.0
+B10,46,Prediksi Harga dan Biaya Berbasis Kecerdasan Buatan,13,tidak,1.0
+B11,26,Kedokteran Gigi Klinis dan Biomedis Bahan Alam,28,ya,1.0
+B12,11,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur,43,tidak,1.0

@@ -1,0 +1,23 @@
+{
+ "no": 17,
+ "hash_input": "1b8d6e16db704e029e961c56ba6351eb",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:06:43",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Southeast Asian Social Studies\",\n  \"bidang_fokus_en\": \"Research within this domain investigates multifaceted social issues across the Southeast Asian region, heavily characterized by profound pluralism and multiculturalism. Scholars examine historical sociocultural developments, including colonialism and global economic shifts, alongside contemporary political and security dynamics. Particular attention is devoted to analyzing regionalism phenomena, epistemological approaches to regional integration, and the construction of shared communal frameworks such as ASEAN identity. By addressing these complex regional interactions, the discipline aims to generate comprehensive multi-disciplinary insights into how nations collectively navigate geopolitical and cultural transformations.\",\n  \"kata_kunci_en\": \"social studies; Southeast Asia; pluralism; multiculturalism; regionalism; ASEAN identity; regional security\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"social issues in Southeast Asian region\",\n    \"pluralism and multiculturalism\",\n    \"phenomenon of regionalism in Southeast Asia area\",\n    \"The Narrative of ASEAN Identity\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Southeast Asian Social Studies",
+  "bidang_fokus_en": "Research within this domain investigates multifaceted social issues across the Southeast Asian region, heavily characterized by profound pluralism and multiculturalism. Scholars examine historical sociocultural developments, including colonialism and global economic shifts, alongside contemporary political and security dynamics. Particular attention is devoted to analyzing regionalism phenomena, epistemological approaches to regional integration, and the construction of shared communal frameworks such as ASEAN identity. By addressing these complex regional interactions, the discipline aims to generate comprehensive multi-disciplinary insights into how nations collectively navigate geopolitical and cultural transformations.",
+  "kata_kunci_en": "social studies; Southeast Asia; pluralism; multiculturalism; regionalism; ASEAN identity; regional security",
+  "cukup_informasi": true,
+  "bukti": [
+   "social issues in Southeast Asian region",
+   "pluralism and multiculturalism",
+   "phenomenon of regionalism in Southeast Asia area",
+   "The Narrative of ASEAN Identity"
+  ]
+ }
+}

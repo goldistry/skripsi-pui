@@ -1,0 +1,15 @@
+{
+ "no": 33,
+ "hash_spesifikasi": "f9d44f4dd699447ca889c76d94a21c27",
+ "status_akses": "ok",
+ "kata_total": 315,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/033_unm_dli_roadmap.pdf",
+   "jenis": "file_lokal",
+   "kata": 308,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:29"
+}

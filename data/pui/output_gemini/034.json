@@ -1,0 +1,22 @@
+{
+ "no": 34,
+ "hash_input": "e1c6a19e13e3f92ef53e0de9848dbd31",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:09:16",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"CBIOM3S Health Technology\",\n  \"bidang_fokus_en\": \"Research initiatives focus on advanced health technology, specifically integrating biomechanics, biomaterials, biomechatronics, and bio-signal processing. Key developments include robotic prostheses, bionic and mechanical hands, and specialized therapeutic devices such as club foot therapy tools and knee osteoarthritis braces. Furthermore, innovations extend to diagnostic tools for Parkinson's disease utilizing sound signal patterns and electromyography, exo-gloves for stroke rehabilitation, and automated disinfection and delivery robots. These efforts aim to enhance medical rehabilitation and assistive technologies through interdisciplinary engineering applications.\",\n  \"kata_kunci_en\": \"health technology; biomechanics; biomaterials; biomechatronic; bio-signal processing; bionic hands; robotic prosthesis\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"technology related to health such as bionic hands\",\n    \"diagnostic tools for Parkinson’s disease\",\n    \"Center for Bio Mechanics, Bio Materials, Bio Mechantronics and Bio Signal Processing\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "CBIOM3S Health Technology",
+  "bidang_fokus_en": "Research initiatives focus on advanced health technology, specifically integrating biomechanics, biomaterials, biomechatronics, and bio-signal processing. Key developments include robotic prostheses, bionic and mechanical hands, and specialized therapeutic devices such as club foot therapy tools and knee osteoarthritis braces. Furthermore, innovations extend to diagnostic tools for Parkinson's disease utilizing sound signal patterns and electromyography, exo-gloves for stroke rehabilitation, and automated disinfection and delivery robots. These efforts aim to enhance medical rehabilitation and assistive technologies through interdisciplinary engineering applications.",
+  "kata_kunci_en": "health technology; biomechanics; biomaterials; biomechatronic; bio-signal processing; bionic hands; robotic prosthesis",
+  "cukup_informasi": true,
+  "bukti": [
+   "technology related to health such as bionic hands",
+   "diagnostic tools for Parkinson’s disease",
+   "Center for Bio Mechanics, Bio Materials, Bio Mechantronics and Bio Signal Processing"
+  ]
+ }
+}

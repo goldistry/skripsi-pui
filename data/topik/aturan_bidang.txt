@@ -1,0 +1,3 @@
+ATURAN pengelompokan bidang (ditetapkan 11 Nov 2026 sebelum hasil dilihat)
+jarak cosine antar-centroid | linkage average | k = silhouette tertinggi pada 5-12, seri (4 desimal) -> k terkecil | bidang 1 topik dibiarkan
+dijalankan 2026-11-11 18:18 | model e5q | 34 topik

@@ -1,0 +1,16 @@
+{
+ "no": 76,
+ "hash_spesifikasi": "d27c6a652c21e89a9485076005b770aa",
+ "status_akses": "ok",
+ "kata_total": 868,
+ "sumber": [
+  {
+   "sumber": "https://dri.itb.ac.id/predictive-risk-and-simulation-modeling-itb-prism-itb-dari-pemodelan-ke-prediksi-untuk-ketahanan-sektor-nasional/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 846,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:10"
+}

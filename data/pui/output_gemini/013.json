@@ -1,0 +1,23 @@
+{
+ "no": 13,
+ "hash_input": "4684d5b4491953f1cd48ff59edb5eeb9",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T14:57:40",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Essential Oil Agroindustry Research Center\",\n  \"bidang_fokus_en\": \"Research on essential oils encompasses the development of superior plant varieties, such as lemongrass, clove, vetiver, kaffir lime, and kenanga, alongside mass seed production technologies. Investigations focus heavily on bioprocesses like fermentation and bioconversion to synthesize natural-like flavors and fragrances. Furthermore, physical and chemical processes, including mechanical methods and chemical synthesis, are employed to enhance product yields and quality. Optimization, design, and construction of extraction, distillation, and fractionation systems are deeply explored, supported by digital information systems, organic product certification, and comprehensive industrial waste management to strengthen the supply chain of essential oil products.\",\n  \"kata_kunci_en\": \"essential oils; superior varieties; bioprocess; extraction; fractionation; distillation; chemical synthesis\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Pengembangan varietas unggul atsiri\",\n    \"Teknologi penyedia bibit jumlah massal\",\n    \"Bioproses untuk peningkatan yield dan kualitas atsiri\",\n    \"Disain, konstruksi dan optimasi proses ekstrasi dan fraksinasi atsiri\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Essential Oil Agroindustry Research Center",
+  "bidang_fokus_en": "Research on essential oils encompasses the development of superior plant varieties, such as lemongrass, clove, vetiver, kaffir lime, and kenanga, alongside mass seed production technologies. Investigations focus heavily on bioprocesses like fermentation and bioconversion to synthesize natural-like flavors and fragrances. Furthermore, physical and chemical processes, including mechanical methods and chemical synthesis, are employed to enhance product yields and quality. Optimization, design, and construction of extraction, distillation, and fractionation systems are deeply explored, supported by digital information systems, organic product certification, and comprehensive industrial waste management to strengthen the supply chain of essential oil products.",
+  "kata_kunci_en": "essential oils; superior varieties; bioprocess; extraction; fractionation; distillation; chemical synthesis",
+  "cukup_informasi": true,
+  "bukti": [
+   "Pengembangan varietas unggul atsiri",
+   "Teknologi penyedia bibit jumlah massal",
+   "Bioproses untuk peningkatan yield dan kualitas atsiri",
+   "Disain, konstruksi dan optimasi proses ekstrasi dan fraksinasi atsiri"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "no": 37,
+ "hash_input": "20b793b05074beee0fd7b7c17e3d7184",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:27:46",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center of Excellence for Tourism\",\n  \"bidang_fokus_en\": \"Bali serves as a comprehensive tourism laboratory characterized by rapid destination growth and a benchmark for national tourism development. Researchers actively utilize this regional setting to implement, evaluate, and test diverse tourism concepts and academic theories. The primary objective centers on designing ideal tourism development frameworks through empirical observation and scholarly investigation. By examining the dynamic interactions within the destination, studies generate critical insights into sustainable growth models and strategic destination planning, addressing contemporary challenges in the global tourism landscape.\",\n  \"kata_kunci_en\": \"Bali tourism; tourism laboratory; tourism concepts; tourism theories; tourism development; tourism researchers\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"menggunakan Bali sebagai laboratorium pariwisata\",\n    \"mengimplementasikan dan menguji berbagai konsep/teori pariwisata\",\n    \"merancang pengembangan pariwisata yang ideal\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center of Excellence for Tourism",
+  "bidang_fokus_en": "Bali serves as a comprehensive tourism laboratory characterized by rapid destination growth and a benchmark for national tourism development. Researchers actively utilize this regional setting to implement, evaluate, and test diverse tourism concepts and academic theories. The primary objective centers on designing ideal tourism development frameworks through empirical observation and scholarly investigation. By examining the dynamic interactions within the destination, studies generate critical insights into sustainable growth models and strategic destination planning, addressing contemporary challenges in the global tourism landscape.",
+  "kata_kunci_en": "Bali tourism; tourism laboratory; tourism concepts; tourism theories; tourism development; tourism researchers",
+  "cukup_informasi": true,
+  "bukti": [
+   "menggunakan Bali sebagai laboratorium pariwisata",
+   "mengimplementasikan dan menguji berbagai konsep/teori pariwisata",
+   "merancang pengembangan pariwisata yang ideal"
+  ]
+ }
+}

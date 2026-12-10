@@ -1,0 +1,22 @@
+{
+ "no": 73,
+ "hash_input": "b675bf8a348ab8f92003682e3dcae810",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:15:26",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Public Health Innovation (CPHI)\",\n  \"bidang_fokus_en\": \"The research focuses on addressing complex public health challenges through innovative, context-specific approaches. Core areas of investigation include maternal and child health, nutrition, health management, infectious diseases such as HIV/AIDS and Chikungunya, environmental health, and One Health initiatives. Studies frequently target marginalized groups, youth, and the elderly using multidisciplinary frameworks. Methodological strategies incorporate mixed-methods, multi-methods, operational and implementation research, app-based and web-based data collection, and social network analysis. These scientific endeavors aim to generate actionable evidence and solutions for issues like stunting reduction, vaccine perception, and inclusive water, sanitation, and hygiene programs.\",\n  \"kata_kunci_en\": \"public health; maternal and child health; implementation research; One Health; HIV/AIDS; environmental health; stunting reduction\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"maternal and child health, nutrition, health management, HIV/AIDS, environmental health\",\n    \"mixed-methods, multi-methods, and participatory approaches in its studies\",\n    \"app-based and web-based data collection, social network analysis\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Public Health Innovation (CPHI)",
+  "bidang_fokus_en": "The research focuses on addressing complex public health challenges through innovative, context-specific approaches. Core areas of investigation include maternal and child health, nutrition, health management, infectious diseases such as HIV/AIDS and Chikungunya, environmental health, and One Health initiatives. Studies frequently target marginalized groups, youth, and the elderly using multidisciplinary frameworks. Methodological strategies incorporate mixed-methods, multi-methods, operational and implementation research, app-based and web-based data collection, and social network analysis. These scientific endeavors aim to generate actionable evidence and solutions for issues like stunting reduction, vaccine perception, and inclusive water, sanitation, and hygiene programs.",
+  "kata_kunci_en": "public health; maternal and child health; implementation research; One Health; HIV/AIDS; environmental health; stunting reduction",
+  "cukup_informasi": true,
+  "bukti": [
+   "maternal and child health, nutrition, health management, HIV/AIDS, environmental health",
+   "mixed-methods, multi-methods, and participatory approaches in its studies",
+   "app-based and web-based data collection, social network analysis"
+  ]
+ }
+}

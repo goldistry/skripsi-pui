@@ -1,0 +1,22 @@
+{
+ "no": 16,
+ "hash_input": "bcaf5e5ca668bf8a236d4ed544a9e411",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:27:26",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Coastal Disaster Mitigation and Rehabilitation Studies\",\n  \"bidang_fokus_en\": \"Research focuses on coastal disaster mitigation and coastal rehabilitation within vulnerable coastal regions. Utilizing advanced technology and field data verification, studies emphasize the development of innovative early warning systems, specifically a rob calendar application. This digital tool predicts tidal flood events by accurately determining sea level heights, exact dates, and hourly fluctuations of high tides. Consequently, the research enhances community preparedness, safety, and resilience against severe coastal flooding hazards along northern Java shores.\",\n  \"kata_kunci_en\": \"coastal disaster mitigation; coastal rehabilitation; rob calendar application; early warning system; sea level; coastal areas\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"mitigasi bencana dan rehabilitasi pesisir\",\n    \"aplikasi kalender rob\",\n    \"early warning system bencana air pasang\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Coastal Disaster Mitigation and Rehabilitation Studies",
+  "bidang_fokus_en": "Research focuses on coastal disaster mitigation and coastal rehabilitation within vulnerable coastal regions. Utilizing advanced technology and field data verification, studies emphasize the development of innovative early warning systems, specifically a rob calendar application. This digital tool predicts tidal flood events by accurately determining sea level heights, exact dates, and hourly fluctuations of high tides. Consequently, the research enhances community preparedness, safety, and resilience against severe coastal flooding hazards along northern Java shores.",
+  "kata_kunci_en": "coastal disaster mitigation; coastal rehabilitation; rob calendar application; early warning system; sea level; coastal areas",
+  "cukup_informasi": true,
+  "bukti": [
+   "mitigasi bencana dan rehabilitasi pesisir",
+   "aplikasi kalender rob",
+   "early warning system bencana air pasang"
+  ]
+ }
+}

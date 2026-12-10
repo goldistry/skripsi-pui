@@ -1,0 +1,23 @@
+{
+ "no": 82,
+ "hash_spesifikasi": "dbe0a169f5cc08d59f835986998085a4",
+ "status_akses": "ok",
+ "kata_total": 1065,
+ "sumber": [
+  {
+   "sumber": "https://unnes.ac.id/mipa/2023/11/28/visit-of-the-uitm-malaysia-delegation-to-the-establishment-of-pui-pra-fmipa-lppm-unnes/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 605,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://unnes.ac.id/mipa/id/2025/08/21/unnes-dukung-gerakan-numerasi-nasional-melalui-inovasi-matematika-inklusif-bagi-anak-berkebutuhan-khusus/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 413,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:34"
+}

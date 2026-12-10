@@ -1,0 +1,23 @@
+{
+ "no": 58,
+ "hash_spesifikasi": "7d4a08b9d61482af63abd3f724f2450e",
+ "status_akses": "ok",
+ "kata_total": 727,
+ "sumber": [
+  {
+   "sumber": "https://sustainabledevelopment.ugm.ac.id/2019/12/11/launching-of-indonesia-natural-dye-institute-at-ugm/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 420,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://indi.lppt.ugm.ac.id/berdirinya-indi/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 281,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:12"
+}

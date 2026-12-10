@@ -1,0 +1,49 @@
+﻿topik_s2,nama_s2,n_s2,topik_e5,jaccard,keterangan
+18,Optimisasi Metaheuristik dalam Rekayasa,37,21,0.9211,berpasangan
+11,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur,43,14,0.8936,berpasangan
+27,Teknologi Beton dan Campuran Aspal,32,26,0.8286,berpasangan
+20,Kepatuhan Pajak dan Administrasi Perpajakan,28,22,0.8235,berpasangan
+30,Pencahayaan Alami dan Sistem Peneduh Bangunan,25,25,0.7931,berpasangan
+5,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3",58,12,0.7812,berpasangan
+14,Intensi dan Orientasi Kewirausahaan,41,13,0.78,berpasangan
+41,Bahasa dan Budaya Tionghoa Indonesia,21,30,0.7391,berpasangan
+16,Citra Destinasi dan Perilaku Wisatawan,45,15,0.6792,berpasangan
+1,"Kepemimpinan, Kepuasan Kerja, dan Kinerja Karyawan",84,4,0.6545,berpasangan
+7,Analisis Visual dan Representasi Budaya,67,10,0.6234,berpasangan
+26,Kedokteran Gigi Klinis dan Biomedis Bahan Alam,28,28,0.6061,berpasangan
+3,Kinerja Rantai Pasok dan Integrasi Sistem,66,2,0.6,berpasangan
+31,Komposit Serat Alam dan Bahan Bakar Biomassa,22,19,0.5946,berpasangan
+15,Literasi dan Perilaku Keuangan,46,6,0.5714,berpasangan
+4,Regionalisme Arsitektur dan Pusaka Kota,68,3,0.5556,berpasangan
+2,"Perbaikan Proses, Kualitas, dan Logistik Industri",87,18,0.5556,berpasangan
+9,Perilaku Konsumen dan Adopsi Teknologi Digital,61,24,0.5079,berpasangan
+22,Komunikasi Strategis dan Politik di Media Digital,46,,0.4512,"tidak ada padanan (terbanyak ke T9, 80%)"
+13,Teknik Otomotif dan Pembakaran Mesin,42,,0.4419,"terpecah ke T29 (45%), T5 (45%)"
+43,Brand Ambassador dan Strategi Branding,22,,0.4074,"terpecah ke T33 (50%), T9 (41%)"
+28,Pendidikan Karakter dan Kepemimpinan Kristen,26,,0.3939,"tidak ada padanan (terbanyak ke T8, 100%)"
+24,"Manufaktur Aditif, Daur Ulang Plastik, dan Sains Material",40,,0.3833,"tidak ada padanan (terbanyak ke T23, 57%)"
+8,Kualitas Layanan dan Kepuasan Konsumen,63,,0.3557,"tidak ada padanan (terbanyak ke T1, 84%)"
+40,Kenyamanan Termal dan Ventilasi Bangunan,26,,0.3462,"tidak ada padanan (terbanyak ke T20, 69%)"
+19,Sistem Otomasi dan Robotika Terapan,31,,0.3294,"tidak ada padanan (terbanyak ke T5, 90%)"
+6,Kinerja Keuangan dan Pasar Modal,66,,0.3231,"tidak ada padanan (terbanyak ke T0, 95%)"
+0,Perancangan Ruang dan Desain Interior,121,,0.2901,"tidak ada padanan (terbanyak ke T17, 31%)"
+10,Inovasi dan Teknologi Pembelajaran,62,,0.2857,"tidak ada padanan (terbanyak ke T7, 58%)"
+36,Pemrosesan Bahasa dan Suara serta Studi Komunitas Kripto,23,,0.2568,"tidak ada padanan (terbanyak ke T11, 83%)"
+17,Desain Media Pembelajaran Anak,42,,0.2364,"terpecah ke T8 (38%), T27 (31%)"
+34,Desain Produk Interior Berkelanjutan dan Upcycling,30,,0.1127,"tidak ada padanan (terbanyak ke T16, 27%)"
+37,Sistem Energi Surya dan Terbarukan,24,,0.0732,"tidak ada padanan (terbanyak ke T5, 33%)"
+25,"Kinerja ESG, Akuntansi Hijau, dan Nilai Perusahaan",32,,0.0,"tidak ada padanan (terbanyak ke T0, 97%)"
+46,Prediksi Harga dan Biaya Berbasis Kecerdasan Buatan,13,,0.0,"tidak ada padanan (terbanyak ke T11, 85%)"
+45,Kinerja dan Pengungkapan Tanggung Jawab Sosial Perusahaan,18,,0.0,"tidak ada padanan (terbanyak ke T0, 83%)"
+44,Keberagaman Dewan dan Kinerja Perusahaan,16,,0.0,"tidak ada padanan (terbanyak ke T0, 94%)"
+42,Pengungkapan Modal Intelektual dan Manajemen Laba,20,,0.0,"tidak ada padanan (terbanyak ke T0, 100%)"
+12,Pemasaran Media Sosial dan Niat Beli,61,,0.0,"tidak ada padanan (terbanyak ke T1, 72%)"
+38,Pemodelan Prediktif untuk Rantai Pasok Darah dan Pandemi,23,,0.0,"tidak ada padanan (terbanyak ke T7, 17%)"
+39,Teknologi Pencegahan Narkoba dan Deteksi Intrusi Jaringan,19,,0.0,"tidak ada padanan (terbanyak ke T11, 42%)"
+29,Sistem Rumah Pintar dan Meteran Listrik,27,,0.0,"tidak ada padanan (terbanyak ke T5, 63%)"
+35,Arsitektur Vernakular dan Rumah Tradisional,25,,0.0,"tidak ada padanan (terbanyak ke T3, 84%)"
+33,Manajemen Rantai Pasok Hijau dan Kinerja Perusahaan,26,,0.0,"tidak ada padanan (terbanyak ke T2, 85%)"
+32,Perilaku Investor dan Keputusan Investasi,25,,0.0,"tidak ada padanan (terbanyak ke T6, 100%)"
+21,Strategi Penghindaran Pajak Korporat,29,,0.0,"tidak ada padanan (terbanyak ke T0, 100%)"
+23,Metode dan Teknologi Pembelajaran Desain,38,,0.0,"tidak ada padanan (terbanyak ke T7, 55%)"
+47,Perilaku Kerja Inovatif dan Knowledge Sharing,14,,0.0,"tidak ada padanan (terbanyak ke T4, 93%)"

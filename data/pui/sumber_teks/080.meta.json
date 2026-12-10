@@ -1,0 +1,16 @@
+{
+ "no": 80,
+ "hash_spesifikasi": "c171b64bcde2425e33a8a3dcefd64487",
+ "status_akses": "ok",
+ "kata_total": 2246,
+ "sumber": [
+  {
+   "sumber": "https://tp.ugm.ac.id/id/puiptgi",
+   "jenis": "url",
+   "http": 200,
+   "kata": 2238,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:25"
+}

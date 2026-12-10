@@ -1,0 +1,36 @@
+{
+ "no": 18,
+ "hash_spesifikasi": "b795467726e8267624e5718850cdd403",
+ "status_akses": "ok",
+ "kata_total": 1891,
+ "sumber": [
+  {
+   "sumber": "https://garuda.kemdiktisaintek.go.id/journal/view/24048",
+   "jenis": "url",
+   "http": 200,
+   "kata": 290,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://kemdiktisaintek.go.id/news/article/pkspl-ipb-university-luncurkan-platform-tata-kelola-icm-papua-barat-jadi-model",
+   "jenis": "url",
+   "http": 200,
+   "kata": 521,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://kemdiktisaintek.go.id/news/article/pkspl-ipb-university-luncurkan-sistem-monev-digital-rzwp3k-provinsi-papua-barat",
+   "jenis": "url",
+   "http": 200,
+   "kata": 515,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/018_IPB_Pusat Kajian Sumberdaya Pesisir Dan Lautan.txt",
+   "jenis": "file_lokal",
+   "kata": 508,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T20:26:06"
+}

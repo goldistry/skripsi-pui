@@ -1,0 +1,23 @@
+{
+ "no": 77,
+ "hash_spesifikasi": "4dc62001b47bbd2fc8369c5efee7f6bf",
+ "status_akses": "ok",
+ "kata_total": 1205,
+ "sumber": [
+  {
+   "sumber": "https://unair.ac.id/cesgs-berhasil-mendapatkan-bantuan-pendanaan-pui-pt-untuk-keberlanjutan-bisnis/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 560,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://cesgs.unair.ac.id/research-and-innovation/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 621,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:17"
+}

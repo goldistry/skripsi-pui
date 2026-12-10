@@ -1,0 +1,16 @@
+{
+ "no": 50,
+ "hash_spesifikasi": "4d58f51624659288cda4275805734394",
+ "status_akses": "ok",
+ "kata_total": 575,
+ "sumber": [
+  {
+   "sumber": "https://telkomuniversity.ac.id/en/telkom-university-establishes-a-center-for-excellence-in-science-and-technology/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 558,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:32"
+}

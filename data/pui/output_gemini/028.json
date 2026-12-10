@@ -1,0 +1,22 @@
+{
+ "no": 28,
+ "hash_input": "b2c096b547d22e8425c0dc75e56b986e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:08:26",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Agrotechnology Innovation\",\n  \"bidang_fokus_en\": \"Research focuses on integrated tropical agriculture and agrotechnology through comprehensive studies in food crops, horticulture, and organic farming techniques such as verticulture. Investigations also encompass animal science and livestock health to improve productivity, breeding, and feeding systems across various species. Furthermore, studies explore biological resource conservation utilizing gene banks and tissue culture, alongside renewable energy development and organic waste management including plastic pyrolysis and composting. Additional research areas involve freshwater fisheries, water harvesting methods, and biodiversity conservation to support sustainable agricultural systems.\",\n  \"kata_kunci_en\": \"integrated tropical agriculture; agrotechnology; food crops and horticulture; animal science and health; renewable energy and waste management; biological resource conservation; freshwater fisheries\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan inovasi di bidang agroteknologi\",\n    \"pertanian tropika terpadu\",\n    \"pengelolaan limbah organik sebagai pupuk\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Agrotechnology Innovation",
+  "bidang_fokus_en": "Research focuses on integrated tropical agriculture and agrotechnology through comprehensive studies in food crops, horticulture, and organic farming techniques such as verticulture. Investigations also encompass animal science and livestock health to improve productivity, breeding, and feeding systems across various species. Furthermore, studies explore biological resource conservation utilizing gene banks and tissue culture, alongside renewable energy development and organic waste management including plastic pyrolysis and composting. Additional research areas involve freshwater fisheries, water harvesting methods, and biodiversity conservation to support sustainable agricultural systems.",
+  "kata_kunci_en": "integrated tropical agriculture; agrotechnology; food crops and horticulture; animal science and health; renewable energy and waste management; biological resource conservation; freshwater fisheries",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan inovasi di bidang agroteknologi",
+   "pertanian tropika terpadu",
+   "pengelolaan limbah organik sebagai pupuk"
+  ]
+ }
+}

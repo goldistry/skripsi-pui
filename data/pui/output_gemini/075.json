@@ -1,0 +1,22 @@
+{
+ "no": 75,
+ "hash_input": "e1c743ddc136bc91330002c7abe846e6",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:15:50",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Cosmeceuticals and Natural Medicine for Degenerative Diseases Center of Excellence\",\n  \"bidang_fokus_en\": \"The development of cosmeceuticals and natural medicines targets degenerative conditions. Investigations involve creating anti-aging serums utilizing clinically tested eggshell membrane hydrolysate derived from waste materials, alongside optimizing industrial manufacturing and economic parameters. Research also explores natural remedies for cognitive health and cardioprotection. Key activities encompass pharmacological evaluations, in vivo and clinical trials of Centella asiatica extracts for dementia, and the formulation of artisan teas and ready-to-drink instant powders combining medicinal plants such as turmeric, black pepper, and lion's mane to support cognitive and cardiovascular functions.\",\n  \"kata_kunci_en\": \"anti-aging serum; eggshell membrane hydrolysate; cognitive health; artisan tea; cardioprotector; instant powder\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Penelitian dan pengembangan serum Anti-Aging dengan bahan aktif Hidrolisat Membran Cangkang Telur\",\n    \"Penelitian pengembangan produk, uji in vivo dan uji klinis ekstrak Pegagan\",\n    \"Penelitian aktivitas farmakologi dan formulasi tanaman obat berkhasiat sebagai Kardioprotektor\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Cosmeceuticals and Natural Medicine for Degenerative Diseases Center of Excellence",
+  "bidang_fokus_en": "The development of cosmeceuticals and natural medicines targets degenerative conditions. Investigations involve creating anti-aging serums utilizing clinically tested eggshell membrane hydrolysate derived from waste materials, alongside optimizing industrial manufacturing and economic parameters. Research also explores natural remedies for cognitive health and cardioprotection. Key activities encompass pharmacological evaluations, in vivo and clinical trials of Centella asiatica extracts for dementia, and the formulation of artisan teas and ready-to-drink instant powders combining medicinal plants such as turmeric, black pepper, and lion's mane to support cognitive and cardiovascular functions.",
+  "kata_kunci_en": "anti-aging serum; eggshell membrane hydrolysate; cognitive health; artisan tea; cardioprotector; instant powder",
+  "cukup_informasi": true,
+  "bukti": [
+   "Penelitian dan pengembangan serum Anti-Aging dengan bahan aktif Hidrolisat Membran Cangkang Telur",
+   "Penelitian pengembangan produk, uji in vivo dan uji klinis ekstrak Pegagan",
+   "Penelitian aktivitas farmakologi dan formulasi tanaman obat berkhasiat sebagai Kardioprotektor"
+  ]
+ }
+}

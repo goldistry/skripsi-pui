@@ -1,0 +1,16 @@
+{
+ "no": 62,
+ "hash_spesifikasi": "3790cdedf17b4adcdd865cf299503927",
+ "status_akses": "ok",
+ "kata_total": 365,
+ "sumber": [
+  {
+   "sumber": "https://konten.usu.ac.id/preview/27111",
+   "jenis": "url",
+   "http": 200,
+   "kata": 357,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:18"
+}

@@ -1,0 +1,22 @@
+{
+ "no": 42,
+ "hash_input": "6ff5062d6728ea2a51330dac005002f9",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:10:32",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"University Center of Excellence for Fintech and Banking\",\n  \"bidang_fokus_en\": \"Research initiatives focus on empirical studies, large-scale surveys, and feasibility analyses addressing contemporary challenges within the financial sector. Core investigations explore digital financial inclusion, Islamic banking resilience, fintech adoption, and post-pandemic economic recovery. Additional areas of study encompass technology-based financial services such as payment systems, lending, and investment, alongside banking digital transformation. Through both academic and applied research, the organization examines how financial technology and banking institutions evolve.\",\n  \"kata_kunci_en\": \"empirical studies; digital financial inclusion; Islamic banking resilience; fintech adoption; economic recovery post-pandemic; digital transformation; payment services\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"empirical studies, large-scale surveys, and feasibility analyses\",\n    \"digital financial inclusion, Islamic banking resilience, fintech adoption\",\n    \"payment services, lending, investment, and other services\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "University Center of Excellence for Fintech and Banking",
+  "bidang_fokus_en": "Research initiatives focus on empirical studies, large-scale surveys, and feasibility analyses addressing contemporary challenges within the financial sector. Core investigations explore digital financial inclusion, Islamic banking resilience, fintech adoption, and post-pandemic economic recovery. Additional areas of study encompass technology-based financial services such as payment systems, lending, and investment, alongside banking digital transformation. Through both academic and applied research, the organization examines how financial technology and banking institutions evolve.",
+  "kata_kunci_en": "empirical studies; digital financial inclusion; Islamic banking resilience; fintech adoption; economic recovery post-pandemic; digital transformation; payment services",
+  "cukup_informasi": true,
+  "bukti": [
+   "empirical studies, large-scale surveys, and feasibility analyses",
+   "digital financial inclusion, Islamic banking resilience, fintech adoption",
+   "payment services, lending, investment, and other services"
+  ]
+ }
+}

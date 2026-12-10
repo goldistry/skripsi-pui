@@ -1,0 +1,23 @@
+{
+ "no": 15,
+ "hash_spesifikasi": "1becdac6596a1214af30d39d9a8571be",
+ "status_akses": "ok",
+ "kata_total": 465,
+ "sumber": [
+  {
+   "sumber": "https://itb.ac.id/pusat-teknologi-pertahanan-dan-keamanan",
+   "jenis": "url",
+   "http": 200,
+   "kata": 114,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://www.kemhan.go.id/?p=24006",
+   "jenis": "url",
+   "http": 200,
+   "kata": 333,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:46"
+}

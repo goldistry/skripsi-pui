@@ -1,0 +1,22 @@
+{
+ "no": 58,
+ "hash_input": "b3c3c6e1e4ae969024353b861368b167",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:13:08",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Indonesia Natural Dye Institute\",\n  \"bidang_fokus_en\": \"Research focuses on the comprehensive development of natural dyes through multidisciplinary studies encompassing plant cultivation, production technology, and product application for textiles, batik, leather, food, and crafts. Investigations explore cultural and philosophical dimensions alongside technical parameters such as dye stability, optimal concentration, and color intensity. Additional efforts address socioeconomic aspects and the replacement of banned synthetic colorants like naphthol, leveraging rich biodiversity to advance systematic and efficient methodologies for sustainable coloring solutions.\",\n  \"kata_kunci_en\": \"natural dye; plant cultivation; production technology; textiles; batik; food; color intensity\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"budidaya tanaman penghasil pewarna alami\",\n    \"teknologi produksi pewarna alami\",\n    \"teknologi pewarnaan produk (batik, tekstil, kulit, makanan dan kerajinan)\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Indonesia Natural Dye Institute",
+  "bidang_fokus_en": "Research focuses on the comprehensive development of natural dyes through multidisciplinary studies encompassing plant cultivation, production technology, and product application for textiles, batik, leather, food, and crafts. Investigations explore cultural and philosophical dimensions alongside technical parameters such as dye stability, optimal concentration, and color intensity. Additional efforts address socioeconomic aspects and the replacement of banned synthetic colorants like naphthol, leveraging rich biodiversity to advance systematic and efficient methodologies for sustainable coloring solutions.",
+  "kata_kunci_en": "natural dye; plant cultivation; production technology; textiles; batik; food; color intensity",
+  "cukup_informasi": true,
+  "bukti": [
+   "budidaya tanaman penghasil pewarna alami",
+   "teknologi produksi pewarna alami",
+   "teknologi pewarnaan produk (batik, tekstil, kulit, makanan dan kerajinan)"
+  ]
+ }
+}

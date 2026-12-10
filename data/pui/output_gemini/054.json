@@ -1,0 +1,23 @@
+{
+ "no": 54,
+ "hash_input": "3b397d236a5d2565358c12bb52f86369",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:12:31",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Integrated Research and Application of Probiotics for Industry Center of Excellence\",\n  \"bidang_fokus_en\": \"The exploration and application of probiotics center on investigating indigenous Indonesian probiotic cultures that exhibit significant health benefits. Research activities encompass the collection and preservation of microbial isolates within a specialized culture collection. Furthermore, efforts involve developing a comprehensive big data system to facilitate industrial applications, driving innovation, and advancing the creation of probiotic-based products. Bridging scientific discovery with practical industrial needs enhances the overall utilization and application of functional microbial agents.\",\n  \"kata_kunci_en\": \"probiotics; indigenous Indonesian probiotic culture; health benefits; isolates; industrial application; probiotic-based products; big data system\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"kultur probiotik indigenous Indonesia yang mempunyai potensi baik\",\n    \"aplikasi probiotik pada industri\",\n    \"produk berbasis probiotik\",\n    \"sistem big data\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Integrated Research and Application of Probiotics for Industry Center of Excellence",
+  "bidang_fokus_en": "The exploration and application of probiotics center on investigating indigenous Indonesian probiotic cultures that exhibit significant health benefits. Research activities encompass the collection and preservation of microbial isolates within a specialized culture collection. Furthermore, efforts involve developing a comprehensive big data system to facilitate industrial applications, driving innovation, and advancing the creation of probiotic-based products. Bridging scientific discovery with practical industrial needs enhances the overall utilization and application of functional microbial agents.",
+  "kata_kunci_en": "probiotics; indigenous Indonesian probiotic culture; health benefits; isolates; industrial application; probiotic-based products; big data system",
+  "cukup_informasi": true,
+  "bukti": [
+   "kultur probiotik indigenous Indonesia yang mempunyai potensi baik",
+   "aplikasi probiotik pada industri",
+   "produk berbasis probiotik",
+   "sistem big data"
+  ]
+ }
+}

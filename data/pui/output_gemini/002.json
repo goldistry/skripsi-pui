@@ -1,0 +1,23 @@
+{
+ "no": 2,
+ "hash_input": "09b8d060ba135d56224e5d2ce26f16ac",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:04:26",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"South-East ASIA Food and Agricultural Science and Technology (SEAFAST) Center\",\n  \"bidang_fokus_en\": \"Research focuses on advancing science and technology within food and agricultural sectors, emphasizing the creation of novel food products and innovative processing methods. Investigations encompass food safety standards, regulatory frameworks, quality assurance, and comprehensive food and nutrition policies designed to elevate community health. Additional focal areas include food diversification, sustainable food security anchored in local resources, and the enhancement of regional agricultural product competitiveness. Systematic initiatives address nutrition improvement and technology transfer to resolve complex nutritional and dietary challenges across Southeast Asian communities.\",\n  \"kata_kunci_en\": \"food technology; food safety; food security; food policy; nutrition improvement; agricultural science and technology\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Development of New Food Technology and Products\",\n    \"Study of Food Safety Standards and Regulations\",\n    \"Food Diversification/Food Security Improvement\",\n    \"Nutrition Improvement\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "South-East ASIA Food and Agricultural Science and Technology (SEAFAST) Center",
+  "bidang_fokus_en": "Research focuses on advancing science and technology within food and agricultural sectors, emphasizing the creation of novel food products and innovative processing methods. Investigations encompass food safety standards, regulatory frameworks, quality assurance, and comprehensive food and nutrition policies designed to elevate community health. Additional focal areas include food diversification, sustainable food security anchored in local resources, and the enhancement of regional agricultural product competitiveness. Systematic initiatives address nutrition improvement and technology transfer to resolve complex nutritional and dietary challenges across Southeast Asian communities.",
+  "kata_kunci_en": "food technology; food safety; food security; food policy; nutrition improvement; agricultural science and technology",
+  "cukup_informasi": true,
+  "bukti": [
+   "Development of New Food Technology and Products",
+   "Study of Food Safety Standards and Regulations",
+   "Food Diversification/Food Security Improvement",
+   "Nutrition Improvement"
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "no": 71,
+ "hash_input": "e80e69f43f45790e4998256d3f890b5e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:15:06",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Natural Polymer and Recycled Plastic Technology Center of Excellence\",\n  \"bidang_fokus_en\": \"Research activities concentrate on the management and processing of natural material waste and plastic waste to address environmental pollution caused by waste accumulation. The core investigations involve formulating intermediate solutions for waste handling through the development of natural polymers and recycled plastics. Scientific efforts focus on producing biodegradable plastics and eco-friendly products derived from biological sources, transforming low-economic-value waste into valuable materials, and supporting sustainable environmental preservation within the region.\",\n  \"kata_kunci_en\": \"natural polymer; recycled plastic; natural material waste; plastic waste; biodegradable plastic; waste management\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"penelitian terkait polimer alam dan plastik daur ulang\",\n    \"pengelolaan limbah berbasis bahan alam dan limbah plastik\",\n    \"produk berupa polimer alam dan plastik daur ulang\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Natural Polymer and Recycled Plastic Technology Center of Excellence",
+  "bidang_fokus_en": "Research activities concentrate on the management and processing of natural material waste and plastic waste to address environmental pollution caused by waste accumulation. The core investigations involve formulating intermediate solutions for waste handling through the development of natural polymers and recycled plastics. Scientific efforts focus on producing biodegradable plastics and eco-friendly products derived from biological sources, transforming low-economic-value waste into valuable materials, and supporting sustainable environmental preservation within the region.",
+  "kata_kunci_en": "natural polymer; recycled plastic; natural material waste; plastic waste; biodegradable plastic; waste management",
+  "cukup_informasi": true,
+  "bukti": [
+   "penelitian terkait polimer alam dan plastik daur ulang",
+   "pengelolaan limbah berbasis bahan alam dan limbah plastik",
+   "produk berupa polimer alam dan plastik daur ulang"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "no": 69,
+ "hash_input": "37f5d13a79f33ef72e7aebe328f0155d",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:14:48",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Disability Innovation Center (DIC)\",\n  \"bidang_fokus_en\": \"Research focuses on the development of functional assistive technologies and inclusive communication systems for individuals with disabilities. Key areas include creating interactive learning tools such as keyword sign systems, storytelling books utilizing manual signs for inclusive education, and virtual reality applications designed to facilitate religious learning and motor skills training for children with cerebral palsy. The initiatives aim to enhance educational accessibility, support inclusive learning environments, and improve the welfare of communities with special needs through innovation and applied technology.\",\n  \"kata_kunci_en\": \"disability; assistive technology; inclusive education; virtual reality; communication; cerebral palsy\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"teknologi asistif fungsional bagi penyandang disabilitas\",\n    \"Fun Big Book Signalong Indonesia\",\n    \"Quran Recitation VR (QVR)\",\n    \"VR Bina Gerak\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Disability Innovation Center (DIC)",
+  "bidang_fokus_en": "Research focuses on the development of functional assistive technologies and inclusive communication systems for individuals with disabilities. Key areas include creating interactive learning tools such as keyword sign systems, storytelling books utilizing manual signs for inclusive education, and virtual reality applications designed to facilitate religious learning and motor skills training for children with cerebral palsy. The initiatives aim to enhance educational accessibility, support inclusive learning environments, and improve the welfare of communities with special needs through innovation and applied technology.",
+  "kata_kunci_en": "disability; assistive technology; inclusive education; virtual reality; communication; cerebral palsy",
+  "cukup_informasi": true,
+  "bukti": [
+   "teknologi asistif fungsional bagi penyandang disabilitas",
+   "Fun Big Book Signalong Indonesia",
+   "Quran Recitation VR (QVR)",
+   "VR Bina Gerak"
+  ]
+ }
+}

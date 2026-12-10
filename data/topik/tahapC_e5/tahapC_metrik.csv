@@ -1,0 +1,4 @@
+﻿versi,n_topik,tanpa_topik_pct,topik_terbesar_pct,ukuran_min,ukuran_median,c_v,c_npmi,diversity,sil_umap,sil_e5,kohesi_median,topik_label_dobel
+HDBSCAN-E5 sebelum tempel (HDBSCAN mcs=15 ms=5),34,15.6,9.5,15,35,0.597,0.03,0.9467,0.6097,0.0931,0.9201,0
+HDBSCAN-E5 akhir (batas P10 = 0.897),34,6.4,9.7,16,42,0.6096,0.0327,0.9499,0.5168,0.0836,0.9189,0
+K-Means-E5 k=34,34,0.0,5.8,20,54,0.6063,0.0256,0.9322,0.4903,0.0715,0.9172,0

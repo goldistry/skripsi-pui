@@ -1,0 +1,16 @@
+{
+ "no": 85,
+ "hash_spesifikasi": "41fa4408bfef3db9f0cd1c44ff2906bc",
+ "status_akses": "ok",
+ "kata_total": 223,
+ "sumber": [
+  {
+   "sumber": "https://sakti.telkomuniversity.ac.id/about-us/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 215,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:45"
+}

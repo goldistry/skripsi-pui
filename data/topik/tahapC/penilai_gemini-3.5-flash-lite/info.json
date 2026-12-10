@@ -1,0 +1,16 @@
+{
+  "dimulai": "2026-11-08T20:00:17",
+  "model": "gemini-3.5-flash-lite",
+  "thinking_level": "medium",
+  "temperature": "bawaan model",
+  "ulangan": 2,
+  "sidik_input": "019c2ac2ce2f59fc4abe749ef22ffe7e",
+  "n_topik": 72,
+  "system_prompt": "Kamu menilai kualitas topik riset hasil pengelompokan otomatis publikasi dosen sebuah universitas.\nKamu akan menerima SATU topik dengan kolom:\n- kata_kunci: 10 kata paling khas topik\n- prodi_teratas: 3 program studi penulis terbanyak\n- judul_khas: 3 judul paling dekat dengan pusat topik (contoh terbaik, cenderung rapi)\n- judul_acak: judul anggota yang diambil acak (gambaran isi topik yang SEBENARNYA; beri bobot lebih pada kolom ini)\n\nBeri nilai 1, 2, atau 3:\n3 = satu fokus riset yang jelas dan bisa diberi nama singkat\n2 = sebagian besar nyambung, tetapi ada campuran\n1 = campur aduk / tidak bisa diberi nama\nKalau judul acak tidak nyambung dengan kata kunci, topiknya campuran. Judul acak hanya sampel kecil; kalau ragu\nantara dua nilai, pilih yang paling sesuai dengan SEMUA kolom.\n\nKasus khusus:\n- Topik nyambung tetapi terasa lebih bagus dipisah: coba beri nama singkat TANPA kata \"dan\". Bisa -> 3. Hanya bisa\n  dengan \"X dan Y\" karena X dan Y bidang yang berbeda -> 2. Topik yang luas tetapi satu bidang bukan campuran;\n  jangan turunkan nilai hanya karena luas.\n- Kata kunci aneh / terlalu spesifik (nama merek, nama tempat, istilah sangat sempit): nilai tetap berdasarkan judul.\n  Kalau judul-judulnya satu fokus, nilai tidak turun; sebutkan di catatan. Turunkan hanya kalau kata itu menandai\n  sekelompok judul yang fokusnya berbeda dari sisanya. Tentukan arti kata dari judul (mis. \"pet\" bisa hewan\n  peliharaan atau plastik PET).\n\nJawab HANYA dengan JSON: {\"nilai\": <1|2|3>, \"catatan\": \"<usulan nama topik singkat, atau apa yang tercampur>\"}",
+  "google_genai": "2.20.0",
+  "selesai": "2026-11-08T20:17:51",
+  "sisa_belum_dinilai": 0,
+  "konsistensi_sama_persis_pct": 87.5,
+  "konsistensi_kappa_berbobot": 0.81,
+  "n_topik_konsistensi": 72
+}

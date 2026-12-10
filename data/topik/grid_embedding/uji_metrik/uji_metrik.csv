@@ -1,0 +1,5 @@
+﻿model,umap,hdbscan,metrik,dasar,n_topik,topik_<10_paper,outlier_pct,topik_terbesar_pct,lolos_seed42,n_seed_lolos,ami_rata2,ami_min,pct_topik_muncul_ulang,n_topik_min,n_topik_maks,ami_vs_euclidean,c_v,c_npmi,diversity,silhouette_eu,dbcv_umap_eu,detik,layak_dibandingkan
+specter2,nn15 d50,HDBSCAN mcs=10 ms=5,euclidean,True,36,0,16.0,10.9,True,5,0.8543,0.8291,91.0,36,46,1.0,0.5696,0.0157,0.9443,0.5953,0.4864,18,False
+specter2,nn15 d50,HDBSCAN mcs=10 ms=5,cosine,False,48,0,24.7,3.9,True,5,0.7876,0.7701,83.9,47,50,0.8472,0.5766,0.0129,0.9413,0.5723,0.3871,18,False
+e5q,nn15 d32,HDBSCAN mcs=15 ms=5,euclidean,True,34,0,15.6,9.5,True,5,0.8799,0.8658,89.7,27,35,1.0,0.597,0.03,0.9467,0.6097,0.4676,17,False
+e5q,nn15 d32,HDBSCAN mcs=15 ms=5,cosine,False,33,0,16.1,9.5,True,5,0.8541,0.8224,93.9,33,37,0.9727,0.6015,0.0281,0.9482,0.6123,0.4785,17,False

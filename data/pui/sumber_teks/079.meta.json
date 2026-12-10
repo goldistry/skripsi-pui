@@ -1,0 +1,16 @@
+{
+ "no": 79,
+ "hash_spesifikasi": "cbcae6dcdb8285760834972185097585",
+ "status_akses": "ok",
+ "kata_total": 549,
+ "sumber": [
+  {
+   "sumber": "https://ecm-cha.wg.ugm.ac.id/profil-organisasi/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 539,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:22"
+}

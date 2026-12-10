@@ -1,0 +1,22 @@
+{
+ "no": 74,
+ "hash_input": "cb8b610a008e6b6f4e02cc6c0acff7de",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:15:40",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Space Science, Technology and Innovation\",\n  \"bidang_fokus_en\": \"Research activities focus on advancing space science and technology through the development of satellite simulators, atmospheric rockets, and specialized data centers for tropospheric and ionospheric monitoring. Core investigation areas encompass satellite technology involving subsystem design, integration, and testing, alongside space communication systems focusing on radio frequency, antennas, telemetry, and networking. Additionally, remote sensing applications are utilized for earth data analytics and decision-making processes, driving comprehensive innovations in aerospace engineering and atmospheric observation.\",\n  \"kata_kunci_en\": \"satellite technology; space communication; remote sensing; satellite simulator; atmospheric rocket; troposphere and ionosphere\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan simulator satelit\",\n    \"pengembangan roket atmosferik mahasiswa\",\n    \"Analitik data bumi dan pengambilan keputusan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Space Science, Technology and Innovation",
+  "bidang_fokus_en": "Research activities focus on advancing space science and technology through the development of satellite simulators, atmospheric rockets, and specialized data centers for tropospheric and ionospheric monitoring. Core investigation areas encompass satellite technology involving subsystem design, integration, and testing, alongside space communication systems focusing on radio frequency, antennas, telemetry, and networking. Additionally, remote sensing applications are utilized for earth data analytics and decision-making processes, driving comprehensive innovations in aerospace engineering and atmospheric observation.",
+  "kata_kunci_en": "satellite technology; space communication; remote sensing; satellite simulator; atmospheric rocket; troposphere and ionosphere",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan simulator satelit",
+   "pengembangan roket atmosferik mahasiswa",
+   "Analitik data bumi dan pengambilan keputusan"
+  ]
+ }
+}

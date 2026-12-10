@@ -1,5 +1,5 @@
 """
-app/topic_modeling/analisis_embedding.py   v3.4 (2 Nov 2026: grid tahap B = kombinasi penuh HDBSCAN + sensitivitas epsilon; v3.3: MODE tuning, penilai AI)
+app/topic_modeling/analisis_embedding.py   v3.10 (11 Nov 2026: MODE stabil; v3.9: MODE metrik; v3.8 10 Nov 2026: MODE mcs; v3.7 9 Nov 2026: tuning per embedding + MODE dosen; v3.6: tahap B di 20 ruang UMAP; v3.5: MODE dimensi; v3.4: grid tahap B = kombinasi penuh HDBSCAN + sensitivitas epsilon; v3.3: MODE tuning, penilai AI)
 (sefolder dengan grid_embedding.py & compare_embedding.py; jalankan SETELAH grid_embedding.py)
 
 TAHAP 2 uji embedding: membaca hasil grid, mengambil keputusan dengan aturan yang ditetapkan di depan, dan menyiapkan
@@ -46,6 +46,23 @@ MODE = "tuning"     (tahap B, setelah embedding dipilih) MODEL_TERPILIH x ruang 
                     tahap A + ruang final lama) x kombinasi penuh HDBSCAN (mcs x min_samples x eom/leaf; v3.4) -> calon lolos SYARAT di >= 4 dari 5 seed ->
                     daftar pendek = paling stabil (AMI) per min_cluster_size -> file intip untuk dipilih peneliti.
                     Folder: tuning/.
+MODE = "dimensi"    (v3.5, setelah tuning) konfigurasi terpilih tahap B (KONFIG_DIM) di UMAP nn15 dengan dimensi DIM_UJI
+                    (32, 50, 64, 100), masing-masing 5 seed -> apakah dimensi di atas batas grid (50) lebih baik?
+                    Aturan ditulis ke tuning/dimensi/aturan_dimensi.txt SEBELUM hasil. Plus cek approx_min_span_tree
+                    (perhitungan pendekatan HDBSCAN) di dimensi 50. Folder: tuning/dimensi/.
+MODE = "tuning" model=e5q   (v3.7) grid tahap B yang SAMA untuk E5 (folder tuning_e5q/). Tanpa model= -> SPECTER2 (tuning/).
+MODE = "dosen"      (v3.7, saran pembimbing 9 Nov) untuk SPECTER2 dan E5: calon tahap B (lolos SYARAT di >= 4 seed)
+                    diperingkat dgn DBCV yang dihitung di ruang EMBEDDING ASLI (cosine, 768 d; sama utk semua ruang
+                    UMAP sehingga sebanding), N_KANDIDAT_DOSEN teratas per embedding -> file intip untuk dibandingkan
+                    isinya. Aturan ditulis ke seleksi_dosen/aturan_dosen.txt SEBELUM DBCV asli dihitung.
+MODE = "mcs"        (v3.8) uji sensitivitas min_cluster_size: konfigurasi terbaik tiap embedding (KONFIG_MCS) dijalankan
+                    ulang dengan MCS_UJI, parameter lain TETAP, 5 seed. Hasil + file intip di uji_mcs/.
+MODE = "metrik"     (v3.9, hipotesis pembimbing 11 Nov) metric HDBSCAN euclidean vs cosine pada konfigurasi
+                    terbaik tiap embedding (KONFIG_MCS), ruang UMAP & parameter lain TETAP, 5 seed. Cosine memakai
+                    algorithm='generic' (hdbscan tidak mendukung cosine dengan pohon KD/Ball). -> uji_metrik/
+MODE = "stabil"     (v3.10, saran pembimbing: hasil dilihat, metrik hanya membantu) stabilitas PER TOPIK untuk
+                    KONFIG_MCS x METRIK_UJI: tiap topik seed 42 dicari pasangannya di 4 seed lain (Jaccard) +
+                    padanannya di versi euclidean. -> uji_metrik/stabil_topik_<model>.csv
 MODE = "cek"        validasi file kembalian penilai (kolom, jumlah baris, nilai 1/2/3) TANPA membuka kunci.
 MODE = "rekap"      skor per kandidat, kesepakatan antar-penilai (Krippendorff's alpha ordinal + kappa berbobot),
                     keputusan sesuai aturan.
@@ -144,8 +161,22 @@ ACUAN_B = [(15, 5, dict(metode="hdbscan", min_cluster_size=20, min_samples=5)), 
            (10, 50, dict(metode="hdbscan", min_cluster_size=10, min_samples=None))]  # kandidat seleksi (B)
 MIN_SEED_LOLOS = 4                   # calon harus lolos SYARAT di >= sekian dari 5 seed (seed 42 wajib)
 TOL_AMI_B = 0.02                     # selisih AMI rata-rata < ini dianggap sama stabil (aturan butir 4c)
+# v3.6 (8 Nov 2026): tahap B diperluas dari 6 ke SEMUA 20 ruang UMAP grid tahap A (ge.UMAP_NN x ge.UMAP_DIM).
+# Hasil 6 ruang lama dipakai ulang (tidak dihitung ulang). False = perilaku lama (6 ruang).
+UMAP_B_PENUH = True
+PILIHAN_B = (15, 50, dict(metode="hdbscan", min_cluster_size=10, min_samples=5))   # keputusan_tahapB.txt (3 Nov)
 # Daftar pendek = calon PALING STABIL untuk SETIAP min_cluster_size (eom & leaf digabung), bukan N teratas AMI:
 # AMI cenderung lebih tinggi untuk solusi kasar, jadi "N teratas" akan berisi solusi kasar semua.
+# MODE "mcs" (v3.8): (model, nn, dim, konfigurasi HDBSCAN dasar) -> min_cluster_size diganti MCS_UJI
+KONFIG_MCS = [("specter2", 15, 50, dict(metode="hdbscan", min_cluster_size=10, min_samples=5)),
+              ("e5q", 15, 32, dict(metode="hdbscan", min_cluster_size=15, min_samples=5))]
+MCS_UJI = (6, 8, 10, 12, 15, 20)
+# MODE "metrik" (v3.9): metric HDBSCAN yang diuji pada konfigurasi KONFIG_MCS (euclidean = dasar)
+METRIK_UJI = ("euclidean", "cosine")
+# MODE "dosen" (v3.7)
+MODEL_DOSEN = ("specter2", "e5q")
+N_KANDIDAT_DOSEN = 2                 # kandidat teratas per embedding (DBCV ruang asli)
+AMI_DUPLIKAT = 0.95                  # kandidat yang labelnya hampir sama (AMI >= ini) dgn kandidat terpilih dilewati
 BATAS_CAMPURAN_PCT = 5.0             # topik >= sekian % korpus diperiksa khusus di file intip (campuran besar?)
 # Grid tahap B = kombinasi PENUH tiga parameter HDBSCAN yang menentukan hasil (diperluas 2 Nov 2026; sebelumnya
 # 13 konfigurasi topic_modeling.HDBSCAN_GRID yang tidak memuat leaf + min_samples kecil):
@@ -157,6 +188,12 @@ MS_B = (None, 1, 5, 10)
 SELEKSI_B = ("eom", "leaf")
 # cluster_selection_epsilon: sensitivitas terpisah pada daftar pendek (bukan bagian grid; satuannya jarak di ruang UMAP)
 EPSILON_UJI = (0.0, 0.1, 0.25, 0.5)
+# MODE "dimensi" (v3.5): grid tahap B berhenti di 50 dimensi dan konfigurasi terpilih jatuh TEPAT di batas itu ->
+# cek apakah dimensi lebih tinggi lebih baik. Konfigurasi = keputusan tahap B (keputusan_tahapB.txt).
+KONFIG_DIM = dict(metode="hdbscan", min_cluster_size=10, min_samples=5)
+NN_DIM = 15
+DIM_UJI = (32, 50, 64, 100)
+DIM_ACUAN = 50
 
 DIR_GRID = ge.DIR_OUT
 METRIK_TEKS = ("c_v", "c_npmi", "diversity")      # sebanding antar-model (teks & tokenisasi sama)
@@ -1508,15 +1545,17 @@ def plot_kurva_k(kode, nn, dim, g, k_siku, k_pilih, k_kom, jendela):
     plt.close(fig)
 
 
-def tulis_aturan_b(d, settings, configs):
+def tulis_aturan_b(d, settings, configs, model: str = None):
+    model = model or MODEL_TERPILIH
     f = d / "aturan_tahapB.txt"
     if f.exists():
         return
+    asal = (f"\n   = setting {model} yang diuji seed di tahap A + ruang final lama nn{UMAP_FINAL_LAMA[0]} "
+            f"d{UMAP_FINAL_LAMA[1]}.\n" if model == MODEL_TERPILIH else
+            f"\n   = semua ruang grid tahap A (grid yang SAMA dengan SPECTER2; saran pembimbing 9 Nov 2026).\n")
     teks = (f"Aturan tahap B (menyetel konfigurasi HDBSCAN), ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM hasil.\n\n"
-            f"1. Embedding: {MODEL_TERPILIH} (hasil uji embedding). Ruang UMAP ({len(settings)}): "
-            + ", ".join(f"nn{a} d{b}" for a, b in settings) +
-            f"\n   = setting {MODEL_TERPILIH} yang diuji seed di tahap A + ruang final lama nn{UMAP_FINAL_LAMA[0]} "
-            f"d{UMAP_FINAL_LAMA[1]}.\n"
+            f"1. Embedding: {model}. Ruang UMAP ({len(settings)}): "
+            + ", ".join(f"nn{a} d{b}" for a, b in settings) + asal +
             f"   Konfigurasi HDBSCAN ({len(configs)}): " + "; ".join(tm_mod.nama_cfg(c) for c in configs) + ".\n"
             f"2. Calon = lolos SYARAT (outlier <= {SYARAT['outlier_maks']}%, topik terbesar <= "
             f"{SYARAT['topik_terbesar_maks']}%, {SYARAT['topik_min']}-{SYARAT['topik_maks']} topik) di seed "
@@ -1577,13 +1616,13 @@ def tulis_tambahan_b(d, configs):
     print(f"[i] Grid tahap B diperluas -> tambahan aturan dicatat: {f}")
 
 
-def uji_epsilon(ktx: Konteks, d, pendek: pd.DataFrame) -> pd.DataFrame:
+def uji_epsilon(ktx: Konteks, d, pendek: pd.DataFrame, model: str = None) -> pd.DataFrame:
     """Sensitivitas cluster_selection_epsilon pada daftar pendek (seed utama, label saja)."""
     from hdbscan import HDBSCAN
     rows = []
     for _, r in pendek.iterrows():
         cfg = cfg_dari(r.to_dict() | {"metode": "hdbscan"})
-        R = ktx.R(MODEL_TERPILIH, int(r["umap_nn"]), int(r["umap_dim"]))
+        R = ktx.R(model or MODEL_TERPILIH, int(r["umap_nn"]), int(r["umap_dim"]))
         lab0 = None
         for eps in EPSILON_UJI:
             lab = HDBSCAN(min_cluster_size=cfg["min_cluster_size"], min_samples=cfg.get("min_samples"),
@@ -1609,10 +1648,11 @@ def _nama_b(nn, dim, cfg) -> str:
     return f"nn{nn}_d{dim}_" + re.sub(r"[^A-Za-z0-9]+", "_", tm_mod.nama_cfg(cfg)).strip("_")
 
 
-def _jaga_sidik_b(ktx: Konteks, d):
+def _jaga_sidik_b(ktx: Konteks, d, model: str = None):
+    model = model or MODEL_TERPILIH
     f = d / "sidik.json"
-    sekarang = {"n_dokumen": int(len(ktx.docs)), "model": MODEL_TERPILIH,
-                "sidik": ge.sidik_embedding(ktx.E(MODEL_TERPILIH))}
+    sekarang = {"n_dokumen": int(len(ktx.docs)), "model": model,
+                "sidik": ge.sidik_embedding(ktx.E(model))}
     if f.exists() and json.loads(f.read_text(encoding="utf-8")) != sekarang:
         tujuan = d / "_arsip" / (datetime.now().strftime("%Y%m%d_%H%M%S") + "_sidik_berubah")
         tujuan.mkdir(parents=True, exist_ok=True)
@@ -1623,33 +1663,99 @@ def _jaga_sidik_b(ktx: Konteks, d):
     f.write_text(json.dumps(sekarang, indent=2), encoding="utf-8")
 
 
-def tuning():
-    """Tahap B: semua konfigurasi HDBSCAN x ruang UMAP terpilih untuk MODEL_TERPILIH -> uji 5 seed -> daftar pendek
-    berdasarkan stabilitas -> file intip untuk dipilih peneliti (aturan_tahapB.txt)."""
-    d = DIR_GRID / "tuning"
+def tulis_tambahan_umap_b(d, settings_baru, n_lama):
+    """Ruang UMAP tahap B diperluas SETELAH keputusan tahap B -> aturan dicatat sekali, bertanggal, sebelum hasil."""
+    f = d / "aturan_tahapB_tambahan2.txt"
+    if f.exists() or not settings_baru:
+        return
+    nn, dim, cfg = PILIHAN_B
+    teks = (f"TAMBAHAN 2 aturan tahap B, ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM hasil ruang UMAP tambahan keluar.\n"
+            f"Butir 2-8 aturan_tahapB.txt dan aturan_tahapB_tambahan.txt tetap berlaku.\n\n"
+            f"Alasan: tahap B awal hanya memakai {n_lama} ruang UMAP (setting yang diuji seed di tahap A + ruang final lama).\n"
+            f"Perluasan ke semua {n_lama + len(settings_baru)} ruang grid tahap A dilakukan untuk cakupan, bukan karena hasil.\n\n"
+            f"1''. Ruang UMAP tambahan ({len(settings_baru)}): " + ", ".join(f"nn{a} d{b}" for a, b in settings_baru) + ".\n"
+            f"     Grid HDBSCAN sama. Hasil {n_lama} ruang lama tidak dihitung ulang.\n"
+            f"9. Pilihan tahap B sebelum perluasan = nn{nn} d{dim} {tm_mod.nama_cfg(cfg)} (keputusan_tahapB.txt).\n"
+            f"   Pilihan ini DIPERTAHANKAN, kecuali ada konfigurasi dengan min_cluster_size yang sama di ruang UMAP lain\n"
+            f"   yang (a) menjadi calon (lolos SYARAT di seed {tm_mod.SEED} dan >= {MIN_SEED_LOLOS} seed), (b) AMI rata-ratanya\n"
+            f"   >= AMI pilihan + {TOL_AMI_B}, dan (c) lolos pemeriksaan isi topik butir 4a-4b dibanding pilihan.\n"
+            f"   Daftar pendek ukuran topik lain (15, 20, 30, 40) boleh berubah; bila ada yang menjadi lebih baik daripada\n"
+            f"   pilihan menurut butir 4, alasannya ditulis di keputusan_tahapB.txt (tambahan bertanggal).\n")
+    f.write_text(teks, encoding="utf-8")
+    print(f"[i] Ruang UMAP tahap B diperluas -> tambahan aturan dicatat: {f}")
+
+
+def banding_pilihan_b(hasil: pd.DataFrame, cetak: bool = True):
+    """Pilihan tahap B vs calon terbaik dengan min_cluster_size sama di ruang UMAP mana pun (aturan butir 9)."""
+    nn, dim, cfg = PILIHAN_B
+    nama = _nama_b(nn, dim, cfg)
+    if nama not in set(hasil["nama"]):
+        if cetak:
+            print(f"\n[!] Pilihan tahap B ({nama}) tidak ada di hasil -> perbandingan butir 9 dilewati.")
+        return None
+    p = hasil[hasil["nama"] == nama].iloc[0]
+    sama = hasil[hasil["calon"] & (hasil["min_cluster_size"] == cfg["min_cluster_size"])].sort_values(
+        "ami_rata2", ascending=False)
+    lebih = sama[(sama["nama"] != nama) & (sama["ami_rata2"] >= p["ami_rata2"] + TOL_AMI_B)]
+    if not cetak:
+        return lebih
+    kol = ["nama", "n_topik", "outlier_pct", "topik_terbesar_pct", "ami_rata2", "n_seed_lolos", "n_topik_min",
+           "n_topik_maks", "c_v", "c_npmi"]
+    print("\n" + "=" * 100 + f"\nBUTIR 9: pilihan tahap B vs calon lain dengan min_cluster_size {cfg['min_cluster_size']} "
+          f"(5 teratas)\n" + "=" * 100)
+    print(f"Pilihan: {nama} | AMI {p['ami_rata2']} | calon: {bool(p['calon'])}")
+    print(sama[kol].head(5).to_string(index=False))
+    if lebih.empty:
+        print(f"-> Tidak ada yang AMI-nya >= pilihan + {TOL_AMI_B}. PILIHAN TAHAP B TETAP.")
+    else:
+        print(f"-> {len(lebih)} konfigurasi AMI-nya >= pilihan + {TOL_AMI_B}: " + ", ".join(lebih["nama"].head(3))
+              + ".\n   Periksa isi topiknya (file intip) dibanding pilihan dengan aturan 4a-4b sebelum memutuskan.")
+    return lebih
+
+
+def dir_tuning(model: str):
+    return DIR_GRID / ("tuning" if model == MODEL_TERPILIH else f"tuning_{model}")
+
+
+def tuning(model: str = None):
+    """Tahap B: semua konfigurasi HDBSCAN x ruang UMAP untuk satu embedding -> uji 5 seed -> daftar pendek
+    berdasarkan stabilitas -> file intip (aturan_tahapB.txt). model None = MODEL_TERPILIH (folder tuning/);
+    model lain (v3.7) -> folder tuning_<model>/, semua 20 ruang UMAP, tanpa acuan/butir 9 khusus SPECTER2."""
+    model = model or MODEL_TERPILIH
+    utama = model == MODEL_TERPILIH
+    d = dir_tuning(model)
     dir_lab = d / "_label"
     dir_lab.mkdir(parents=True, exist_ok=True)
     f_st = DIR_GRID / "seleksi" / "tahapA_stabilitas.csv"
     if not f_st.exists():
         raise SystemExit("seleksi/tahapA_stabilitas.csv belum ada -> jalankan MODE 'seleksi' dulu.")
     st = pd.read_csv(f_st)
-    settings = [(int(a), int(b)) for a, b in st.loc[st["model"] == MODEL_TERPILIH, ["umap_nn", "umap_dim"]].values]
+    settings = [(int(a), int(b)) for a, b in st.loc[st["model"] == model, ["umap_nn", "umap_dim"]].values]
     settings = list(dict.fromkeys(settings + [UMAP_FINAL_LAMA]))
     configs = grid_tuning()
+    d.mkdir(parents=True, exist_ok=True)
     aturan_lama = (d / "aturan_tahapB.txt").exists()       # ditulis run sebelumnya dgn grid 13 konfigurasi
-    tulis_aturan_b(d, settings, configs)
-    if aturan_lama:
+    semua = [(nn, dim) for nn in ge.UMAP_NN for dim in ge.UMAP_DIM]
+    if not utama:                                           # embedding lain: langsung semua 20 ruang UMAP
+        settings = list(dict.fromkeys(settings + semua))
+    tulis_aturan_b(d, settings, configs, model)
+    if aturan_lama and utama:
         tulis_tambahan_b(d, configs)
+    if UMAP_B_PENUH and utama:                               # v3.6: semua 20 ruang grid tahap A
+        baru = [s_ for s_ in semua if s_ not in settings]
+        if aturan_lama:
+            tulis_tambahan_umap_b(d, baru, len(settings))
+        settings = list(dict.fromkeys(settings + semua))
     ktx = Konteks()
-    _jaga_sidik_b(ktx, d)
-    acuan = {_nama_b(nn, dim, c) for nn, dim, c in ACUAN_B}
+    _jaga_sidik_b(ktx, d, model)
+    acuan = {_nama_b(nn, dim, c) for nn, dim, c in ACUAN_B} if utama else set()
 
     # B1: seed utama, metrik lengkap
     f1 = d / "tahapB_semua.csv"
     rows = pd.read_csv(f1).to_dict("records") if f1.exists() else []
     sudah = {r["nama"] for r in rows}
     n_run = len(settings) * len(configs)
-    print(f"\nTAHAP B1: {MODEL_TERPILIH} | {len(settings)} ruang UMAP x {len(configs)} konfigurasi = {n_run} run "
+    print(f"\nTAHAP B1: {model} | {len(settings)} ruang UMAP x {len(configs)} konfigurasi = {n_run} run "
           f"(seed {tm_mod.SEED}); sudah ada {len(sudah)}")
     for nn, dim in settings:
         for cfg in configs:
@@ -1657,7 +1763,7 @@ def tuning():
             if nama in sudah and (dir_lab / f"{nama}_s{tm_mod.SEED}.npy").exists():
                 continue
             t0 = time.time()
-            _, topics, m = jalankan(ktx, MODEL_TERPILIH, nn, dim, cfg)
+            _, topics, m = jalankan(ktx, model, nn, dim, cfg)
             np.save(dir_lab / f"{nama}_s{tm_mod.SEED}.npy", topics)
             rows = [r for r in rows if r["nama"] != nama]
             rows.append({"nama": nama, "umap_nn": nn, "umap_dim": dim, "konfigurasi": tm_mod.nama_cfg(cfg),
@@ -1687,7 +1793,7 @@ def tuning():
             if f_l.exists() and (nama, sd) in s_sudah:
                 lab[sd] = np.load(f_l)
                 continue
-            R = ktx.R(MODEL_TERPILIH, nn, dim, sd)
+            R = ktx.R(model, nn, dim, sd)
             lab[sd] = tm_mod.buat_klaster(cfg).fit_predict(R)
             np.save(f_l, lab[sd])
             srows = [x for x in srows if not (x["nama"] == nama and int(x["seed"]) == sd)]
@@ -1728,18 +1834,23 @@ def tuning():
             shutil.move(str(f_), str(tujuan / f_.name))
         print(f"[i] {len(lama)} file intip lama dipindah ke {tujuan}")
     (d / "intip").mkdir(exist_ok=True)
-    tampil = hasil[hasil["daftar_pendek"] | hasil["acuan"]]
+    perlu = set()
+    if UMAP_B_PENUH and utama:                               # butir 9: pilihan + penantangnya ikut dibuat intip
+        lebih = banding_pilihan_b(hasil, cetak=False)
+        perlu = {_nama_b(*PILIHAN_B)} | (set(lebih["nama"].head(3)) if lebih is not None else set())
+    tampil = hasil[hasil["daftar_pendek"] | hasil["acuan"] | hasil["nama"].isin(perlu)]
     ringkas = []
     for _, r in tampil.iterrows():
         cfg = cfg_dari(r.to_dict() | {"metode": "hdbscan"})
-        tm, topics, m = jalankan(ktx, MODEL_TERPILIH, int(r["umap_nn"]), int(r["umap_dim"]), cfg)
-        t = intip(ktx, MODEL_TERPILIH, tm, topics).drop(columns=["nilai", "catatan"])
+        tm, topics, m = jalankan(ktx, model, int(r["umap_nn"]), int(r["umap_dim"]), cfg)
+        t = intip(ktx, model, tm, topics).drop(columns=["nilai", "catatan"])
         t.insert(2, "pct_korpus", (100 * t["jumlah"] / len(topics)).round(1))
         t = t.sort_values("jumlah", ascending=False)
         t.to_csv(d / "intip" / f"intip_{r['nama']}.csv", index=False, encoding="utf-8-sig")
         besar = t[t["pct_korpus"] >= BATAS_CAMPURAN_PCT]
         ringkas.append({"nama": r["nama"], "peran": ("daftar pendek" if r["daftar_pendek"] else "")
-                        + (" + acuan" if r["acuan"] else "") if r["daftar_pendek"] else "acuan",
+                        + (" + acuan" if r["acuan"] else "") if r["daftar_pendek"] else
+                        ("acuan" if r["acuan"] else "pilihan/penantang butir 9"),
                         "n_topik": m["n_topik"], "outlier_pct": m["outlier_pct"],
                         f"topik_>={BATAS_CAMPURAN_PCT:g}%": len(besar), "ami_rata2": r["ami_rata2"],
                         "c_v": m["c_v"], "c_npmi": m["c_npmi"]})
@@ -1764,7 +1875,7 @@ def tuning():
     print("Calon per metode seleksi: " + ", ".join(f"{k} {v}" for k, v in cal["seleksi"].value_counts().items()))
     print("\nDAFTAR PENDEK (paling stabil per min_cluster_size):")
     print(hasil[hasil["daftar_pendek"]].sort_values("min_cluster_size")[kol].to_string(index=False))
-    eps = uji_epsilon(ktx, d, hasil[hasil["daftar_pendek"]])
+    eps = uji_epsilon(ktx, d, hasil[hasil["daftar_pendek"]], model)
     print("\nSENSITIVITAS cluster_selection_epsilon (seed 42; AMI terhadap epsilon 0):")
     print(eps.pivot_table(index="nama", columns="epsilon", values=["n_topik", "outlier_pct", "ami_thd_eps0"],
                           aggfunc="first").round(3).to_string())
@@ -1772,10 +1883,588 @@ def tuning():
     if len(tidak):
         print("\nAcuan yang TIDAK lolos jadi calon:")
         print(tidak[kol].to_string(index=False))
+    if UMAP_B_PENUH and utama:
+        banding_pilihan_b(hasil)
     print(f"\nDaftar pendek: {', '.join(pendek['nama'])}")
     print(f"File intip (daftar pendek + acuan): {d / 'intip'}")
-    print(f"Langkah berikut: baca file intip dengan aturan butir 4 di {d / 'aturan_tahapB.txt'}, lalu tulis pilihan + "
-          f"alasan di {d / 'keputusan_tahapB.txt'}.")
+    print("Langkah berikut: kalau tuning SPECTER2 dan E5 sudah ada ->  python analisis_embedding.py dosen")
+
+
+# ─────────────────────────────────────────────
+# MODE DIMENSI (v3.5)
+# ─────────────────────────────────────────────
+def tulis_aturan_dimensi(d):
+    f = d / "aturan_dimensi.txt"
+    if f.exists():
+        return
+    n_min = min(MIN_SEED_LOLOS, 1 + len(SEED_TAMBAHAN))
+    teks = (f"Aturan uji dimensi UMAP, ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM hasil keluar.\n\n"
+            f"Latar: grid tahap B berhenti di {DIM_ACUAN} dimensi dan konfigurasi terpilih jatuh tepat di batas itu.\n"
+            f"1. Konfigurasi tetap: {MODEL_TERPILIH}, UMAP nn{NN_DIM}, {tm_mod.nama_cfg(KONFIG_DIM)} (keputusan tahap B).\n"
+            f"   Dimensi diuji: {', '.join(map(str, DIM_UJI))}; seed {tm_mod.SEED} + {', '.join(map(str, SEED_TAMBAHAN))}.\n"
+            f"2. Ukuran sama dengan tahap B: SYARAT (outlier <= {SYARAT['outlier_maks']:g}%, topik terbesar <= "
+            f"{SYARAT['topik_terbesar_maks']:g}%, {SYARAT['topik_min']}-{SYARAT['topik_maks']} topik) dan stabilitas = AMI\n"
+            f"   rata-rata label seed lain terhadap seed {tm_mod.SEED}.\n"
+            f"3. Tetap {DIM_ACUAN} dimensi, KECUALI ada dimensi lain yang lolos SYARAT di seed {tm_mod.SEED} dan di >= {n_min}\n"
+            f"   seed, DAN AMI rata-ratanya >= AMI {DIM_ACUAN} dimensi + {TOL_AMI_B}. Kalau ada, dimensi itu baru KANDIDAT:\n"
+            f"   peneliti memeriksa isi topiknya (file intip) dengan aturan 4a-4b tahap B sebelum memutuskan pindah.\n"
+            f"   Kalau beberapa dimensi memenuhi, yang diperiksa lebih dulu = AMI tertinggi.\n"
+            f"4. C_v, NPMI, diversity dilaporkan, tidak menentukan (sama dengan tahap B).\n"
+            f"5. Pemeriksaan tambahan: approx_min_span_tree (HDBSCAN boleh memakai pohon pendekatan, bawaan True) dibandingkan\n"
+            f"   dengan perhitungan persis (False) di {DIM_ACUAN} dimensi seed {tm_mod.SEED}; AMI >= 0,99 = hasil sama.\n")
+    f.write_text(teks, encoding="utf-8")
+    print(f"Aturan ditulis: {f}")
+
+
+def uji_dimensi():
+    d = DIR_GRID / "tuning" / "dimensi"
+    d.mkdir(parents=True, exist_ok=True)
+    if getattr(tm_mod, "FINAL", None) != KONFIG_DIM:
+        print(f"[!] FINAL di topic_modeling.py ({getattr(tm_mod, 'FINAL', None)}) beda dengan KONFIG_DIM {KONFIG_DIM}. "
+              f"Pastikan topic_modeling.py versi terbaru (3 Nov) sudah dipakai.")
+    tulis_aturan_dimensi(d)
+    ktx = Konteks()
+    n_min = min(MIN_SEED_LOLOS, 1 + len(SEED_TAMBAHAN))
+    rows, simpan = [], {}
+    print(f"\nUJI DIMENSI: {MODEL_TERPILIH} nn{NN_DIM} {tm_mod.nama_cfg(KONFIG_DIM)} | dimensi {DIM_UJI} x "
+          f"{1 + len(SEED_TAMBAHAN)} seed")
+    for dim in DIM_UJI:
+        t0 = time.time()
+        tm, topics, m = jalankan(ktx, MODEL_TERPILIH, NN_DIM, dim, KONFIG_DIM)
+        ref = np.asarray(topics)
+        top0 = ce.himpunan(ref)
+        info, ami, muncul = [_info_label(ref)], [], []
+        for sd in SEED_TAMBAHAN:
+            lab = np.asarray(tm_mod.buat_klaster(KONFIG_DIM).fit_predict(ktx.R(MODEL_TERPILIH, NN_DIM, dim, sd)))
+            ami.append(adjusted_mutual_info_score(ref, lab))
+            tv = ce.himpunan(lab)
+            muncul.append(np.mean([ce.jaccard_terbaik(A, tv) >= JACCARD_STABIL for A in top0.values()]) if top0 else 0.0)
+            info.append(_info_label(lab))
+        inf = pd.DataFrame(info)
+        rows.append({"umap_dim": dim, "n_topik": m["n_topik"], "outlier_pct": m["outlier_pct"],
+                     "topik_terbesar_pct": m["topik_terbesar_pct"], "lolos_seed42": bool(lolos(inf.iloc[[0]]).iloc[0]),
+                     "n_seed_lolos": int(lolos(inf).sum()), "ami_rata2": round(float(np.mean(ami)), 4),
+                     "ami_min": round(float(np.min(ami)), 4),
+                     "pct_topik_muncul_ulang": round(100 * float(np.mean(muncul)), 1),
+                     "n_topik_min": int(inf["n_topik"].min()), "n_topik_maks": int(inf["n_topik"].max()),
+                     "c_v": m["c_v"], "c_npmi": m["c_npmi"], "diversity": m["diversity"],
+                     "detik": round(time.time() - t0)})
+        simpan[dim] = (tm, ref)
+        r = rows[-1]
+        print(f"  d={dim:>3}: {r['n_topik']} topik ({r['n_topik_min']}-{r['n_topik_maks']} antar-seed), outlier "
+              f"{r['outlier_pct']}%, AMI {r['ami_rata2']}, lolos SYARAT {r['n_seed_lolos']}/{1 + len(SEED_TAMBAHAN)} seed "
+              f"({r['detik']} dtk)")
+    t = pd.DataFrame(rows)
+    t.to_csv(d / "dimensi.csv", index=False, encoding="utf-8-sig")
+
+    acuan = t[t["umap_dim"] == DIM_ACUAN].iloc[0]
+    t["kandidat_pindah"] = ((t["umap_dim"] != DIM_ACUAN) & t["lolos_seed42"] & (t["n_seed_lolos"] >= n_min)
+                            & (t["ami_rata2"] >= acuan["ami_rata2"] + TOL_AMI_B))
+    t.to_csv(d / "dimensi.csv", index=False, encoding="utf-8-sig")
+    kand = t[t["kandidat_pindah"]].sort_values("ami_rata2", ascending=False)
+    for dim in [DIM_ACUAN] + kand["umap_dim"].astype(int).tolist():      # file intip hanya kalau perlu dibandingkan
+        if kand.empty:
+            break
+        tm, ref = simpan[dim]
+        x = intip(ktx, MODEL_TERPILIH, tm, ref).drop(columns=["nilai", "catatan"])
+        x.insert(2, "pct_korpus", (100 * x["jumlah"] / len(ref)).round(1))
+        x.sort_values("jumlah", ascending=False).to_csv(d / f"intip_d{dim}.csv", index=False, encoding="utf-8-sig")
+
+    # pemeriksaan tambahan: perhitungan pendekatan vs persis
+    R = ktx.R(MODEL_TERPILIH, NN_DIM, DIM_ACUAN)
+    h_bawaan = tm_mod.buat_klaster(KONFIG_DIM)
+    h_persis = tm_mod.buat_klaster(KONFIG_DIM)
+    h_persis.approx_min_span_tree = False
+    l1, l2 = np.asarray(h_bawaan.fit_predict(R)), np.asarray(h_persis.fit_predict(R))
+    ami_apx = adjusted_mutual_info_score(l1, l2)
+    apx = {"approx_min_span_tree": [True, False], "n_topik": [len(set(l1) - {-1}), len(set(l2) - {-1})],
+           "outlier_pct": [round(100 * float((l1 == -1).mean()), 1), round(100 * float((l2 == -1).mean()), 1)]}
+    pd.DataFrame(apx).assign(ami_antar=round(ami_apx, 4)).to_csv(d / "cek_approx_mst.csv", index=False,
+                                                                 encoding="utf-8-sig")
+
+    pd.set_option("display.width", 250)
+    pd.set_option("display.max_columns", 30)
+    print("\n" + "=" * 100 + f"\nHASIL UJI DIMENSI (acuan {DIM_ACUAN} d; pindah hanya kalau AMI >= acuan + {TOL_AMI_B} "
+          f"dan lolos SYARAT)\n" + "=" * 100)
+    print(t.drop(columns=["detik"]).to_string(index=False))
+    if kand.empty:
+        print(f"\n-> Tidak ada dimensi yang memenuhi aturan. TETAP {DIM_ACUAN} dimensi.")
+    else:
+        print(f"\n-> KANDIDAT: {', '.join(f'{int(x)} d' for x in kand['umap_dim'])}. Periksa isi topik: "
+              f"{d}\\intip_d<dim>.csv dibanding intip_d{DIM_ACUAN}.csv (aturan 4a-4b tahap B). Belum otomatis pindah.")
+    print(f"\nCEK approx_min_span_tree ({DIM_ACUAN} d, seed {tm_mod.SEED}): bawaan {apx['n_topik'][0]} topik / "
+          f"persis {apx['n_topik'][1]} topik, AMI antar keduanya {ami_apx:.4f} -> "
+          + ("hasil SAMA (perbedaan pendekatan bisa diabaikan)." if ami_apx >= 0.99 else
+             "hasil BERBEDA -> laporkan; pertimbangkan approx_min_span_tree=False."))
+    print(f"\nDisimpan di {d}: aturan_dimensi.txt, dimensi.csv, cek_approx_mst.csv")
+
+
+# ─────────────────────────────────────────────
+# MODE DOSEN (v3.7): DBCV di ruang embedding asli
+# ─────────────────────────────────────────────
+def jarak_cosine(E: np.ndarray) -> np.ndarray:
+    En = E / np.linalg.norm(E, axis=1, keepdims=True)
+    D = 1.0 - En @ En.T
+    np.fill_diagonal(D, 0.0)
+    return np.clip(D, 0.0, 2.0).astype(np.float32)        # float32: hemat memori (N x N)
+
+
+def dbcv_matriks(D: np.ndarray, lab: np.ndarray, dim: int) -> float:
+    """DBCV (Moulavi dkk., 2014) dari matriks jarak penuh. Jarak inti 'all-points' dihitung di ruang log supaya
+    tidak overflow walau dim besar (768). Outlier (-1) tidak masuk klaster tetapi ikut di penyebut (|C|/N)."""
+    from scipy.sparse.csgraph import minimum_spanning_tree
+    from scipy.special import logsumexp
+    lab = np.asarray(lab)
+    ids = [t for t in sorted(set(lab)) if t != -1]
+    if len(ids) < 2:
+        return np.nan
+    eps = 1e-12
+    core = np.zeros(len(lab))
+    internal, dsc = {}, {}
+    for t in ids:
+        idx = np.where(lab == t)[0]
+        Dc = np.maximum(D[np.ix_(idx, idx)], eps)
+        n = len(idx)
+        if n < 2:
+            return np.nan
+        logs = -dim * np.log(Dc)
+        np.fill_diagonal(logs, -np.inf)
+        core_t = np.exp(-(logsumexp(logs, axis=1) - np.log(n - 1)) / dim)
+        core[idx] = core_t
+        mrd = np.maximum(np.maximum(core_t[:, None], core_t[None, :]), Dc)
+        np.fill_diagonal(mrd, 0.0)
+        mst = minimum_spanning_tree(mrd + eps * (mrd == 0) * (1 - np.eye(n))).toarray()
+        mst = np.maximum(mst, mst.T)
+        deg = (mst > 0).sum(axis=1)
+        inti = np.where(deg > 1)[0]
+        if len(inti) == 0:
+            inti = np.arange(n)
+        sub = mst[np.ix_(inti, inti)]
+        dsc[t] = float(sub.max()) if (sub > 0).any() else float(mst.max())
+        internal[t] = idx[inti]
+    semua = np.concatenate([internal[t] for t in ids])
+    M = np.maximum(np.maximum(core[semua][:, None], core[semua][None, :]), D[np.ix_(semua, semua)])
+    batas = np.r_[0, np.cumsum([len(internal[t]) for t in ids])]
+    skor = 0.0
+    for k, t in enumerate(ids):
+        baris = M[batas[k]:batas[k + 1]].min(axis=0)
+        sep = np.minimum.reduceat(baris, batas[:-1])
+        sep = np.delete(sep, k).min()
+        vc = (sep - dsc[t]) / max(sep, dsc[t])
+        skor += (lab == t).sum() / len(lab) * vc
+    return round(float(skor), 4)
+
+
+def tulis_aturan_dosen(d):
+    f = d / "aturan_dosen.txt"
+    if f.exists():
+        return
+    teks = (f"Aturan seleksi saran pembimbing (9 Nov 2026), ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM DBCV ruang asli "
+            f"dihitung.\n\n"
+            f"1. Embedding: {', '.join(MODEL_DOSEN)} (satu khusus ilmiah, satu umum). Untuk tiap embedding dipakai grid\n"
+            f"   tahap B yang sama (20 ruang UMAP x {len(grid_tuning())} konfigurasi HDBSCAN, 5 seed).\n"
+            f"2. Calon = lolos SYARAT (outlier <= {SYARAT['outlier_maks']:g}%, topik terbesar <= "
+            f"{SYARAT['topik_terbesar_maks']:g}%, {SYARAT['topik_min']}-{SYARAT['topik_maks']} topik) di seed "
+            f"{tm_mod.SEED} dan di >= {MIN_SEED_LOLOS} dari 5 seed.\n"
+            f"3. Peringkat = DBCV label seed {tm_mod.SEED} yang dihitung di ruang EMBEDDING ASLI (jarak cosine, semua dimensi),\n"
+            f"   bukan di ruang UMAP, sehingga sebanding antar-ruang UMAP dalam satu embedding. DBCV tidak dibandingkan\n"
+            f"   antar-embedding (ruang aslinya berbeda).\n"
+            f"4. Kandidat = {N_KANDIDAT_DOSEN} DBCV tertinggi per embedding. Calon yang labelnya hampir sama dengan kandidat\n"
+            f"   yang sudah terpilih (AMI >= {AMI_DUPLIKAT}) dilewati, diganti calon berikutnya.\n"
+            f"5. Kandidat dibandingkan lewat isi topik (file intip): topik campuran besar (>= {BATAS_CAMPURAN_PCT:g}% korpus),\n"
+            f"   bidang yang tergabung/terpisah, topik yang tidak bisa diberi nama. AMI, C_v, NPMI, DBCV ruang UMAP\n"
+            f"   ditampilkan sebagai pendamping, tidak menentukan.\n"
+            f"   Seri isi: antar-embedding -> SPECTER2 (aturan tahap A); dalam satu embedding -> dimensi UMAP lebih kecil\n"
+            f"   (lebih sederhana, dan jarak euclidean HDBSCAN lebih bermakna di dimensi rendah).\n"
+            f"6. Konfigurasi final tahap B sebelumnya (SPECTER2 nn15 d50 mcs10 ms5) ditampilkan sebagai acuan walau tidak\n"
+            f"   masuk kandidat.\n")
+    f.write_text(teks, encoding="utf-8")
+    print(f"Aturan ditulis: {f}")
+
+
+def seleksi_dosen():
+    d = DIR_GRID / "seleksi_dosen"
+    (d / "intip").mkdir(parents=True, exist_ok=True)
+    tulis_aturan_dosen(d)
+    ktx = Konteks()
+    kandidat, ringkas = [], []
+    for model in MODEL_DOSEN:
+        dt = dir_tuning(model)
+        f_st = dt / "tahapB_stabilitas.csv"
+        if not f_st.exists():
+            raise SystemExit(f"{f_st} belum ada -> jalankan  python analisis_embedding.py tuning"
+                             + ("" if model == MODEL_TERPILIH else f" model={model}") + "  dulu.")
+        h = pd.read_csv(f_st)
+        cal = h[h["calon"] == True].copy()                  # noqa: E712
+        E = ktx.E(model)
+        D = jarak_cosine(E)
+        f_c = d / f"dbcv_asli_{model}.csv"
+        lama = pd.read_csv(f_c) if f_c.exists() else pd.DataFrame(columns=["nama", "dbcv_asli"])
+        sudah = dict(zip(lama["nama"], lama["dbcv_asli"]))
+        t0, baru = time.time(), 0
+        for nama in cal["nama"]:
+            if nama in sudah:
+                continue
+            lab = np.load(dt / "_label" / f"{nama}_s{tm_mod.SEED}.npy")
+            sudah[nama] = dbcv_matriks(D, lab, E.shape[1])
+            baru += 1
+            if baru % 25 == 0:
+                pd.DataFrame({"nama": list(sudah), "dbcv_asli": list(sudah.values())}).to_csv(
+                    f_c, index=False, encoding="utf-8-sig")
+        pd.DataFrame({"nama": list(sudah), "dbcv_asli": list(sudah.values())}).to_csv(
+            f_c, index=False, encoding="utf-8-sig")
+        print(f"{model}: {len(cal)} calon, DBCV ruang asli dihitung untuk {baru} ({time.time() - t0:.0f} dtk)")
+        cal["dbcv_asli"] = cal["nama"].map(sudah)
+        cal = cal.sort_values(["dbcv_asli", "ami_rata2"], ascending=False, kind="stable")   # seri -> AMI
+        cal.insert(0, "model", model)
+        cal.to_csv(d / f"peringkat_{model}.csv", index=False, encoding="utf-8-sig")
+        pilih, labs = [], []
+        for _, r in cal.iterrows():
+            if len(pilih) >= N_KANDIDAT_DOSEN or pd.isna(r["dbcv_asli"]):
+                break
+            lab = np.load(dt / "_label" / f"{r['nama']}_s{tm_mod.SEED}.npy")
+            if any(adjusted_mutual_info_score(lab, x) >= AMI_DUPLIKAT for x in labs):
+                continue
+            pilih.append(r)
+            labs.append(lab)
+        kandidat += [(model, r, "kandidat") for r in pilih]
+        ringkas.append(cal.head(10))
+    acuan = (MODEL_TERPILIH, *PILIHAN_B)
+    nama_acuan = _nama_b(acuan[1], acuan[2], acuan[3])
+    if not any(m == MODEL_TERPILIH and r["nama"] == nama_acuan for m, r, _ in kandidat):
+        pa = pd.read_csv(d / f"peringkat_{MODEL_TERPILIH}.csv")
+        if (pa["nama"] == nama_acuan).any():
+            kandidat.append((MODEL_TERPILIH, pa[pa["nama"] == nama_acuan].iloc[0], "acuan (final tahap B)"))
+
+    rows = []
+    for model, r, peran in kandidat:
+        cfg = cfg_dari(r.to_dict() | {"metode": "hdbscan"})
+        tm, topics, m = jalankan(ktx, model, int(r["umap_nn"]), int(r["umap_dim"]), cfg)
+        t = intip(ktx, model, tm, topics).drop(columns=["nilai", "catatan"])
+        t.insert(2, "pct_korpus", (100 * t["jumlah"] / len(topics)).round(1))
+        t = t.sort_values("jumlah", ascending=False)
+        t.to_csv(d / "intip" / f"intip_{model}_{r['nama']}.csv", index=False, encoding="utf-8-sig")
+        besar = t[t["pct_korpus"] >= BATAS_CAMPURAN_PCT]
+        rows.append({"model": model, "peran": peran, "nama": r["nama"], "n_topik": m["n_topik"],
+                     "outlier_pct": m["outlier_pct"], "topik_terbesar_pct": m["topik_terbesar_pct"],
+                     "dbcv_asli": r["dbcv_asli"], "dbcv_umap": r.get("dbcv"), "ami_rata2": r["ami_rata2"],
+                     "pct_topik_muncul_ulang": r["pct_topik_muncul_ulang"], "c_v": m["c_v"], "c_npmi": m["c_npmi"],
+                     f"topik_>={BATAS_CAMPURAN_PCT:g}%": len(besar)})
+        print(f"\n--- {model} | {r['nama']} ({peran}): {m['n_topik']} topik, outlier {m['outlier_pct']}%, "
+              f"DBCV asli {r['dbcv_asli']}, AMI {r['ami_rata2']} | topik >= {BATAS_CAMPURAN_PCT:g}% korpus:")
+        for _, b in besar.iterrows():
+            print(f"    T{b['topik']:>3} {b['pct_korpus']:>4}% | {str(b['kata_kunci'])[:90]}")
+    k = pd.DataFrame(rows)
+    k.to_csv(d / "kandidat_dosen.csv", index=False, encoding="utf-8-sig")
+
+    pd.set_option("display.width", 250)
+    pd.set_option("display.max_columns", 30)
+    kol = ["model", "nama", "n_topik", "outlier_pct", "topik_terbesar_pct", "dbcv_asli", "dbcv", "ami_rata2",
+           "pct_topik_muncul_ulang", "c_v", "c_npmi"]
+    print("\n" + "=" * 100 + "\n10 CALON TERATAS PER EMBEDDING (DBCV ruang asli)\n" + "=" * 100)
+    for c in ringkas:
+        print(c[[x for x in kol if x in c.columns]].to_string(index=False) + "\n")
+    print("=" * 100 + "\nKANDIDAT UNTUK DIBANDINGKAN ISINYA\n" + "=" * 100)
+    print(k.to_string(index=False))
+    print(f"\nFile intip: {d / 'intip'} | aturan: {d / 'aturan_dosen.txt'}")
+
+
+# ─────────────────────────────────────────────
+# MODE MCS (v3.8): sensitivitas min_cluster_size
+# ─────────────────────────────────────────────
+def tulis_aturan_mcs(d):
+    f = d / "aturan_mcs.txt"
+    if f.exists():
+        return
+    n_min = min(MIN_SEED_LOLOS, 1 + len(SEED_TAMBAHAN))
+    dasar = "; ".join(f"{m} nn{nn} d{dim} {tm_mod.nama_cfg(c)}" for m, nn, dim, c in KONFIG_MCS)
+    teks = (f"Aturan uji sensitivitas min_cluster_size, ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM hasil keluar.\n\n"
+            f"Latar: grid tahap B memakai min_cluster_size {list(MCS_B)}; nilai di bawah 10 belum pernah dicoba.\n"
+            f"1. Konfigurasi dasar (terbaik per embedding): {dasar}.\n"
+            f"   Hanya min_cluster_size yang diganti ({', '.join(map(str, MCS_UJI))}); UMAP, min_samples, metode seleksi TETAP.\n"
+            f"   Seed {tm_mod.SEED} + {', '.join(map(str, SEED_TAMBAHAN))}. Ini uji sensitivitas satu parameter, bukan grid ulang.\n"
+            f"2. Ukuran sama dengan tahap B: SYARAT (outlier <= {SYARAT['outlier_maks']:g}%, topik terbesar <= "
+            f"{SYARAT['topik_terbesar_maks']:g}%, {SYARAT['topik_min']}-{SYARAT['topik_maks']} topik), stabilitas = AMI rata-rata\n"
+            f"   seed lain terhadap seed {tm_mod.SEED}. Dicatat juga jumlah topik < 10 paper.\n"
+            f"3. Nilai dasar tetap dipakai, KECUALI nilai lain lolos SYARAT di seed {tm_mod.SEED} dan >= {n_min} seed, AMI >= AMI\n"
+            f"   dasar - {TOL_AMI_B}, DAN isi topiknya (file intip) lebih baik: topik campuran berkurang tanpa menambah topik\n"
+            f"   yang tidak bisa diberi nama. Selisih isi tidak jelas = tetap nilai dasar.\n"
+            f"4. C_v, NPMI, diversity dilaporkan, tidak menentukan.\n")
+    f.write_text(teks, encoding="utf-8")
+    print(f"Aturan ditulis: {f}")
+
+
+def uji_mcs():
+    d = DIR_GRID / "uji_mcs"
+    (d / "intip").mkdir(parents=True, exist_ok=True)
+    tulis_aturan_mcs(d)
+    ktx = Konteks()
+    n_min = min(MIN_SEED_LOLOS, 1 + len(SEED_TAMBAHAN))
+    rows = []
+    for model, nn, dim, dasar in KONFIG_MCS:
+        print(f"\n{model} nn{nn} d{dim} {tm_mod.nama_cfg(dasar)} | min_cluster_size {list(MCS_UJI)} x "
+              f"{1 + len(SEED_TAMBAHAN)} seed")
+        for mcs in MCS_UJI:
+            cfg = dict(dasar, min_cluster_size=mcs)
+            t0 = time.time()
+            tm, topics, m = jalankan(ktx, model, nn, dim, cfg)
+            ref = np.asarray(topics)
+            top0 = ce.himpunan(ref)
+            info, ami, muncul = [_info_label(ref)], [], []
+            for sd in SEED_TAMBAHAN:
+                lab = np.asarray(tm_mod.buat_klaster(cfg).fit_predict(ktx.R(model, nn, dim, sd)))
+                ami.append(adjusted_mutual_info_score(ref, lab))
+                tv = ce.himpunan(lab)
+                muncul.append(np.mean([ce.jaccard_terbaik(A, tv) >= JACCARD_STABIL for A in top0.values()])
+                              if top0 else 0.0)
+                info.append(_info_label(lab))
+            inf = pd.DataFrame(info)
+            ukuran = pd.Series(ref[ref != -1]).value_counts()
+            nama = f"{model}_{_nama_b(nn, dim, cfg)}"
+            t = intip(ktx, model, tm, topics).drop(columns=["nilai", "catatan"])
+            t.insert(2, "pct_korpus", (100 * t["jumlah"] / len(topics)).round(1))
+            t.sort_values("jumlah", ascending=False).to_csv(d / "intip" / f"intip_{nama}.csv", index=False,
+                                                            encoding="utf-8-sig")
+            rows.append({"model": model, "umap": f"nn{nn} d{dim}", "min_cluster_size": mcs,
+                         "dasar": mcs == dasar["min_cluster_size"], "n_topik": m["n_topik"],
+                         "topik_<10_paper": int((ukuran < 10).sum()), "topik_terkecil": int(ukuran.min()),
+                         "outlier_pct": m["outlier_pct"], "topik_terbesar_pct": m["topik_terbesar_pct"],
+                         "lolos_seed42": bool(lolos(inf.iloc[[0]]).iloc[0]), "n_seed_lolos": int(lolos(inf).sum()),
+                         "ami_rata2": round(float(np.mean(ami)), 4), "ami_min": round(float(np.min(ami)), 4),
+                         "pct_topik_muncul_ulang": round(100 * float(np.mean(muncul)), 1),
+                         "n_topik_min": int(inf["n_topik"].min()), "n_topik_maks": int(inf["n_topik"].max()),
+                         "c_v": m["c_v"], "c_npmi": m["c_npmi"], "dbcv_umap": m.get("dbcv"),
+                         "detik": round(time.time() - t0)})
+            r = rows[-1]
+            print(f"  mcs={mcs:>2}{' (dasar)' if r['dasar'] else '        '}: {r['n_topik']} topik "
+                  f"({r['n_topik_min']}-{r['n_topik_maks']} antar-seed, {r['topik_<10_paper']} topik <10 paper), "
+                  f"outlier {r['outlier_pct']}%, terbesar {r['topik_terbesar_pct']}%, AMI {r['ami_rata2']}, "
+                  f"lolos {r['n_seed_lolos']}/{1 + len(SEED_TAMBAHAN)} ({r['detik']} dtk)")
+    t = pd.DataFrame(rows)
+    acuan = t[t["dasar"]].set_index("model")["ami_rata2"]
+    t["layak_dibandingkan"] = (~t["dasar"] & t["lolos_seed42"] & (t["n_seed_lolos"] >= n_min)
+                               & (t["ami_rata2"] >= t["model"].map(acuan) - TOL_AMI_B))
+    t.to_csv(d / "uji_mcs.csv", index=False, encoding="utf-8-sig")
+    pd.set_option("display.width", 250)
+    pd.set_option("display.max_columns", 30)
+    print("\n" + "=" * 100 + "\nUJI min_cluster_size\n" + "=" * 100)
+    print(t.drop(columns=["detik"]).to_string(index=False))
+    lay = t[t["layak_dibandingkan"]]
+    print(f"\nLayak dibandingkan isinya dengan nilai dasar (aturan butir 3): "
+          f"{', '.join(f'{a} mcs{b}' for a, b in zip(lay['model'], lay['min_cluster_size'])) or 'tidak ada'}")
+    print(f"File: {d / 'uji_mcs.csv'} | intip: {d / 'intip'}")
+
+
+# ─────────────────────────────────────────────
+# MODE METRIK (v3.9): HDBSCAN euclidean vs cosine
+# ─────────────────────────────────────────────
+_BUAT_KLASTER_ASLI = None
+
+
+def _buat_klaster_metrik(cfg: dict):
+    """Seperti topic_modeling.buat_klaster, tetapi menerima cfg['metrik']. Cosine -> algorithm='generic'
+    (matriks jarak penuh; 2 ribu dokumen masih ringan) tanpa prediction_data (tidak didukung untuk cosine)."""
+    metrik = cfg.get("metrik", "euclidean")
+    if cfg["metode"] != "hdbscan" or metrik == "euclidean":
+        return _BUAT_KLASTER_ASLI({k: v for k, v in cfg.items() if k != "metrik"})
+    from hdbscan import HDBSCAN
+
+    class HDBSCANGeneric(HDBSCAN):
+        """Jalur generic hdbscan butuh float64 (UMAP menghasilkan float32)."""
+
+        def fit(self, X, y=None, **kw):
+            return super().fit(np.asarray(X, dtype=np.float64), y, **kw)
+
+    return HDBSCANGeneric(min_cluster_size=cfg["min_cluster_size"], min_samples=cfg.get("min_samples"), metric=metrik,
+                          algorithm="generic", cluster_selection_method=cfg.get("seleksi", "eom"),
+                          prediction_data=False)
+
+
+def tulis_aturan_metrik(d):
+    f = d / "aturan_metrik.txt"
+    if f.exists():
+        return
+    n_min = min(MIN_SEED_LOLOS, 1 + len(SEED_TAMBAHAN))
+    dasar = "; ".join(f"{m} nn{nn} d{dim} {tm_mod.nama_cfg(c)}" for m, nn, dim, c in KONFIG_MCS)
+    teks = (f"Aturan uji metric HDBSCAN, ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM hasil keluar.\n\n"
+            f"Latar: hipotesis pembimbing (11 Nov 2026) bahwa HDBSCAN dengan jarak euclidean kurang cocok di ruang UMAP\n"
+            f"berdimensi besar (32-50 d); dicoba jarak cosine. Catatan: UMAP sudah memakai cosine pada embedding asli;\n"
+            f"metric di sini hanya jarak di ruang hasil UMAP yang dipakai HDBSCAN.\n"
+            f"1. Konfigurasi dasar (terbaik per embedding): {dasar}. Hanya metric HDBSCAN yang diganti\n"
+            f"   ({', '.join(METRIK_UJI)}); ruang UMAP, min_cluster_size, min_samples, metode seleksi TETAP.\n"
+            f"   Seed {tm_mod.SEED} + {', '.join(map(str, SEED_TAMBAHAN))}. Uji sensitivitas satu parameter, bukan grid ulang.\n"
+            f"   Cosine dijalankan dengan algorithm='generic' (hdbscan tidak mendukung cosine dengan pohon KD/Ball).\n"
+            f"2. Ukuran sama dengan tahap B dan uji mcs: SYARAT (outlier <= {SYARAT['outlier_maks']:g}%, topik terbesar <= "
+            f"{SYARAT['topik_terbesar_maks']:g}%,\n   {SYARAT['topik_min']}-{SYARAT['topik_maks']} topik), stabilitas = AMI rata-rata seed lain "
+            f"terhadap seed {tm_mod.SEED}. Dicatat juga AMI euclidean vs cosine\n   (seberapa beda pembagian topiknya).\n"
+            f"3. Euclidean tetap dipakai, KECUALI cosine lolos SYARAT di seed {tm_mod.SEED} dan >= {n_min} seed, AMI >= AMI\n"
+            f"   euclidean - {TOL_AMI_B}, DAN isi topiknya (file intip) lebih baik: topik campuran berkurang tanpa menambah\n"
+            f"   topik yang tidak bisa diberi nama. Selisih isi tidak jelas = tetap euclidean.\n"
+            f"4. C_v, NPMI, diversity dilaporkan, tidak menentukan. Silhouette & DBCV dihitung dengan jarak euclidean di\n"
+            f"   ruang UMAP sehingga berpihak pada euclidean -> hanya dicatat, tidak dipakai membandingkan.\n")
+    f.write_text(teks, encoding="utf-8")
+    print(f"Aturan ditulis: {f}")
+
+
+def uji_metrik():
+    global _BUAT_KLASTER_ASLI
+    d = DIR_GRID / "uji_metrik"
+    (d / "intip").mkdir(parents=True, exist_ok=True)
+    tulis_aturan_metrik(d)
+    if _BUAT_KLASTER_ASLI is None:
+        _BUAT_KLASTER_ASLI = tm_mod.buat_klaster
+        tm_mod.buat_klaster = _buat_klaster_metrik          # jalankan_bertopic memakai fungsi ini
+    ktx = Konteks()
+    n_min = min(MIN_SEED_LOLOS, 1 + len(SEED_TAMBAHAN))
+    rows = []
+    for model, nn, dim, dasar in KONFIG_MCS:
+        print(f"\n{model} nn{nn} d{dim} {tm_mod.nama_cfg(dasar)} | metric {list(METRIK_UJI)} x {1 + len(SEED_TAMBAHAN)} seed")
+        ref_eu = None
+        for met in METRIK_UJI:
+            cfg = dict(dasar, metrik=met)
+            t0 = time.time()
+            tm, topics, m = jalankan(ktx, model, nn, dim, cfg)
+            ref = np.asarray(topics)
+            if met == "euclidean":
+                ref_eu = ref
+            top0 = ce.himpunan(ref)
+            info, ami, muncul = [_info_label(ref)], [], []
+            for sd in SEED_TAMBAHAN:
+                lab = np.asarray(tm_mod.buat_klaster(cfg).fit_predict(ktx.R(model, nn, dim, sd)))
+                ami.append(adjusted_mutual_info_score(ref, lab))
+                tv = ce.himpunan(lab)
+                muncul.append(np.mean([ce.jaccard_terbaik(A, tv) >= JACCARD_STABIL for A in top0.values()])
+                              if top0 else 0.0)
+                info.append(_info_label(lab))
+            inf = pd.DataFrame(info)
+            ukuran = pd.Series(ref[ref != -1]).value_counts()
+            nama = f"{model}_{_nama_b(nn, dim, dasar)}_{met}"
+            t = intip(ktx, model, tm, topics).drop(columns=["nilai", "catatan"])
+            t.insert(2, "pct_korpus", (100 * t["jumlah"] / len(topics)).round(1))
+            t.sort_values("jumlah", ascending=False).to_csv(d / "intip" / f"intip_{nama}.csv", index=False,
+                                                            encoding="utf-8-sig")
+            rows.append({"model": model, "umap": f"nn{nn} d{dim}", "hdbscan": tm_mod.nama_cfg(dasar), "metrik": met,
+                         "dasar": met == "euclidean", "n_topik": m["n_topik"],
+                         "topik_<10_paper": int((ukuran < 10).sum()),
+                         "outlier_pct": m["outlier_pct"], "topik_terbesar_pct": m["topik_terbesar_pct"],
+                         "lolos_seed42": bool(lolos(inf.iloc[[0]]).iloc[0]), "n_seed_lolos": int(lolos(inf).sum()),
+                         "ami_rata2": round(float(np.mean(ami)), 4), "ami_min": round(float(np.min(ami)), 4),
+                         "pct_topik_muncul_ulang": round(100 * float(np.mean(muncul)), 1),
+                         "n_topik_min": int(inf["n_topik"].min()), "n_topik_maks": int(inf["n_topik"].max()),
+                         "ami_vs_euclidean": round(float(adjusted_mutual_info_score(ref_eu, ref)), 4),
+                         "c_v": m["c_v"], "c_npmi": m["c_npmi"], "diversity": m["diversity"],
+                         "silhouette_eu": m["silhouette"], "dbcv_umap_eu": m.get("dbcv"),
+                         "detik": round(time.time() - t0)})
+            r = rows[-1]
+            print(f"  {met:9s}: {r['n_topik']} topik ({r['n_topik_min']}-{r['n_topik_maks']} antar-seed), outlier "
+                  f"{r['outlier_pct']}%, terbesar {r['topik_terbesar_pct']}%, AMI antar-seed {r['ami_rata2']}, "
+                  f"lolos {r['n_seed_lolos']}/{1 + len(SEED_TAMBAHAN)}, AMI vs euclidean {r['ami_vs_euclidean']}, "
+                  f"c_v {r['c_v']} ({r['detik']} dtk)")
+    t = pd.DataFrame(rows)
+    acuan = t[t["dasar"]].set_index("model")["ami_rata2"]
+    t["layak_dibandingkan"] = (~t["dasar"] & t["lolos_seed42"] & (t["n_seed_lolos"] >= n_min)
+                               & (t["ami_rata2"] >= t["model"].map(acuan) - TOL_AMI_B))
+    t.to_csv(d / "uji_metrik.csv", index=False, encoding="utf-8-sig")
+    pd.set_option("display.width", 250)
+    pd.set_option("display.max_columns", 30)
+    print("\n" + "=" * 100 + "\nUJI METRIC HDBSCAN (euclidean vs cosine)\n" + "=" * 100)
+    print(t.drop(columns=["detik"]).to_string(index=False))
+    lay = t[t["layak_dibandingkan"]]
+    print(f"\nCosine yang layak dibandingkan isinya dengan euclidean (aturan butir 3): "
+          f"{', '.join(lay['model']) or 'tidak ada -> euclidean tetap'}")
+    print(f"File: {d / 'uji_metrik.csv'} | intip: {d / 'intip'} | aturan: {d / 'aturan_metrik.txt'}")
+
+
+# ─────────────────────────────────────────────
+# MODE STABIL (v3.10): stabilitas per topik, euclidean vs cosine
+# ─────────────────────────────────────────────
+MIN_SEED_STABIL = 3          # topik stabil = muncul ulang (Jaccard >= JACCARD_STABIL) di >= sekian dari 4 seed lain
+PORSI_PECAHAN_STABIL = 2 / 3  # isi cosine dianggap kokoh bila >= porsi ini dari topik BARU-nya stabil
+
+
+def tulis_aturan_stabil(d):
+    f = d / "aturan_stabil_topik.txt"
+    if f.exists():
+        return
+    teks = (f"Aturan baca stabilitas per topik, ditulis {datetime.now():%Y-%m-%d %H:%M} SEBELUM hasil keluar.\n\n"
+            f"Latar: pembimbing (11 Nov 2026): metrik hanya membantu, hasil klaster dinilai dari isinya. Uji metric\n"
+            f"menunjukkan SPECTER2 cosine memecah topik besar (isi tampak lebih rinci) tetapi AMI antar-seed lebih rendah.\n"
+            f"Pertanyaan: apakah topik-topik BARU hasil pecahan itu muncul ulang di seed lain?\n"
+            f"1. Untuk tiap model x metric: setiap topik seed {tm_mod.SEED} dicari padanan terbaiknya (Jaccard anggota) di\n"
+            f"   {len(SEED_TAMBAHAN)} seed lain ({', '.join(map(str, SEED_TAMBAHAN))}). Topik STABIL = Jaccard >= {JACCARD_STABIL} di\n"
+            f"   >= {MIN_SEED_STABIL} dari {len(SEED_TAMBAHAN)} seed.\n"
+            f"2. Topik cosine disebut BARU bila Jaccard terbaiknya dengan topik euclidean (seed {tm_mod.SEED}) < {JACCARD_STABIL}.\n"
+            f"3. Isi cosine dianggap kokoh bila >= {PORSI_PECAHAN_STABIL:.0%} topik BARU-nya stabil. Kalau tidak, kerincian\n"
+            f"   cosine dianggap bergantung seed. Hasil ini bahan keputusan pembimbing, bukan pengganti aturan_metrik.txt.\n")
+    f.write_text(teks, encoding="utf-8")
+    print(f"Aturan ditulis: {f}")
+
+
+def stabil_topik():
+    global _BUAT_KLASTER_ASLI
+    d = DIR_GRID / "uji_metrik"
+    d.mkdir(parents=True, exist_ok=True)
+    tulis_aturan_stabil(d)
+    if _BUAT_KLASTER_ASLI is None:
+        _BUAT_KLASTER_ASLI = tm_mod.buat_klaster
+        tm_mod.buat_klaster = _buat_klaster_metrik
+    ktx = Konteks()
+    ringkas = []
+    for model, nn, dim, dasar in KONFIG_MCS:
+        rows, ref_eu, kata_eu = [], None, {}
+        for met in METRIK_UJI:
+            cfg = dict(dasar, metrik=met)
+            tm, topics, _ = jalankan(ktx, model, nn, dim, cfg)
+            ref = np.asarray(topics)
+            top0 = ce.himpunan(ref)
+            lain = [ce.himpunan(np.asarray(tm_mod.buat_klaster(cfg).fit_predict(ktx.R(model, nn, dim, sd))))
+                    for sd in SEED_TAMBAHAN]
+            kata = {t: ", ".join(w for w, _ in (tm.get_topic(int(t)) or [])[:6]) for t in top0}
+            if met == "euclidean":
+                ref_eu, kata_eu = top0, kata
+            for t, A in sorted(top0.items(), key=lambda kv: -len(kv[1])):
+                jac = [ce.jaccard_terbaik(A, tv) for tv in lain]
+                n_ok = int(sum(j >= JACCARD_STABIL for j in jac))
+                if ref_eu:
+                    pas = max(ref_eu, key=lambda u: len(A & ref_eu[u]) / len(A | ref_eu[u]))
+                    j_eu = len(A & ref_eu[pas]) / len(A | ref_eu[pas])
+                else:
+                    pas, j_eu = None, np.nan
+                rows.append({"model": model, "metrik": met, "topik": int(t), "jumlah": len(A), "kata_kunci": kata[t],
+                             "muncul_ulang_seed": f"{n_ok}/{len(lain)}", "stabil": n_ok >= MIN_SEED_STABIL,
+                             "jaccard_rata2_seed_lain": round(float(np.mean(jac)), 3),
+                             "jaccard_min_seed_lain": round(float(np.min(jac)), 3),
+                             "padanan_euclidean": "" if met == "euclidean" else int(pas),
+                             "jaccard_vs_euclidean": "" if met == "euclidean" else round(j_eu, 3),
+                             "baru_di_cosine": False if met == "euclidean" else bool(j_eu < JACCARD_STABIL),
+                             "kata_padanan_euclidean": "" if met == "euclidean" else kata_eu[pas]})
+        t = pd.DataFrame(rows)
+        t.to_csv(d / f"stabil_topik_{model}.csv", index=False, encoding="utf-8-sig")
+        for met in METRIK_UJI:
+            x = t[t["metrik"] == met]
+            r = {"model": model, "metrik": met, "n_topik": len(x), "topik_stabil": int(x["stabil"].sum()),
+                 "pct_stabil": round(100 * x["stabil"].mean(), 1)}
+            if met != "euclidean":
+                b = x[x["baru_di_cosine"]]
+                r.update(topik_baru=len(b), topik_baru_stabil=int(b["stabil"].sum()),
+                         pct_baru_stabil=round(100 * b["stabil"].mean(), 1) if len(b) else np.nan,
+                         isi_cosine_kokoh=bool(len(b) and b["stabil"].mean() >= PORSI_PECAHAN_STABIL))
+            ringkas.append(r)
+        pd.set_option("display.width", 250)
+        pd.set_option("display.max_colwidth", 60)
+        print("\n" + "=" * 100 + f"\n{model}: topik cosine yang BARU (tidak ada padanan di euclidean)\n" + "=" * 100)
+        b = t[t["baru_di_cosine"]]
+        print(b[["topik", "jumlah", "kata_kunci", "muncul_ulang_seed", "stabil", "kata_padanan_euclidean"]]
+              .to_string(index=False) if len(b) else "(tidak ada)")
+        tdk = t[~t["stabil"]]
+        print(f"\n{model}: topik TIDAK stabil (< {MIN_SEED_STABIL} dari {len(SEED_TAMBAHAN)} seed)")
+        print(tdk[["metrik", "topik", "jumlah", "kata_kunci", "muncul_ulang_seed"]].to_string(index=False)
+              if len(tdk) else "(tidak ada)")
+    r = pd.DataFrame(ringkas)
+    r.to_csv(d / "stabil_topik_ringkas.csv", index=False, encoding="utf-8-sig")
+    print("\n" + "=" * 100 + "\nRINGKAS\n" + "=" * 100)
+    print(r.to_string(index=False))
+    print(f"\nFile: {d}\\stabil_topik_<model>.csv, stabil_topik_ringkas.csv | aturan: aturan_stabil_topik.txt")
 
 
 def kekokohan(grid: pd.DataFrame):
@@ -1850,22 +2539,28 @@ def pindahkan_nama_lama():
 
 
 def baca_argumen():
-    """python analisis_embedding.py [MODE] [mcs=20] [ms=5]"""
-    global MODE, KONFIG_A, PAKSA
+    """python analisis_embedding.py [MODE] [mcs=20] [ms=5] [model=e5q]"""
+    global MODE, KONFIG_A, PAKSA, MODEL_TUNING
     for x in sys.argv[1:]:
         if x == "paksa":
             PAKSA = True
         elif x.startswith("mcs="):
             KONFIG_A = dict(KONFIG_A, min_cluster_size=int(x[4:]))
+        elif x.startswith("model="):
+            MODEL_TUNING = x[len("model="):].strip()
+            if MODEL_TUNING not in ge.semua_model():
+                raise SystemExit(f"model={MODEL_TUNING} tidak dikenal (pilihan: {', '.join(ge.semua_model())})")
         elif x.startswith("ms="):
             KONFIG_A = dict(KONFIG_A, min_samples=None if x[3:].lower() in ("none", "") else int(x[3:]))
-        elif x in ("seleksi", "eksplorasi", "kurva_k", "kekokohan", "sendiri", "validasi", "cek", "rekap", "tuning"):
+        elif x in ("seleksi", "eksplorasi", "kurva_k", "kekokohan", "sendiri", "validasi", "cek", "rekap", "tuning",
+                   "dimensi", "dosen", "mcs", "metrik", "stabil"):
             MODE = x
         else:
             raise SystemExit(f"Argumen tidak dikenal: {x} (pakai: [MODE] [mcs=..] [ms=..] [paksa])")
 
 
 PAKSA = False
+MODEL_TUNING = None
 
 
 def main():
@@ -1878,10 +2573,41 @@ def main():
         validasi()
         return
     if MODE == "tuning":
-        (DIR_GRID / "tuning").mkdir(parents=True, exist_ok=True)
-        sys.stdout = ce.Tee(DIR_GRID / "tuning" / f"log_{datetime.now():%Y%m%d_%H%M}.txt")
-        print(f"MODE tuning (tahap B) | {ge.versi_pustaka()}")
-        tuning()
+        d = dir_tuning(MODEL_TUNING or MODEL_TERPILIH)
+        d.mkdir(parents=True, exist_ok=True)
+        sys.stdout = ce.Tee(d / f"log_{datetime.now():%Y%m%d_%H%M}.txt")
+        print(f"MODE tuning (tahap B) {MODEL_TUNING or MODEL_TERPILIH} | {ge.versi_pustaka()}")
+        tuning(MODEL_TUNING)
+        return
+    if MODE == "mcs":
+        (DIR_GRID / "uji_mcs").mkdir(parents=True, exist_ok=True)
+        sys.stdout = ce.Tee(DIR_GRID / "uji_mcs" / f"log_{datetime.now():%Y%m%d_%H%M}.txt")
+        print(f"MODE mcs | {ge.versi_pustaka()}")
+        uji_mcs()
+        return
+    if MODE == "metrik":
+        (DIR_GRID / "uji_metrik").mkdir(parents=True, exist_ok=True)
+        sys.stdout = ce.Tee(DIR_GRID / "uji_metrik" / f"log_{datetime.now():%Y%m%d_%H%M}.txt")
+        print(f"MODE metrik | {ge.versi_pustaka()}")
+        uji_metrik()
+        return
+    if MODE == "stabil":
+        (DIR_GRID / "uji_metrik").mkdir(parents=True, exist_ok=True)
+        sys.stdout = ce.Tee(DIR_GRID / "uji_metrik" / f"log_stabil_{datetime.now():%Y%m%d_%H%M}.txt")
+        print(f"MODE stabil | {ge.versi_pustaka()}")
+        stabil_topik()
+        return
+    if MODE == "dosen":
+        (DIR_GRID / "seleksi_dosen").mkdir(parents=True, exist_ok=True)
+        sys.stdout = ce.Tee(DIR_GRID / "seleksi_dosen" / f"log_{datetime.now():%Y%m%d_%H%M}.txt")
+        print(f"MODE dosen | {ge.versi_pustaka()}")
+        seleksi_dosen()
+        return
+    if MODE == "dimensi":
+        (DIR_GRID / "tuning" / "dimensi").mkdir(parents=True, exist_ok=True)
+        sys.stdout = ce.Tee(DIR_GRID / "tuning" / "dimensi" / f"log_{datetime.now():%Y%m%d_%H%M}.txt")
+        print(f"MODE dimensi | {ge.versi_pustaka()}")
+        uji_dimensi()
         return
     if MODE == "rekap":
         rekap(PAKSA)
@@ -1893,7 +2619,7 @@ def main():
         kurva_k()
         return
     if MODE not in ("seleksi", "eksplorasi", "kekokohan"):
-        raise SystemExit('MODE harus "seleksi", "eksplorasi", "kurva_k", "kekokohan", "sendiri", "validasi", "cek", "rekap", atau "tuning"')
+        raise SystemExit('MODE harus "seleksi", "eksplorasi", "kurva_k", "kekokohan", "sendiri", "validasi", "cek", "rekap", "tuning", "dimensi", "dosen", "mcs", "metrik", atau "stabil"')
     f = DIR_GRID / "grid_semua.csv"
     if not f.exists():
         raise SystemExit("grid_semua.csv belum ada -> jalankan grid_embedding.py dulu.")

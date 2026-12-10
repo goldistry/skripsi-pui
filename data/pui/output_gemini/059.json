@@ -1,0 +1,22 @@
+{
+ "no": 59,
+ "hash_input": "f1b24cb7bb7836bc3992f4c55f12710f",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:13:17",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center of Advanced Materials and Renewable Energy (CAMRY)\",\n  \"bidang_fokus_en\": \"Research activities focus on the development of advanced materials applied to renewable energy systems. The core scientific investigations center around four main pillars: solar cells, biomass utilization, advanced energy storage materials, and smart grid technologies. These components are integrated to achieve self-powered intelligent building systems. Additional applied research explores electricity generation using microalgae spirulina and tropical forest plants, as well as implementing solar-powered lighting and electric-powered machinery for community applications.\",\n  \"kata_kunci_en\": \"solar cells; biomass; energy storage materials; smart grids; microalgae spirulina\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"four research pillars in solar cells, biomass\",\n    \"energy storage materials, and smart grids\",\n    \"electricity generation using microalgae spirulina\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center of Advanced Materials and Renewable Energy (CAMRY)",
+  "bidang_fokus_en": "Research activities focus on the development of advanced materials applied to renewable energy systems. The core scientific investigations center around four main pillars: solar cells, biomass utilization, advanced energy storage materials, and smart grid technologies. These components are integrated to achieve self-powered intelligent building systems. Additional applied research explores electricity generation using microalgae spirulina and tropical forest plants, as well as implementing solar-powered lighting and electric-powered machinery for community applications.",
+  "kata_kunci_en": "solar cells; biomass; energy storage materials; smart grids; microalgae spirulina",
+  "cukup_informasi": true,
+  "bukti": [
+   "four research pillars in solar cells, biomass",
+   "energy storage materials, and smart grids",
+   "electricity generation using microalgae spirulina"
+  ]
+ }
+}

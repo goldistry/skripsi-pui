@@ -1,0 +1,30 @@
+{
+ "no": 69,
+ "hash_spesifikasi": "de5eeed83ef17bfeb03950742724473d",
+ "status_akses": "ok",
+ "kata_total": 642,
+ "sumber": [
+  {
+   "sumber": "https://puid.unesa.ac.id/page/visi-misi",
+   "jenis": "url",
+   "http": 200,
+   "kata": 123,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://puid.unesa.ac.id/page/tujuan",
+   "jenis": "url",
+   "http": 200,
+   "kata": 42,
+   "status": "tipis"
+  },
+  {
+   "sumber": "https://puid.unesa.ac.id/post/pusat-unggulan-iptek-disability-innovation-center-pui-dic-sosialisasikan-produk-teknologi-asistif-dalam-forum-internasional",
+   "jenis": "url",
+   "http": 200,
+   "kata": 438,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:51"
+}

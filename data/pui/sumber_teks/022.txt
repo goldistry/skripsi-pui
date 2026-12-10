@@ -1,0 +1,272 @@
+=== SUMBER: sumber_pdf/022_ui_Pusat Riset Rekayasa Biomedis.pdf (hal. semua) ===
+Research Focus
+Research Focus Areas
+ 
+Biomedical engineering sits at the meeting point of engineering, medicine, and the life sciences.
+At RCBE, our research reflects this breadth. We pursue nine interconnected research focus
+areas, each addressing a different dimension of human health, from the molecular scale to
+whole-body systems, and from the laboratory bench to the patient’s bedside.
+Our work spans the fundamental and the applied. Some of our researchers investigate how
+cells, tissues, and biological molecules behave and how they can be engineered. Others design
+the materials, devices, and intelligent systems that translate this understanding into practical
+tools for diagnosis, treatment, and recovery. Computational approaches run throughout, allowing
+us to model complex biological systems, analyze clinical data, and accelerate the path from idea
+to prototype.
+A distinctive thread across many of our areas is the use of Indonesia’s natural resources. By
+exploring the country’s rich biodiversity as a source of biomaterials, bioactive compounds, and
+P R O F I L E  R E S E A R C H  I M PA C T  O P P O R T U N I T I E S  I S B E C O N TA C T
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 1/12
+
+therapeutic agents, we aim to develop biomedical solutions that are both locally grounded and
+globally relevant.
+These focus areas do not work in isolation. Many of our projects draw on several areas at once,
+for example combining biomaterials with regenerative medicine, or integrating artificial
+intelligence with medical devices. This interdisciplinary approach, supported by our place within
+the Institute of Biosystem and Bioengineering (IBB) and the Interdisciplinary Engineering
+Research Unit (UPIK) of FTUI, allows us to tackle health challenges that require more than one
+perspective.
+Our Research Focus Areas
+● Biomaterials
+● Biomechanics
+● Biomedical Robotics, AI, and Neuroengineering
+● Biomolecular Engineering
+● Biosystems and Computational Biology
+● Drug Delivery Systems
+● Medical Devices and Digital Health Technology
+● Natural Products Engineering
+● Regenerative Medicine and Engineering
+Explore each area below to learn more about our researchers, ongoing projects, and
+opportunities for collaboration.
+RCBE FTUI
+RCBE UI - Profile Video
+RCBE UI - Profile Video
+Watch on
+RCBE FTUI
+Face Shield
+Face Shield
+Watch on
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 2/12
+
+RCBE FTUI
+RCBE FTUI - Riset Miniplate 
+RCBE FTUI - Riset Miniplate 
+Watch on
+RCBE FTUI
+RCBE FTUI - Flocked Swab H
+RCBE FTUI - Flocked Swab H
+Watch on
+L Biomaterials
+Principal Investigator: Siti Fauziyah Rahman, S.T., M.Eng., Ph.D.
+Research Fellows: Dr. Ahmad Zakiyuddin, S.T., M.Eng.; Apriliana Cahya
+Khayrani, S.T.P., M.Eng., Ph.D.; Azizah Intan Pangesty, S.Si., M.Eng., D.Eng.
+Bone is the second most transplanted tissue after blood, with more than 2.2 million
+grafts carried out worldwide each year, yet autologous grafts remain limited in
+supply and synthetic substitutes are largely imported. The group develops and
+characterises polymeric, ceramic, metallic and composite materials for bone and
+soft tissue engineering, wound care and biosensing. Work covers collagen and
+hydroxyapatite recovered from fishery by-products, polyvinyl alcohol and chitosan
+scaffolds reinforced with carbon nanomaterials, calcium phosphate and calcium
+sulfate ceramics for bone substitutes, injectable hydrogels for tissue repair,
+corrosion-resistant coatings for magnesium and titanium implant alloys, and
+electrochemical sensing platforms for dopamine, cholesterol and haemoglobin.
+Cytotoxicity and mechanical testing accompany every material developed. The
+emphasis throughout falls on locally available raw materials and reproducible
+fabrication routes, so that biocompatible products can be made close to the patients
+who need them.
+L Biomechanics
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 3/12
+
+L Biomedical Robotics, AI, and Neuroengineering
+Principal Investigator: Mohammad Ikhsan, S.T., M.T., Ph.D.
+Research Fellows: Dr.Eng. Mia Rizkinia, S.T., M.T.; Syahrul Ramdani, S.T., M.T.
+The Biomedical Robotics, AI, and Neuroengineering Group develops clinically
+grounded intelligent technologies that extend human capabilities across diagnosis,
+intervention, rehabilitation, and healthcare delivery. Our work brings together
+generative AI, healthcare AI agents, medical image and physiological signal
+processing, rehabilitation engineering, neuroengineering, and human-centred
+system design.
+Current research includes AI-assisted interpretation of medical images and
+biosignals; enerative AI and intelligent agents for clinical and hospital workflows;
+rehabilitation devices; and non-invasive physiological monitoring. In
+neuroengineering, we investigate EEG-based methods for understanding neural
+activity associated with visual perception and imagination, including research
+involving pediatric patients with autism spectrum disorder.
+The group develops working prototypes and conducts clinical data collection and
+validation in partnership with medical researchers and healthcare professionals.
+Collaborating institutions include IMERI–Faculty of Medicine Universitas Indonesia,
+Dr. Cipto Mangunkusumo Hospital (RSCM), Universitas Indonesia Hospital (RSUI),
+and Harapan Kita Women and Children Hospital (RSAB Harapan Kita).
+Alongside technical performance, we study how intelligent healthcare systems
+should be evaluated, governed, and integrated into real clinical environments. Our
+aim is to translate advanced research into technologies that are safe, accountable,
+usable, and responsive to the needs of patients, clinicians, and healthcare
+institutions.
+We welcome international research collaboration, clinical partnerships, and industry
+sponsorship supporting the development, validation, and responsible deployment
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 4/12
+
+of next-generation healthcare technologies.
+L Biomolecular Engineering
+Principal Investigator: Dr. Kenny Lischer, S.T., M.T.
+Research Fellow: Dr. Safira Candra Asih, S.T., M.T.
+The group works on recombinant protein and enzyme production, bioprospecting
+of indigenous microorganisms, and computational screening of natural compounds.
+Enzymes for molecular diagnostics, including thermostable DNA polymerase and
+Cas nucleases from thermophilic bacteria isolated in local hot springs, are
+expressed in engineered hosts and produced through autoinduction strategies
+suited to bench-scale fermentation. Parallel work examines bioactive peptides from
+marine and terrestrial venoms and compounds from propolis as antiviral and
+anticancer candidates, supported by molecular docking, molecular dynamics and
+machine learning.
+L Biosystems and Computational Biology
+Principal Investigator: Habiburrahman Zulfikri, S.Si., M.Sc., Ph.D.
+Research Fellow: Ir. Jaka Fajar Fatriansyah, M.Sc., Ph.D.
+Bringing a single new drug to market takes 10 to 15 years and between one and two
+billion United States dollars, and nine in ten candidates that reach clinical trials still
+fail. Computation offers a way to fail earlier and far more cheaply. The group uses
+first-principles calculation, molecular dynamics, molecular docking and statistical
+thermodynamics to connect molecular structure with biological function, and pairs
+these simulations with machine learning to predict and design properties directly.
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 5/12
+
+Applications include screening of candidate drug molecules against protein targets,
+prediction of biomaterial characteristics such as hydroxyapatite crystallinity under
+ionic substitution, inverse design of materials for specified performance, and
+reliability modelling of engineered process systems. By reducing the number of
+experiments needed to reach a viable candidate, this work shortens the path from
+hypothesis to laboratory validation.
+L Drug Delivery Systems
+Principal Investigator: Apriliana Cahya Khayrani, S.T.P., M.Eng., Ph.D.
+Research Fellows: Prof. Ir. Kamarza Mulia, M.Sc., Ph.D.; Dr. Muhamad
+Sahlan, S.Si., M.Eng.
+About 40 per cent of approved drugs and nearly 90 per cent of candidates in the
+discovery pipeline are poorly water-soluble, so many compounds fail not for lack of
+activity but because they cannot reach their target at a useful concentration. The
+group designs carrier systems that improve the solubility, stability and controlled
+release of drugs and natural bioactive compounds. Platforms under development
+include nanoemulsions, transfersomes, polymeric nanoparticles based on
+poly(lactic-co-glycolic acid), chitosan and alginate microcapsules, injectable
+hydrogels with hybrid crosslinking networks, and dry powder formulations for
+inhalation. Natural deep eutectic solvents are applied both to extract sensitive
+compounds and to modify the carriers themselves. Formulations are evaluated for
+antimicrobial, anti-inflammatory and mucosal applications, and several have moved
+beyond the laboratory into granted patents and products manufactured with
+industrial partners.
+L Medical Devices and Digital Health Technology
+Principal Investigator: Dr. Basari, S.T., M.Eng.
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 6/12
+
+Research Fellow: Dr. Ir. Tomy Abuzairi, S.T., M.Sc., M.T., Ph.D.
+Around 70 per cent of Indonesia’s medical device requirements are still met by
+imports, leaving hospitals exposed whenever global supply tightens. The group
+designs biomedical instrumentation and digital health systems that are affordable,
+portable and manufacturable locally. Work includes microwave and electrical
+impedance imaging with image reconstruction methods for tissue diagnostics,
+radiofrequency coils for magnetic resonance and antennas for body-centric
+communications, portable electrocardiography and vein visualisation devices, non-
+invasive haemoglobin and stress monitoring from photoplethysmography, and
+automated pain assessment in children through facial expression analysis. During
+the COVID-19 pandemic the group led development of COVENT-20, a low-cost
+local transport ventilator distributed to 180 hospitals across the country, developed
+with the Faculty of Medicine, RSCM, Persahabatan, and UI hospital. That model of
+work with hospitals, industry and government agencies continues to guide device
+validation and deployment.
+L Natural Products Engineering
+Principal Investigator: Dr. Muhamad Sahlan, S.Si., M.Eng.
+Research Fellows: Prof. Ir. Dewi Tristantini, M.T., Ph.D.; Dr. Ibnu Maulana
+Hidayatullah, S.T., M.T.
+Indonesia holds close to 31,000 of the world’s roughly 40,000 plant species used
+as drug raw materials, yet only 71 products have reached standardised herbal
+medicine status and just 20 have qualified as fitofarmaka after preclinical and
+clinical testing. Closing that gap is a process engineering problem as much as a
+pharmacological one. The group standardises and formulates natural products, with
+sustained work on propolis and other stingless bee products from Tetragonula and
+related species, covering chemical profiling, geographic discrimination,
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 7/12
+
+antimicrobial, antiviral and anti-inflammatory activity, and application in oral care
+and supportive therapy. This line has produced Propolisul, a Sulawesi stingless bee
+propolis product built on the newly identified compounds sulawesin A and
+sulawesin B and manufactured with industrial partners. Herbal formulations for
+atherosclerosis, immunomodulation and neurodegenerative complaints are
+developed alongside shelf-life and techno-economic assessment, while a third
+strand converts oil palm and lignocellulosic residues into gluconic, xylonic and
+succinic acid through enzymatic hydrolysis and fermentation.
+L Regenerative Medicine and Engineering
+Principal Investigator: Rizal Azis, S.Si., M.Biotech., M.Sc., Ph.D.
+Research Fellows: dr. Puspita Anggraini Katili, M.Sc., Ph.D.; Retno Wahyu
+Nurhayati, S.T.P., M.Eng., PhD.Eng.
+Older people passed 11.97 per cent of Indonesia’s population in 2025, crossing for
+the first time the threshold that marks an ageing society, and are projected to
+approach one fifth of the population by 2045. Treatments that address only
+symptoms leave the underlying tissue damage untouched. The group develops cell-
+based and cell-derived therapies together with the engineering needed to produce
+them consistently. Research covers mesenchymal stem cells from umbilical cord and
+Wharton’s jelly, their secretome and conditioned medium as anti-inflammatory and
+wound healing agents, genetic modification to raise therapeutic protein secretion,
+and induced pluripotent stem cells for disease modelling and immune cell therapy.
+A parallel line engineers cardiac tissue, using decellularised human amniotic
+membrane and hydrogel composites as scaffolds for cardiac cells and as patches
+for infarcted myocardium. Supporting work addresses expansion in bioreactors,
+microencapsulation for delivery and implantation, and in vitro models for
+compound screening, carried out with the Faculty of Medicine and the stem cell
+facilities at Cipto Mangunkusumo Hospital.
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 8/12
+
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 9/12
+
+Motto
+ Follow Us Contact Us
+Interdisciplinary
+Engineering (IDE)
+Building,
+7th–8th Floor
+Faculty of Engineering
+Universitas Indonesia
+Depok, 16424,
+Indonesia
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 10/12
+
+Email:
+rcbe@eng.ui.ac.id
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 11/12
+
+Copyright All Right Reserved 2026, Universitas Indonesia Research Center for Biomedical
+Engineering
+English
+Indonesian
+11/8/26, 12:04 AM Research Focus – RCBE FTUI
+https://rcbe.eng.ui.ac.id/research-focus/ 12/12

@@ -1,0 +1,16 @@
+{
+ "no": 65,
+ "hash_spesifikasi": "df7a79697e7d86d104dd838164c9d009",
+ "status_akses": "ok",
+ "kata_total": 452,
+ "sumber": [
+  {
+   "sumber": "https://pui.upnjatim.ac.id/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 446,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:32"
+}

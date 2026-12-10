@@ -1,0 +1,23 @@
+{
+ "no": 53,
+ "hash_spesifikasi": "042a590184439831a1bfb1be1599a565",
+ "status_akses": "ok",
+ "kata_total": 675,
+ "sumber": [
+  {
+   "sumber": "https://coemb.pse.ugm.ac.id/2020/12/17/coe-microalgae-biorefinery/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 109,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://ugm.ac.id/en/news/19862-ugm-energy-studies-center-pse-as-center-of-excellence-in-microalgae-based-renewable-energy-of-science-and-technology/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 527,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:45"
+}

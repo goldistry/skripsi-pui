@@ -1,0 +1,22 @@
+{
+ "no": 82,
+ "hash_input": "6f0ce128c695db27314d8743285a2f32",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:17:16",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"PRA Child-Friendly Mathematics and Science Learning Innovation Center of Excellence\",\n  \"bidang_fokus_en\": \"Research focuses on inclusive mathematics learning innovations and assistive technologies designed for students with special needs and disabilities. Studies explore the development of specialized educational media, such as abacus-based learning tools for visually impaired students and interactive systems that facilitate accessible mathematical concepts. The core objective is to enhance numeracy competencies and promote equal educational opportunities, ensuring that sensory limitations do not hinder mathematical comprehension while supporting sustainable and equitable educational ecosystems.\",\n  \"kata_kunci_en\": \"inclusive mathematics; assistive technology for mathematics; children with special needs; visually impaired students; numeracy; educational media\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"inovasi pembelajaran matematika yang inklusif\",\n    \"Teknologi Asistif Matematika (TAM)\",\n    \"Abanetra Pecahan, yaitu media pembelajaran berbasis abakus\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "PRA Child-Friendly Mathematics and Science Learning Innovation Center of Excellence",
+  "bidang_fokus_en": "Research focuses on inclusive mathematics learning innovations and assistive technologies designed for students with special needs and disabilities. Studies explore the development of specialized educational media, such as abacus-based learning tools for visually impaired students and interactive systems that facilitate accessible mathematical concepts. The core objective is to enhance numeracy competencies and promote equal educational opportunities, ensuring that sensory limitations do not hinder mathematical comprehension while supporting sustainable and equitable educational ecosystems.",
+  "kata_kunci_en": "inclusive mathematics; assistive technology for mathematics; children with special needs; visually impaired students; numeracy; educational media",
+  "cukup_informasi": true,
+  "bukti": [
+   "inovasi pembelajaran matematika yang inklusif",
+   "Teknologi Asistif Matematika (TAM)",
+   "Abanetra Pecahan, yaitu media pembelajaran berbasis abakus"
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+﻿versi,n_topik,tanpa_topik_pct,topik_terbesar_pct,ukuran_min,ukuran_median,c_v,c_npmi,diversity,sil_umap,sil_specter2,kohesi_median,topik_label_dobel
+SPECTER2 sebelum tempel,36,16.0,10.9,16,28,0.5696,0.0157,0.9443,0.5953,0.1183,0.9466,0
+SPECTER2 akhir (batas P10 = 0.925),36,5.7,11.5,16,32,0.5819,0.0305,0.9385,0.4974,0.1085,0.9456,0
+E5 sebelum tempel,34,15.6,9.5,15,35,0.597,0.03,0.9467,0.6097,0.0931,0.9201,0
+E5 akhir (batas P10 = 0.897),34,6.4,9.7,16,42,0.6096,0.0327,0.9499,0.5168,0.0836,0.9189,0

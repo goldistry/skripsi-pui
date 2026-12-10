@@ -1,0 +1,22 @@
+{
+ "no": 26,
+ "hash_input": "37adcdf6d2867a65a4a7ef127d7a0df4",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:08:07",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Membran Research Centre for Waste-Water Treatment\",\n  \"bidang_fokus_en\": \"Research focuses on the development and application of advanced membrane technology for water and wastewater treatment processes. Investigations encompass the creation of novel materials, including electro-spinning, hollow fiber membranes, and glucosamine derivatives. Further efforts are directed toward ultrafiltration systems for aquaculture applications, photocatalytic membranes targeting pharmaceutical wastewater purification, and the incorporation of metal-organic frameworks and green-synthesized silver nanoparticles to enhance anti-biofouling performance. Additional studies explore ultrasonic processing techniques for stabilizing emulsions and recovering valuable compounds, contributing efficient separation solutions across various industrial sectors.\",\n  \"kata_kunci_en\": \"membrane technology; water treatment; wastewater treatment; electro spinning; hollow fiber membranes; ultrafiltration membrane\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"focused on membrane technology and water treatment.\",\n    \"advanced material like electro spinning, hollow fiber membranes, and glucosamine development.\",\n    \"Pengembangan Membran Ultrafiltrasi untuk Aplikasi Pengolahan Air\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Membran Research Centre for Waste-Water Treatment",
+  "bidang_fokus_en": "Research focuses on the development and application of advanced membrane technology for water and wastewater treatment processes. Investigations encompass the creation of novel materials, including electro-spinning, hollow fiber membranes, and glucosamine derivatives. Further efforts are directed toward ultrafiltration systems for aquaculture applications, photocatalytic membranes targeting pharmaceutical wastewater purification, and the incorporation of metal-organic frameworks and green-synthesized silver nanoparticles to enhance anti-biofouling performance. Additional studies explore ultrasonic processing techniques for stabilizing emulsions and recovering valuable compounds, contributing efficient separation solutions across various industrial sectors.",
+  "kata_kunci_en": "membrane technology; water treatment; wastewater treatment; electro spinning; hollow fiber membranes; ultrafiltration membrane",
+  "cukup_informasi": true,
+  "bukti": [
+   "focused on membrane technology and water treatment.",
+   "advanced material like electro spinning, hollow fiber membranes, and glucosamine development.",
+   "Pengembangan Membran Ultrafiltrasi untuk Aplikasi Pengolahan Air"
+  ]
+ }
+}

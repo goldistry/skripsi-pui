@@ -1,0 +1,22 @@
+{
+ "no": 63,
+ "hash_spesifikasi": "c49c212a0e9785ee359a15cc6b4bf659",
+ "status_akses": "ok",
+ "kata_total": 660,
+ "sumber": [
+  {
+   "sumber": "https://kanal24.co.id/kementrian-perindustrian-studi-pengolahan-porang-ke-p4i-ub/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 292,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/063_ub_lppm_p4i.txt",
+   "jenis": "file_lokal",
+   "kata": 349,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:22"
+}

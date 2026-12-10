@@ -1,0 +1,22 @@
+{
+ "no": 56,
+ "hash_input": "9397182eccd1d60f82f82dfe69840f46",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:12:50",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Smart City and Community Innovation\",\n  \"bidang_fokus_en\": \"Research activities concentrate on the intersection of digital transformation and urban governance to address the challenges of massive urbanization in developing regions. Investigations emphasize evaluating urban digitalization progress, establishing smart city ratings, and developing comprehensive frameworks for sustainable community development. Core efforts involve analyzing urban environments, fostering technological adaptation through cultural shifts, and formulating strategic models such as the Garuda Smart City and digital transformation frameworks to improve the quality of life in densely populated urban areas.\",\n  \"kata_kunci_en\": \"digital transformation; smart cities; urbanization; urban governance; smart city rating; cultural change\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"digitalization of urban governance in Indonesia\",\n    \"problem of massive urbanization\",\n    \"Garuda Smart City and the Garuda Digital Transformation Framework\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Smart City and Community Innovation",
+  "bidang_fokus_en": "Research activities concentrate on the intersection of digital transformation and urban governance to address the challenges of massive urbanization in developing regions. Investigations emphasize evaluating urban digitalization progress, establishing smart city ratings, and developing comprehensive frameworks for sustainable community development. Core efforts involve analyzing urban environments, fostering technological adaptation through cultural shifts, and formulating strategic models such as the Garuda Smart City and digital transformation frameworks to improve the quality of life in densely populated urban areas.",
+  "kata_kunci_en": "digital transformation; smart cities; urbanization; urban governance; smart city rating; cultural change",
+  "cukup_informasi": true,
+  "bukti": [
+   "digitalization of urban governance in Indonesia",
+   "problem of massive urbanization",
+   "Garuda Smart City and the Garuda Digital Transformation Framework"
+  ]
+ }
+}

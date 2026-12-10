@@ -1,0 +1,22 @@
+{
+ "no": 43,
+ "hash_input": "db30a78e36ba115e976ba5a753ddd3a9",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:10:41",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"University Centre of Excellence Javanology for Javanese Traditions\",\n  \"bidang_fokus_en\": \"Focus centers on the description, exploration, explanation, and downstreaming of superior Javanese cultural products, encompassing intellectual culture, traditional arts, and heritage values. Research activities involve the methodological investigation of cultural thoughts, traditional practices, and philosophical systems. Key subjects include traditional fashion, proverbs, culinary heritage, and performing arts such as contemporary gamelan. Furthermore, the domain emphasizes the digital management, revitalization, and dissemination of cultural data and information, fostering international scientific communication and preserving national cultural wisdom for contemporary societal applications.\",\n  \"kata_kunci_en\": \"Javanese culture; traditional fashion; Javanese proverbs; Javanese culinary; contemporary gamelan; cultural wisdom values; intellectual culture\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"description, exploration, explanation, and down-streaming of the superior products of Javanese culture\",\n    \"Managing data and information on Javanese culture, revitalization, development and its dissemination digitally\",\n    \"Exploring Javanese Cultural Wisdom Values in the International Scientific Communication Forum\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "University Centre of Excellence Javanology for Javanese Traditions",
+  "bidang_fokus_en": "Focus centers on the description, exploration, explanation, and downstreaming of superior Javanese cultural products, encompassing intellectual culture, traditional arts, and heritage values. Research activities involve the methodological investigation of cultural thoughts, traditional practices, and philosophical systems. Key subjects include traditional fashion, proverbs, culinary heritage, and performing arts such as contemporary gamelan. Furthermore, the domain emphasizes the digital management, revitalization, and dissemination of cultural data and information, fostering international scientific communication and preserving national cultural wisdom for contemporary societal applications.",
+  "kata_kunci_en": "Javanese culture; traditional fashion; Javanese proverbs; Javanese culinary; contemporary gamelan; cultural wisdom values; intellectual culture",
+  "cukup_informasi": true,
+  "bukti": [
+   "description, exploration, explanation, and down-streaming of the superior products of Javanese culture",
+   "Managing data and information on Javanese culture, revitalization, development and its dissemination digitally",
+   "Exploring Javanese Cultural Wisdom Values in the International Scientific Communication Forum"
+  ]
+ }
+}

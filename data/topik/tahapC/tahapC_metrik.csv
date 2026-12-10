@@ -1,0 +1,4 @@
+﻿versi,n_topik,tanpa_topik_pct,topik_terbesar_pct,ukuran_min,ukuran_median,c_v,c_npmi,diversity,sil_umap,sil_specter2,kohesi_median,topik_label_dobel
+HDBSCAN sebelum tempel (HDBSCAN mcs=10 ms=5),36,16.0,10.9,16,28,0.5702,0.0162,0.9443,0.5953,0.1183,0.9466,0
+HDBSCAN akhir (outlier ditempel),36,5.7,11.5,16,32,0.5856,0.0308,0.9413,0.4974,0.1085,0.9456,0
+K-Means k=36,36,0.0,5.1,7,54,0.6348,0.0609,0.9468,0.5147,0.0927,0.9454,0

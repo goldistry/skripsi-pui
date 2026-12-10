@@ -1,0 +1,15 @@
+{
+ "no": 10,
+ "hash_spesifikasi": "7cf61f3c202694fb6a8a1bc4cb37c0d7",
+ "status_akses": "ok",
+ "kata_total": 1889,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/010_UNAIR_Lembaga Penyakit Tropis.txt",
+   "jenis": "file_lokal",
+   "kata": 1881,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T21:47:36"
+}

@@ -1,0 +1,22 @@
+{
+ "no": 39,
+ "hash_spesifikasi": "14006d1b1fd8c73942e761765c36e640",
+ "status_akses": "ok",
+ "kata_total": 429,
+ "sumber": [
+  {
+   "sumber": "https://cimeds.ft.ugm.ac.id/?page_id=822",
+   "jenis": "url",
+   "http": 200,
+   "kata": 297,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/039_UGM_Pusat Inovasi Alat dan Piranti Kesehatan (CIMED).txt",
+   "jenis": "file_lokal",
+   "kata": 111,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:49"
+}

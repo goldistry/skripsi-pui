@@ -1,0 +1,22 @@
+{
+ "no": 21,
+ "hash_input": "5b3ea587963d4969fe035d4ca7f7fda3",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:07:20",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Stem Cell and Regenerative Medicine Research Center\",\n  \"bidang_fokus_en\": \"Research focuses heavily on the exploration, modification, and application of stem cells alongside regenerative medicine principles. Investigations encompass tissue banking and biomaterial utilization, aiming to advance human disease diagnosis, treatment, and understanding. Furthermore, activities involve establishing specialized cell cultures and developing experimental models to assess drug toxicity and therapeutic effectiveness. By integrating interdisciplinary approaches, the field accelerates scientific discoveries and translates foundational research into clinical applications, addressing various medical challenges through innovative cellular therapies and modified stem cell products.\",\n  \"kata_kunci_en\": \"stem cells; regenerative medicine; tissue bank; biomaterial; toxicity test; drug effectiveness\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"riset dan pengembangan sel punca serta produk turunannya\",\n    \"bank jaringan biomaterial untuk pasien trauma\",\n    \"Mengembangkan model uji toksisitas dan efektivitas obat\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Stem Cell and Regenerative Medicine Research Center",
+  "bidang_fokus_en": "Research focuses heavily on the exploration, modification, and application of stem cells alongside regenerative medicine principles. Investigations encompass tissue banking and biomaterial utilization, aiming to advance human disease diagnosis, treatment, and understanding. Furthermore, activities involve establishing specialized cell cultures and developing experimental models to assess drug toxicity and therapeutic effectiveness. By integrating interdisciplinary approaches, the field accelerates scientific discoveries and translates foundational research into clinical applications, addressing various medical challenges through innovative cellular therapies and modified stem cell products.",
+  "kata_kunci_en": "stem cells; regenerative medicine; tissue bank; biomaterial; toxicity test; drug effectiveness",
+  "cukup_informasi": true,
+  "bukti": [
+   "riset dan pengembangan sel punca serta produk turunannya",
+   "bank jaringan biomaterial untuk pasien trauma",
+   "Mengembangkan model uji toksisitas dan efektivitas obat"
+  ]
+ }
+}

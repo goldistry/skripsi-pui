@@ -1,0 +1,22 @@
+{
+ "no": 3,
+ "hash_input": "f99a83942a0eb8ac912e51f1d39225cb",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:26:54",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Surfactant and Bioenergy Research Center\",\n  \"bidang_fokus_en\": \"Research focuses on the comprehensive development of surfactants, bioenergy, and biomaterials derived from tropical agricultural resources. Investigations encompass processing technologies, upstream-to-downstream bioenergy integration, micro and macroalgae biofuel feedstocks, and sustainability assessments covering environmental, social, and economic dimensions. Furthermore, studies explore biomass utilization, green biorefinery, and bioproducts including bioaditives and biochemicals. Specific applications involve surfactant formulations for enhanced oil recovery and agricultural uses, alongside processing methodologies for biodiesel, bioavtur, bioethanol, and biogas to support renewable energy security and environmental preservation.\",\n  \"kata_kunci_en\": \"surfactant; bioenergy; biomaterials; biodiesel; bioavtur; biogas; biomass\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Surfactant development research consists of processing and technology development research\",\n    \"Bioenergy development research contains integrated upstream to downstream research activities.\",\n    \"Research and development in this field includes biomaterials technology\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Surfactant and Bioenergy Research Center",
+  "bidang_fokus_en": "Research focuses on the comprehensive development of surfactants, bioenergy, and biomaterials derived from tropical agricultural resources. Investigations encompass processing technologies, upstream-to-downstream bioenergy integration, micro and macroalgae biofuel feedstocks, and sustainability assessments covering environmental, social, and economic dimensions. Furthermore, studies explore biomass utilization, green biorefinery, and bioproducts including bioaditives and biochemicals. Specific applications involve surfactant formulations for enhanced oil recovery and agricultural uses, alongside processing methodologies for biodiesel, bioavtur, bioethanol, and biogas to support renewable energy security and environmental preservation.",
+  "kata_kunci_en": "surfactant; bioenergy; biomaterials; biodiesel; bioavtur; biogas; biomass",
+  "cukup_informasi": true,
+  "bukti": [
+   "Surfactant development research consists of processing and technology development research",
+   "Bioenergy development research contains integrated upstream to downstream research activities.",
+   "Research and development in this field includes biomaterials technology"
+  ]
+ }
+}

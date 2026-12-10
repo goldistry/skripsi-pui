@@ -1,0 +1,30 @@
+{
+ "no": 5,
+ "hash_spesifikasi": "1c21c9f6b1426d08f307bc6a58fe7d66",
+ "status_akses": "ok",
+ "kata_total": 851,
+ "sumber": [
+  {
+   "sumber": "https://www.its.ac.id/dkpu/sistem-kontrol-otomotif-sko/#1641801770470-6bded322-9a8c",
+   "jenis": "url",
+   "http": 200,
+   "kata": 189,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://www.its.ac.id/drpm/pusat/pui-sistem-kontrol-otomotif/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 175,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://www.its.ac.id/news/?p=41120",
+   "jenis": "url",
+   "http": 200,
+   "kata": 452,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:33:52"
+}

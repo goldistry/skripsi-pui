@@ -1,0 +1,23 @@
+{
+ "no": 57,
+ "hash_spesifikasi": "5dd1fd8a4410fb3d74cc7144b6eb0c03",
+ "status_akses": "ok",
+ "kata_total": 789,
+ "sumber": [
+  {
+   "sumber": "https://itd.unair.ac.id/wp/?p=2139",
+   "jenis": "url",
+   "http": 200,
+   "kata": 259,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://unair.ac.id/en/?p=249767",
+   "jenis": "url",
+   "http": 200,
+   "kata": 513,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:06"
+}

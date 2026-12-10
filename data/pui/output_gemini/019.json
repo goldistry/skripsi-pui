@@ -1,0 +1,23 @@
+{
+ "no": 19,
+ "hash_input": "6b0eb8f5e1892683c661c398dd01de6f",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:07:02",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Consortium of Center for Seaweed Development and Utilization\",\n  \"bidang_fokus_en\": \"The research focuses on advancing seaweed science and technology to drive sustainable production and enhance the overall quality of seaweed. Core investigations involve the mastery of technology for biological resources conservation and value addition. Additionally, the scope encompasses developing and disseminating innovative methods for seaweed farming and seaweed processing technology. Researchers also address the socio-economic challenges tied to local seaweed development, aiming to stimulate the growth of processing industries and maximize the economic value derived from seaweed products through comprehensive scientific exploration.\",\n  \"kata_kunci_en\": \"seaweed science and technology; sustainable production; biological resources; seaweed farming; seaweed processing technology; quality of seaweed\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"seaweed science and technology\",\n    \"sustainable production and quality of seaweed\",\n    \"seaweed farming and seaweed processing technology\",\n    \"biological resources\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Consortium of Center for Seaweed Development and Utilization",
+  "bidang_fokus_en": "The research focuses on advancing seaweed science and technology to drive sustainable production and enhance the overall quality of seaweed. Core investigations involve the mastery of technology for biological resources conservation and value addition. Additionally, the scope encompasses developing and disseminating innovative methods for seaweed farming and seaweed processing technology. Researchers also address the socio-economic challenges tied to local seaweed development, aiming to stimulate the growth of processing industries and maximize the economic value derived from seaweed products through comprehensive scientific exploration.",
+  "kata_kunci_en": "seaweed science and technology; sustainable production; biological resources; seaweed farming; seaweed processing technology; quality of seaweed",
+  "cukup_informasi": true,
+  "bukti": [
+   "seaweed science and technology",
+   "sustainable production and quality of seaweed",
+   "seaweed farming and seaweed processing technology",
+   "biological resources"
+  ]
+ }
+}

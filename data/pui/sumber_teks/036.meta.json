@@ -1,0 +1,23 @@
+{
+ "no": 36,
+ "hash_spesifikasi": "10d5c28acc83d2763f06086fa985639a",
+ "status_akses": "ok",
+ "kata_total": 533,
+ "sumber": [
+  {
+   "sumber": "https://arc.elkifah.com/riset/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 244,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://arc.elkifah.com/tentang/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 277,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:41"
+}

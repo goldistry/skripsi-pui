@@ -1,0 +1,12 @@
+Aturan uji sensitivitas min_cluster_size, ditulis 2026-11-10 08:59 SEBELUM hasil keluar.
+
+Latar: grid tahap B memakai min_cluster_size [10, 15, 20, 30, 40]; nilai di bawah 10 belum pernah dicoba.
+1. Konfigurasi dasar (terbaik per embedding): specter2 nn15 d50 HDBSCAN mcs=10 ms=5; e5q nn15 d32 HDBSCAN mcs=15 ms=5.
+   Hanya min_cluster_size yang diganti (6, 8, 10, 12, 15, 20); UMAP, min_samples, metode seleksi TETAP.
+   Seed 42 + 7, 2024, 123, 777. Ini uji sensitivitas satu parameter, bukan grid ulang.
+2. Ukuran sama dengan tahap B: SYARAT (outlier <= 30%, topik terbesar <= 20%, 10-80 topik), stabilitas = AMI rata-rata
+   seed lain terhadap seed 42. Dicatat juga jumlah topik < 10 paper.
+3. Nilai dasar tetap dipakai, KECUALI nilai lain lolos SYARAT di seed 42 dan >= 4 seed, AMI >= AMI
+   dasar - 0.02, DAN isi topiknya (file intip) lebih baik: topik campuran berkurang tanpa menambah topik
+   yang tidak bisa diberi nama. Selisih isi tidak jelas = tetap nilai dasar.
+4. C_v, NPMI, diversity dilaporkan, tidak menentukan.

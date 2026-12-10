@@ -1,0 +1,68 @@
+﻿model,metrik,topik,jumlah,kata_kunci,muncul_ulang_seed,stabil,jaccard_rata2_seed_lain,jaccard_min_seed_lain,padanan_euclidean,jaccard_vs_euclidean,baru_di_cosine,kata_padanan_euclidean
+e5q,euclidean,0,187,"firm, corporate, company, esg, firm value, profitability",4/4,True,1.0,1.0,,,False,
+e5q,euclidean,1,120,"purchase, customer, purchase intention, brand, consumer, intention",4/4,True,0.873,0.785,,,False,
+e5q,euclidean,2,99,"supply chain, chain, supply, integration, supplier, manufacturing",4/4,True,0.975,0.97,,,False,
+e5q,euclidean,3,92,"spatial, architecture, urban, space, house, architectural",3/4,True,0.764,0.329,,,False,
+e5q,euclidean,4,82,"employee, job, work, leadership, job satisfaction, organizational",4/4,True,0.916,0.894,,,False,
+e5q,euclidean,5,78,"robot, sensor, device, battery, control, vehicle",4/4,True,0.923,0.885,,,False,
+e5q,euclidean,6,71,"financial, financial literacy, investment, literacy, investment decision, financial knowledge",4/4,True,0.989,0.972,,,False,
+e5q,euclidean,7,66,"learning, student, chatbot, online learning, artificial intelligence, artificial",4/4,True,0.827,0.69,,,False,
+e5q,euclidean,8,65,"teacher, school, student, elementary, elementary school, learning",4/4,True,0.932,0.915,,,False,
+e5q,euclidean,9,53,"political, instagram, communication, strategy, account, sentiment",2/4,False,0.525,0.34,,,False,
+e5q,euclidean,10,51,"film, woman, damar, kurung, damar kurung, visual",3/4,True,0.696,0.336,,,False,
+e5q,euclidean,11,50,"dataset, detection, prediction, accuracy, speech, machine learning",4/4,True,0.985,0.98,,,False,
+e5q,euclidean,12,47,"project, professionalism, construction, occupational, safety, construction project",4/4,True,0.931,0.917,,,False,
+e5q,euclidean,13,41,"entrepreneurial, entrepreneurial intention, entrepreneurship, orientation, entrepreneur, entrepreneurial selfefficacy",4/4,True,0.994,0.976,,,False,
+e5q,euclidean,14,41,"beam, column, shear, concrete, earthquake, element",4/4,True,0.994,0.976,,,False,
+e5q,euclidean,15,37,"tourist, destination, tourism, destination image, village, intention",4/4,True,0.897,0.846,,,False,
+e5q,euclidean,16,35,"furniture, pet, design, interior product, interior, postpandemic",3/4,True,0.482,0.125,,,False,
+e5q,euclidean,17,35,"interior, interior design, cafe, design, church, healing environment",3/4,True,0.635,0.125,,,False,
+e5q,euclidean,18,34,"defect, improvement, cigarette, warehouse, inventory, cost",4/4,True,0.897,0.868,,,False,
+e5q,euclidean,19,34,"fiber, oil, briquette, composite, fuel, bioethanol",4/4,True,0.956,0.912,,,False,
+e5q,euclidean,20,34,"facade, air, kinetic, wind, roof, embodied",3/4,True,0.688,0.121,,,False,
+e5q,euclidean,21,32,"optimization, sos, algorithm, scheduling, metaheuristic, organism search",4/4,True,0.921,0.889,,,False,
+e5q,euclidean,22,32,"tax, taxpayer, compliance, tax compliance, authority, tax authority",4/4,True,1.0,1.0,,,False,
+e5q,euclidean,23,32,"temperature, machine, plastic, plastic bottle, bottle, printer",4/4,True,0.813,0.794,,,False,
+e5q,euclidean,24,28,"perceived, ease, usefulness, perceived usefulness, perceived ease, payment",4/4,True,0.895,0.871,,,False,
+e5q,euclidean,25,25,"daylight, shading, light, glare, illuminance, lighting",4/4,True,0.98,0.96,,,False,
+e5q,euclidean,26,23,"fly, fly ash, ash, mixture, concrete, asphalt",4/4,True,0.924,0.739,,,False,
+e5q,euclidean,27,23,"board game, game, book, folklore, child, medium",4/4,True,0.879,0.875,,,False,
+e5q,euclidean,28,22,"patient, oral, smile, treatment, maxillary, lesion",4/4,True,0.895,0.864,,,False,
+e5q,euclidean,29,20,"engine, ammonia, flame, fuel, combustion, flow",4/4,True,0.976,0.952,,,False,
+e5q,euclidean,30,17,"chinese, language, ritual, hakka, ceremony, chinese language",3/4,True,0.693,0.112,,,False,
+e5q,euclidean,31,17,"apartment, maintenance, land, traffic congestion, congestion, mobility",2/4,False,0.379,0.0,,,False,
+e5q,euclidean,32,16,"water, clean water, clean, coastal, regency, brackish",4/4,True,0.971,0.941,,,False,
+e5q,euclidean,33,15,"ambassador, brand ambassador, brand, effectiveness, indicator, mcdonalds",0/4,False,0.027,0.0,,,False,
+e5q,cosine,0,187,"firm, corporate, company, esg, firm value, profitability",1/4,False,0.469,0.267,0,1.0,False,"firm, corporate, company, esg, firm value, profitability"
+e5q,cosine,1,123,"purchase, customer, brand, purchase intention, consumer, intention",3/4,True,0.721,0.285,1,0.976,False,"purchase, customer, purchase intention, brand, consumer, intention"
+e5q,cosine,2,98,"supply chain, chain, supply, integration, supplier, manufacturing",4/4,True,0.98,0.96,2,0.99,False,"supply chain, chain, supply, integration, supplier, manufacturing"
+e5q,cosine,3,94,"spatial, architecture, house, urban, space, architectural",4/4,True,0.899,0.875,3,0.979,False,"spatial, architecture, urban, space, house, architectural"
+e5q,cosine,4,81,"employee, job, work, leadership, job satisfaction, organizational",4/4,True,0.933,0.888,4,0.988,False,"employee, job, work, leadership, job satisfaction, organizational"
+e5q,cosine,5,78,"robot, sensor, device, control, battery, vehicle",4/4,True,0.92,0.885,5,1.0,False,"robot, sensor, device, battery, control, vehicle"
+e5q,cosine,6,71,"financial, financial literacy, investment, literacy, investment decision, financial knowledge",2/4,False,0.739,0.479,6,1.0,False,"financial, financial literacy, investment, literacy, investment decision, financial knowledge"
+e5q,cosine,7,69,"learning, student, online learning, chatbot, artificial intelligence, artificial",4/4,True,0.828,0.732,7,0.957,False,"learning, student, chatbot, online learning, artificial intelligence, artificial"
+e5q,cosine,8,64,"teacher, school, student, elementary, elementary school, learning",4/4,True,0.918,0.901,8,0.985,False,"teacher, school, student, elementary, elementary school, learning"
+e5q,cosine,9,54,"political, communication, instagram, strategy, account, sentiment",3/4,True,0.631,0.345,9,0.911,False,"political, instagram, communication, strategy, account, sentiment"
+e5q,cosine,10,53,"film, woman, advertisement, damar, damar kurung, kurung",4/4,True,0.803,0.77,10,0.962,False,"film, woman, damar, kurung, damar kurung, visual"
+e5q,cosine,11,50,"dataset, detection, prediction, accuracy, speech, machine learning",4/4,True,0.97,0.96,11,1.0,False,"dataset, detection, prediction, accuracy, speech, machine learning"
+e5q,cosine,12,47,"project, professionalism, construction, safety, occupational, construction project",4/4,True,0.931,0.917,12,1.0,False,"project, professionalism, construction, occupational, safety, construction project"
+e5q,cosine,13,42,"entrepreneurial, entrepreneurial intention, entrepreneurship, orientation, entrepreneur, entrepreneurial selfefficacy",4/4,True,0.971,0.953,13,0.976,False,"entrepreneurial, entrepreneurial intention, entrepreneurship, orientation, entrepreneur, entrepreneurial selfefficacy"
+e5q,cosine,14,41,"beam, column, shear, concrete, earthquake, element",4/4,True,0.945,0.78,14,1.0,False,"beam, column, shear, concrete, earthquake, element"
+e5q,cosine,15,37,"tourist, destination, tourism, destination image, village, intention",4/4,True,0.902,0.868,15,1.0,False,"tourist, destination, tourism, destination image, village, intention"
+e5q,cosine,16,36,"furniture, pet, design, interior product, interior, postpandemic",4/4,True,0.59,0.522,16,0.972,False,"furniture, pet, design, interior product, interior, postpandemic"
+e5q,cosine,17,35,"interior, interior design, cafe, design, church, healing environment",4/4,True,0.833,0.773,17,1.0,False,"interior, interior design, cafe, design, church, healing environment"
+e5q,cosine,18,34,"defect, improvement, cigarette, warehouse, inventory, cost",4/4,True,0.904,0.861,18,1.0,False,"defect, improvement, cigarette, warehouse, inventory, cost"
+e5q,cosine,19,33,"fiber, oil, briquette, composite, bioethanol, fuel",4/4,True,0.956,0.912,19,0.971,False,"fiber, oil, briquette, composite, fuel, bioethanol"
+e5q,cosine,20,33,"facade, air, kinetic, wind, roof, embodied",4/4,True,0.891,0.853,20,0.971,False,"facade, air, kinetic, wind, roof, embodied"
+e5q,cosine,21,32,"tax, taxpayer, compliance, tax compliance, authority, tax authority",4/4,True,1.0,1.0,22,1.0,False,"tax, taxpayer, compliance, tax compliance, authority, tax authority"
+e5q,cosine,22,32,"optimization, sos, algorithm, scheduling, metaheuristic, symbiotic organism",4/4,True,0.915,0.889,21,1.0,False,"optimization, sos, algorithm, scheduling, metaheuristic, organism search"
+e5q,cosine,23,31,"temperature, machine, plastic, plastic bottle, bottle, printer",4/4,True,0.798,0.757,23,0.969,False,"temperature, machine, plastic, plastic bottle, bottle, printer"
+e5q,cosine,24,29,"perceived, ease, usefulness, perceived usefulness, perceived ease, payment",4/4,True,0.928,0.906,24,0.966,False,"perceived, ease, usefulness, perceived usefulness, perceived ease, payment"
+e5q,cosine,25,25,"daylight, shading, light, glare, illuminance, lighting",4/4,True,0.97,0.96,25,1.0,False,"daylight, shading, light, glare, illuminance, lighting"
+e5q,cosine,26,22,"board game, game, book, folklore, child, board",4/4,True,0.916,0.913,27,0.957,False,"board game, game, book, folklore, child, medium"
+e5q,cosine,27,22,"patient, oral, smile, treatment, maxillary, lesion",4/4,True,0.895,0.88,28,1.0,False,"patient, oral, smile, treatment, maxillary, lesion"
+e5q,cosine,28,22,"fly, fly ash, ash, mixture, concrete, asphalt",4/4,True,0.932,0.727,26,0.957,False,"fly, fly ash, ash, mixture, concrete, asphalt"
+e5q,cosine,29,20,"engine, ammonia, flame, fuel, combustion, flow",4/4,True,0.964,0.952,29,1.0,False,"engine, ammonia, flame, fuel, combustion, flow"
+e5q,cosine,30,17,"apartment, maintenance, land, traffic congestion, congestion, mobility",3/4,True,0.586,0.0,31,1.0,False,"apartment, maintenance, land, traffic congestion, congestion, mobility"
+e5q,cosine,31,17,"chinese, language, ritual, hakka, ceremony, chinese language",4/4,True,0.873,0.778,30,1.0,False,"chinese, language, ritual, hakka, ceremony, chinese language"
+e5q,cosine,32,16,"water, clean water, clean, coastal, regency, brackish",4/4,True,0.93,0.889,32,1.0,False,"water, clean water, clean, coastal, regency, brackish"

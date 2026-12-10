@@ -1,0 +1,22 @@
+{
+ "no": 79,
+ "hash_input": "0547d1c355a7ab198dab1fdb0569c440",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:16:43",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Extracellular Matrix and Carbonate Apatite Adjuvant\",\n  \"bidang_fokus_en\": \"Tissue engineering and regenerative therapy rely heavily on the integration of synthetic extracellular matrices, biomedical adjuvants, signal molecules, and cellular components. Research focuses on developing carbonate apatite-based materials and advanced biomedical scaffolds to facilitate tissue regeneration and address critical healthcare challenges. By combining multidisciplinary approaches, scientific investigations explore innovative biomedical adjuvants and synthetic extracellular matrix products to overcome reliance on imported medical technologies and enhance domestic contributions to regenerative medicine.\",\n  \"kata_kunci_en\": \"tissue engineering; synthetic extracellular matrix; biomedical adjuvant; carbonate apatite; regenerative therapy; biomedical scaffolds\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"rekayasa jaringan dengan menggabungkan antara matriks ekstraseluler sintetis\",\n    \"terapi regeneratif di Indonesia masih bergantung sepenuhnya pada produk import\",\n    \"produk MESS dan ajuvan berbasis karbonat apatit\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Extracellular Matrix and Carbonate Apatite Adjuvant",
+  "bidang_fokus_en": "Tissue engineering and regenerative therapy rely heavily on the integration of synthetic extracellular matrices, biomedical adjuvants, signal molecules, and cellular components. Research focuses on developing carbonate apatite-based materials and advanced biomedical scaffolds to facilitate tissue regeneration and address critical healthcare challenges. By combining multidisciplinary approaches, scientific investigations explore innovative biomedical adjuvants and synthetic extracellular matrix products to overcome reliance on imported medical technologies and enhance domestic contributions to regenerative medicine.",
+  "kata_kunci_en": "tissue engineering; synthetic extracellular matrix; biomedical adjuvant; carbonate apatite; regenerative therapy; biomedical scaffolds",
+  "cukup_informasi": true,
+  "bukti": [
+   "rekayasa jaringan dengan menggabungkan antara matriks ekstraseluler sintetis",
+   "terapi regeneratif di Indonesia masih bergantung sepenuhnya pada produk import",
+   "produk MESS dan ajuvan berbasis karbonat apatit"
+  ]
+ }
+}

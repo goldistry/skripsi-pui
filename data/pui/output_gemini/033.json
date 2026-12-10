@@ -1,0 +1,22 @@
+{
+ "no": 33,
+ "hash_input": "f023c95d8dfedaf0c323f26a28d4d2c4",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T14:57:52",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Disruptive Learning Innovation\",\n  \"bidang_fokus_en\": \"This research focus centers on the advancement of disruptive educational technologies through three primary platforms. Investigations explore web and mobile learning environments integrating artificial intelligence and machine learning to deliver smart massive open online courses with adaptive content recommendations and expert analytics. Additional studies investigate ubiquitous learning systems utilizing smart sensors, augmented reality, and virtual environments to create immersive educational experiences. Furthermore, comprehensive research examines integrated one-stop learning systems driven by data mining and analytics alongside knowledge management to support personalized, gamified, and massive learning frameworks.\",\n  \"kata_kunci_en\": \"Artificial Intelligence; Machine Learning; Augmented Reality; Virtual Environment; data mining; Personalized Learning\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Web/Mobile Learning Platform\",\n    \"Ubiquitous Learning Technology (u-Learning)\",\n    \"One-Stop Learning System\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Disruptive Learning Innovation",
+  "bidang_fokus_en": "This research focus centers on the advancement of disruptive educational technologies through three primary platforms. Investigations explore web and mobile learning environments integrating artificial intelligence and machine learning to deliver smart massive open online courses with adaptive content recommendations and expert analytics. Additional studies investigate ubiquitous learning systems utilizing smart sensors, augmented reality, and virtual environments to create immersive educational experiences. Furthermore, comprehensive research examines integrated one-stop learning systems driven by data mining and analytics alongside knowledge management to support personalized, gamified, and massive learning frameworks.",
+  "kata_kunci_en": "Artificial Intelligence; Machine Learning; Augmented Reality; Virtual Environment; data mining; Personalized Learning",
+  "cukup_informasi": true,
+  "bukti": [
+   "Web/Mobile Learning Platform",
+   "Ubiquitous Learning Technology (u-Learning)",
+   "One-Stop Learning System"
+  ]
+ }
+}

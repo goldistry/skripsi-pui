@@ -1,0 +1,22 @@
+{
+ "no": 53,
+ "hash_input": "a3c25d762acbe8970079fb7f90524662",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:12:22",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Microalgae Biorefinery\",\n  \"bidang_fokus_en\": \"Research concentrates on microalgae biorefinery systems designed to transform local micro- and macro-algae into high-value multiproducts. Key activities involve the isolation, cultivation, and harvesting of algae strains, followed by the extraction of active compounds. Methodological approaches include hydrothermal liquefaction technology to rapidly produce bio-crude oil and third-generation biodiesel. Furthermore, investigations address the development of renewable energy sources, functional feed, food products rich in protein, and cosmetics. Additional research dimensions encompass carbon dioxide fixation and mitigation through efficient photosynthetic processes, advancing sustainable biotechnological innovations.\",\n  \"kata_kunci_en\": \"microalgae; biorefinery; renewable energy; biodiesel; bio-crude oil; hydrothermal liquefaction; cultivation\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Isolasi, kultivasi & harvesting mikro-makro alga lokal\",\n    \"hydrothermal liquefaction or HTL technology\",\n    \"developing renewable energy from microalgae\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Microalgae Biorefinery",
+  "bidang_fokus_en": "Research concentrates on microalgae biorefinery systems designed to transform local micro- and macro-algae into high-value multiproducts. Key activities involve the isolation, cultivation, and harvesting of algae strains, followed by the extraction of active compounds. Methodological approaches include hydrothermal liquefaction technology to rapidly produce bio-crude oil and third-generation biodiesel. Furthermore, investigations address the development of renewable energy sources, functional feed, food products rich in protein, and cosmetics. Additional research dimensions encompass carbon dioxide fixation and mitigation through efficient photosynthetic processes, advancing sustainable biotechnological innovations.",
+  "kata_kunci_en": "microalgae; biorefinery; renewable energy; biodiesel; bio-crude oil; hydrothermal liquefaction; cultivation",
+  "cukup_informasi": true,
+  "bukti": [
+   "Isolasi, kultivasi & harvesting mikro-makro alga lokal",
+   "hydrothermal liquefaction or HTL technology",
+   "developing renewable energy from microalgae"
+  ]
+ }
+}

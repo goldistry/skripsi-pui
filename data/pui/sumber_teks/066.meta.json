@@ -1,0 +1,35 @@
+{
+ "no": 66,
+ "hash_spesifikasi": "203036971ddc7e417696bb853b1cedcf",
+ "status_akses": "sebagian gagal",
+ "kata_total": 1123,
+ "sumber": [
+  {
+   "sumber": "https://patientsafety.unair.ac.id/",
+   "jenis": "url",
+   "status": "gagal: ConnectTimeout: HTTPSConnectionPool(host='patientsafety.unair.ac.id', port=443): Max retries exceeded with url: / (Caused by ConnectTime"
+  },
+  {
+   "sumber": "https://unair.ac.id/hitex-2025-wadahi-pusat-unggulan-iptek-pamerkan-hasil-riset/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 483,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://unair.ac.id/?p=356712",
+   "jenis": "url",
+   "http": 200,
+   "kata": 356,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://e-journal.unair.ac.id/IJPSQ/about",
+   "jenis": "url",
+   "http": 200,
+   "kata": 254,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T20:26:52"
+}

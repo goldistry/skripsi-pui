@@ -1,0 +1,15 @@
+{
+ "no": 40,
+ "hash_spesifikasi": "d97ea7461e6ba02e8453e3145cc8667a",
+ "status_akses": "ok",
+ "kata_total": 260,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/040_Universitas Sultan Ageng Tirtayasa_PUI-PT ketahanan Pangan.txt",
+   "jenis": "file_lokal",
+   "kata": 248,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:49"
+}

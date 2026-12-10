@@ -1,0 +1,22 @@
+{
+ "no": 9,
+ "hash_input": "26f64bac91b76a7c54f7960892ce5e5f",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:05:31",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Tropical Biopharmaca Research Center (TropBRC)\",\n  \"bidang_fokus_en\": \"Research focuses on the exploration, development, and utilization of tropical natural resources including plants, animals, minerals, and microbes for drugs, functional foods, and health applications. Investigations involve comprehensive metabolomics approaches, extraction, chemical structure analysis, cultivation, and efficacy studies to support human, animal, and plant health. Furthermore, activities include establishing biopharmaca product standardization models, implementing good agricultural and manufacturing practices, and developing herbal medicine formulations for disease control and therapeutic purposes.\",\n  \"kata_kunci_en\": \"metabolomics; tropical natural resources; biopharmaca; extraction; standardization; cultivation; efficacy studies\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"exploration, development, and utilization of knowledge and technology related to tropical natural resources\",\n    \"pendekatan penentuan, identifikasi dan kuantifikasi metabolit dalam bagian organisme tertentu secara komprehensif\",\n    \"exploration, conservation, cultivation, extraction, chemical structure analysis, standardization, and efficacy studies\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Tropical Biopharmaca Research Center (TropBRC)",
+  "bidang_fokus_en": "Research focuses on the exploration, development, and utilization of tropical natural resources including plants, animals, minerals, and microbes for drugs, functional foods, and health applications. Investigations involve comprehensive metabolomics approaches, extraction, chemical structure analysis, cultivation, and efficacy studies to support human, animal, and plant health. Furthermore, activities include establishing biopharmaca product standardization models, implementing good agricultural and manufacturing practices, and developing herbal medicine formulations for disease control and therapeutic purposes.",
+  "kata_kunci_en": "metabolomics; tropical natural resources; biopharmaca; extraction; standardization; cultivation; efficacy studies",
+  "cukup_informasi": true,
+  "bukti": [
+   "exploration, development, and utilization of knowledge and technology related to tropical natural resources",
+   "pendekatan penentuan, identifikasi dan kuantifikasi metabolit dalam bagian organisme tertentu secara komprehensif",
+   "exploration, conservation, cultivation, extraction, chemical structure analysis, standardization, and efficacy studies"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "no": 52,
+ "hash_input": "60322a5cc98354dde310a6518e178a72",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:12:11",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Artificial Intelligence for Healthcare and Society (AIHeS)\",\n  \"bidang_fokus_en\": \"The integration of artificial intelligence within the healthcare sector encompasses innovative technological applications designed to address modern medical challenges. Research focuses on developing advanced digital solutions and autonomous systems, including tracking applications for pandemic management and specialized medical robotics. Furthermore, investigative efforts extend to specialized clinical interventions, such as stereotactic hardware and software for brain surgery, alongside healthcare logistics optimization through medical supply chain management. These computational methodologies aim to enhance clinical efficiency, improve patient care outcomes, and support disease mitigation strategies across society.\",\n  \"kata_kunci_en\": \"artificial intelligence; healthcare; TRACITS; Robot RAISA; brain surgery; supply chain\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"kecerdasan buatan (artifisial) dan kesehatan\",\n    \"Tracing Covid-19 ITS (TRACITS)\",\n    \"Robot RAISA\",\n    \"Software and Hardware Stereotactic in Brain Surgery\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Artificial Intelligence for Healthcare and Society (AIHeS)",
+  "bidang_fokus_en": "The integration of artificial intelligence within the healthcare sector encompasses innovative technological applications designed to address modern medical challenges. Research focuses on developing advanced digital solutions and autonomous systems, including tracking applications for pandemic management and specialized medical robotics. Furthermore, investigative efforts extend to specialized clinical interventions, such as stereotactic hardware and software for brain surgery, alongside healthcare logistics optimization through medical supply chain management. These computational methodologies aim to enhance clinical efficiency, improve patient care outcomes, and support disease mitigation strategies across society.",
+  "kata_kunci_en": "artificial intelligence; healthcare; TRACITS; Robot RAISA; brain surgery; supply chain",
+  "cukup_informasi": true,
+  "bukti": [
+   "kecerdasan buatan (artifisial) dan kesehatan",
+   "Tracing Covid-19 ITS (TRACITS)",
+   "Robot RAISA",
+   "Software and Hardware Stereotactic in Brain Surgery"
+  ]
+ }
+}

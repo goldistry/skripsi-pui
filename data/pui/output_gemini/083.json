@@ -1,0 +1,22 @@
+{
+ "no": 83,
+ "hash_input": "807458d9fadbee1fdc80246ab723725b",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:17:28",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Majapahit Art and Culture Center of Excellence\",\n  \"bidang_fokus_en\": \"The investigation centers on the preservation, documentation, and innovation of art and cultural heritage derived from the Majapahit Kingdom and the broader Nusantara identity. By leveraging regional wisdom, scholarly efforts are directed toward maintaining historical continuity while fostering cultural adaptation for contemporary relevance. Core activities involve examining traditional artistic expressions, preserving ancient heritage, and developing innovative approaches to disseminate ancestral values across domestic and international spheres.\",\n  \"kata_kunci_en\": \"art and culture; Majapahit Kingdom; heritage; documentation; innovation; local wisdom\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"warisan seni dan budaya Kerajaan Majapahit akan menjadi bagian penting dari penelitian\",\n    \"pelestarian dan pengembangan seni budaya berbasis kearifan lokal Jawa Timur\",\n    \"menyebarluaskan warisan seni budaya Nusantara\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Majapahit Art and Culture Center of Excellence",
+  "bidang_fokus_en": "The investigation centers on the preservation, documentation, and innovation of art and cultural heritage derived from the Majapahit Kingdom and the broader Nusantara identity. By leveraging regional wisdom, scholarly efforts are directed toward maintaining historical continuity while fostering cultural adaptation for contemporary relevance. Core activities involve examining traditional artistic expressions, preserving ancient heritage, and developing innovative approaches to disseminate ancestral values across domestic and international spheres.",
+  "kata_kunci_en": "art and culture; Majapahit Kingdom; heritage; documentation; innovation; local wisdom",
+  "cukup_informasi": true,
+  "bukti": [
+   "warisan seni dan budaya Kerajaan Majapahit akan menjadi bagian penting dari penelitian",
+   "pelestarian dan pengembangan seni budaya berbasis kearifan lokal Jawa Timur",
+   "menyebarluaskan warisan seni budaya Nusantara"
+  ]
+ }
+}

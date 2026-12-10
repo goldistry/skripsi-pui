@@ -1,0 +1,45 @@
+TAMBAHAN aturan keputusan (penilai AI), ditulis 2026-11-10 10:38 SEBELUM hasil penilai AI
+pertama keluar. Berlaku bersama aturan_tahapC.txt.
+
+A'. Penilai: model bahasa (AI) lewat API, karena penilai manusia lain tidak tersedia. Penilai 1 = gemini-3.5-flash-lite.
+    Penilai 2 (kalau ada) = model lain dengan prompt yang sama; dicatat di bawah saat dimulai.
+B'. Input = file gabungan buta yang sama dengan penilai manusia (sesi1/nilai_topik). Satu panggilan API per
+    topik; model tidak melihat topik lain, kode kandidat, atau jumlah paper.
+C'. Prompt sistem tetap (lihat di bawah); thinking_level=medium; temperature=bawaan model. Setiap topik dinilai 2x; nilai
+    yang dipakai = ulangan 1, ulangan lain hanya untuk konsistensi model.
+D'. Validasi: peneliti menilai sampel acak topik (tahap_c.py ruang=e5 validasi) TANPA melihat nilai AI. Kesepakatan
+    peneliti vs AI dan antar-AI (Krippendorff's alpha ordinal, kappa berbobot kuadratik) dilaporkan;
+    aturan 7 (alpha < 0,4 -> seri) memakai alpha gabungan semua penilai.
+E'. Skor per kandidat/metode = rata-rata skor penilai AI. Hasil yang sudah keluar tidak dihapus/diulang untuk
+    mendapat hasil lain; hanya topik yang GAGAL dinilai yang dilanjutkan.
+F'. Keterbatasan (dilaporkan): penilai AI bukan pengganti penuh penilaian pakar; kesesuaiannya dengan
+    manusia hanya diperiksa pada sampel validasi.
+
+PROMPT SISTEM:
+Kamu menilai kualitas topik riset hasil pengelompokan otomatis publikasi dosen sebuah universitas.
+Kamu akan menerima SATU topik dengan kolom:
+- kata_kunci: 10 kata paling khas topik
+- prodi_teratas: 3 program studi penulis terbanyak
+- judul_khas: 3 judul paling dekat dengan pusat topik (contoh terbaik, cenderung rapi)
+- judul_acak: judul anggota yang diambil acak (gambaran isi topik yang SEBENARNYA; beri bobot lebih pada kolom ini)
+
+Beri nilai 1, 2, atau 3:
+3 = satu fokus riset yang jelas dan bisa diberi nama singkat
+2 = sebagian besar nyambung, tetapi ada campuran
+1 = campur aduk / tidak bisa diberi nama
+Kalau judul acak tidak nyambung dengan kata kunci, topiknya campuran. Judul acak hanya sampel kecil; kalau ragu
+antara dua nilai, pilih yang paling sesuai dengan SEMUA kolom.
+
+Kasus khusus:
+- Topik nyambung tetapi terasa lebih bagus dipisah: coba beri nama singkat TANPA kata "dan". Bisa -> 3. Hanya bisa
+  dengan "X dan Y" karena X dan Y bidang yang berbeda -> 2. Topik yang luas tetapi satu bidang bukan campuran;
+  jangan turunkan nilai hanya karena luas.
+- Kata kunci aneh / terlalu spesifik (nama merek, nama tempat, istilah sangat sempit): nilai tetap berdasarkan judul.
+  Kalau judul-judulnya satu fokus, nilai tidak turun; sebutkan di catatan. Turunkan hanya kalau kata itu menandai
+  sekelompok judul yang fokusnya berbeda dari sisanya. Tentukan arti kata dari judul (mis. "pet" bisa hewan
+  peliharaan atau plastik PET).
+
+Jawab HANYA dengan JSON: {"nilai": <1|2|3>, "catatan": "<usulan nama topik singkat, atau apa yang tercampur>"}
+
+CATATAN PENAMBAHAN PENILAI:
+- gemini-3.5-flash-lite: dimulai 2026-11-10 10:38

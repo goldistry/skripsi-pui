@@ -1,0 +1,22 @@
+{
+ "no": 70,
+ "hash_input": "a2d28299763f9c616fb632cd99983adc",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:14:57",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Peatland and Disaster Studies\",\n  \"bidang_fokus_en\": \"The research focuses on tropical peatland ecosystems, addressing critical environmental challenges such as peatland degradation, land subsidence, and drainage-induced drying. Investigations encompass disaster mitigation strategies for recurrent forest and land fires, floods, and droughts, alongside the assessment of carbon emissions and climate change impacts. Furthermore, studies explore integrated peatland restoration techniques, including hydrological management, rewetting, and revegetation, as well as the development of environmentally friendly peatland cultivation methods to support sustainable ecosystem management and climate resilience.\",\n  \"kata_kunci_en\": \"peatland degradation; subsidence; carbon emissions; climate change; peatland restoration; rewetting; revegetation\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"action research di bidang gambut dan kebencanaan\",\n    \"Subsidensi & drainase\",\n    \"Teknik Pembasahan lahan gambut\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Peatland and Disaster Studies",
+  "bidang_fokus_en": "The research focuses on tropical peatland ecosystems, addressing critical environmental challenges such as peatland degradation, land subsidence, and drainage-induced drying. Investigations encompass disaster mitigation strategies for recurrent forest and land fires, floods, and droughts, alongside the assessment of carbon emissions and climate change impacts. Furthermore, studies explore integrated peatland restoration techniques, including hydrological management, rewetting, and revegetation, as well as the development of environmentally friendly peatland cultivation methods to support sustainable ecosystem management and climate resilience.",
+  "kata_kunci_en": "peatland degradation; subsidence; carbon emissions; climate change; peatland restoration; rewetting; revegetation",
+  "cukup_informasi": true,
+  "bukti": [
+   "action research di bidang gambut dan kebencanaan",
+   "Subsidensi & drainase",
+   "Teknik Pembasahan lahan gambut"
+  ]
+ }
+}

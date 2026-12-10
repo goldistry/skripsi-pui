@@ -1,0 +1,23 @@
+{
+ "no": 27,
+ "hash_spesifikasi": "5c1bb630164ada075f31628c449ca698",
+ "status_akses": "ok",
+ "kata_total": 1202,
+ "sumber": [
+  {
+   "sumber": "https://ccus.itb.ac.id/about/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 563,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://itb.ac.id/news/itb-signed-mou-of-emission-absorption-technology-with-pt-pau-and-mitsubishi-corp/57812",
+   "jenis": "url",
+   "http": 200,
+   "kata": 612,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:18"
+}

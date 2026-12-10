@@ -1,0 +1,17 @@
+Aturan uji metric HDBSCAN, ditulis 2026-11-11 12:21 SEBELUM hasil keluar.
+
+Latar: hipotesis pembimbing (11 Nov 2026) bahwa HDBSCAN dengan jarak euclidean kurang cocok di ruang UMAP
+berdimensi besar (32-50 d); dicoba jarak cosine. Catatan: UMAP sudah memakai cosine pada embedding asli;
+metric di sini hanya jarak di ruang hasil UMAP yang dipakai HDBSCAN.
+1. Konfigurasi dasar (terbaik per embedding): specter2 nn15 d50 HDBSCAN mcs=10 ms=5; e5q nn15 d32 HDBSCAN mcs=15 ms=5. Hanya metric HDBSCAN yang diganti
+   (euclidean, cosine); ruang UMAP, min_cluster_size, min_samples, metode seleksi TETAP.
+   Seed 42 + 7, 2024, 123, 777. Uji sensitivitas satu parameter, bukan grid ulang.
+   Cosine dijalankan dengan algorithm='generic' (hdbscan tidak mendukung cosine dengan pohon KD/Ball).
+2. Ukuran sama dengan tahap B dan uji mcs: SYARAT (outlier <= 30%, topik terbesar <= 20%,
+   10-80 topik), stabilitas = AMI rata-rata seed lain terhadap seed 42. Dicatat juga AMI euclidean vs cosine
+   (seberapa beda pembagian topiknya).
+3. Euclidean tetap dipakai, KECUALI cosine lolos SYARAT di seed 42 dan >= 4 seed, AMI >= AMI
+   euclidean - 0.02, DAN isi topiknya (file intip) lebih baik: topik campuran berkurang tanpa menambah
+   topik yang tidak bisa diberi nama. Selisih isi tidak jelas = tetap euclidean.
+4. C_v, NPMI, diversity dilaporkan, tidak menentukan. Silhouette & DBCV dihitung dengan jarak euclidean di
+   ruang UMAP sehingga berpihak pada euclidean -> hanya dicatat, tidak dipakai membandingkan.

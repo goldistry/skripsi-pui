@@ -1,0 +1,11 @@
+﻿metode,seed,n_topik,tanpa_topik_pct,topik_terbesar_pct,ami_vs_seed42,pct_topik_muncul_ulang
+HDBSCAN,42,34,6.4,9.7,,
+HDBSCAN,7,35,7.7,9.7,0.882,91.2
+HDBSCAN,2024,33,6.9,9.7,0.9222,97.1
+HDBSCAN,123,33,6.7,9.7,0.9253,97.1
+HDBSCAN,777,27,2.7,14.8,0.8738,73.5
+K-Means,42,34,0.0,5.8,,
+K-Means,7,34,0.0,5.2,0.9334,94.1
+K-Means,2024,34,0.0,5.5,0.9203,91.2
+K-Means,123,34,0.0,5.5,0.9217,91.2
+K-Means,777,34,0.0,5.6,0.9244,85.3

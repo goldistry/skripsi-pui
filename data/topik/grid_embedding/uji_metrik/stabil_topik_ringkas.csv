@@ -1,0 +1,5 @@
+﻿model,metrik,n_topik,topik_stabil,pct_stabil,topik_baru,topik_baru_stabil,pct_baru_stabil,isi_cosine_kokoh
+specter2,euclidean,36,34,94.4,,,,
+specter2,cosine,48,43,89.6,16.0,12.0,75.0,True
+e5q,euclidean,34,31,91.2,,,,
+e5q,cosine,33,31,93.9,0.0,0.0,,False

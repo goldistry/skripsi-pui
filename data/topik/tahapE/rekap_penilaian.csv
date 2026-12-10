@@ -1,0 +1,7 @@
+﻿penilai,metode,untuk_skor,n_topik,nilai_rata2_terbobot,pct_topik_nilai3,pct_topik_nilai1
+ai_claude,E5,True,34,2.832,76.5,0.0
+ai_claude,SPECTER2,True,36,2.582,63.9,2.8
+ai_gemini-3.5-flash-lite,E5,True,34,2.876,82.4,0.0
+ai_gemini-3.5-flash-lite,SPECTER2,True,36,2.62,63.9,2.8
+peneliti_validasi,E5,False,10,2.639,70.0,0.0
+peneliti_validasi,SPECTER2,False,10,2.745,50.0,0.0

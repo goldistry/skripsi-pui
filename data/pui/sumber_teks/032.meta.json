@@ -1,0 +1,16 @@
+{
+ "no": 32,
+ "hash_spesifikasi": "773f2ad9ffcb383ba84bca5ece3d9382",
+ "status_akses": "ok",
+ "kata_total": 589,
+ "sumber": [
+  {
+   "sumber": "https://www.its.ac.id/drpm/pusat/pui-desain/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 579,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:29"
+}

@@ -1,0 +1,22 @@
+{
+ "no": 24,
+ "hash_input": "b48144ebb3e53544697db1f77ea1636d",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:07:47",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Land Reclamation Technology Research Center\",\n  \"bidang_fokus_en\": \"Research focuses on developing land reclamation technologies for post-mining sites and former oil palm plantations to facilitate replanting and land-use diversification. Investigations cover the restoration of degraded and marginal lands, integrating multi-purpose crops such as rubber for both conservation and economic value. Further efforts involve the rehabilitation of green zones, including riverbanks and forests damaged by human activities or natural disasters. Additionally, the scope encompasses the revegetation of coastal mangrove ecosystems, along with the restoration of wetlands and peatlands. Supporting studies include environmental assessments, multi-stakeholder institutional models, and participatory community engineering to ensure effective technological application and policy design.\",\n  \"kata_kunci_en\": \"land reclamation; post-mining area; oil palm plantation; mangrove forest; peatland rehabilitation; conservation technology\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan teknologi reklamasi pada areal eks-tambang\",\n    \"pemulihan areal lahan untuk replanting kebun sawit\",\n    \"reklamasi atau revegetasi kawasan mangrove pesisir pantai\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Land Reclamation Technology Research Center",
+  "bidang_fokus_en": "Research focuses on developing land reclamation technologies for post-mining sites and former oil palm plantations to facilitate replanting and land-use diversification. Investigations cover the restoration of degraded and marginal lands, integrating multi-purpose crops such as rubber for both conservation and economic value. Further efforts involve the rehabilitation of green zones, including riverbanks and forests damaged by human activities or natural disasters. Additionally, the scope encompasses the revegetation of coastal mangrove ecosystems, along with the restoration of wetlands and peatlands. Supporting studies include environmental assessments, multi-stakeholder institutional models, and participatory community engineering to ensure effective technological application and policy design.",
+  "kata_kunci_en": "land reclamation; post-mining area; oil palm plantation; mangrove forest; peatland rehabilitation; conservation technology",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan teknologi reklamasi pada areal eks-tambang",
+   "pemulihan areal lahan untuk replanting kebun sawit",
+   "reklamasi atau revegetasi kawasan mangrove pesisir pantai"
+  ]
+ }
+}

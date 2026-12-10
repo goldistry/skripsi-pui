@@ -1,0 +1,23 @@
+{
+ "no": 23,
+ "hash_input": "bd77f9536576c2e56fa91b5803c60bda",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:07:37",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Mechatronics and Industrial Automation Research Center\",\n  \"bidang_fokus_en\": \"Research activities focus on advanced mechatronics and industrial automation, encompassing the development of machine tools and computerized numerical control systems. Significant emphasis is placed on industrial robotics, automation enterprises, and intelligent unmanned systems integrated with the internet of things. Key technological advancements involve autonomous vehicles such as cars and boats, security automation, and 3D printing applications. Furthermore, investigations incorporate machine learning algorithms to optimize monitoring systems, sensor instrumentation for environmental and energy consumption analysis, and advanced navigation frameworks to support modern smart infrastructure and agricultural automation.\",\n  \"kata_kunci_en\": \"CNC; IoT; Autonomous Car; Autonomous Boat; Machine Learning Development; Industrial Robotics\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Peralatan Mesin dan CNC\",\n    \"Robotika Industri dan Perusahaan Otomasi\",\n    \"Intelligent Unmanned Systems and IoT\",\n    \"Autonomous Car (iCar)\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Mechatronics and Industrial Automation Research Center",
+  "bidang_fokus_en": "Research activities focus on advanced mechatronics and industrial automation, encompassing the development of machine tools and computerized numerical control systems. Significant emphasis is placed on industrial robotics, automation enterprises, and intelligent unmanned systems integrated with the internet of things. Key technological advancements involve autonomous vehicles such as cars and boats, security automation, and 3D printing applications. Furthermore, investigations incorporate machine learning algorithms to optimize monitoring systems, sensor instrumentation for environmental and energy consumption analysis, and advanced navigation frameworks to support modern smart infrastructure and agricultural automation.",
+  "kata_kunci_en": "CNC; IoT; Autonomous Car; Autonomous Boat; Machine Learning Development; Industrial Robotics",
+  "cukup_informasi": true,
+  "bukti": [
+   "Peralatan Mesin dan CNC",
+   "Robotika Industri dan Perusahaan Otomasi",
+   "Intelligent Unmanned Systems and IoT",
+   "Autonomous Car (iCar)"
+  ]
+ }
+}

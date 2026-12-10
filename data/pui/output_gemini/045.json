@@ -1,0 +1,22 @@
+{
+ "no": 45,
+ "hash_input": "f0c8cc4b0e93dde5ed7ee914977d80fd",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:11:02",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Nutraceutical Center of Excellence, Bioscience and Biotechnology Research Center\",\n  \"bidang_fokus_en\": \"The research focuses on the exploration and development of natural ingredients and biotechnology products dedicated to food and health applications. Investigations involve the utilization of conventional food materials through the enrichment and modification of nutritional components, alongside the advancement of these components using biotechnological processes. Furthermore, studies aim at discovering novel nutraceutical components to improve product quality and yield better health impacts. Efforts are directed towards transforming natural raw materials and bioproducts into functional foods and preventive health solutions to address chronic diseases.\",\n  \"kata_kunci_en\": \"nutraceutical; functional food; biotechnology; natural ingredients; nutritional components; raw materials\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan bahan-bahan yang berasal dari alam dan produk bioteknologi\",\n    \"pengayaan dan modifikasi komponen nutrisi\",\n    \"penemuan baru komponen nutrasetikal\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Nutraceutical Center of Excellence, Bioscience and Biotechnology Research Center",
+  "bidang_fokus_en": "The research focuses on the exploration and development of natural ingredients and biotechnology products dedicated to food and health applications. Investigations involve the utilization of conventional food materials through the enrichment and modification of nutritional components, alongside the advancement of these components using biotechnological processes. Furthermore, studies aim at discovering novel nutraceutical components to improve product quality and yield better health impacts. Efforts are directed towards transforming natural raw materials and bioproducts into functional foods and preventive health solutions to address chronic diseases.",
+  "kata_kunci_en": "nutraceutical; functional food; biotechnology; natural ingredients; nutritional components; raw materials",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan bahan-bahan yang berasal dari alam dan produk bioteknologi",
+   "pengayaan dan modifikasi komponen nutrisi",
+   "penemuan baru komponen nutrasetikal"
+  ]
+ }
+}

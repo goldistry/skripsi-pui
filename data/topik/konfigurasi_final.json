@@ -1,12 +1,13 @@
 {
+  "MODEL": "e5q",
   "FINAL": {
     "metode": "hdbscan",
-    "min_cluster_size": 20,
+    "min_cluster_size": 15,
     "min_samples": 5
   },
   "UMAP": {
     "n_neighbors": 15,
-    "n_components": 5,
+    "n_components": 32,
     "min_dist": 0.0,
     "metric": "cosine",
     "random_state": 42
@@ -14,30 +15,36 @@
   "REASSIGN_OUTLIER": true,
   "MIN_SIM_TEMPEL": "auto",
   "MAHASISWA_DIKECUALIKAN": true,
-  "batas_tempel_dipakai": 0.9215985596179962,
+  "PKM_TIDAK_MEMBENTUK_TOPIK": true,
+  "batas_tempel_dipakai": 0.8967382431030273,
   "metrik_awal": {
-    "n_topik": 27,
-    "outlier_pct": 14.6,
-    "topik_terbesar_pct": 9.9,
-    "ukuran_median": 45,
-    "silhouette": 0.5758,
-    "c_v": 0.6294,
-    "c_npmi": 0.0616,
-    "diversity": 0.9326,
+    "n_topik": 34,
+    "outlier_pct": 15.6,
+    "topik_terbesar_pct": 9.5,
+    "ukuran_median": 35,
+    "silhouette": 0.6097,
+    "c_v": 0.597,
+    "c_npmi": 0.03,
+    "diversity": 0.9467,
     "topik_label_dobel": 0,
     "slot_dobel": 0
   },
   "metrik_setelah_tempel": {
-    "n_topik": 27,
-    "outlier_pct": 5.9,
-    "topik_terbesar_pct": 10.2,
-    "ukuran_median": 56,
-    "silhouette": 0.4967,
-    "c_v": 0.6374,
-    "c_npmi": 0.072,
-    "diversity": 0.9326,
+    "n_topik": 34,
+    "outlier_pct": 6.4,
+    "topik_terbesar_pct": 9.7,
+    "ukuran_median": 42,
+    "silhouette": 0.5168,
+    "c_v": 0.5275,
+    "c_npmi": -0.0473,
+    "diversity": 0.9613,
     "topik_label_dobel": 0,
     "slot_dobel": 0
+  },
+  "koherensi_label_mentah": {
+    "c_v": 0.6073,
+    "c_npmi": 0.0366,
+    "diversity": 0.9499
   },
   "LABEL": {
     "lemmatisasi": true,
@@ -59,6 +66,12 @@
       1,
       2
     ],
-    "reduce_frequent_words": true
+    "reduce_frequent_words": true,
+    "rapi": true,
+    "koreksi_kata": {
+      "faade": "facade",
+      "faades": "facades"
+    },
+    "normalisasi_ascii": true
   }
 }

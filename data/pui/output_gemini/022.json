@@ -1,0 +1,22 @@
+{
+ "no": 22,
+ "hash_input": "079031229909915b25fbf01113cbe909",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:07:28",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Research Center for Biomedical Engineering\",\n  \"bidang_fokus_en\": \"The research encompasses multidisciplinary approaches at the intersection of engineering, medicine, and life sciences, focusing on nine interconnected domains. Investigations range from the molecular scale to whole-body systems, exploring biomaterials, biomechanics, biomedical robotics, artificial intelligence, and neuroengineering. Advanced computational biology and molecular modeling support the design of novel drug delivery systems and biomolecular engineering applications. Furthermore, researchers develop affordable medical devices, digital health technologies, and natural products engineering derived from local biodiversity, alongside regenerative medicine strategies including stem cell therapies and tissue engineering for advanced clinical solutions.\",\n  \"kata_kunci_en\": \"biomaterials; biomechanics; neuroengineering; drug delivery systems; medical devices; regenerative medicine\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"We pursue nine interconnected research focus areas\",\n    \"The group develops and characterises polymeric, ceramic, metallic and composite materials\",\n    \"The group designs carrier systems that improve the solubility, stability and controlled release of drugs\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Research Center for Biomedical Engineering",
+  "bidang_fokus_en": "The research encompasses multidisciplinary approaches at the intersection of engineering, medicine, and life sciences, focusing on nine interconnected domains. Investigations range from the molecular scale to whole-body systems, exploring biomaterials, biomechanics, biomedical robotics, artificial intelligence, and neuroengineering. Advanced computational biology and molecular modeling support the design of novel drug delivery systems and biomolecular engineering applications. Furthermore, researchers develop affordable medical devices, digital health technologies, and natural products engineering derived from local biodiversity, alongside regenerative medicine strategies including stem cell therapies and tissue engineering for advanced clinical solutions.",
+  "kata_kunci_en": "biomaterials; biomechanics; neuroengineering; drug delivery systems; medical devices; regenerative medicine",
+  "cukup_informasi": true,
+  "bukti": [
+   "We pursue nine interconnected research focus areas",
+   "The group develops and characterises polymeric, ceramic, metallic and composite materials",
+   "The group designs carrier systems that improve the solubility, stability and controlled release of drugs"
+  ]
+ }
+}

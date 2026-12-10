@@ -1,0 +1,16 @@
+{
+ "no": 37,
+ "hash_spesifikasi": "32035f10418153382335830469542aba",
+ "status_akses": "ok",
+ "kata_total": 267,
+ "sumber": [
+  {
+   "sumber": "https://puparunud.or.id/sejarah/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 261,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:43"
+}

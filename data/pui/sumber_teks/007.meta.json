@@ -1,0 +1,22 @@
+{
+ "no": 7,
+ "hash_spesifikasi": "1aab85b7ddac74a129d629d597ac1549",
+ "status_akses": "ok",
+ "kata_total": 650,
+ "sumber": [
+  {
+   "sumber": "https://www.hki.or.id/node/50",
+   "jenis": "url",
+   "http": 200,
+   "kata": 370,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/007_Ma Chung_Chung Research Center for Photosynthetic Pigments.txt",
+   "jenis": "file_lokal",
+   "kata": 260,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:06"
+}

@@ -1,0 +1,22 @@
+{
+ "no": 68,
+ "hash_input": "e867fc9b07c467606fbfb29c2bdfc2b0",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:14:39",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Sport & Exercise Research Center (SERC)\",\n  \"bidang_fokus_en\": \"The integration of nutrition, physical activity, and cultural context serves as a foundational approach to enhance human performance, community fitness, and athletic achievement. Research in this domain encompasses elite sports development, biomechanical analysis of sprint running, and muscle activity patterns for injury prevention. Furthermore, investigations focus on adolescent cognitive development through lifestyle pillars like exercise, sleep, and nutrition, alongside sports dietetics, supplement safety, and anti-doping integrity. Advanced methodologies incorporate artificial intelligence, machine learning, smart sensors, and motion analysis to map athletic performance, predict injury risks, and personalize training programs, with specialized applications in racket sports and badminton performance.\",\n  \"kata_kunci_en\": \"sport science; nutrition; elite sport; racket sports; Artificial Intelligence (AI)\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"biomekanika sprint\",\n    \"Artificial Intelligence (AI) Technology, Human Movement, and Lifestyle to Improve Performance\",\n    \"olahraga raket, terutama bulutangkis\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Sport & Exercise Research Center (SERC)",
+  "bidang_fokus_en": "The integration of nutrition, physical activity, and cultural context serves as a foundational approach to enhance human performance, community fitness, and athletic achievement. Research in this domain encompasses elite sports development, biomechanical analysis of sprint running, and muscle activity patterns for injury prevention. Furthermore, investigations focus on adolescent cognitive development through lifestyle pillars like exercise, sleep, and nutrition, alongside sports dietetics, supplement safety, and anti-doping integrity. Advanced methodologies incorporate artificial intelligence, machine learning, smart sensors, and motion analysis to map athletic performance, predict injury risks, and personalize training programs, with specialized applications in racket sports and badminton performance.",
+  "kata_kunci_en": "sport science; nutrition; elite sport; racket sports; Artificial Intelligence (AI)",
+  "cukup_informasi": true,
+  "bukti": [
+   "biomekanika sprint",
+   "Artificial Intelligence (AI) Technology, Human Movement, and Lifestyle to Improve Performance",
+   "olahraga raket, terutama bulutangkis"
+  ]
+ }
+}

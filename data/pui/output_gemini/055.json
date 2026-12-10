@@ -1,0 +1,22 @@
+{
+ "no": 55,
+ "hash_input": "865360139c6cfd42bb7aa2cf6be12262",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:12:41",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Choreography and Artistic Research\",\n  \"bidang_fokus_en\": \"Focusing on choreography and artistic research, this domain explores how creative practices generate valid knowledge and foster community self-awareness. It investigates the intersection of artistic creation and cultural identity to empower regional ecosystems across economic, social, cultural, and religious dimensions. Methodologically, it emphasizes practice-based creative work and research activities, translating identity into artistic expression. The scope includes community-based art creation, festivals, workshops, and scholarly investigations aimed at establishing a comprehensive reference for choreographic development and artistic inquiry.\",\n  \"kata_kunci_en\": \"choreography; artistic research; creative work; community identity; empowerment; ecosystem\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"penelitian berbasis pada kerja kreatif (penelitian artistik)\",\n    \"mencipta seni berbasis identitas masyarakat\",\n    \"pemberdayaan ekosistem kawasan masyarakat\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Choreography and Artistic Research",
+  "bidang_fokus_en": "Focusing on choreography and artistic research, this domain explores how creative practices generate valid knowledge and foster community self-awareness. It investigates the intersection of artistic creation and cultural identity to empower regional ecosystems across economic, social, cultural, and religious dimensions. Methodologically, it emphasizes practice-based creative work and research activities, translating identity into artistic expression. The scope includes community-based art creation, festivals, workshops, and scholarly investigations aimed at establishing a comprehensive reference for choreographic development and artistic inquiry.",
+  "kata_kunci_en": "choreography; artistic research; creative work; community identity; empowerment; ecosystem",
+  "cukup_informasi": true,
+  "bukti": [
+   "penelitian berbasis pada kerja kreatif (penelitian artistik)",
+   "mencipta seni berbasis identitas masyarakat",
+   "pemberdayaan ekosistem kawasan masyarakat"
+  ]
+ }
+}

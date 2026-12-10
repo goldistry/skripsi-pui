@@ -1,0 +1,22 @@
+{
+ "no": 40,
+ "hash_input": "0ad31ee42be4bfc16dd92c9bef3df346",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:10:13",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Local Food Innovation Center of Excellence\",\n  \"bidang_fokus_en\": \"Multidisciplinary approaches are applied to enhance food security through the exploration and development of strategic local agricultural, fisheries, and marine commodities. Key research endeavors involve optimizing the production and processing of regional biological resources, specifically targeting indigenous food crops and aquatic products such as sugar palm, beneng taro, rice, corn, shrimp, carp, and milkfish. By integrating agricultural sciences with marine and fishery potentials, the initiative aims to advance regional food sovereignty and foster sustainable innovations in local food systems.\",\n  \"kata_kunci_en\": \"food security; agriculture; fisheries; marine; sugar palm; beneng taro; rice\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"ketahanan pangan berbasis riset multidisplin\",\n    \"dibidang pertanian, perikanan dan kelautan\",\n    \"aren, talas beneng, padi, jagung, udang, ikan mas dan bandeng\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Local Food Innovation Center of Excellence",
+  "bidang_fokus_en": "Multidisciplinary approaches are applied to enhance food security through the exploration and development of strategic local agricultural, fisheries, and marine commodities. Key research endeavors involve optimizing the production and processing of regional biological resources, specifically targeting indigenous food crops and aquatic products such as sugar palm, beneng taro, rice, corn, shrimp, carp, and milkfish. By integrating agricultural sciences with marine and fishery potentials, the initiative aims to advance regional food sovereignty and foster sustainable innovations in local food systems.",
+  "kata_kunci_en": "food security; agriculture; fisheries; marine; sugar palm; beneng taro; rice",
+  "cukup_informasi": true,
+  "bukti": [
+   "ketahanan pangan berbasis riset multidisplin",
+   "dibidang pertanian, perikanan dan kelautan",
+   "aren, talas beneng, padi, jagung, udang, ikan mas dan bandeng"
+  ]
+ }
+}

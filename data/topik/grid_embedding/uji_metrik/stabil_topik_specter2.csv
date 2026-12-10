@@ -1,0 +1,85 @@
+﻿model,metrik,topik,jumlah,kata_kunci,muncul_ulang_seed,stabil,jaccard_rata2_seed_lain,jaccard_min_seed_lain,padanan_euclidean,jaccard_vs_euclidean,baru_di_cosine,kata_padanan_euclidean
+specter2,euclidean,0,213,"intention, perceived, consumer, purchase, customer, purchase intention",4/4,True,0.985,0.977,,,False,
+specter2,euclidean,1,169,"firm, corporate, profitability, esg, company, capital",1/4,False,0.47,0.172,,,False,
+specter2,euclidean,2,97,"supply chain, chain, supply, integration, manufacturing, supplier",4/4,True,1.0,1.0,,,False,
+specter2,euclidean,3,95,"employee, job, leadership, work, organizational, job satisfaction",4/4,True,0.873,0.716,,,False,
+specter2,euclidean,4,84,"financial, literacy, financial literacy, investment, investment decision, financial knowledge",4/4,True,1.0,1.0,,,False,
+specter2,euclidean,5,77,"interior, interior design, design, space, cafe, apartment",3/4,True,0.694,0.451,,,False,
+specter2,euclidean,6,71,"ambassador, brand ambassador, instagram, communication, political, account",3/4,True,0.704,0.236,,,False,
+specter2,euclidean,7,65,"defect, improvement, container, remanufacturing, maintenance, transportation",2/4,False,0.671,0.446,,,False,
+specter2,euclidean,8,54,"project, safety, construction, construction project, professionalism, ethics",4/4,True,1.0,1.0,,,False,
+specter2,euclidean,9,54,"urban, architecture, spatial, space, architectural, street",4/4,True,0.736,0.561,,,False,
+specter2,euclidean,10,48,"woman, film, visual, representation, theatre, damar",3/4,True,0.682,0.159,,,False,
+specter2,euclidean,11,39,"beam, column, shear, concrete, earthquake, element",4/4,True,0.942,0.769,,,False,
+specter2,euclidean,12,39,"engine, vehicle, ammonia, combustion, flame, fuel",4/4,True,0.814,0.667,,,False,
+specter2,euclidean,13,39,"learning, student, online learning, obe, online, teacher",3/4,True,0.518,0.13,,,False,
+specter2,euclidean,14,37,"entrepreneurial, entrepreneurial intention, entrepreneurship, orientation, entrepreneur, entrepreneurial selfefficacy",4/4,True,0.961,0.949,,,False,
+specter2,euclidean,15,35,"child, game, book, bullying, early childhood, childhood",3/4,True,0.616,0.116,,,False,
+specter2,euclidean,16,32,"optimization, sos, algorithm, scheduling, metaheuristic, organism search",4/4,True,0.962,0.939,,,False,
+specter2,euclidean,17,28,"tax, tax avoidance, avoidance, tax aggressiveness, aggressiveness, tax risk",4/4,True,0.923,0.897,,,False,
+specter2,euclidean,18,28,"tax, taxpayer, compliance, tax compliance, authority, tax authority",4/4,True,1.0,1.0,,,False,
+specter2,euclidean,19,28,"robot, sensor, egg, arduino, control, manipulator",4/4,True,0.836,0.821,,,False,
+specter2,euclidean,20,26,"studio, learning, design studio, architectural, design, architectural design",4/4,True,0.901,0.862,,,False,
+specter2,euclidean,21,23,"temperature, plastic bottle, bottle, printing, plastic, surface",4/4,True,0.703,0.595,,,False,
+specter2,euclidean,22,23,"patient, treatment, oral, smile, maxillary, lesion",4/4,True,0.937,0.917,,,False,
+specter2,euclidean,23,22,"meter, smart home, home, elder, transformer, impedance",3/4,True,0.671,0.478,,,False,
+specter2,euclidean,24,22,"teacher, servant, servant leadership, faith, school, homeroom",3/4,True,0.493,0.073,,,False,
+specter2,euclidean,25,22,"fly, fly ash, ash, mixture, concrete, strength",4/4,True,1.0,1.0,,,False,
+specter2,euclidean,26,21,"fiber, briquette, composite, bioethanol, fuel, biodiesel",4/4,True,0.8,0.667,,,False,
+specter2,euclidean,27,21,"daylight, shading, light, glare, illuminance, hlp",4/4,True,1.0,1.0,,,False,
+specter2,euclidean,28,18,"blood, donor, blood bag, bag, red cross, red",4/4,True,0.892,0.833,,,False,
+specter2,euclidean,29,17,"waste, interior product, cardboard, upcycling, trash, plastic waste",4/4,True,0.927,0.882,,,False,
+specter2,euclidean,30,17,"house, traditional, earthquake, tribe, traditional house, tanean",4/4,True,0.902,0.833,,,False,
+specter2,euclidean,31,17,"drug, intrusion detection, ids, detection, intrusion, drug abuse",4/4,True,1.0,1.0,,,False,
+specter2,euclidean,32,17,"air, room, eahe, conditioning, air conditioning, wind",4/4,True,0.786,0.652,,,False,
+specter2,euclidean,33,16,"solar, voltage, grid, power, output, energy",4/4,True,0.83,0.688,,,False,
+specter2,euclidean,34,16,"speech, dataset, latency, news, ensemble, fake",4/4,True,0.901,0.833,,,False,
+specter2,euclidean,35,16,"chinese, ritual, language, hakka, ceremony, temple",3/4,True,0.664,0.053,,,False,
+specter2,cosine,0,77,"interior, interior design, design, space, cafe, apartment",3/4,True,0.674,0.385,5,1.0,False,"interior, interior design, design, space, cafe, apartment"
+specter2,cosine,1,68,"employee, job, leadership, organizational, job satisfaction, work",4/4,True,0.74,0.648,3,0.716,False,"employee, job, leadership, work, organizational, job satisfaction"
+specter2,cosine,2,65,"defect, improvement, remanufacturing, container, maintenance, cigarette",1/4,False,0.469,0.415,7,1.0,False,"defect, improvement, container, remanufacturing, maintenance, transportation"
+specter2,cosine,3,61,"supply chain, chain, supply, integration, supplier, manufacturing company",4/4,True,0.808,0.629,2,0.629,False,"supply chain, chain, supply, integration, manufacturing, supplier"
+specter2,cosine,4,54,"urban, architecture, spatial, street, architectural, space",3/4,True,0.725,0.481,9,1.0,False,"urban, architecture, spatial, space, architectural, street"
+specter2,cosine,5,54,"project, safety, construction, construction project, professionalism, ethics",4/4,True,0.88,0.519,8,1.0,False,"project, safety, construction, construction project, professionalism, ethics"
+specter2,cosine,6,53,"return, stock, profitability, liquidity, capital expenditure, expenditure",3/4,True,0.71,0.314,1,0.314,True,"firm, corporate, profitability, esg, company, capital"
+specter2,cosine,7,48,"woman, film, visual, representation, theatre, damar",4/4,True,0.835,0.75,10,1.0,False,"woman, film, visual, representation, theatre, damar"
+specter2,cosine,8,46,"service quality, repurchase, service, repurchase intention, customer, satisfaction",3/4,True,0.512,0.215,0,0.216,True,"intention, perceived, consumer, purchase, customer, purchase intention"
+specter2,cosine,9,46,"perceived, usefulness, perceived usefulness, ease, perceived ease, payment",3/4,True,0.663,0.215,0,0.216,True,"intention, perceived, consumer, purchase, customer, purchase intention"
+specter2,cosine,10,46,"learning, student, gamification, online learning, student engagement, engagement",4/4,True,0.751,0.638,13,0.848,False,"learning, student, online learning, obe, online, teacher"
+specter2,cosine,11,39,"beam, column, shear, concrete, earthquake, reinforced",4/4,True,0.942,0.769,11,1.0,False,"beam, column, shear, concrete, earthquake, element"
+specter2,cosine,12,39,"purchase, purchase intention, brand, brand image, follower, intention",3/4,True,0.565,0.182,0,0.183,True,"intention, perceived, consumer, purchase, customer, purchase intention"
+specter2,cosine,13,39,"engine, vehicle, ammonia, combustion, flame, fuel",3/4,True,0.679,0.41,12,1.0,False,"engine, vehicle, ammonia, combustion, flame, fuel"
+specter2,cosine,14,37,"entrepreneurial, entrepreneurial intention, entrepreneurship, orientation, entrepreneur, entrepreneurial selfefficacy",4/4,True,0.967,0.949,14,1.0,False,"entrepreneurial, entrepreneurial intention, entrepreneurship, orientation, entrepreneur, entrepreneurial selfefficacy"
+specter2,cosine,15,37,"financial, financial literacy, financial knowledge, literacy, financial attitude, knowledge financial",3/4,True,0.718,0.44,4,0.44,True,"financial, literacy, financial literacy, investment, investment decision, financial knowledge"
+specter2,cosine,16,37,"tourist, destination, tourism, destination image, food, behavioral intention",1/4,False,0.476,0.173,0,0.174,True,"intention, perceived, consumer, purchase, customer, purchase intention"
+specter2,cosine,17,34,"child, game, bullying, early childhood, book, childhood",4/4,True,0.774,0.676,15,0.971,False,"child, game, book, bullying, early childhood, childhood"
+specter2,cosine,18,32,"optimization, sos, algorithm, scheduling, metaheuristic, organism search",3/4,True,0.805,0.344,16,1.0,False,"optimization, sos, algorithm, scheduling, metaheuristic, organism search"
+specter2,cosine,19,28,"robot, sensor, egg, arduino, control, manipulator",4/4,True,0.815,0.767,19,1.0,False,"robot, sensor, egg, arduino, control, manipulator"
+specter2,cosine,20,28,"tax, taxpayer, compliance, tax compliance, authority, tax authority",4/4,True,1.0,1.0,18,1.0,False,"tax, taxpayer, compliance, tax compliance, authority, tax authority"
+specter2,cosine,21,27,"tax avoidance, avoidance, tax, tax aggressiveness, aggressiveness, tax risk",4/4,True,0.973,0.931,17,0.964,False,"tax, tax avoidance, avoidance, tax aggressiveness, aggressiveness, tax risk"
+specter2,cosine,22,27,"political, account, candidate, presidential, message, criticism",3/4,True,0.655,0.338,6,0.38,True,"ambassador, brand ambassador, instagram, communication, political, account"
+specter2,cosine,23,25,"studio, learning, design studio, architectural, architectural design, spatial ability",4/4,True,0.935,0.893,20,0.962,False,"studio, learning, design studio, architectural, design, architectural design"
+specter2,cosine,24,25,"temperature, plastic bottle, bottle, plastic, printing, moisture",4/4,True,0.73,0.605,21,0.92,False,"temperature, plastic bottle, bottle, printing, plastic, surface"
+specter2,cosine,25,24,"esg, firm value, governance, environmental, sustainability, firm",3/4,True,0.566,0.142,1,0.142,True,"firm, corporate, profitability, esg, company, capital"
+specter2,cosine,26,23,"patient, treatment, oral, smile, lesion, maxillary",4/4,True,0.978,0.957,22,1.0,False,"patient, treatment, oral, smile, maxillary, lesion"
+specter2,cosine,27,22,"fly, fly ash, ash, mixture, concrete, compressive strength",4/4,True,1.0,1.0,25,1.0,False,"fly, fly ash, ash, mixture, concrete, strength"
+specter2,cosine,28,22,"teacher, servant, servant leadership, faith, school, homeroom",4/4,True,0.675,0.64,24,1.0,False,"teacher, servant, servant leadership, faith, school, homeroom"
+specter2,cosine,29,22,"meter, smart home, home, elder, impedance, transformer",3/4,True,0.638,0.391,23,1.0,False,"meter, smart home, home, elder, transformer, impedance"
+specter2,cosine,30,21,"daylight, shading, glare, light, illuminance, hlp",4/4,True,1.0,1.0,27,1.0,False,"daylight, shading, light, glare, illuminance, hlp"
+specter2,cosine,31,21,"fiber, briquette, composite, bioethanol, biodiesel, fuel",4/4,True,0.822,0.667,26,1.0,False,"fiber, briquette, composite, bioethanol, fuel, biodiesel"
+specter2,cosine,32,20,"investment, investment decision, decision, investor, bias, overconfidence",3/4,True,0.728,0.238,4,0.238,True,"financial, literacy, financial literacy, investment, investment decision, financial knowledge"
+specter2,cosine,33,20,"green supply, green, management commitment, chain management, supply chain, chain",3/4,True,0.619,0.206,2,0.206,True,"supply chain, chain, supply, integration, manufacturing, supplier"
+specter2,cosine,34,17,"waste, interior product, cardboard, upcycling, trash, plastic waste",4/4,True,0.903,0.833,29,1.0,False,"waste, interior product, cardboard, upcycling, trash, plastic waste"
+specter2,cosine,35,17,"house, traditional, tribe, earthquake, traditional house, tanean",4/4,True,0.928,0.882,30,1.0,False,"house, traditional, earthquake, tribe, traditional house, tanean"
+specter2,cosine,36,17,"speech, dataset, latency, news, ensemble, fake",4/4,True,0.958,0.944,34,0.941,False,"speech, dataset, latency, news, ensemble, fake"
+specter2,cosine,37,17,"solar, voltage, grid, energy, power, output",4/4,True,0.785,0.611,33,0.941,False,"solar, voltage, grid, power, output, energy"
+specter2,cosine,38,17,"blood, donor, blood bag, bag, red cross, red",4/4,True,0.867,0.842,28,0.944,False,"blood, donor, blood bag, bag, red cross, red"
+specter2,cosine,39,17,"drug, intrusion detection, ids, detection, drug abuse, intrusion",4/4,True,1.0,1.0,31,1.0,False,"drug, intrusion detection, ids, detection, intrusion, drug abuse"
+specter2,cosine,40,17,"air, room, eahe, conditioning, air conditioning, wind",4/4,True,0.771,0.682,32,1.0,False,"air, room, eahe, conditioning, air conditioning, wind"
+specter2,cosine,41,16,"chinese, ritual, language, hakka, ceremony, temple",4/4,True,0.859,0.789,35,1.0,False,"chinese, ritual, language, hakka, ceremony, temple"
+specter2,cosine,42,16,"disclosure, icd, capital disclosure, earnings, intellectual capital, thailand",3/4,True,0.53,0.095,1,0.095,True,"firm, corporate, profitability, esg, company, capital"
+specter2,cosine,43,14,"ambassador, brand ambassador, brand, effectiveness, cosmetics, indicator",3/4,True,0.615,0.175,6,0.197,True,"ambassador, brand ambassador, instagram, communication, political, account"
+specter2,cosine,44,12,"director, board, diversity, board diversity, female director, female",3/4,True,0.665,0.071,1,0.071,True,"firm, corporate, profitability, esg, company, capital"
+specter2,cosine,45,12,"csr, corporate social, social responsibility, responsibility, corporate, disclosure",2/4,False,0.483,0.071,1,0.071,True,"firm, corporate, profitability, esg, company, capital"
+specter2,cosine,46,10,"price, prediction, house price, ann, price prediction, predicting",1/4,False,0.257,0.0,1,0.059,True,"firm, corporate, profitability, esg, company, capital"
+specter2,cosine,47,10,"knowledge sharing, sharing, knowledge, innovative work, work behavior, innovative",1/4,False,0.281,0.095,3,0.105,True,"employee, job, leadership, work, organizational, job satisfaction"

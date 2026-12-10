@@ -1,0 +1,23 @@
+{
+ "no": 20,
+ "hash_spesifikasi": "fde11adcde65c189c4d14e2bcd772ff4",
+ "status_akses": "ok",
+ "kata_total": 703,
+ "sumber": [
+  {
+   "sumber": "https://gama-inatek.ugm.ac.id/introduction/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 364,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://ugm.ac.id/id/berita/14799-tim-gama-ina-tek-berbagi-keberhasilan-penanganan-bencana-di-forum-dunia/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 312,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:04"
+}

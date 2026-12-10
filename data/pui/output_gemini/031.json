@@ -1,0 +1,22 @@
+{
+ "no": 31,
+ "hash_input": "6af516c1917c8a91679183b7c829cf9e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:08:57",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Industrial Crop Biotechnology Research Center\",\n  \"bidang_fokus_en\": \"Industrial crop biotechnology focuses on conducting basic and applied research to generate tested innovations in the field of biotechnology, oriented toward industrial crop development and increasing the added value of local resources. Research activities are directed at enhancing the productivity of industrial crops on sub-optimal lands and advancing biotechnology science and technology to reduce import dependency, thereby improving national competitiveness and community welfare.\",\n  \"kata_kunci_en\": \"industrial crop biotechnology; basic and applied research; industrial crops; sub-optimal land; local resources; innovation\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"penelitian dasar dan terapan guna menghasilkan karya Inovasi\",\n    \"pengembangan Tanaman Industri dan peningkatan nilai tambah sumber daya lokal\",\n    \"meningkatkan produktivitas tanaman industri dilahan sub-optimal\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Industrial Crop Biotechnology Research Center",
+  "bidang_fokus_en": "Industrial crop biotechnology focuses on conducting basic and applied research to generate tested innovations in the field of biotechnology, oriented toward industrial crop development and increasing the added value of local resources. Research activities are directed at enhancing the productivity of industrial crops on sub-optimal lands and advancing biotechnology science and technology to reduce import dependency, thereby improving national competitiveness and community welfare.",
+  "kata_kunci_en": "industrial crop biotechnology; basic and applied research; industrial crops; sub-optimal land; local resources; innovation",
+  "cukup_informasi": true,
+  "bukti": [
+   "penelitian dasar dan terapan guna menghasilkan karya Inovasi",
+   "pengembangan Tanaman Industri dan peningkatan nilai tambah sumber daya lokal",
+   "meningkatkan produktivitas tanaman industri dilahan sub-optimal"
+  ]
+ }
+}

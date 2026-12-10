@@ -1,0 +1,22 @@
+{
+ "no": 35,
+ "hash_input": "14ac544333bfed93a4ac32651a8adc6b",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:09:25",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Medicines and Cosmetics from Humid Tropical Forests and Their Environment\",\n  \"bidang_fokus_en\": \"Biomedical science serves as the foundational framework for exploring, isolating, and validating bioactive compounds derived from humid tropical forest biodiversity. Research focuses on the identification of active constituents from medicinal plants and stingless bee products using advanced phytochemical, metabolomic, and molecular techniques. Furthermore, bioactivity is systematically validated through in vitro, in vivo, and in silico approaches, including molecular docking. The ultimate objective encompasses the formulation of innovative health and cosmetic products, such as anti-aging serums, anti-acne creams, and herbal supplements, ensuring evidence-based therapeutic applications while promoting environmental conservation.\",\n  \"kata_kunci_en\": \"biomedical science; bioactive compounds; in vitro; in vivo; in silico; molecular docking; formulation\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"eksplorasi dan isolasi bahan alam berbasis biomedis\",\n    \"validasi bioaktivitas secara in vitro, in vivo, dan in silico\",\n    \"pengembangan formulasi produk kesehatan dan kosmetik\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Medicines and Cosmetics from Humid Tropical Forests and Their Environment",
+  "bidang_fokus_en": "Biomedical science serves as the foundational framework for exploring, isolating, and validating bioactive compounds derived from humid tropical forest biodiversity. Research focuses on the identification of active constituents from medicinal plants and stingless bee products using advanced phytochemical, metabolomic, and molecular techniques. Furthermore, bioactivity is systematically validated through in vitro, in vivo, and in silico approaches, including molecular docking. The ultimate objective encompasses the formulation of innovative health and cosmetic products, such as anti-aging serums, anti-acne creams, and herbal supplements, ensuring evidence-based therapeutic applications while promoting environmental conservation.",
+  "kata_kunci_en": "biomedical science; bioactive compounds; in vitro; in vivo; in silico; molecular docking; formulation",
+  "cukup_informasi": true,
+  "bukti": [
+   "eksplorasi dan isolasi bahan alam berbasis biomedis",
+   "validasi bioaktivitas secara in vitro, in vivo, dan in silico",
+   "pengembangan formulasi produk kesehatan dan kosmetik"
+  ]
+ }
+}

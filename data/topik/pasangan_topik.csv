@@ -1,0 +1,35 @@
+﻿topik_e5,nama_e5,n_e5,topik_s2,nama_s2,n_s2,irisan,jaccard,sah_0.4,sah_0.5,sah_0.6,keterangan,nama_sama
+21,Optimisasi Metaheuristik dalam Rekayasa,36,18,Optimisasi Metaheuristik dalam Rekayasa,37,35,0.9211,ya,ya,ya,berpasangan,ya
+14,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur,46,11,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur,43,42,0.8936,ya,ya,ya,berpasangan,ya
+26,Teknologi Beton dan Campuran Aspal,32,27,Teknologi Beton dan Campuran Aspal,32,29,0.8286,ya,ya,ya,berpasangan,ya
+22,Kepatuhan Pajak dan Administrasi Perpajakan,34,20,Kepatuhan Pajak dan Administrasi Perpajakan,28,28,0.8235,ya,ya,ya,berpasangan,ya
+25,Pencahayaan Alami dan Sistem Peneduh Bangunan,27,30,Pencahayaan Alami dan Sistem Peneduh Bangunan,25,23,0.7931,ya,ya,ya,berpasangan,ya
+12,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3",56,5,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3",58,50,0.7812,ya,ya,ya,berpasangan,ya
+13,Intensi dan Orientasi Kewirausahaan,48,14,Intensi dan Orientasi Kewirausahaan,41,39,0.78,ya,ya,ya,berpasangan,ya
+30,Bahasa dan Budaya Tionghoa Indonesia,19,41,Bahasa dan Budaya Tionghoa Indonesia,21,17,0.7391,ya,ya,ya,berpasangan,ya
+15,Manajemen Pariwisata dan Perilaku Wisatawan,44,16,Citra Destinasi dan Perilaku Wisatawan,45,36,0.6792,ya,ya,ya,berpasangan,tidak
+4,Perilaku Organisasi dan Kinerja Karyawan,98,1,"Kepemimpinan, Kepuasan Kerja, dan Kinerja Karyawan",84,72,0.6545,ya,ya,ya,berpasangan,tidak
+10,Analisis Semiotika dan Budaya Visual,58,7,Analisis Visual dan Representasi Budaya,67,48,0.6234,ya,ya,ya,berpasangan,tidak
+28,Kedokteran Gigi dan Kedokteran Klinis,25,26,Kedokteran Gigi Klinis dan Biomedis Bahan Alam,28,20,0.6061,ya,ya,ya,berpasangan,tidak
+2,Manajemen Rantai Pasok dan Kinerja Perusahaan,102,3,Kinerja Rantai Pasok dan Integrasi Sistem,66,63,0.6,ya,ya,ya,berpasangan,tidak
+19,Komposit Serat Alam dan Bahan Bakar Biomassa,37,31,Komposit Serat Alam dan Bahan Bakar Biomassa,22,22,0.5946,ya,ya,tidak,berpasangan,ya
+6,Literasi Keuangan dan Keputusan Investasi,75,15,Literasi dan Perilaku Keuangan,46,44,0.5714,ya,ya,tidak,berpasangan,tidak
+18,"Perbaikan Proses, Kualitas, dan Logistik Industri",53,2,"Perbaikan Proses, Kualitas, dan Logistik Industri",87,50,0.5556,ya,ya,tidak,berpasangan,ya
+3,"Arsitektur Vernakular, Pusaka, dan Ruang Kota",114,4,Regionalisme Arsitektur dan Pusaka Kota,68,65,0.5556,ya,ya,tidak,berpasangan,tidak
+24,Adopsi Teknologi dan Perilaku Konsumen,34,9,Perilaku Konsumen dan Adopsi Teknologi Digital,61,32,0.5079,ya,ya,tidak,berpasangan,tidak
+9,Komunikasi Digital dan Media Sosial,73,22,Komunikasi Strategis dan Politik di Media Digital,46,37,0.4512,ya,tidak,tidak,"tidak ada padanan (terbanyak ke T22, 51%)",
+29,Pembakaran dan Kinerja Mesin Pembakaran Dalam,20,13,Teknik Otomotif dan Pembakaran Mesin,42,19,0.4419,ya,tidak,tidak,"tidak ada padanan (terbanyak ke T13, 95%)",
+33,Efektivitas Brand Ambassador dalam Pemasaran,16,43,Brand Ambassador dan Strategi Branding,22,11,0.4074,ya,tidak,tidak,"tidak ada padanan (terbanyak ke T43, 69%)",
+8,Pendidikan Kristen dan Pembelajaran Sekolah Dasar,66,28,Pendidikan Karakter dan Kepemimpinan Kristen,26,26,0.3939,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T28, 39%)",
+23,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur,43,24,"Manufaktur Aditif, Daur Ulang Plastik, dan Sains Material",40,23,0.3833,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T24, 53%)",
+1,Perilaku Konsumen dan Keputusan Pembelian,139,8,Kualitas Layanan dan Kepuasan Konsumen,63,53,0.3557,tidak,tidak,tidak,"terpecah ke T8 (38%), T12 (32%)",
+20,Desain Fasad Bangunan dan Ventilasi Alami,44,40,Kenyamanan Termal dan Ventilasi Bangunan,26,18,0.3462,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T40, 41%)",
+5,"Sistem Kendali, Robotika, dan Otomasi",82,19,Sistem Otomasi dan Robotika Terapan,31,28,0.3294,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T19, 34%)",
+0,"Keuangan Korporat, Tata Kelola, dan ESG",192,6,Kinerja Keuangan dan Pasar Modal,66,63,0.3231,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T6, 33%)",
+17,Desain Interior Ruang Publik dan Komersial,48,0,Perancangan Ruang dan Desain Interior,121,38,0.2901,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T0, 79%)",
+7,Teknologi Digital dan Inovasi Pembelajaran,100,10,Inovasi dan Teknologi Pembelajaran,62,36,0.2857,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T10, 36%)",
+11,Penerapan Machine Learning untuk Deteksi dan Prediksi,70,36,Pemrosesan Bahasa dan Suara serta Studi Komunitas Kripto,23,19,0.2568,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T36, 27%)",
+27,Perancangan Media Edukasi dan Komunikasi Visual,26,17,Desain Media Pembelajaran Anak,42,13,0.2364,tidak,tidak,tidak,"terpecah ke T17 (50%), T7 (27%)",
+16,Desain Interior dan Produk Furnitur,49,34,Desain Produk Interior Berkelanjutan dan Upcycling,30,8,0.1127,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T0, 59%)",
+32,Rekayasa Air Pesisir dan Potensi Energi Terbarukan,20,37,Sistem Energi Surya dan Terbarukan,24,3,0.0732,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T37, 15%)",
+31,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti,25,,,,0,0.0,tidak,tidak,tidak,"tidak ada padanan (terbanyak ke T0, 68%)",

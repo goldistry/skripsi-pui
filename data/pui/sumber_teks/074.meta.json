@@ -1,0 +1,16 @@
+{
+ "no": 74,
+ "hash_spesifikasi": "c74265db8330a15a0d20deb02e81996b",
+ "status_akses": "ok",
+ "kata_total": 215,
+ "sumber": [
+  {
+   "sumber": "https://pstia.itb.ac.id/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 209,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:08"
+}

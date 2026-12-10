@@ -1,0 +1,76 @@
+REKOMENDASI e5q | dijalankan 2026-11-18 18:07 | 34 topik
+Korelasi Spearman SDM vs KUM: 0.799 | SDM vs ukuran topik: 0.841
+h-INDEX TOPIK (Google Scholar, paper riset 2021-2025): median 6, rentang 1-21, 15 nilai berbeda untuk 34 topik (27 topik bernilai sama dengan topik lain)
+  Spearman h-index vs: jumlah paper 0.757 | SDM 0.718 | KUM 0.819 | sitasi (persentil per tahun) 0.651 | rata-rata tahun terbit -0.233 | cakupan sitasi 0.173
+
+10 besar (persentil per kriteria 0-1):
+   # topik                                             skor  keuni  tren prior   sdm   kum sitas  MC-pakar MC-bebas  kuadran
+   1 T1 Perilaku Konsumen dan Keputusan Pembelia      0.903   0.85  0.91  0.21  0.98  0.94  0.94     100%      92%  Unggulan
+   2 T4 Perilaku Organisasi dan Kinerja Karyawan      0.763   0.64  0.85  0.27  0.85  0.85  0.64     100%      51%  Unggulan
+   3 T6 Literasi Keuangan dan Keputusan Investas      0.729   0.97  1.00  0.18  0.56  0.76  0.82      80%      60%  Unggulan
+   4 T7 Teknologi Digital dan Inovasi Pembelajar      0.693   0.03  0.70  0.70  0.98  0.88  0.88      65%      64%  Kuat tetapi jenuh
+   5 T0 Keuangan Korporat, Tata Kelola, dan ESG       0.689   0.18  0.73  0.15  0.91  1.00  0.85      65%      34%  Kuat tetapi jenuh
+   6 T11 Penerapan Machine Learning untuk Deteksi     0.670   0.21  0.79  0.36  0.88  0.79  0.76       5%       9%  Kuat tetapi jenuh
+   7 T24 Adopsi Teknologi dan Perilaku Konsumen       0.668   0.73  0.94  0.30  0.64  0.39  0.97      35%      44%  Unggulan
+   8 T2 Manajemen Rantai Pasok dan Kinerja Perus      0.668   0.52  0.36  0.12  0.77  0.97  1.00      29%      30%  Kuat tetapi jenuh
+   9 T9 Komunikasi Digital dan Media Sosial           0.662   0.09  0.64  0.91  0.94  0.82  0.46      19%      34%  Kuat tetapi jenuh
+  10 T5 Sistem Kendali, Robotika, dan Otomasi         0.599   0.30  0.52  0.58  0.82  0.73  0.00       0%       0%  Kuat tetapi jenuh
+  (* = topik campuran)
+
+REKOMENDASI UTAMA (5 teratas bukan campuran):
+  1. T1 Perilaku Konsumen dan Keputusan Pembelian | peringkat 1 | SDM 59 dosen, 124 paper | MC pakar 100%
+     PUI terdekat: Pusat Unggulan Pariwisata (Universitas Udayana, 0.858) | PUI-PT Pengembangan Strategis untuk Transformasi Digital Prioritas Nasional (Universitas Telkom, 0.854) | PUI-PT Pusat Inovasi Kota dan Komunitas Cerdas (Institut Teknologi Bandung, 0.853)
+  2. T4 Perilaku Organisasi dan Kinerja Karyawan | peringkat 2 | SDM 33 dosen, 88 paper | MC pakar 100%
+     PUI terdekat: Pusat Kajian Pendidikan dan Pelatihan Teknik dan Vokasi (TVET RC) (Universitas Pendidikan Indonesia, 0.862) | PUI-PT Pengembangan Strategis untuk Transformasi Digital Prioritas Nasional (Universitas Telkom, 0.861) | PUI-PT Bisnis Berkelanjutan (Universitas Airlangga, 0.860)
+  3. T6 Literasi Keuangan dan Keputusan Investasi | peringkat 3 | SDM 25 dosen, 71 paper | MC pakar 80%
+     PUI terdekat: PUI-PT Bisnis Berkelanjutan (Universitas Airlangga, 0.843) | PUI PT Pusat Teknologi Keuangan dan Perbankan (University Center of Excellence for Fintech and Banking) (Universitas Sebelas Maret, 0.842) | PUI-PT Pengembangan Strategis untuk Transformasi Digital Prioritas Nasional (Universitas Telkom, 0.840)
+  4. T7 Teknologi Digital dan Inovasi Pembelajaran | peringkat 4 | SDM 59 dosen, 78 paper | MC pakar 65%
+     PUI terdekat: Disruptive Learning Innovation (Universitas Negeri Malang, 0.898) | Pusat Kajian Pendidikan dan Pelatihan Teknik dan Vokasi (TVET RC) (Universitas Pendidikan Indonesia, 0.894) | PUI-PT Pusat Inovasi Kota dan Komunitas Cerdas (Institut Teknologi Bandung, 0.881)
+  5. T0 Keuangan Korporat, Tata Kelola, dan ESG | peringkat 5 | SDM 36 dosen, 171 paper | MC pakar 65%
+     PUI terdekat: PUI-PT Bisnis Berkelanjutan (Universitas Airlangga, 0.883) | PUI-PT Pengembangan Strategis untuk Transformasi Digital Prioritas Nasional (Universitas Telkom, 0.863) | PUI PT Pusat Teknologi Keuangan dan Perbankan (University Center of Excellence for Fintech and Banking) (Universitas Sebelas Maret, 0.855)
+
+INSIGHT
+  [Potensi berkembang] 11 topik di luar rekomendasi utama:
+     T33 Efektivitas Brand Ambassador dalam Pemasaran | X 0.10 Y 0.88 | 14 paper, SDM 10
+     T26 Teknologi Beton dan Campuran Aspal | X 0.23 Y 0.69 | 30 paper, SDM 11
+     T27 Perancangan Media Edukasi dan Komunikasi Visu | X 0.31 Y 0.69 | 24 paper, SDM 20
+     T22 Kepatuhan Pajak dan Administrasi Perpajakan | X 0.28 Y 0.68 | 32 paper, SDM 15
+     T13 Intensi dan Orientasi Kewirausahaan | X 0.50 Y 0.67 | 46 paper, SDM 23
+     T25 Pencahayaan Alami dan Sistem Peneduh Bangunan | X 0.14 Y 0.65 | 23 paper, SDM 10
+     T18 Perbaikan Proses, Kualitas, dan Logistik Indu | X 0.50 Y 0.64 | 48 paper, SDM 24
+     T21 Optimisasi Metaheuristik dalam Rekayasa | X 0.31 Y 0.62 | 35 paper, SDM 17
+     T14 Struktur Beton Tahan Gempa dan Pemodelan Nume | X 0.27 Y 0.58 | 41 paper, SDM 11
+     T12 Manajemen Proyek Konstruksi: Profesionalisme, | X 0.38 Y 0.56 | 42 paper, SDM 18
+     T20 Desain Fasad Bangunan dan Ventilasi Alami | X 0.45 Y 0.46 | 38 paper, SDM 23
+  [Unggulan] 3 topik di luar rekomendasi utama:
+     T24 Adopsi Teknologi dan Perilaku Konsumen | X 0.62 Y 0.74 | 30 paper, SDM 26
+     T23 Manufaktur Aditif (Cetak 3D) dan Proses Manuf | X 0.58 Y 0.55 | 40 paper, SDM 26
+     T8 Pendidikan Kristen dan Pembelajaran Sekolah D | X 0.65 Y 0.49 | 62 paper, SDM 26
+
+SENSITIVITAS (vs skor utama):
+  SDM >= 2 paper               Spearman 0.936 | irisan 5 besar 5/5 | T1, T4, T6, T0, T7
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #5, T0 #4
+  Prioritas cosine maks        Spearman 0.998 | irisan 5 besar 5/5 | T1, T4, T6, T0, T7
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #5, T0 #4
+  Prioritas teks topik saja    Spearman 0.998 | irisan 5 besar 5/5 | T1, T4, T6, T7, T0
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #4, T0 #5
+  PUI nama saja                Spearman 0.949 | irisan 5 besar 5/5 | T1, T0, T4, T6, T7
+                               peringkat rekomendasi utama: T1 #1, T4 #3, T6 #4, T7 #5, T0 #2
+  Tanpa sitasi                 Spearman 0.993 | irisan 5 besar 5/5 | T1, T4, T6, T7, T0
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #4, T0 #5
+  Tren Indonesia               Spearman 0.986 | irisan 5 besar 4/5 | T1, T4, T6, T7, T2
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #4, T0 #8
+  K1 dengan PkM                Spearman 0.995 | irisan 5 besar 5/5 | T1, T4, T6, T7, T0
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #4, T0 #5
+  Termasuk 2026 (SDM & KUM)    Spearman 0.969 | irisan 5 besar 4/5 | T1, T4, T7, T6, T11
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #4, T7 #3, T0 #8
+  Tanpa jurnal internal Petra  Spearman 0.924 | irisan 5 besar 4/5 | T1, T4, T7, T11, T0
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #8, T7 #3, T0 #5
+  Sitasi diganti h-index topik Spearman 0.994 | irisan 5 besar 5/5 | T1, T4, T6, T0, T7
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #5, T0 #4
+  h-index ditambahkan (bobot sitasi dibagi dua) Spearman 0.996 | irisan 5 besar 5/5 | T1, T4, T6, T7, T0
+                               peringkat rekomendasi utama: T1 #1, T4 #2, T6 #3, T7 #4, T0 #5
+  Mutu = rata-rata KUM per paper Spearman 0.967 | irisan 5 besar 2/5 | T1, T24, T4, T11, T2
+                               peringkat rekomendasi utama: T1 #1, T4 #3, T6 #7, T7 #6, T0 #8
+  Mutu = porsi paper Q1-Q2     Spearman 0.973 | irisan 5 besar 3/5 | T1, T24, T4, T7, T11
+                               peringkat rekomendasi utama: T1 #1, T4 #3, T6 #7, T7 #4, T0 #8

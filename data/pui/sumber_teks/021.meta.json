@@ -1,0 +1,16 @@
+{
+ "no": 21,
+ "hash_spesifikasi": "3877a88b37b005076e9f7a4b6e8cf64b",
+ "status_akses": "ok",
+ "kata_total": 291,
+ "sumber": [
+  {
+   "sumber": "https://stemcell.unair.ac.id/profile/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 284,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:08"
+}

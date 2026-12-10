@@ -1,0 +1,16 @@
+{
+ "no": 73,
+ "hash_spesifikasi": "deb8c4372cc7398578aa4e7e8e379316",
+ "status_akses": "ok",
+ "kata_total": 484,
+ "sumber": [
+  {
+   "sumber": "https://cphi.unud.ac.id/pages/profile",
+   "jenis": "url",
+   "http": 200,
+   "kata": 476,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:05"
+}

@@ -1,0 +1,22 @@
+{
+ "no": 8,
+ "hash_input": "4cfa511dbd8e91bda93595fdedd1a86e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:05:22",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Tsunami and Disaster Mitigation Research Center\",\n  \"bidang_fokus_en\": \"The mitigation of geological hazards focuses on understanding and reducing risks associated with natural events such as earthquakes, tsunamis, volcanic eruptions, and landslides. Research activities integrate advanced scientific and technological approaches, including seismology, seismic hazard analysis, reflection seismic, and risk assessment methodologies. Investigators examine complex tectonic settings and detailed fault structures to evaluate potential hazards and support disaster risk reduction. Additionally, the scope encompasses developing community preparedness, institutional capacity, and disaster risk mapping to protect populations from destructive natural phenomena and enhance overall resilience against environmental extremes.\",\n  \"kata_kunci_en\": \"earthquakes; tsunamies; landslides; volcanic eruptions; seismology; risk assessment; disaster risk reduction\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"focus on research on topics of earthquakes, tsunamies\",\n    \"apply various methods including seismology, seismic hazard analysis\",\n    \"plays a crucial role in disaster risk reduction\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Tsunami and Disaster Mitigation Research Center",
+  "bidang_fokus_en": "The mitigation of geological hazards focuses on understanding and reducing risks associated with natural events such as earthquakes, tsunamis, volcanic eruptions, and landslides. Research activities integrate advanced scientific and technological approaches, including seismology, seismic hazard analysis, reflection seismic, and risk assessment methodologies. Investigators examine complex tectonic settings and detailed fault structures to evaluate potential hazards and support disaster risk reduction. Additionally, the scope encompasses developing community preparedness, institutional capacity, and disaster risk mapping to protect populations from destructive natural phenomena and enhance overall resilience against environmental extremes.",
+  "kata_kunci_en": "earthquakes; tsunamies; landslides; volcanic eruptions; seismology; risk assessment; disaster risk reduction",
+  "cukup_informasi": true,
+  "bukti": [
+   "focus on research on topics of earthquakes, tsunamies",
+   "apply various methods including seismology, seismic hazard analysis",
+   "plays a crucial role in disaster risk reduction"
+  ]
+ }
+}

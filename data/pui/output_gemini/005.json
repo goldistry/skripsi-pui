@@ -1,0 +1,23 @@
+{
+ "no": 5,
+ "hash_input": "0778153fcf8d3872c47c485800e9b00e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:04:53",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Automotive Systems and Control Center of Excellence\",\n  \"bidang_fokus_en\": \"Research focuses on the advancement of battery electric vehicles, encompassing the conversion of internal combustion engines and the design of autonomous vehicle platforms and chassis. Key investigations involve non-contact transmission systems, airless tires, and Internet of Things integrations for electrified transport. Furthermore, significant efforts are dedicated to energy storage solutions, including modular battery packs, advanced battery management systems, swappable battery infrastructures, and charging systems. Advanced engineering techniques, reverse engineering, and integrated control system testing are employed to optimize vehicle components such as electric motors and ergonomic decorative parts for modern sustainable mobility.\",\n  \"kata_kunci_en\": \"electric vehicle; battery management system; airless tires; swappable battery; non-contact transmission; reverse engineering\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan ban mobil tanpa angin (airless tires) untuk kendaraan listrik\",\n    \"Pengembangan sistem swapable battery\",\n    \"fasilitas desain teknik dan reverse engineering\",\n    \"Pengembangan Sistem transmisi non kontak aplikasi pada kendaraan listrik\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Automotive Systems and Control Center of Excellence",
+  "bidang_fokus_en": "Research focuses on the advancement of battery electric vehicles, encompassing the conversion of internal combustion engines and the design of autonomous vehicle platforms and chassis. Key investigations involve non-contact transmission systems, airless tires, and Internet of Things integrations for electrified transport. Furthermore, significant efforts are dedicated to energy storage solutions, including modular battery packs, advanced battery management systems, swappable battery infrastructures, and charging systems. Advanced engineering techniques, reverse engineering, and integrated control system testing are employed to optimize vehicle components such as electric motors and ergonomic decorative parts for modern sustainable mobility.",
+  "kata_kunci_en": "electric vehicle; battery management system; airless tires; swappable battery; non-contact transmission; reverse engineering",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan ban mobil tanpa angin (airless tires) untuk kendaraan listrik",
+   "Pengembangan sistem swapable battery",
+   "fasilitas desain teknik dan reverse engineering",
+   "Pengembangan Sistem transmisi non kontak aplikasi pada kendaraan listrik"
+  ]
+ }
+}

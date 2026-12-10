@@ -1,0 +1,16 @@
+{
+ "no": 52,
+ "hash_spesifikasi": "330c3e4ccb165011142bef2627dd60b2",
+ "status_akses": "ok",
+ "kata_total": 617,
+ "sumber": [
+  {
+   "sumber": "https://its.ac.id/news/?p=52464",
+   "jenis": "url",
+   "http": 200,
+   "kata": 609,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:40"
+}

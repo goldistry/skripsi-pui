@@ -1,0 +1,16 @@
+{
+ "no": 38,
+ "hash_spesifikasi": "e5ec2eef9cf259c8f00cee9a4307a60e",
+ "status_akses": "ok",
+ "kata_total": 436,
+ "sumber": [
+  {
+   "sumber": "https://www.metrotvnews.com/read/kewCaLw4-teliti-gempa-sumedang-peneliti-itb-pasang-22-seismograf",
+   "jenis": "url",
+   "http": 200,
+   "kata": 421,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:46"
+}

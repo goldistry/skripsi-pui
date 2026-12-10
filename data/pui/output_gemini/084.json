@@ -1,0 +1,23 @@
+{
+ "no": 84,
+ "hash_input": "b93a9fcaa94d7afa61e28e5e5fcc2b15",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:01:27",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center of Excellence for Food Products and Health Supplements for Degenerative Conditions\",\n  \"bidang_fokus_en\": \"Research focuses on the development of evidence-based functional foods, health supplements, and traditional herbal medicines aimed at preventing and managing degenerative conditions and supporting aging wellness. Investigations encompass herbal component extraction techniques, identification of active ingredients, and the utilization of agricultural byproducts such as polyphenols. Key initiatives involve artificial intelligence-based herbal database transformation, red ginger root tissue culture, and the creation of novel products derived from natural resources, including processed teak leaf cookies and herbal tea infusions, thereby contributing to chronic disease recovery and enhanced quality of life.\",\n  \"kata_kunci_en\": \"functional food; health supplements; degenerative conditions; artificial intelligence; tissue culture; herbal medicine\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengembangan produk pangan fungsional dan suplemen kesehatan\",\n    \"Jamoe-DB: Transformasi Database Herbal Berbasis Artificial Intelligence\",\n    \"Produk olahan cookies daun jati\",\n    \"Kultur Jaringan Akar Jahe Merah\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center of Excellence for Food Products and Health Supplements for Degenerative Conditions",
+  "bidang_fokus_en": "Research focuses on the development of evidence-based functional foods, health supplements, and traditional herbal medicines aimed at preventing and managing degenerative conditions and supporting aging wellness. Investigations encompass herbal component extraction techniques, identification of active ingredients, and the utilization of agricultural byproducts such as polyphenols. Key initiatives involve artificial intelligence-based herbal database transformation, red ginger root tissue culture, and the creation of novel products derived from natural resources, including processed teak leaf cookies and herbal tea infusions, thereby contributing to chronic disease recovery and enhanced quality of life.",
+  "kata_kunci_en": "functional food; health supplements; degenerative conditions; artificial intelligence; tissue culture; herbal medicine",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengembangan produk pangan fungsional dan suplemen kesehatan",
+   "Jamoe-DB: Transformasi Database Herbal Berbasis Artificial Intelligence",
+   "Produk olahan cookies daun jati",
+   "Kultur Jaringan Akar Jahe Merah"
+  ]
+ }
+}

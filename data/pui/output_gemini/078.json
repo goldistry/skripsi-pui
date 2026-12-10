@@ -1,0 +1,22 @@
+{
+ "no": 78,
+ "hash_input": "e308c337b509f36ee293df8a46ee6c4c",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:16:28",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Dementia and Aging Care Research Center\",\n  \"bidang_fokus_en\": \"The integration of health sciences, engineering, and data science drives innovative approaches to address the challenges of an aging society. Research focuses on advancing interdisciplinary methodologies in dementia care and geriatric nursing through digital technology integration. Key areas of investigation involve the application of wearable sensors, telehealth platforms, and artificial intelligence-based monitoring tools to optimize elderly care systems. By combining technological innovation with clinical expertise, studies aim to develop advanced assessment models, improve healthcare delivery, and enhance the quality of life for individuals experiencing cognitive decline and age-related conditions.\",\n  \"kata_kunci_en\": \"dementia; aging; geriatric nursing; wearable sensors; telehealth platforms; AI-based monitoring tools; health sciences\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Conducting interdisciplinary and transdiciplinary innovative research in the fields of dementia and aging.\",\n    \"geriatric nursing innovation\",\n    \"wearable sensors, telehealth platforms, and AI-based monitoring tools\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Dementia and Aging Care Research Center",
+  "bidang_fokus_en": "The integration of health sciences, engineering, and data science drives innovative approaches to address the challenges of an aging society. Research focuses on advancing interdisciplinary methodologies in dementia care and geriatric nursing through digital technology integration. Key areas of investigation involve the application of wearable sensors, telehealth platforms, and artificial intelligence-based monitoring tools to optimize elderly care systems. By combining technological innovation with clinical expertise, studies aim to develop advanced assessment models, improve healthcare delivery, and enhance the quality of life for individuals experiencing cognitive decline and age-related conditions.",
+  "kata_kunci_en": "dementia; aging; geriatric nursing; wearable sensors; telehealth platforms; AI-based monitoring tools; health sciences",
+  "cukup_informasi": true,
+  "bukti": [
+   "Conducting interdisciplinary and transdiciplinary innovative research in the fields of dementia and aging.",
+   "geriatric nursing innovation",
+   "wearable sensors, telehealth platforms, and AI-based monitoring tools"
+  ]
+ }
+}

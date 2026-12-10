@@ -1,0 +1,15 @@
+Aturan seleksi saran pembimbing (9 Nov 2026), ditulis 2026-11-09 20:05 SEBELUM DBCV ruang asli dihitung.
+
+1. Embedding: specter2, e5q (satu khusus ilmiah, satu umum). Untuk tiap embedding dipakai grid
+   tahap B yang sama (20 ruang UMAP x 38 konfigurasi HDBSCAN, 5 seed).
+2. Calon = lolos SYARAT (outlier <= 30%, topik terbesar <= 20%, 10-80 topik) di seed 42 dan di >= 4 dari 5 seed.
+3. Peringkat = DBCV label seed 42 yang dihitung di ruang EMBEDDING ASLI (jarak cosine, semua dimensi),
+   bukan di ruang UMAP, sehingga sebanding antar-ruang UMAP dalam satu embedding. DBCV tidak dibandingkan
+   antar-embedding (ruang aslinya berbeda).
+4. Kandidat = 2 DBCV tertinggi per embedding. Calon yang labelnya hampir sama dengan kandidat
+   yang sudah terpilih (AMI >= 0.95) dilewati, diganti calon berikutnya.
+5. Kandidat dibandingkan lewat isi topik (file intip): topik campuran besar (>= 5% korpus),
+   bidang yang tergabung/terpisah, topik yang tidak bisa diberi nama. AMI, C_v, NPMI, DBCV ruang UMAP
+   ditampilkan sebagai pendamping, tidak menentukan.
+6. Konfigurasi final tahap B sebelumnya (SPECTER2 nn15 d50 mcs10 ms5) ditampilkan sebagai acuan walau tidak
+   masuk kandidat.

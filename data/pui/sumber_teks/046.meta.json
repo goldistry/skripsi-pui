@@ -1,0 +1,16 @@
+{
+ "no": 46,
+ "hash_spesifikasi": "c9371c7a5927872c567fd81941f446d8",
+ "status_akses": "ok",
+ "kata_total": 992,
+ "sumber": [
+  {
+   "sumber": "https://aicenter.itb.ac.id/riset-penelitian/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 984,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:20"
+}

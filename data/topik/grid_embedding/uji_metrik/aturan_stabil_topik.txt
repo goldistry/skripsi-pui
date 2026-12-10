@@ -1,0 +1,11 @@
+Aturan baca stabilitas per topik, ditulis 2026-11-11 12:49 SEBELUM hasil keluar.
+
+Latar: pembimbing (11 Nov 2026): metrik hanya membantu, hasil klaster dinilai dari isinya. Uji metric
+menunjukkan SPECTER2 cosine memecah topik besar (isi tampak lebih rinci) tetapi AMI antar-seed lebih rendah.
+Pertanyaan: apakah topik-topik BARU hasil pecahan itu muncul ulang di seed lain?
+1. Untuk tiap model x metric: setiap topik seed 42 dicari padanan terbaiknya (Jaccard anggota) di
+   4 seed lain (7, 2024, 123, 777). Topik STABIL = Jaccard >= 0.5 di
+   >= 3 dari 4 seed.
+2. Topik cosine disebut BARU bila Jaccard terbaiknya dengan topik euclidean (seed 42) < 0.5.
+3. Isi cosine dianggap kokoh bila >= 67% topik BARU-nya stabil. Kalau tidak, kerincian
+   cosine dianggap bergantung seed. Hasil ini bahan keputusan pembimbing, bukan pengganti aturan_metrik.txt.

@@ -1,0 +1,21 @@
+{
+ "no": 84,
+ "hash_spesifikasi": "497dcf0b68348a40a553929ece2dfb1c",
+ "status_akses": "ok",
+ "kata_total": 703,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/084_ubaya_Pusat Unggulan Produk Pangan dan Suplemen Kesehatan untuk Kondisi Degeneratif.pdf",
+   "jenis": "file_lokal",
+   "kata": 458,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/084_unesa_Pusat Unggulan Produk Pangan dan Suplemen Kesehatan untuk Kondisi Degeneratif.txt",
+   "jenis": "file_lokal",
+   "kata": 215,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:56:19"
+}

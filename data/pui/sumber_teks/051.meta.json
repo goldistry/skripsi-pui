@@ -1,0 +1,16 @@
+{
+ "no": 51,
+ "hash_spesifikasi": "5b92de4f8f19a06f4a2cc1bf89aa1b86",
+ "status_akses": "ok",
+ "kata_total": 157,
+ "sumber": [
+  {
+   "sumber": "https://ejournal.unsrat.ac.id/v3/index.php/jbcw",
+   "jenis": "url",
+   "http": 200,
+   "kata": 147,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:36:36"
+}

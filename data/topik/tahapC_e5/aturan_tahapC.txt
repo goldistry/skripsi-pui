@@ -1,0 +1,24 @@
+Aturan tahap C DI RUANG E5 (HDBSCAN vs K-Means), ditulis 2026-11-10 10:26 SEBELUM hasil keluar.
+
+Latar: rekap banding embedding (tahapE, 10 Nov 2026) -> E5 lebih baik menurut aturan_tahapE.txt; butir 5 aturan
+itu mewajibkan tahap C diulang dengan E5. Hasil tahap C di ruang SPECTER2 (folder tahapC/) disimpan apa adanya
+dan dilaporkan sebagai riwayat; tidak diubah dan tidak dipakai untuk keputusan ini.
+1. Ruang: E5 (e5q) -> UMAP nn15 d32 (sama dengan tahapE), seed 42.
+   HDBSCAN = HDBSCAN mcs=15 ms=5 (perwakilan E5 di tahapE).
+   K-Means = k-means++ (n_init 10), k = jumlah topik HDBSCAN-E5 di seed 42, ruang yang sama.
+2. Kondisi akhir: outlier HDBSCAN ditempel ke topik terdekat bila kemiripan cosine (ruang E5 asli, sama dengan
+   tahapE) >= persentil 10 kemiripan anggota asli ke centroid topiknya. Sisanya tetap tanpa topik
+   dan persentasenya dilaporkan. K-Means memasukkan semua paper ke topik.
+3. Penentu = penilaian buta per topik dengan rubrik 1/2/3 yang sama dengan uji embedding, tahap C, dan tahapE.
+   Topik kedua metode dicampur acak dalam satu file, tanpa kode metode dan tanpa jumlah paper.
+   Penilai: Gemini (nilai_ai.py), Claude (chat BARU yang belum pernah melihat file tahapE), validasi peneliti
+   20 topik (10 per metode) tanpa melihat nilai AI.
+   Skor per metode = rata-rata antar-penilai AI dari rata-rata nilai terbobot jumlah paper dan % topik bernilai 1.
+   Keterbatasan yang dicatat sejak awal: topik HDBSCAN-E5 sudah pernah dinilai di tahapE, sehingga peneliti
+   mungkin mengenali sebagian topik; ini dilaporkan, tidak mengubah prosedur.
+4. SERI kalau |selisih rata-rata| < 0.2 DAN |selisih % nilai 1| < 5 poin -> HDBSCAN
+   (alasan sama dengan tahap C). Arah lain dan aturan alpha < 0.4 sama dengan tahap C butir 4.
+5. Metrik otomatis dan konsistensi 5 seed UMAP dilaporkan, tidak menentukan (alasan sama dengan
+   tahap C butir 5). Silhouette/kohesi dihitung di ruang E5 asli; tidak dibandingkan dengan angka SPECTER2.
+6. Hasil yang sudah keluar tidak diulang dengan pengaturan lain untuk mendapat hasil berbeda. Pilihan embedding
+   (E5) tidak dibuka ulang di tahap ini.

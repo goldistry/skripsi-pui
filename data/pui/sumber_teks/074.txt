@@ -1,0 +1,33 @@
+=== SUMBER: https://pstia.itb.ac.id/ ===
+PUSAT SAINS, TEKNOLOGI & INOVASI KEANTARIKSAAN (PSTIA)
+Mendorong Inovasi Keantariksaan untuk Indonesia
+PSTIA ITB berpartisipasi aktif dan berkontribusi berkelanjutan dalam pengembangan keantariksaan di Indonesia melalui riset, rekayasa, kolaborasi, dan penguatan ekosistem inovasi.
+Highlight Kegiatan 2025
+Fokus utama PSTIA selama 2025 mencakup pengembangan simulator satelit, kesiapan operasi teleskop, pengembangan roket atmosferik mahasiswa, pengembangan data center pemantauan atmosfer, serta inovasi pengabdian masyarakat.
+SimQSat (Simulator QSAT-1)
+Pengembangan prototipe simulator untuk mendukung riset dan pembelajaran satelit.
+Roket Atmosferik
+Pengembangan roket atmosferik mahasiswa ITB sebagai penguatan kapasitas.
+Atmosphere Data Center
+Pengembangan data center untuk pemantauan troposfer dan ionosfer.
+Visi, Misi, dan Strategi
+Visi: Partisipasi aktif dan kontribusi berkelanjutan dalam pengembangan keantariksaan di Indonesia.
+Misi:
+- Membangun kompetensi dalam sains keantariksaan
+- Membina kontribusi aktif dalam teknologi keantariksaan
+- Membangun kreativitas dalam inovasi keantariksaan
+- Menciptakan komunitas pakar keantariksaan yang handal
+Strategi: Sinergi antar kepakaran di ITB dan kolaborasi erat dengan berbagai pihak terkait untuk menciptakan terobosan baru.
+Fokus Program
+Teknologi Satelit
+Desain subsistem, integrasi, pengujian.
+Komunikasi Antariksa
+RF, antena, telemetri, jaringan.
+Penginderaan Jauh
+Analitik data bumi dan pengambilan keputusan.
+Pendidikan & Pelatihan
+Workshop, seminar, penguatan SDM.
+Berita & Artikel
+Update kegiatan, artikel populer, dan kabar kolaborasi PSTIA.
+Mari berkolaborasi membangun ekosistem keantariksaan Indonesia.
+Hubungi PSTIA ITB untuk kerja sama riset, pengujian, pengembangan teknologi, program pelatihan, atau kolaborasi industri dan internasional.

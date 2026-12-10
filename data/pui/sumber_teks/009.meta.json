@@ -1,0 +1,30 @@
+{
+ "no": 9,
+ "hash_spesifikasi": "243fee022f67304bb35ac0d36de212f8",
+ "status_akses": "ok",
+ "kata_total": 1342,
+ "sumber": [
+  {
+   "sumber": "https://lri.ipb.ac.id/?p=4695",
+   "jenis": "url",
+   "http": 200,
+   "kata": 811,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://megapolitan.antaranews.com/berita/31947/trop-brc-ipb-gelar-workshop-metabolomik",
+   "jenis": "url",
+   "http": 200,
+   "kata": 315,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://biofarmaka.ipb.ac.id/190108-short-description/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 186,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:21"
+}

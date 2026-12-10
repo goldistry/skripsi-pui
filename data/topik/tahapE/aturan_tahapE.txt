@@ -1,0 +1,20 @@
+Aturan banding embedding (SPECTER2 vs E5, penilaian buta), ditulis 2026-11-10 09:29 SEBELUM hasil.
+
+Latar: saran pembimbing (9 Nov 2026) - E5 dibawa sampai tuning HDBSCAN dengan grid yang sama; perbandingan isi
+sebelumnya hanya dibaca tidak buta, jadi diulang dengan penilaian buta seperti tahap A dan C.
+1. SPECTER2 = UMAP nn15 d50 + HDBSCAN mcs=10 ms=5 (keputusan tahap B, uji dimensi, uji mcs).
+   E5 (e5q) = UMAP nn15 d32 + HDBSCAN mcs=15 ms=5 (perwakilan E5: dipilih dari daftar pendek
+   tuning_e5q lewat isi topik, jumlah topik setara dengan SPECTER2). Seed 42.
+2. Kondisi akhir: outlier masing-masing ditempel ke topik terdekat bila kemiripan cosine (ruang embedding
+   masing-masing) >= persentil 10 kemiripan anggota asli ke centroid topiknya.
+3. Penentu = penilaian buta per topik, rubrik 1/2/3 sama dengan uji embedding & tahap C. Topik kedua embedding
+   dicampur acak dalam satu file, tanpa kode embedding dan tanpa jumlah paper. Penilai: Gemini (nilai_ai.py),
+   Claude (chat baru), validasi peneliti 20 topik (10 per embedding)
+   tanpa melihat nilai AI. Skor = rata-rata antar-penilai AI dari rata-rata nilai terbobot jumlah paper dan
+   % topik bernilai 1.
+4. SERI kalau |selisih rata-rata| < 0.2 DAN |selisih % nilai 1| < 5 poin -> SPECTER2
+   (aturan seri tahap A: model khusus teks ilmiah). Arah lain sama dengan tahap C butir 4. Alpha ordinal
+   semua penilai < 0.4 -> dianggap seri.
+5. Kalau E5 lebih baik: tahap C, model final, dan penamaan topik diulang dengan E5 (dibahas dulu dengan
+   pembimbing). Metrik otomatis & konsistensi 5 seed dilaporkan, tidak menentukan.
+6. Hasil yang sudah keluar tidak diulang dengan pengaturan lain untuk mendapat hasil berbeda.

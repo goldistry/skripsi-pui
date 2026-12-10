@@ -1,0 +1,22 @@
+{
+ "no": 25,
+ "hash_input": "8059156061b1f795142e54ff668ad7ba",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:07:57",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Maritime Safety and Marine Installation\",\n  \"bidang_fokus_en\": \"Research focuses on maritime safety and the development of applicable technologies for marine traffic security. Core investigations encompass marine transportation safety, transport technology and management, as well as the reliability and availability of marine ride systems. Key technological innovations involve the design and implementation of automatic identification systems equipped with features such as early warning capabilities, ship inspection mechanisms, and vessel tracking systems to support navigational security and operational effectiveness in offshore and marine environments.\",\n  \"kata_kunci_en\": \"maritime safety; marine traffic; Marine Transportation Safety and Security; Transport Technology and Management; Automatic Identification System of ITS\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"maritime safety\",\n    \"Marine Transportation Safety and Security\",\n    \"Automatic Identification System of ITS\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Maritime Safety and Marine Installation",
+  "bidang_fokus_en": "Research focuses on maritime safety and the development of applicable technologies for marine traffic security. Core investigations encompass marine transportation safety, transport technology and management, as well as the reliability and availability of marine ride systems. Key technological innovations involve the design and implementation of automatic identification systems equipped with features such as early warning capabilities, ship inspection mechanisms, and vessel tracking systems to support navigational security and operational effectiveness in offshore and marine environments.",
+  "kata_kunci_en": "maritime safety; marine traffic; Marine Transportation Safety and Security; Transport Technology and Management; Automatic Identification System of ITS",
+  "cukup_informasi": true,
+  "bukti": [
+   "maritime safety",
+   "Marine Transportation Safety and Security",
+   "Automatic Identification System of ITS"
+  ]
+ }
+}

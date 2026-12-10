@@ -1,0 +1,23 @@
+{
+ "no": 4,
+ "hash_spesifikasi": "1cf090bd6028b2a67b14af999af26cfa",
+ "status_akses": "ok",
+ "kata_total": 1316,
+ "sumber": [
+  {
+   "sumber": "https://itb.ac.id/center-for-sustainable-transportation-technology-development",
+   "jenis": "url",
+   "http": 200,
+   "kata": 83,
+   "status": "tipis"
+  },
+  {
+   "sumber": "https://www.raeng.org.uk/media/stmeyuv5/dr-sigit-p-santosa.pdf",
+   "jenis": "pdf_online",
+   "http": 200,
+   "kata": 1209,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T20:25:15"
+}

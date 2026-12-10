@@ -1,0 +1,18 @@
+Visi :
+Membuat penyimpanan energi dan kendaraan listrik yang didorong oleh sumber energi yang bersih dan terbarukan.
+
+Misi :
+A. Mengembangkan teknologi baterai kinerja tinggi untuk kendaraan listrik dan sistem penyimpanan energi.
+b. Mengembangkan kendaraan listrik yang aman dan andal.
+c. Terlibat dalam percepatan pemanfaatan bersih dan terbarukan untuk elektrifikasi.
+
+PENELITIAN
+1. Lithium Ion Battery Separator Synthesis
+
+PVDF-ZnO
+Separator Baterai Litium ion memiliki peranan penting lain selain mencegah kontak langsung antara katoda dan elektroda. Separator PVDF berhasil dikembangkan pada baterai LFP/Grafit dengan kemampuan membentuk Gel Polymer Electrolyte (GPE). Pada fasilitas kami, separator PVDF berhasil dimodifikasi menggunakan ZnO, PVP, Nano-clay, dan Silika,
+
+2. Lithium Ion Battery Recycle
+
+NCA
+Proses perolehan kembali logam-logam berharga dari limbah katoda NCA seperti Nickel, Kobalt dan Aluminium berhasil dilakukan dengan teknik hidrometalurgi. Proses hidrometalurgi memanfaatkan asam kuat dan asam lemah sebagai pelarut logam berharga. Selain diperoleh kembali, logam-logam tersebut dapat dipakai langsung sebagai bahan baku pembuatan material katoda. Penelitian ini berfungsi untuk meningkatkan keberlangsungan teknologi baterai apabila terjadi kekurangan bahan baku.

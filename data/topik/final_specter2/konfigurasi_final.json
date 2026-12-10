@@ -1,0 +1,78 @@
+{
+  "MODEL": "specter2",
+  "FINAL": {
+    "metode": "hdbscan",
+    "min_cluster_size": 10,
+    "min_samples": 5,
+    "metrik": "cosine"
+  },
+  "UMAP": {
+    "n_neighbors": 15,
+    "n_components": 50,
+    "min_dist": 0.0,
+    "metric": "cosine",
+    "random_state": 42
+  },
+  "REASSIGN_OUTLIER": true,
+  "MIN_SIM_TEMPEL": "auto",
+  "MAHASISWA_DIKECUALIKAN": true,
+  "PKM_TIDAK_MEMBENTUK_TOPIK": true,
+  "batas_tempel_dipakai": 0.9272519946098328,
+  "metrik_awal": {
+    "n_topik": 48,
+    "outlier_pct": 24.7,
+    "topik_terbesar_pct": 3.9,
+    "ukuran_median": 25,
+    "silhouette": 0.5723,
+    "c_v": 0.5766,
+    "c_npmi": 0.0129,
+    "diversity": 0.9413,
+    "topik_label_dobel": 0,
+    "slot_dobel": 0
+  },
+  "metrik_setelah_tempel": {
+    "n_topik": 48,
+    "outlier_pct": 8.6,
+    "topik_terbesar_pct": 6.0,
+    "ukuran_median": 29,
+    "silhouette": 0.3979,
+    "c_v": 0.4845,
+    "c_npmi": -0.069,
+    "diversity": 0.9514,
+    "topik_label_dobel": 0,
+    "slot_dobel": 0
+  },
+  "koherensi_label_mentah": {
+    "c_v": 0.5861,
+    "c_npmi": 0.026,
+    "diversity": 0.9329
+  },
+  "LABEL": {
+    "lemmatisasi": true,
+    "lemma_kecuali": [
+      "customs",
+      "goods",
+      "humanities",
+      "means",
+      "media",
+      "multimedia",
+      "sales",
+      "species"
+    ],
+    "mmr": false,
+    "mmr_diversity": 0.3,
+    "model_kata_mmr": "sentence-transformers/all-mpnet-base-v2",
+    "top_n_words": 10,
+    "ngram": [
+      1,
+      2
+    ],
+    "reduce_frequent_words": true,
+    "rapi": true,
+    "koreksi_kata": {
+      "faade": "facade",
+      "faades": "facades"
+    },
+    "normalisasi_ascii": true
+  }
+}

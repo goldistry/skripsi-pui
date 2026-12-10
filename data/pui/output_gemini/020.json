@@ -1,0 +1,22 @@
+{
+ "no": 20,
+ "hash_input": "b71748e79ce917703b5b3adfdfb3053e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:07:10",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Disaster Mitigation (Gama-Inatek)\",\n  \"bidang_fokus_en\": \"Research focuses on comprehensive disaster mitigation strategies addressing geological and hydrometeorological hazards such as landslides, floods, earthquakes, tsunamis, and volcanic eruptions. The core scientific endeavors involve the research, development, and implementation of advanced technological innovations for disaster risk reduction. Key developments include community-based landslide early warning systems equipped with ground movement detectors, which serve as national and global references. Furthermore, efforts extend toward establishing international standardizations for technological processes and products, enhancing global competitiveness and resilience against potential natural disasters.\",\n  \"kata_kunci_en\": \"disaster mitigation; landslides; floods; volcanic eruptions; disaster risk reduction; early warning system\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"focused on disaster mitigation, particularly in landslides, floods, and volcanoes\",\n    \"built a landslide early warning system equipped with a ground movement detector\",\n    \"Disaster risk reduction is crucial in order to reduce the impact\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Disaster Mitigation (Gama-Inatek)",
+  "bidang_fokus_en": "Research focuses on comprehensive disaster mitigation strategies addressing geological and hydrometeorological hazards such as landslides, floods, earthquakes, tsunamis, and volcanic eruptions. The core scientific endeavors involve the research, development, and implementation of advanced technological innovations for disaster risk reduction. Key developments include community-based landslide early warning systems equipped with ground movement detectors, which serve as national and global references. Furthermore, efforts extend toward establishing international standardizations for technological processes and products, enhancing global competitiveness and resilience against potential natural disasters.",
+  "kata_kunci_en": "disaster mitigation; landslides; floods; volcanic eruptions; disaster risk reduction; early warning system",
+  "cukup_informasi": true,
+  "bukti": [
+   "focused on disaster mitigation, particularly in landslides, floods, and volcanoes",
+   "built a landslide early warning system equipped with a ground movement detector",
+   "Disaster risk reduction is crucial in order to reduce the impact"
+  ]
+ }
+}

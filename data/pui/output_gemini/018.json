@@ -1,0 +1,23 @@
+{
+ "no": 18,
+ "hash_input": "7f1542246614367b90f1efd0e3dabd1e",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:27:35",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Coastal and Marine Resources Studies\",\n  \"bidang_fokus_en\": \"Research focuses on the management and development of coastal and marine resources through Integrated Coastal Zone Management frameworks. Core scientific investigations involve zoning plans for small islands and coastal regions, emphasizing environmental carrying capacity and ecological sustainability. Additionally, advanced digital monitoring systems are designed to support regional evaluation and strategic decision-making processes. These efforts aim to enhance community capacity, protect marine ecosystems from destructive activities, and promote sustainable regional planning across tropical coastal zones.\",\n  \"kata_kunci_en\": \"coastal and marine resources; Integrated Coastal Zone Management; zoning plan; monitoring system; sustainable development; small islands\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengelolaan wilayah pesisir terpadu\",\n    \"Rencana Zonasi Wilayah Pesisir dan Pulau-pulau Kecil\",\n    \"sistem monitoring berbasis digital\",\n    \"sumberdaya wilayah pesisir dan lautan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Coastal and Marine Resources Studies",
+  "bidang_fokus_en": "Research focuses on the management and development of coastal and marine resources through Integrated Coastal Zone Management frameworks. Core scientific investigations involve zoning plans for small islands and coastal regions, emphasizing environmental carrying capacity and ecological sustainability. Additionally, advanced digital monitoring systems are designed to support regional evaluation and strategic decision-making processes. These efforts aim to enhance community capacity, protect marine ecosystems from destructive activities, and promote sustainable regional planning across tropical coastal zones.",
+  "kata_kunci_en": "coastal and marine resources; Integrated Coastal Zone Management; zoning plan; monitoring system; sustainable development; small islands",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengelolaan wilayah pesisir terpadu",
+   "Rencana Zonasi Wilayah Pesisir dan Pulau-pulau Kecil",
+   "sistem monitoring berbasis digital",
+   "sumberdaya wilayah pesisir dan lautan"
+  ]
+ }
+}

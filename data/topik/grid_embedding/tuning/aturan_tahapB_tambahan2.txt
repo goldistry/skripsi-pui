@@ -1,0 +1,14 @@
+TAMBAHAN 2 aturan tahap B, ditulis 2026-11-08 15:19 SEBELUM hasil ruang UMAP tambahan keluar.
+Butir 2-8 aturan_tahapB.txt dan aturan_tahapB_tambahan.txt tetap berlaku.
+
+Alasan: tahap B awal hanya memakai 6 ruang UMAP (setting yang diuji seed di tahap A + ruang final lama).
+Perluasan ke semua 20 ruang grid tahap A dilakukan untuk cakupan, bukan karena hasil.
+
+1''. Ruang UMAP tambahan (14): nn10 d5, nn15 d10, nn15 d20, nn15 d32, nn30 d5, nn30 d10, nn30 d20, nn30 d32, nn30 d50, nn50 d5, nn50 d10, nn50 d20, nn50 d32, nn50 d50.
+     Grid HDBSCAN sama. Hasil 6 ruang lama tidak dihitung ulang.
+9. Pilihan tahap B sebelum perluasan = nn15 d50 HDBSCAN mcs=10 ms=5 (keputusan_tahapB.txt).
+   Pilihan ini DIPERTAHANKAN, kecuali ada konfigurasi dengan min_cluster_size yang sama di ruang UMAP lain
+   yang (a) menjadi calon (lolos SYARAT di seed 42 dan >= 4 seed), (b) AMI rata-ratanya
+   >= AMI pilihan + 0.02, dan (c) lolos pemeriksaan isi topik butir 4a-4b dibanding pilihan.
+   Daftar pendek ukuran topik lain (15, 20, 30, 40) boleh berubah; bila ada yang menjadi lebih baik daripada
+   pilihan menurut butir 4, alasannya ditulis di keputusan_tahapB.txt (tambahan bertanggal).

@@ -1,0 +1,16 @@
+=== SUMBER: https://stei.itb.ac.id/en/?p=12515 ===
+Electronics Research Groups
+To Study Microelectronic System, Electronic Materials, Design and Implementation of Application Specific Integrated Circuits (ASIC), System-on-a-Chip (SoC) and Electronic Instrumentation Using CAD Tools.
+Overview
+The Electronics research group focuses on Digital ICs, Analog ICs, IC processing, RF ICs, Device Technology, and Embedded Systems. The research areas include electronic system architecture design, System on Chip (SoC), algorithm optimization for hardware implementation, VLSI design, hardware-software co-design, as well as device design and implementation. These research efforts target cutting-edge applications such as Baseband Chips for Advanced Wireless Communication, Smart Cards, Security Engines, Wireless Sensor Networks, and Silicon Nanowires.
+Organizational Structure
+Prof. Trio Adiono
+ST., MT., Ph.D
+Vision and Mission
+Vision
+- Creating electronic system solutions for current and future electronic technologies.
+- Having international recognition in advanced research and quality human resources.
+Mission
+- Stimulate and support the development of a high-tech electronics industry ecosystem in Indonesia.
+- Contribute to providing trans-national human resources in the global electronics industry.
+- Focuses on research into mass-produced electronic products.

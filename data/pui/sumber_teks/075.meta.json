@@ -1,0 +1,15 @@
+{
+ "no": 75,
+ "hash_spesifikasi": "7999e82acfe6720995122d96f8282c29",
+ "status_akses": "ok",
+ "kata_total": 265,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/075_ITB_PUI-PT Kosmeseutikal dan Obat Bahan Alam Untuk Penyakit Degeneratif.txt",
+   "jenis": "file_lokal",
+   "kata": 250,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:38:08"
+}

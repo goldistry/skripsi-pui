@@ -1,0 +1,15 @@
+{
+ "no": 13,
+ "hash_spesifikasi": "cf183dea71404f896d27364a3bb566ee",
+ "status_akses": "ok",
+ "kata_total": 871,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/013_UB_Agroindustri Atsiri.txt",
+   "jenis": "file_lokal",
+   "kata": 864,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:33"
+}

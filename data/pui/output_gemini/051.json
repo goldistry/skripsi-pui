@@ -1,0 +1,22 @@
+{
+ "no": 51,
+ "hash_input": "c3a68892a3b1db3482b5b0db719ac745",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:12:00",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Biotechnology and Conservation of Wallacea\",\n  \"bidang_fokus_en\": \"Research activities within this domain center on exploring and preserving the unique biological richness of the Wallacea region. Investigations cover a diverse array of scientific disciplines, ranging from biodiversity assessments and functional biology to ethnobotany and ethnobiology. Advanced studies also integrate microbiology, bioinformatics, agriculture, forestry, chemistry, and chemical engineering. Furthermore, significant emphasis is placed on environmental science and engineering to address ecological challenges. The overarching objective is to advance scientific knowledge in biotechnology and support targeted conservation initiatives tailored to the ecological characteristics of the area.\",\n  \"kata_kunci_en\": \"biotechnology; conservation; biodiversity; microbiology; bioinformatics; agriculture; forestry\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"biotechnology and conservation in Wallacea\",\n    \"biodiversity, conservation, functional biology\",\n    \"microbiology, bioinformatics, agriculture, forestry\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Biotechnology and Conservation of Wallacea",
+  "bidang_fokus_en": "Research activities within this domain center on exploring and preserving the unique biological richness of the Wallacea region. Investigations cover a diverse array of scientific disciplines, ranging from biodiversity assessments and functional biology to ethnobotany and ethnobiology. Advanced studies also integrate microbiology, bioinformatics, agriculture, forestry, chemistry, and chemical engineering. Furthermore, significant emphasis is placed on environmental science and engineering to address ecological challenges. The overarching objective is to advance scientific knowledge in biotechnology and support targeted conservation initiatives tailored to the ecological characteristics of the area.",
+  "kata_kunci_en": "biotechnology; conservation; biodiversity; microbiology; bioinformatics; agriculture; forestry",
+  "cukup_informasi": true,
+  "bukti": [
+   "biotechnology and conservation in Wallacea",
+   "biodiversity, conservation, functional biology",
+   "microbiology, bioinformatics, agriculture, forestry"
+  ]
+ }
+}

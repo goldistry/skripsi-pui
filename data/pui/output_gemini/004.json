@@ -1,0 +1,22 @@
+{
+ "no": 4,
+ "hash_input": "5e6196bef14ba45abf7c29008e545187",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T20:27:06",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center for Sustainable Transportation Technology Development\",\n  \"bidang_fokus_en\": \"Research activities primarily focus on advancing sustainable transportation systems through vehicle electrification, railway innovations, and aerospace product developments. Key investigative areas encompass battery integrity and safety systems, electric buses, electric tricycles for postal delivery, and urban mass transport solutions like light rail transit systems. Furthermore, investigations involve infrastructure development, static and dynamic induction charging systems, alongside advanced material modeling and the creation of ultralight metal structures for railway vehicles. These efforts integrate multidisciplinary approaches to address contemporary challenges in energy efficiency and environmental sustainability within modern transit networks.\",\n  \"kata_kunci_en\": \"vehicle electrification technology; battery integrity/safety system; electric bus; Light Rail Transit; induction charging system; material modeling; railway vehicles\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"vehicle electrification technology\",\n    \"Battery integrity/safety system\",\n    \"Material modeling and development of ultralight metal structures\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center for Sustainable Transportation Technology Development",
+  "bidang_fokus_en": "Research activities primarily focus on advancing sustainable transportation systems through vehicle electrification, railway innovations, and aerospace product developments. Key investigative areas encompass battery integrity and safety systems, electric buses, electric tricycles for postal delivery, and urban mass transport solutions like light rail transit systems. Furthermore, investigations involve infrastructure development, static and dynamic induction charging systems, alongside advanced material modeling and the creation of ultralight metal structures for railway vehicles. These efforts integrate multidisciplinary approaches to address contemporary challenges in energy efficiency and environmental sustainability within modern transit networks.",
+  "kata_kunci_en": "vehicle electrification technology; battery integrity/safety system; electric bus; Light Rail Transit; induction charging system; material modeling; railway vehicles",
+  "cukup_informasi": true,
+  "bukti": [
+   "vehicle electrification technology",
+   "Battery integrity/safety system",
+   "Material modeling and development of ultralight metal structures"
+  ]
+ }
+}

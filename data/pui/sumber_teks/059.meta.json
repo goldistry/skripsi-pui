@@ -1,0 +1,15 @@
+{
+ "no": 59,
+ "hash_spesifikasi": "a6b77d8ee5a93a924b78cf00189d7ca6",
+ "status_akses": "ok",
+ "kata_total": 395,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/059_UM_Pusat Material Maju untuk Energi Terbarukan (CAMRY).txt",
+   "jenis": "file_lokal",
+   "kata": 383,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:12"
+}

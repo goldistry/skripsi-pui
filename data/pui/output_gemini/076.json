@@ -1,0 +1,22 @@
+{
+ "no": 76,
+ "hash_input": "0290b8117005b88ec226c1568bef6ea8",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:16:05",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Predictive Risk and Simulation Modeling ITB\",\n  \"bidang_fokus_en\": \"Multidisciplinary research integrates mathematical modeling, computer simulation, and predictive risk analytics to solve complex industry problems. Key applications span pipeline network optimization, actuarial calculations for social security systems, and financial risk simulations across banking, insurance, and energy sectors. Advanced methodologies such as machine learning, artificial intelligence-driven analytics, and economic scenario generators are utilized to develop decision support systems and risk management applications that enhance strategic decision-making and operational resilience in strategic national sectors.\",\n  \"kata_kunci_en\": \"mathematical modeling; simulation; machine learning; actuarial; risk management; optimization\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pemodelan matematika dan simulasi\",\n    \"machine learning dan AIdriven analytics\",\n    \"proyeksi risiko dan simulasi keuangan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Predictive Risk and Simulation Modeling ITB",
+  "bidang_fokus_en": "Multidisciplinary research integrates mathematical modeling, computer simulation, and predictive risk analytics to solve complex industry problems. Key applications span pipeline network optimization, actuarial calculations for social security systems, and financial risk simulations across banking, insurance, and energy sectors. Advanced methodologies such as machine learning, artificial intelligence-driven analytics, and economic scenario generators are utilized to develop decision support systems and risk management applications that enhance strategic decision-making and operational resilience in strategic national sectors.",
+  "kata_kunci_en": "mathematical modeling; simulation; machine learning; actuarial; risk management; optimization",
+  "cukup_informasi": true,
+  "bukti": [
+   "pemodelan matematika dan simulasi",
+   "machine learning dan AIdriven analytics",
+   "proyeksi risiko dan simulasi keuangan"
+  ]
+ }
+}

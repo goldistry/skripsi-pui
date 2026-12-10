@@ -1,0 +1,16 @@
+{
+ "no": 67,
+ "hash_spesifikasi": "68dbeb5f97c020ce9056268e6357e14e",
+ "status_akses": "ok",
+ "kata_total": 338,
+ "sumber": [
+  {
+   "sumber": "https://is-iot.telkomuniversity.ac.id/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 331,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:39"
+}

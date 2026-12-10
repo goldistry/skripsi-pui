@@ -1,0 +1,20 @@
+PETUNJUK PENILAIAN TAHAP C (baca dulu)
+
+File sesi1/nilai_topik (.xlsx disarankan; .csv kalau tidak punya Excel) berisi SEMUA topik dari DUA hasil
+pengelompokan, dicampur acak. Satu baris = satu topik. Kolom 'id' hanya nomor acak. Jangan berusaha menebak topik
+berasal dari hasil yang mana. Dua baris yang mirip sekali itu wajar: nilai masing-masing apa adanya.
+
+Rubrik, kolom, dan kasus khusus SAMA PERSIS dengan penilaian uji embedding:
+  3 = satu fokus riset yang jelas dan bisa diberi nama singkat
+  2 = sebagian besar nyambung, tetapi ada campuran
+  1 = campur aduk / tidak bisa diberi nama
+  -> beri bobot lebih pada judul_acak (gambaran isi topik yang SEBENARNYA).
+  -> Topik nyambung tapi terasa 'lebih bagus dipisah': bisa diberi nama singkat TANPA "dan" -> 3; hanya bisa
+     dengan "X dan Y" karena bidangnya berbeda -> 2. Topik luas tetapi satu bidang bukan campuran.
+  -> Kata kunci aneh / terlalu spesifik: nilai tetap berdasarkan judul; turunkan hanya kalau kata itu menandai
+     sekelompok judul yang fokusnya berbeda.
+
+Peneliti: yang dinilai peneliti hanya file validasi/nilai_topik (dibuat  python tahap_c.py validasi).
+  - Isi validasi SEBELUM membuka hasil penilai AI (folder penilai_*).
+  - Jangan membuka folder _kunci_sendiri sebelum rekap.
+  - Jangan mengubah, menghapus, atau mengurutkan ulang baris; jangan mengubah kolom selain nilai/catatan.

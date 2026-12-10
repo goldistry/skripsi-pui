@@ -1,0 +1,12 @@
+﻿varian,spearman_vs_utama,irisan_5_besar,5_besar,peringkat_rekomendasi_utama
+SDM >= 2 paper,0.927,4,"T12, T9, T1, T32, T8","T12 #1, T9 #2, T1 #3, T0 #7, T8 #5"
+Prioritas cosine maks,0.999,5,"T12, T9, T1, T0, T8","T12 #1, T9 #2, T1 #3, T0 #4, T8 #5"
+Prioritas teks topik saja,0.999,4,"T12, T9, T1, T0, T2","T12 #1, T9 #2, T1 #3, T0 #4, T8 #6"
+PUI nama saja,0.93,4,"T9, T12, T1, T17, T0","T12 #2, T9 #1, T1 #3, T0 #5, T8 #7"
+Tanpa sitasi,0.993,4,"T12, T9, T1, T0, T2","T12 #1, T9 #2, T1 #3, T0 #4, T8 #7"
+Tren Indonesia,0.99,4,"T12, T9, T1, T0, T22","T12 #1, T9 #2, T1 #3, T0 #4, T8 #8"
+K1 dengan PkM,0.958,4,"T12, T9, T1, T0, T15","T12 #1, T9 #2, T1 #3, T0 #4, T8 #11"
+Termasuk 2026 (SDM & KUM),0.941,5,"T12, T9, T1, T8, T0","T12 #1, T9 #2, T1 #3, T0 #5, T8 #4"
+Tanpa jurnal internal Petra,0.905,3,"T9, T1, T14, T0, T2","T12 #10, T9 #1, T1 #2, T0 #4, T8 #17"
+Sitasi diganti h-index topik,0.995,5,"T12, T9, T1, T0, T8","T12 #1, T9 #2, T1 #3, T0 #4, T8 #5"
+h-index ditambahkan (bobot sitasi dibagi dua),0.999,5,"T12, T9, T1, T0, T8","T12 #1, T9 #2, T1 #3, T0 #4, T8 #5"

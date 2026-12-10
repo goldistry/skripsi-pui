@@ -1,0 +1,7 @@
+﻿lingkup,penilai,n_topik,alpha_ordinal,kappa_berbobot,pct_sama_persis
+SEMUA,ai_claude + ai_gemini-3.5-flash-lite + peneliti_validasi,68,0.591,,
+SEMUA,ai_claude vs ai_gemini-3.5-flash-lite,68,,0.571,75.0
+SEMUA,ai_claude vs peneliti_validasi,20,,0.847,90.0
+SEMUA,ai_gemini-3.5-flash-lite vs peneliti_validasi,20,,0.776,85.0
+HDBSCAN,ai_claude + ai_gemini-3.5-flash-lite + peneliti_validasi,34,0.231,,
+K-Means,ai_claude + ai_gemini-3.5-flash-lite + peneliti_validasi,34,0.788,,

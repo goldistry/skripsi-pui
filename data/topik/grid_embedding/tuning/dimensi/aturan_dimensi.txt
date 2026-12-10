@@ -1,0 +1,14 @@
+Aturan uji dimensi UMAP, ditulis 2026-11-08 19:25 SEBELUM hasil keluar.
+
+Latar: grid tahap B berhenti di 50 dimensi dan konfigurasi terpilih jatuh tepat di batas itu.
+1. Konfigurasi tetap: specter2, UMAP nn15, HDBSCAN mcs=10 ms=5 (keputusan tahap B).
+   Dimensi diuji: 32, 50, 64, 100; seed 42 + 7, 2024, 123, 777.
+2. Ukuran sama dengan tahap B: SYARAT (outlier <= 30%, topik terbesar <= 20%, 10-80 topik) dan stabilitas = AMI
+   rata-rata label seed lain terhadap seed 42.
+3. Tetap 50 dimensi, KECUALI ada dimensi lain yang lolos SYARAT di seed 42 dan di >= 4
+   seed, DAN AMI rata-ratanya >= AMI 50 dimensi + 0.02. Kalau ada, dimensi itu baru KANDIDAT:
+   peneliti memeriksa isi topiknya (file intip) dengan aturan 4a-4b tahap B sebelum memutuskan pindah.
+   Kalau beberapa dimensi memenuhi, yang diperiksa lebih dulu = AMI tertinggi.
+4. C_v, NPMI, diversity dilaporkan, tidak menentukan (sama dengan tahap B).
+5. Pemeriksaan tambahan: approx_min_span_tree (HDBSCAN boleh memakai pohon pendekatan, bawaan True) dibandingkan
+   dengan perhitungan persis (False) di 50 dimensi seed 42; AMI >= 0,99 = hasil sama.

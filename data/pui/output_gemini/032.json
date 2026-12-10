@@ -1,0 +1,22 @@
+{
+ "no": 32,
+ "hash_input": "e65e0ae50c2259aa33ff22d0a107e68f",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:09:06",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Creative Design Research Center\",\n  \"bidang_fokus_en\": \"The research encompasses industrial design, creative digital media, and environmental architecture. Core studies involve sustainable and eco-friendly design, new media technologies including augmented and virtual reality, and creative digital applications such as animation and games. Product development spans transportation, furniture, medical equipment, and apparel. Architectural investigations focus on inclusive design, behavioral studies, biophilic spaces, rapid disaster mitigation housing prototypes, modular construction systems, and the exploration of new materials for industrial and traditional crafts.\",\n  \"kata_kunci_en\": \"sustainable design; new media technology; creative digital; environmental design; inclusive design\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Sustainable design, eco/green design\",\n    \"New Media Technology for Industrial Design\",\n    \"Prototipe Rumah Cepat dalam Rangka Mitigasi Bencana\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Creative Design Research Center",
+  "bidang_fokus_en": "The research encompasses industrial design, creative digital media, and environmental architecture. Core studies involve sustainable and eco-friendly design, new media technologies including augmented and virtual reality, and creative digital applications such as animation and games. Product development spans transportation, furniture, medical equipment, and apparel. Architectural investigations focus on inclusive design, behavioral studies, biophilic spaces, rapid disaster mitigation housing prototypes, modular construction systems, and the exploration of new materials for industrial and traditional crafts.",
+  "kata_kunci_en": "sustainable design; new media technology; creative digital; environmental design; inclusive design",
+  "cukup_informasi": true,
+  "bukti": [
+   "Sustainable design, eco/green design",
+   "New Media Technology for Industrial Design",
+   "Prototipe Rumah Cepat dalam Rangka Mitigasi Bencana"
+  ]
+ }
+}

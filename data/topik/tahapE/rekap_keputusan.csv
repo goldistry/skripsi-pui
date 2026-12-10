@@ -1,0 +1,4 @@
+﻿dasar,selisih_rata2_E5_min_SPECTER2,selisih_pct_nilai1_E5_min_SPECTER2,alpha_semua,keputusan
+gabungan penilai AI (PENENTU),0.253,-2.8,0.627,E5 lebih baik
+ai_claude saja (pembanding),0.25,-2.8,,E5 lebih baik
+ai_gemini-3.5-flash-lite saja (pembanding),0.256,-2.8,,E5 lebih baik

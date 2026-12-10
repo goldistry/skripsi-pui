@@ -1,0 +1,22 @@
+{
+ "no": 29,
+ "hash_input": "f216243959f03601cc75216989322efd",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:08:37",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center of Excellence for Pharmaceutical Care Innovation (PHARCI)\",\n  \"bidang_fokus_en\": \"Research initiatives focus extensively on advancing rational drug use and optimizing comprehensive pharmaceutical services to enhance patient health outcomes. Investigations encompass clinical pharmacy, pharmacoeconomics, and pharmacoepidemiology to evaluate drug utilization and therapeutic effectiveness and safety. Furthermore, specialized studies explore pharmacogenetics, molecular pharmacology, and nutraceuticals. A significant emphasis is placed on pharmacogenomics research to facilitate genetic-based personalized medicine, as well as the diagnosis and prevention of diseases, ultimately providing critical data and regulatory policy recommendations for stakeholders.\",\n  \"kata_kunci_en\": \"clinical pharmacy; pharmacoeconomics; pharmacoepidemiology; pharmacogenetics; pharmacology; nutraceuticals; pharmacogenomics\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"rational drug use and improve the quality of pharmaceutical services\",\n    \"clinical pharmacy, pharmacoeconomics, pharmacoepidemiology, drug utilization study, pharmacogenetics\",\n    \"pharmacogenomics research which contributes in realizing genetic-based personalized medicine\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center of Excellence for Pharmaceutical Care Innovation (PHARCI)",
+  "bidang_fokus_en": "Research initiatives focus extensively on advancing rational drug use and optimizing comprehensive pharmaceutical services to enhance patient health outcomes. Investigations encompass clinical pharmacy, pharmacoeconomics, and pharmacoepidemiology to evaluate drug utilization and therapeutic effectiveness and safety. Furthermore, specialized studies explore pharmacogenetics, molecular pharmacology, and nutraceuticals. A significant emphasis is placed on pharmacogenomics research to facilitate genetic-based personalized medicine, as well as the diagnosis and prevention of diseases, ultimately providing critical data and regulatory policy recommendations for stakeholders.",
+  "kata_kunci_en": "clinical pharmacy; pharmacoeconomics; pharmacoepidemiology; pharmacogenetics; pharmacology; nutraceuticals; pharmacogenomics",
+  "cukup_informasi": true,
+  "bukti": [
+   "rational drug use and improve the quality of pharmaceutical services",
+   "clinical pharmacy, pharmacoeconomics, pharmacoepidemiology, drug utilization study, pharmacogenetics",
+   "pharmacogenomics research which contributes in realizing genetic-based personalized medicine"
+  ]
+ }
+}

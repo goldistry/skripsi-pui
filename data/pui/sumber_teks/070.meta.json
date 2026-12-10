@@ -1,0 +1,29 @@
+{
+ "no": 70,
+ "hash_spesifikasi": "dfc7e77e2b3dbea0c8e23854da9d56d8",
+ "status_akses": "ok",
+ "kata_total": 2319,
+ "sumber": [
+  {
+   "sumber": "https://puigk.unri.ac.id/id/profil1",
+   "jenis": "url",
+   "http": 200,
+   "kata": 211,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://mongabay.co.id/2024/05/12/gambut-riau-menipis-bagaimana-perkembangan-restorasi/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 1870,
+   "status": "ok"
+  },
+  {
+   "sumber": "sumber_pdf/070_Universitas Riau_PUI Gambut dan Kebencanaan.txt",
+   "jenis": "file_lokal",
+   "kata": 206,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:56"
+}

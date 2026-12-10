@@ -1,0 +1,22 @@
+{
+ "no": 65,
+ "hash_input": "f3eb80744e9adae9d1ad94558e9f1d54",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:14:11",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Innovation Center of Appropriate Technology for Lowland and Coastal Food\",\n  \"bidang_fokus_en\": \"Research focuses on achieving food and economic self-sufficiency through the advancement of appropriate technologies for lowland and coastal food commodities. Investigations center on product and processing development to enhance regional agricultural and marine outputs. Methodological approaches involve conducting pilot plant trials and comprehensive analytical services to support industrial translation and innovation. By addressing technical challenges in regional resource utilization, the initiatives aim to optimize processing methodologies and foster sustainable technological applications for local food systems.\",\n  \"kata_kunci_en\": \"lowland and coastal food; product development; processing development; pilot plant trials; analytical services; appropriate technology\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Product Development\",\n    \"Pilot Plant Trials\",\n    \"Kemandirian pangan dan ekonomi berbasis pengembangan teknologi komoditas dataran rendah dan pesisir\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Innovation Center of Appropriate Technology for Lowland and Coastal Food",
+  "bidang_fokus_en": "Research focuses on achieving food and economic self-sufficiency through the advancement of appropriate technologies for lowland and coastal food commodities. Investigations center on product and processing development to enhance regional agricultural and marine outputs. Methodological approaches involve conducting pilot plant trials and comprehensive analytical services to support industrial translation and innovation. By addressing technical challenges in regional resource utilization, the initiatives aim to optimize processing methodologies and foster sustainable technological applications for local food systems.",
+  "kata_kunci_en": "lowland and coastal food; product development; processing development; pilot plant trials; analytical services; appropriate technology",
+  "cukup_informasi": true,
+  "bukti": [
+   "Product Development",
+   "Pilot Plant Trials",
+   "Kemandirian pangan dan ekonomi berbasis pengembangan teknologi komoditas dataran rendah dan pesisir"
+  ]
+ }
+}

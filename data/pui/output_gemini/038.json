@@ -1,0 +1,23 @@
+{
+ "no": 38,
+ "hash_input": "47dcc5cce676ac05ae447740be1b2f4c",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:09:55",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Center of Excellence for Earthquake Science and Technology\",\n  \"bidang_fokus_en\": \"Research focuses on earthquake phenomena, seismological analysis, and active fault characterization through intensive seismograph network deployment. Investigations involve recording aftershocks and applying ambient seismic noise tomography to image subsurface seismic structures associated with earthquake sources. By deploying dense observation points around epicentral areas, studies aim to elucidate fault mechanisms, crustal deformation, and subsurface geological features triggering seismic events, thereby advancing understanding of regional tectonic hazards and earthquake dynamics.\",\n  \"kata_kunci_en\": \"seismograph; seismology; ambient seismic noise tomography; active fault; subsurface seismic structure; earthquake\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"memasang sebanyak 22 seismograf\",\n    \"kajian ambient seismic noise tomography\",\n    \"mencitrakan profil struktur seismik bawah permukaan\",\n    \"pergerakan sesar aktif\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Center of Excellence for Earthquake Science and Technology",
+  "bidang_fokus_en": "Research focuses on earthquake phenomena, seismological analysis, and active fault characterization through intensive seismograph network deployment. Investigations involve recording aftershocks and applying ambient seismic noise tomography to image subsurface seismic structures associated with earthquake sources. By deploying dense observation points around epicentral areas, studies aim to elucidate fault mechanisms, crustal deformation, and subsurface geological features triggering seismic events, thereby advancing understanding of regional tectonic hazards and earthquake dynamics.",
+  "kata_kunci_en": "seismograph; seismology; ambient seismic noise tomography; active fault; subsurface seismic structure; earthquake",
+  "cukup_informasi": true,
+  "bukti": [
+   "memasang sebanyak 22 seismograf",
+   "kajian ambient seismic noise tomography",
+   "mencitrakan profil struktur seismik bawah permukaan",
+   "pergerakan sesar aktif"
+  ]
+ }
+}

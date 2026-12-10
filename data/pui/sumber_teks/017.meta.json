@@ -1,0 +1,23 @@
+{
+ "no": 17,
+ "hash_spesifikasi": "8fdc02b72a839a8cdac4261f486e3d5f",
+ "status_akses": "ok",
+ "kata_total": 1125,
+ "sumber": [
+  {
+   "sumber": "https://pssat.ugm.ac.id/overview/",
+   "jenis": "url",
+   "http": 200,
+   "kata": 723,
+   "status": "ok"
+  },
+  {
+   "sumber": "https://ugm.ac.id/?p=1604",
+   "jenis": "url",
+   "http": 200,
+   "kata": 388,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:54"
+}

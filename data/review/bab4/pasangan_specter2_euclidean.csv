@@ -1,0 +1,21 @@
+﻿versi,topik_e5,pasangan_specter2,nama_pasangan,jaccard,berpasangan_0_5,sebaran_2_terbesar,dasar
+SPECTER2 cosine,1,8,Kualitas Layanan dan Kepuasan Konsumen,0.356,False,T8 38%; T12 32%,PAPER RISET SAJA
+SPECTER2 cosine,4,1,"Kepemimpinan, Kepuasan Kerja, dan Kinerja Karyawan",0.655,True,T1 73%; T47 13%,PAPER RISET SAJA
+SPECTER2 cosine,6,15,Literasi dan Perilaku Keuangan,0.571,True,T15 59%; T32 33%,PAPER RISET SAJA
+SPECTER2 cosine,7,10,Inovasi dan Teknologi Pembelajaran,0.286,False,T10 36%; T23 21%,PAPER RISET SAJA
+SPECTER2 cosine,0,6,Kinerja Keuangan dan Pasar Modal,0.323,False,T6 33%; T25 16%,PAPER RISET SAJA
+SPECTER2 euclidean,1,0,Perilaku Konsumen dan Strategi Pemasaran,0.549,True,T0 94%; T6 1%,PAPER RISET SAJA
+SPECTER2 euclidean,4,3,Perilaku Organisasi dan Kinerja Karyawan,0.772,True,T3 90%; T8 3%,PAPER RISET SAJA
+SPECTER2 euclidean,6,4,Literasi Keuangan dan Perilaku Investasi,0.841,True,T4 99%; T1 1%,PAPER RISET SAJA
+SPECTER2 euclidean,7,13,Inovasi dan Metode Pembelajaran Daring,0.285,False,T13 35%; T20 21%,PAPER RISET SAJA
+SPECTER2 euclidean,0,1,Kinerja Keuangan dan Tata Kelola Perusahaan,0.745,True,T1 81%; T17 16%,PAPER RISET SAJA
+SPECTER2 cosine,1,8,Kualitas Layanan dan Kepuasan Konsumen,0.356,False,T8 38%; T12 32%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 cosine,4,1,"Kepemimpinan, Kepuasan Kerja, dan Kinerja Karyawan",0.626,True,T1 73%; T47 13%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 cosine,6,15,Literasi dan Perilaku Keuangan,0.481,False,T15 60%; T32 31%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 cosine,7,10,Inovasi dan Teknologi Pembelajaran,0.276,False,T10 38%; T23 20%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 cosine,0,6,Kinerja Keuangan dan Pasar Modal,0.323,False,T6 33%; T25 16%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 euclidean,1,0,Perilaku Konsumen dan Strategi Pemasaran,0.533,True,T0 94%; T6 1%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 euclidean,4,3,Perilaku Organisasi dan Kinerja Karyawan,0.733,True,T3 90%; T8 3%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 euclidean,6,4,Literasi Keuangan dan Perilaku Investasi,0.726,True,T4 99%; T1 1%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 euclidean,7,13,Inovasi dan Metode Pembelajaran Daring,0.271,False,T13 36%; T20 21%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)
+SPECTER2 euclidean,0,1,Kinerja Keuangan dan Tata Kelola Perusahaan,0.728,True,T1 81%; T17 16%,SEMUA PAPER (TERMASUK PkM TERTEMPEL)

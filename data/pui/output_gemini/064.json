@@ -1,0 +1,22 @@
+{
+ "no": 64,
+ "hash_input": "a72c9242239f045aafc3df9e64e25544",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:14:02",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Land use Transformation Systems\",\n  \"bidang_fokus_en\": \"Research investigates tropical rainforest transformation into agricultural systems like rubber and oil palm plantations in Jambi Province. Studies evaluate ecological and socioeconomic functions, including above and below ground biodiversity, soil fertility, water and greenhouse gas fluxes, alongside economic and socio-political aspects. By analyzing landscape heterogeneity, synergies, and trade-offs, the work aims to protect ecological functions and enhance human welfare. Investigations extend to landscape assessments, enrichment planting, and plantation management to design sustainable landscapes and integrate land use with conservation issues.\",\n  \"kata_kunci_en\": \"agricultural transformation systems; biodiversity; soil fertility; greenhouse gas fluxes; landscape heterogeneity; rubber and oil palm plantations; sustainable landscapes\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"rubber and oil palm plantations\",\n    \"above and below ground biodiversity, soil fertility\",\n    \"From heterogeneity towards sustainable landscapes\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Land use Transformation Systems",
+  "bidang_fokus_en": "Research investigates tropical rainforest transformation into agricultural systems like rubber and oil palm plantations in Jambi Province. Studies evaluate ecological and socioeconomic functions, including above and below ground biodiversity, soil fertility, water and greenhouse gas fluxes, alongside economic and socio-political aspects. By analyzing landscape heterogeneity, synergies, and trade-offs, the work aims to protect ecological functions and enhance human welfare. Investigations extend to landscape assessments, enrichment planting, and plantation management to design sustainable landscapes and integrate land use with conservation issues.",
+  "kata_kunci_en": "agricultural transformation systems; biodiversity; soil fertility; greenhouse gas fluxes; landscape heterogeneity; rubber and oil palm plantations; sustainable landscapes",
+  "cukup_informasi": true,
+  "bukti": [
+   "rubber and oil palm plantations",
+   "above and below ground biodiversity, soil fertility",
+   "From heterogeneity towards sustainable landscapes"
+  ]
+ }
+}

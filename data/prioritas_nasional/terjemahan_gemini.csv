@@ -1,0 +1,395 @@
+﻿jenis,teks_id,teks_en,model,status
+bidang,Pangan,Food,gemini-3.5-flash-lite,success
+bidang,Energi,Energy,gemini-3.5-flash-lite,success
+bidang,Kesehatan,Health,gemini-3.5-flash-lite,success
+bidang,Transportasi,Transportation,gemini-3.5-flash-lite,success
+bidang,Teknologi Informasi dan Komunikasi,Information and Communication Technology,gemini-3.5-flash-lite,success
+bidang,Pertahanan dan keamanan,Defense and security,gemini-3.5-flash-lite,success
+bidang,Material Maju,Advanced Materials,gemini-3.5-flash-lite,success
+bidang,Kemaritiman,Maritime Studies,gemini-3.5-flash-lite,success
+bidang,Kebencanaan,Disaster Studies,gemini-3.5-flash-lite,success
+bidang,"Sosial Humaniora, Seni Budaya, Pendidikan","Social Sciences and Humanities, Arts and Culture, Education",gemini-3.5-flash-lite,success
+tema,"Teknologi pemuliaan bibit tanaman, ternak, dan ikan","Plant, livestock, and fish breeding technology",gemini-3.5-flash-lite,success
+tema,Teknologi budidaya dan pemanfaatan lahan sub-optional,Cultivation technology and utilization of sub-optimal land,gemini-3.5-flash-lite,success
+tema,Pengembangan sumber daya manusia pertanian,Agricultural human resource development,gemini-3.5-flash-lite,success
+tema,Teknologi pascapanen dan rekayasa teknologi pengolahan pangan,Post-harvest technology and food processing technology engineering,gemini-3.5-flash-lite,success
+tema,Teknologi ketahanan dan kemandirian pangan,Food security and self-sufficiency technology,gemini-3.5-flash-lite,success
+tema,Teknologi substitusi bahan bakar,Fuel substitution technology,gemini-3.5-flash-lite,success
+tema,Kemandirian teknologi pembangkit listrik,Technological self-reliance in power generation,gemini-3.5-flash-lite,success
+tema,Teknologi konservasi energi,Energy conservation technology,gemini-3.5-flash-lite,success
+tema,"Teknologi ketahanan, diversifikasi energi dan penguatan komunitas sosial","Resilience technology, energy diversification, and social community strengthening",gemini-3.5-flash-lite,success
+tema,Teknologi produk biofarmasetika,Biopharmaceutical Product Technology,gemini-3.5-flash-lite,success
+tema,Teknologi alat kesehatan dan diagnostik,Medical device and diagnostic technology,gemini-3.5-flash-lite,success
+tema,Teknologi kemandirian bahan baku obat,Pharmaceutical raw material self-reliance technology,gemini-3.5-flash-lite,success
+tema,"Pengembangan dan penguatan sistem kelembagaan, kebijakan kesehatan, dan pemberdayaan masyarakat dalam mendukung kemandirian obat","Development and strengthening of institutional systems, health policies, and community empowerment in supporting pharmaceutical independence",gemini-3.5-flash-lite,success
+tema,Komodifikasi kearifan lokal di bidang kesehatan untuk menangani permasalahan kesehatan,Commodification of local wisdom in the health sector to address health problems,gemini-3.5-flash-lite,success
+tema,Teknologi dan manajemen keselamatan transportasi nasional,Technology and management of national transportation safety,gemini-3.5-flash-lite,success
+tema,Teknologi penguatan industri transportasi nasional,Technology for strengthening the national transportation industry,gemini-3.5-flash-lite,success
+tema,Teknologi infrastruktur dan pendukung sistem transportasi,Infrastructure technology and transportation system support,gemini-3.5-flash-lite,success
+tema,"Kajian kebijakan, sosial, dan ekonomi transportasi","Policy, social, and economic study of transportation",gemini-3.5-flash-lite,success
+tema,Intelligent transportation system,Intelligent transportation system,gemini-3.5-flash-lite,success
+tema,Pengembangan infrastruktur TIK,ICT infrastructure development,gemini-3.5-flash-lite,success
+tema,Pengembangan sistem/platform berbasis Open Source,Development of Open Source-based systems/platforms,gemini-3.5-flash-lite,success
+tema,Teknologi untuk peningkatan konten TIK,Technology for ICT Content Enhancement,gemini-3.5-flash-lite,success
+tema,Teknologi piranti TIK dan pendukung TIK,ICT device technology and ICT support,gemini-3.5-flash-lite,success
+tema,Pengembangan sistem berbasis kecerdasan buatan,Development of Artificial Intelligence-Based Systems,gemini-3.5-flash-lite,success
+tema,Teknologi pendukung daya gerak,Propulsion support technology,gemini-3.5-flash-lite,success
+tema,Teknologi pendukung daya gempur,Strike power supporting technology,gemini-3.5-flash-lite,success
+tema,Teknologi pendukung hankam,Defense and security support technology,gemini-3.5-flash-lite,success
+tema,Penanganan konflik melalui pendekatan sosial budaya,Conflict management through a socio-cultural approach,gemini-3.5-flash-lite,success
+tema,Teknologi pengolahan mineral strategis berbahan baku lokal,Strategic mineral processing technology based on local raw materials,gemini-3.5-flash-lite,success
+tema,Teknologi pengembangan material fungsional,Functional materials development technology,gemini-3.5-flash-lite,success
+tema,Teknologi eksplorasi potensi material baru,Technology for exploring the potential of new materials,gemini-3.5-flash-lite,success
+tema,Teknologi karakterisasi material dan dukungan industri,Material Characterization Technology and Industrial Support,gemini-3.5-flash-lite,success
+tema,"Teknologi kedaulatan daerah 3T (Terdepan, Terluar, Tertinggal)","Technology for the sovereignty of 3T regions (Frontier, Outermost, Disadvantaged)",gemini-3.5-flash-lite,success
+tema,Teknologi konservasi lingkungan maritim,Maritime environmental conservation technology,gemini-3.5-flash-lite,success
+tema,Teknologi penguatan infrastruktur maritim,Maritime infrastructure strengthening technology,gemini-3.5-flash-lite,success
+tema,Pemberdayaan dan peningkatan partisipasi perempuan dan inklusi sosial dalam lingkungan kemaritiman,Empowerment and increased participation of women and social inclusion in the maritime environment,gemini-3.5-flash-lite,success
+tema,Teknologi dan manajemen bencana geologi,Technology and geological disaster management,gemini-3.5-flash-lite,success
+tema,Teknologi dan manajemen bencana hidrometeorologi,Technology and management of hydrometeorological disasters,gemini-3.5-flash-lite,success
+tema,Teknologi dan manajemen bencana kebakaran lahan dan hutan,Technology and management of land and forest fire disasters,gemini-3.5-flash-lite,success
+tema,"Teknologi dan manajemen bencana alam: gempa bumi, tsunami, banjir bandang, tanah longsor, kekeringan (kemarau), gunung meletus","Technology and natural disaster management: earthquakes, tsunamis, flash floods, landslides, droughts, volcanic eruptions",gemini-3.5-flash-lite,success
+tema,"Mitigasi, perubahan iklim dan tata ekosistem","Mitigation, climate change, and ecosystem management",gemini-3.5-flash-lite,success
+tema,Teknologi dan manajemen lingkungan,Technology and environmental management,gemini-3.5-flash-lite,success
+tema,Bencana kegagalan teknologi,Technological failure disaster,gemini-3.5-flash-lite,success
+tema,Bencana sosial,Social disaster,gemini-3.5-flash-lite,success
+tema,Mitigasi berkelanjutan terhadap bencana alam,Sustainable mitigation of natural disasters,gemini-3.5-flash-lite,success
+tema,Pembangunan dan penguatan sosial budaya,Socio-cultural development and strengthening,gemini-3.5-flash-lite,success
+tema,Sustainable mobility,Sustainable mobility,gemini-3.5-flash-lite,success
+tema,Penguatan modal sosial,Strengthening social capital,gemini-3.5-flash-lite,success
+tema,Ekonomi dan sumber daya manusia,Economics and Human Resources,gemini-3.5-flash-lite,success
+tema,Pengarusutamaan gender dalam pembangunan,Gender mainstreaming in development,gemini-3.5-flash-lite,success
+tema,"Seni, identitas, kebudayaan, dan karakter bangsa","Art, identity, culture, and national character",gemini-3.5-flash-lite,success
+tema,Seni,Arts,gemini-3.5-flash-lite,success
+tema,Pendidikan,Education,gemini-3.5-flash-lite,success
+tema,Kearifan lokal,Local wisdom,gemini-3.5-flash-lite,success
+tema,Pariwisata dan ekonomi kreatif,Tourism and Creative Economy,gemini-3.5-flash-lite,success
+topik,Pemanfaatan teknik radiasi untuk pencarian galur mutan unggul.,Utilization of radiation techniques for the screening of superior mutant lines.,gemini-3.5-flash-lite,success
+topik,Pemuliaan tanaman dengan teknologi berbasis bioteknologi.,Plant breeding using biotechnology-based technology.,gemini-3.5-flash-lite,success
+topik,Pemuliaan tanaman teknik konvensional.,Conventional plant breeding techniques,gemini-3.5-flash-lite,success
+topik,Revitalisasi dan peningkatan pengetahuan petani berbasis komunitas dalam pemuliaan tanaman.,Revitalization and Community-Based Enhancement of Farmers' Knowledge in Plant Breeding,gemini-3.5-flash-lite,success
+topik,Pemuliaan ternak dengan teknologi berbasis bioteknologi.,Animal breeding using biotechnology-based technology.,gemini-3.5-flash-lite,success
+topik,Pemuliaan ternak teknik konvensional.,Conventional livestock breeding techniques,gemini-3.5-flash-lite,success
+topik,Revitalisasi dan peningkatan pengetahuan petani berbasis komunitas dalam pemuliaan ternak.,Community-based revitalization and enhancement of farmers' knowledge in livestock breeding.,gemini-3.5-flash-lite,success
+topik,Pemuliaan ikan dengan teknologi berbasis bioteknologi.,Fish breeding using biotechnology-based technology.,gemini-3.5-flash-lite,success
+topik,Pemuliaan ikan teknik konvensional.,Conventional fish breeding techniques,gemini-3.5-flash-lite,success
+topik,Revitalisasi dan peningkatan pengetahuan petani berbasis komunitas dalam pemuliaan ikan.,Community-based revitalization and enhancement of farmers' knowledge in fish breeding.,gemini-3.5-flash-lite,success
+topik,"Pemanfaatan kearifan lokal dalam proses pemuliaan bibit tanaman, ternak, dan ikan.","Utilization of local wisdom in the breeding process of plant, livestock, and fish seeds.",gemini-3.5-flash-lite,success
+topik,Anatomi tumbuhan dari perspektif antropologi budaya.,Plant anatomy from the perspective of cultural anthropology.,gemini-3.5-flash-lite,success
+topik,Modernisasi sistem pertanian dan pemanfaatan lahan.,Modernization of agricultural systems and land utilization.,gemini-3.5-flash-lite,success
+topik,Pertanian lahan sub-optimal basah.,Wet suboptimal land agriculture,gemini-3.5-flash-lite,success
+topik,Optimasi sistem pertanian tropis.,Optimization of tropical agricultural systems,gemini-3.5-flash-lite,success
+topik,Optimasi sistem pertanian tropis pada komunitas perempuan untuk ketahanan pangan keluarga berbasis pengetahuan lokal.,Optimization of tropical agricultural systems in women's communities for family food security based on local knowledge.,gemini-3.5-flash-lite,success
+topik,Penggunaan kearifan lokal dalam memanfaatkan dan melestarikan lahan dalam rangka keberlanjutan.,The Use of Local Wisdom in Utilizing and Conserving Land for Sustainability,gemini-3.5-flash-lite,success
+topik,Transformasi antar generasi pekerja pertanian.,Intergenerational transformation of agricultural workers.,gemini-3.5-flash-lite,success
+topik,Pergeseran pekerjaan pertanian pada perempuan petani.,The shift in agricultural work among women farmers.,gemini-3.5-flash-lite,success
+topik,"Keanekaragaman pangan berbasis sumber daya tanaman lokal melalui peran komunitas, perempuan, dan keluarga.","Food diversity based on local plant resources through the roles of communities, women, and families.",gemini-3.5-flash-lite,success
+topik,Pola pengembangan SDM Pertanian pada masyarakat tradisional/lokal.,Patterns of Agricultural Human Resource Development in Traditional/Local Communities,gemini-3.5-flash-lite,success
+topik,Penguatan agroindustri berbahan baku sumber daya lokal.,Strengthening of local resource-based agro-industries.,gemini-3.5-flash-lite,success
+topik,"Pengelolaan dan konservasi sumber daya lahan, air, dan hayati.","Management and conservation of land, water, and biological resources.",gemini-3.5-flash-lite,success
+topik,Precision agriculture.,Precision agriculture.,gemini-3.5-flash-lite,success
+topik,Rekayasa mesin-mesin pertanian dan pengolahan.,Agricultural and processing machinery engineering,gemini-3.5-flash-lite,success
+topik,Teknologi iradiasi pengawetan hasil pertanian.,Irradiation technology for agricultural product preservation,gemini-3.5-flash-lite,success
+topik,"Diversifikasi dan hilirisasi produk pertanian, perkebunan, peternakan, dan perikanan.","Diversification and downstream processing of agricultural, plantation, livestock, and fishery products.",gemini-3.5-flash-lite,success
+topik,Revitalisasi dan penguatan pengetahuan lokal perempuan petani.,Revitalization and strengthening of women farmers' local knowledge.,gemini-3.5-flash-lite,success
+topik,"Pengelolaan, konservasi sumber daya, dan hilirisasi produk berbasis kearifan lokal","Management, resource conservation, and product downstreaming based on local wisdom",gemini-3.5-flash-lite,success
+topik,"Pendukung kemandirian pangan (padi, jagung, dan kedelai) dan tanaman perkebunan.","Supports for food self-sufficiency (rice, corn, and soybean) and plantation crops.",gemini-3.5-flash-lite,success
+topik,Kemandirian pangan komoditas ruminansia.,Food self-sufficiency in ruminant commodities,gemini-3.5-flash-lite,success
+topik,Kemandirian pangan komoditas perairan.,Food self-sufficiency in aquatic commodities.,gemini-3.5-flash-lite,success
+topik,"Efisiensi rantai nilai hasil pertanian, perkebunan, peternakan.","Value chain efficiency of agricultural, plantation, and livestock products",gemini-3.5-flash-lite,success
+topik,Pengembangan produk pangan berbasis sumber daya tropis.,Development of food products based on tropical resources.,gemini-3.5-flash-lite,success
+topik,Pengembangan produk pangan fungsional.,Development of functional food products.,gemini-3.5-flash-lite,success
+topik,"Pengembangan teknologi untuk deteksi pemalsuan produk pertanian, peternakan, dan perikanan.","Development of technology for the detection of counterfeiting in agricultural, livestock, and fishery products.",gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi untuk pengujian produk halal.,Development of technology for halal product testing.,gemini-3.5-flash-lite,success
+topik,Strategi ketahanan dan kemandirian pangan pada masyarakat tradisional,Food security and self-sufficiency strategies in traditional communities,gemini-3.5-flash-lite,success
+topik,Teknologi pendukung konversi ke bahan bakar gas (BBG).,Supporting technologies for conversion to gaseous fuel (BBG).,gemini-3.5-flash-lite,success
+topik,Dimethyl ether untuk energi rumah tangga dan transportasi.,Dimethyl ether for household energy and transportation.,gemini-3.5-flash-lite,success
+topik,Pengembangan komponen converter kit.,Development of converter kit components.,gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi dan produk biogasoline.,Development of biogasoline technology and products.,gemini-3.5-flash-lite,success
+topik,"Pengembangan dan pemanfaatan bioenergi untuk transportasi, listrik dan industri.","Development and utilization of bioenergy for transportation, electricity, and industry.",gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi dan pemanfaatan fuel cell.,Development of technology and utilization of fuel cells.,gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi pembuatan bio-crude oil.,Development of bio-crude oil production technology.,gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi pembuatan bioetanol generasi.,Development of generation bioethanol manufacturing technology.,gemini-3.5-flash-lite,success
+topik,Pengembangan bahan bakar lokal sebagai substituent bahan bakar fosil.,Development of local fuels as a substitute for fossil fuels.,gemini-3.5-flash-lite,success
+topik,Rancang bangun PLT panas bumi.,Design and construction of geothermal power plants.,gemini-3.5-flash-lite,success
+topik,Rancang bangun PLT mikro hidro darat dan marine.,Design and construction of onshore and marine micro-hydro power plants.,gemini-3.5-flash-lite,success
+topik,"PLT bioenergi (biomass, biogas, biofuel) masif.","Massive bioenergy power plants (biomass, biogas, biofuel).",gemini-3.5-flash-lite,success
+topik,Rancang bangun PLTB (Bayu).,Design and Construction of a Wind Power Plant (PLTB),gemini-3.5-flash-lite,success
+topik,Restorasi lahan dan inisiasi pengembangan energi listrik berbasis sumber daya lokal.,Land restoration and the initiation of local resource-based electrical energy development.,gemini-3.5-flash-lite,success
+topik,Bangunan hemat dan mandiri energi.,Energy-efficient and energy-independent buildings.,gemini-3.5-flash-lite,success
+topik,Sistem smart grid dan manajemen konservasi energi.,Smart grid systems and energy conservation management,gemini-3.5-flash-lite,success
+topik,Teknologi komponen listrik hemat energi.,Energy-efficient electrical component technology,gemini-3.5-flash-lite,success
+topik,Pengembangan sistem microgrid dalam manajemen energi terbarukan.,Development of microgrid systems for renewable energy management,gemini-3.5-flash-lite,success
+topik,Teknologi hybrid dalam pemanfaatan sumber energi terbarukan.,Hybrid technology in the utilization of renewable energy sources.,gemini-3.5-flash-lite,success
+topik,Kearifan lokal dalam arsitektur untuk Pengembangan bangunan hemat energi,Local Wisdom in Architecture for Energy-Efficient Building Development,gemini-3.5-flash-lite,success
+topik,Teknologi pendukung EOR.,Supporting technologies for EOR,gemini-3.5-flash-lite,success
+topik,Penyiapan infrastruktur PLTN.,Preparation of nuclear power plant infrastructure,gemini-3.5-flash-lite,success
+topik,Teknologi pendukung clean coal.,Clean coal supporting technologies,gemini-3.5-flash-lite,success
+topik,Transfer dan adopsi inovasi diversifikasi energi berbasis komunitas berwawasan gender dan berkelanjutan.,"Transfer and adoption of sustainable, gender-responsive, community-based energy diversification innovation.",gemini-3.5-flash-lite,success
+topik,"Model transformasi komunitas mandiri energi terbarukan berbasis pengetahuan lokal, komunitas dan masyarakat lokal.","Transformation Model of Renewable Energy Self-Reliant Communities Based on Local Knowledge, Community, and Local Society",gemini-3.5-flash-lite,success
+topik,Teknologi pengembangan elektrifikasi pedesaan.,Rural electrification development technology,gemini-3.5-flash-lite,success
+topik,Teknologi tepat guna dalam pemanfaatan energi baru dan terbarukan.,Appropriate technology in the utilization of new and renewable energy,gemini-3.5-flash-lite,success
+topik,Pengelolaan energi terbarukan berbasis kearifan lokal masyarakat,Management of Renewable Energy Based on Community Local Wisdom,gemini-3.5-flash-lite,success
+topik,"Penguasaan produksi vaksin utama (hepatitis, dengue).","Mastery of major vaccine production (hepatitis, dengue).",gemini-3.5-flash-lite,success
+topik,Penguasaan sel punca (stem cell).,Mastery of stem cells,gemini-3.5-flash-lite,success
+topik,Penguasaan produk biosimilar dan produk darah.,Mastery of biosimilar and blood products.,gemini-3.5-flash-lite,success
+topik,Pengembangan in vivo diagnostic (IVD) untuk deteksi penyakit infeksi.,Development of *in vivo* diagnostic (IVD) for infectious disease detection.,gemini-3.5-flash-lite,success
+topik,Pengembangan in vivo diagnostic (IVD) untuk deteksi penyakit degeneratif.,Development of *in vivo* diagnostic (IVD) for the detection of degenerative diseases.,gemini-3.5-flash-lite,success
+topik,Pengembangan alat elektromedik.,Development of electromedical devices.,gemini-3.5-flash-lite,success
+topik,Pengembangan fitofarmaka berbasis sumber daya lokal.,Development of phytopharmaceuticals based on local resources.,gemini-3.5-flash-lite,success
+topik,Bahan baku obat kimia.,Chemical drug raw materials,gemini-3.5-flash-lite,success
+topik,"Saintifikasi jamu dan herbal, teknologi produksi pigmen alami.","Scientification of jamu and herbs, natural pigment production technology.",gemini-3.5-flash-lite,success
+topik,Pengembangan obat tradisional berbasis IPTEKS untuk penyakit-penyakit tropis (neglected diseases).,Science- and technology-based development of traditional medicines for tropical diseases (neglected diseases).,gemini-3.5-flash-lite,success
+topik,"Pengembangan teknologi biosimilar, biosintesis, dan biorefinery untuk produksi bahan obat.","Development of biosimilar, biosynthesis, and biorefinery technologies for the production of pharmaceutical ingredients.",gemini-3.5-flash-lite,success
+topik,"Etnomedisin (daun, akar, umbi, batang, buah)","Ethnomedicine (leaves, roots, tubers, stems, fruits)",gemini-3.5-flash-lite,success
+topik,Penguatan pengetahuan perempuan dalam pengembangan fitofarmaka berbasis pengetahuan lokal.,Strengthening women's knowledge in the development of phytopharmaceuticals based on local knowledge.,gemini-3.5-flash-lite,success
+topik,"Pengetahuan lokal untuk penggunaan jamu dan herbal dalam kesehatan masyarakat, yang sensitif gender dan inklusif sosial.","Local knowledge on the use of jamu and herbal medicine in public health, which is gender-sensitive and socially inclusive.",gemini-3.5-flash-lite,success
+topik,Penguatan pengetahuan dan pengembangan kebiasaan masyarakat dalam berperilaku sehat.,Strengthening Knowledge and Developing Community Habits in Healthy Behaviors,gemini-3.5-flash-lite,success
+topik,Kearifan lokal untuk mendukung pola hidup bersih dan sehat.,Local wisdom to support a clean and healthy lifestyle.,gemini-3.5-flash-lite,success
+topik,Kearifan lokal untuk mengatasi wabah penyakit .,Local wisdom for addressing disease outbreaks,gemini-3.5-flash-lite,success
+topik,Kearifan lokal untuk mengatasi Stunting dan Pola Asuh Anak dalam keluarga.,Local Wisdom for Addressing Stunting and Child-Rearing Practices within the Family,gemini-3.5-flash-lite,success
+topik,Kearifan lokal kaitannya dengan pengolahan makanan sehat dan bergizi .,Local wisdom in relation to healthy and nutritious food processing.,gemini-3.5-flash-lite,success
+topik,Identifikasi hambatan budaya dalam tumbuh kembang dan pola asuh anak.,"Identification of cultural barriers in child growth, development, and parenting practices.",gemini-3.5-flash-lite,success
+topik,Kearifan lokal di bidang kesehatan untuk menangani permasalahan kesehatan reproduksi perempuan.,Local wisdom in healthcare for addressing women's reproductive health issues.,gemini-3.5-flash-lite,success
+topik,Pengetahuan perempuan tentang kesehatan reproduksi berbasis kearifan lokal.,Women's Knowledge of Reproductive Health Based on Local Wisdom,gemini-3.5-flash-lite,success
+topik,Manajemen keselamatan.,Safety Management,gemini-3.5-flash-lite,success
+topik,Sarana prasarana pendukung keselamatan.,Safety-supporting facilities and infrastructure,gemini-3.5-flash-lite,success
+topik,"Manajemen transportasi ramah gender, anak, dan kelompok berkebutuhan khusus.","Gender-, child-, and special needs group-friendly transportation management.",gemini-3.5-flash-lite,success
+topik,Kearifan lokal dalam mobilitas masyarakat tradisional,Local wisdom in the mobility of traditional societies,gemini-3.5-flash-lite,success
+topik,Adopsi nilai dan norma masyarakat lokal dalam mengembangkan manajemen keselamatan transportasi,Adoption of local community values and norms in developing transportation safety management,gemini-3.5-flash-lite,success
+topik,Moda jalan dan rel.,Road and rail modes,gemini-3.5-flash-lite,success
+topik,Moda air.,Air fashion,gemini-3.5-flash-lite,success
+topik,Moda udara.,Air transport,gemini-3.5-flash-lite,success
+topik,Penguatan industri transportasi yang ramah lingkungan sosial dan budaya.,"Strengthening of the environmentally, socially, and culturally friendly transportation industry.",gemini-3.5-flash-lite,success
+topik,Sistem cerdas manajemen transportasi.,Intelligent transportation management system,gemini-3.5-flash-lite,success
+topik,Teknologi prasarana transportasi.,Transportation infrastructure technology,gemini-3.5-flash-lite,success
+topik,Sistem konstruksi prasarana transportasi.,Transportation infrastructure construction system.,gemini-3.5-flash-lite,success
+topik,Manajemen keselamatan kerja pelaksanaan konstruksi infrastruktur.,Occupational safety management in infrastructure construction implementation.,gemini-3.5-flash-lite,success
+topik,Manajemen sistem pengendalian dan penjaminan mutu pelaksanaan konstruksi infrastruktur transportasi.,Management of control and quality assurance systems for transportation infrastructure construction implementation.,gemini-3.5-flash-lite,success
+topik,Pelibatan tokoh-tokoh lokal dalam perencanaan pengembangan teknologi infrastruktur sistem transportasi,Involvement of local figures in the planning of transportation system infrastructure technology development,gemini-3.5-flash-lite,success
+topik,Riset dasar pendukung teknologi dan sistem transportasi.,Basic research supporting transportation technology and systems.,gemini-3.5-flash-lite,success
+topik,"Sistem sosial yang mendukung partisipasi perempuan, anak, dan inklusi sosial serta dalam penggunaan sarana dan prasarana transportasi.","Social systems supporting the participation of women, children, and social inclusion, as well as in the use of transportation facilities and infrastructure.",gemini-3.5-flash-lite,success
+topik,Pengetahuan lokal untuk pengembangan kebijakan transportasi,Local Knowledge for Transportation Policy Development,gemini-3.5-flash-lite,success
+topik,Manajemen transportasi perkotaan/urban.,Urban transportation management,gemini-3.5-flash-lite,success
+topik,Manajemen transportasi logistik.,Logistics and Transportation Management,gemini-3.5-flash-lite,success
+topik,Teknologi 5G (broadband).,5G technology (broadband),gemini-3.5-flash-lite,success
+topik,Telekomunikasi berbasis Internet Protocol (IP) dan Internet of Things (IoT).,Internet Protocol (IP)-Based Telecommunications and the Internet of Things (IoT),gemini-3.5-flash-lite,success
+topik,"Network, data and information security.","Network, data and information security.",gemini-3.5-flash-lite,success
+topik,Penyiaran multimedia berbasis digital.,Digital-based multimedia broadcasting,gemini-3.5-flash-lite,success
+topik,IT security.,IT security.,gemini-3.5-flash-lite,success
+topik,Pengembangan jaringan sensor.,Development of sensor networks,gemini-3.5-flash-lite,success
+topik,Teknologi antena dan propagasi gelombang radio.,Antenna technology and radio wave propagation.,gemini-3.5-flash-lite,success
+topik,Pengembangan sistem radio kognitif.,Development of cognitive radio systems.,gemini-3.5-flash-lite,success
+topik,Sistem TIK e-Government.,e-Government ICT System,gemini-3.5-flash-lite,success
+topik,Sistem TIK e-Business.,e-Business ICT System,gemini-3.5-flash-lite,success
+topik,Framework/platform penunjang industri kreatif dan kontrol.,Framework/platform supporting the creative industry and control.,gemini-3.5-flash-lite,success
+topik,Sistem informasi berbasis teknologi pendukung industri mikro berwawasan gender dan berkelanjutan.,Technology-based information system supporting gender-responsive and sustainable micro-industries.,gemini-3.5-flash-lite,success
+topik,Sistem informasi berbasis kearifan lokal,Local wisdom-based information system,gemini-3.5-flash-lite,success
+topik,Teknologi dan konten untuk data informasi geospasial dan inderaja.,Technology and content for geospatial information data and remote sensing.,gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi big data.,Development of Big Data Technology,gemini-3.5-flash-lite,success
+topik,Teknologi untuk data informasi berbagai bentuk kearifan lokal di Indonesia,Technology for Data and Information on Various Forms of Local Wisdom in Indonesia,gemini-3.5-flash-lite,success
+topik,Piranti TIK untuk sistem jaringan.,ICT devices for network systems.,gemini-3.5-flash-lite,success
+topik,Piranti TIK untuk smart city.,ICT devices for smart cities.,gemini-3.5-flash-lite,success
+topik,Piranti TIK untuk customer premises equipment (CPE).,ICT devices for customer premises equipment (CPE).,gemini-3.5-flash-lite,success
+topik,Kebijakan dan sosial humaniora pendukung TIK.,Policy and social sciences and humanities supporting ICT.,gemini-3.5-flash-lite,success
+topik,"Teknologi piranti pendukung partisipasi perempuan, anak, kelompok berkebutuhan khusus, serta keamanan penggunaan informasi berbasis TIK.","Supporting device technology for the participation of women, children, and special needs groups, as well as the security of ICT-based information usage.",gemini-3.5-flash-lite,success
+topik,Piranti TIK untuk pelestarian kearifan lokal,ICT Tools for the Preservation of Local Wisdom,gemini-3.5-flash-lite,success
+topik,Pengembangan aplikasi sistem cerdas.,Development of intelligent system applications,gemini-3.5-flash-lite,success
+topik,Teknologi robot vision.,Robot vision technology,gemini-3.5-flash-lite,success
+topik,Pengembangan produk alat angkut matra darat.,Development of land-domain transportation equipment products.,gemini-3.5-flash-lite,success
+topik,Pengembangan produk alat angkut matra laut.,Development of maritime transport equipment products,gemini-3.5-flash-lite,success
+topik,Pengembangan produk alat angkut matra udara.,Development of air domain transport vehicle products.,gemini-3.5-flash-lite,success
+topik,"Adopsi sistem pengetahuan dan teknologi lokal dalam mengembangkan produk alat angkut matra darat, laut, dan udara.","Adoption of local knowledge and technology systems in developing land, sea, and air transportation equipment products.",gemini-3.5-flash-lite,success
+topik,"Sistem teknologi lokal dalam mengembangkan produk alat angkut matra darat, laut, dan udara yang ramah perempuan, anak, dan kelompok rentan.","Local technology systems in developing land, sea, and air transport equipment products that are friendly to women, children, and vulnerable groups.",gemini-3.5-flash-lite,success
+topik,Pengembangan produk roket.,Development of rocket products.,gemini-3.5-flash-lite,success
+topik,Pengembangan produk handak.,Development of explosive products,gemini-3.5-flash-lite,success
+topik,Pengembangan produk sistem persenjataan.,Development of weapon system products.,gemini-3.5-flash-lite,success
+topik,"Pengembangan produk Komando, Kendali, Komunikasi, Komputasi, Integrasi, Pengamatan, dan Pengintaian (K4IPP), terutama radar, alat komunikasi dan satelit.","Development of Command, Control, Communications, Computing, Integration, Observation, and Reconnaissance (K4IPP) products, particularly radar, communication equipment, and satellites.",gemini-3.5-flash-lite,success
+topik,Pengembangan produk material.,Material product development,gemini-3.5-flash-lite,success
+topik,Pengembangan sumber daya pertahanan.,Defense resource development,gemini-3.5-flash-lite,success
+topik,Pengembangan sistem sosial pendukung pertahanan dan keamanan berbasis budaya lokal yang berwawasan gender dan inklusi sosial.,Development of a local culture-based social support system for defense and security with a gender perspective and social inclusion.,gemini-3.5-flash-lite,success
+topik,Sistem hankam berbasis sistem pengetahuan dan teknologi lokal.,Defense and security system based on local knowledge and technology systems.,gemini-3.5-flash-lite,success
+topik,Identifikasi nilai-nilai kearifan lokal dalam penanganan konflik.,Identification of local wisdom values in conflict management.,gemini-3.5-flash-lite,success
+topik,Adopsi nilai-nilai kearifan lokal untuk menangani konflik.,Adoption of local wisdom values to address conflict.,gemini-3.5-flash-lite,success
+topik,Ekstraksi dan rancang bangun pabrik logam tanah jarang.,Extraction and design and construction of rare earth metal plants.,gemini-3.5-flash-lite,success
+topik,Pengembangan sel surya berbasis non silicon.,Development of non-silicon-based solar cells.,gemini-3.5-flash-lite,success
+topik,Pengolahan bijih mineral strategis lokal.,Processing of Local Strategic Mineral Ores,gemini-3.5-flash-lite,success
+topik,Produksi polimer untuk aplikasi separasi di industri.,Production of polymers for industrial separation applications,gemini-3.5-flash-lite,success
+topik,Material pendukung biosensor dan kemosensor.,Support materials for biosensors and chemosensors,gemini-3.5-flash-lite,success
+topik,Pengembangan membran.,Membrane development.,gemini-3.5-flash-lite,success
+topik,Pengembangan katalisator dan biokatalisator (enzim) untuk aplikasi di industri.,Development of catalysts and biocatalysts (enzymes) for industrial applications.,gemini-3.5-flash-lite,success
+topik,Inovasi teknologi material bahan bangunan lokal,Technological innovation of local building materials,gemini-3.5-flash-lite,success
+topik,Teknologi ekstraksi aspal dari batuan alami (aspal batu Buton).,Asphalt extraction technology from natural rock (Buton rock asphalt).,gemini-3.5-flash-lite,success
+topik,Pengembangan material geopolimer.,Development of geopolymer materials.,gemini-3.5-flash-lite,success
+topik,Desain dan eksplorasi material pigmen absorber.,Design and exploration of absorber pigment materials.,gemini-3.5-flash-lite,success
+topik,Pendukung transformasi material sampah dan pengolahan limbah.,Enablers of waste material transformation and waste processing.,gemini-3.5-flash-lite,success
+topik,Pendukung material struktur.,Structural material supports.,gemini-3.5-flash-lite,success
+topik,Karakterisasi material berbasis laser dan optik.,Laser- and optical-based material characterization,gemini-3.5-flash-lite,success
+topik,Karakterisasi material biokompatibel.,Characterization of biocompatible materials.,gemini-3.5-flash-lite,success
+topik,Kemandirian bahan baku magnet kuat.,Self-reliance in raw materials for strong magnets.,gemini-3.5-flash-lite,success
+topik,Pengembangan material paduan.,Development of alloy materials.,gemini-3.5-flash-lite,success
+topik,Ketahanan sosial dan penguatan ekonomi pesisir.,Social resilience and coastal economic strengthening.,gemini-3.5-flash-lite,success
+topik,Kedaulatan pangan masyarakat pesisir dan pulau terpencil.,Food sovereignty of coastal communities and remote islands.,gemini-3.5-flash-lite,success
+topik,Pengelolaan pesisir perbatasan dari aspek social security dan prosperity.,Border coastal management from the aspects of social security and prosperity.,gemini-3.5-flash-lite,success
+topik,"Diversifikasi, dan pelestarian sumber daya kelautan.",Diversification and conservation of marine resources.,gemini-3.5-flash-lite,success
+topik,Eksplorasi dan pemanfaatan sumber daya pesisir dan laut.,Exploration and utilization of coastal and marine resources.,gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi dan manajemen pulau- pulau kecil dan pesisir.,Development of technology and management for small islands and coastal areas.,gemini-3.5-flash-lite,success
+topik,Pengembangan industri pariwisata bahari.,Development of the marine tourism industry,gemini-3.5-flash-lite,success
+topik,Pengembangan industri pariwisata bahari di daerah 3T berbasis kearifan lokal.,Development of the Marine Tourism Industry in 3T Regions Based on Local Wisdom,gemini-3.5-flash-lite,success
+topik,Sistem pengetahuan dan teknologi lokal dalam pelestarian sumber daya laut dan pesisir.,Local knowledge and technology systems in the conservation of marine and coastal resources.,gemini-3.5-flash-lite,success
+topik,Konservasi dan rehabilitasi ekosistem pesisir dan laut.,Conservation and rehabilitation of coastal and marine ecosystems.,gemini-3.5-flash-lite,success
+topik,Zonasi ekosistem dan pendukung kawasan konservasi laut.,Ecosystem zoning and support for marine conservation areas.,gemini-3.5-flash-lite,success
+topik,Teknologi konservasi dan rehabilitasi ekosistem pesisir dan laut berbasis kearifan lokal,Local wisdom-based conservation and rehabilitation technology for coastal and marine ecosystems,gemini-3.5-flash-lite,success
+topik,Eksplorasi nilai-nilai kearifan lokal dalam pengelolaan dan pemanfaatan sumber daya laut dan pesisir.,Exploration of local wisdom values in the management and utilization of marine and coastal resources.,gemini-3.5-flash-lite,success
+topik,Kesehatan dan jasa ekosistem pesisir dan laut.,Coastal and marine ecosystem health and services,gemini-3.5-flash-lite,success
+topik,Penguasaan teknologi survei SDE/SDA laut dalam,Mastery of deep-sea SDE/SDA survey technology,gemini-3.5-flash-lite,success
+topik,"Pengembangan teknologi wahana pesisir, lepas pantai, dan laut dalam.","Development of coastal, offshore, and deep-sea vehicle technology.",gemini-3.5-flash-lite,success
+topik,"Penguasaan teknologi komunikasi, navigasi, security, dan supervise.","Mastery of communication, navigation, security, and supervision technology.",gemini-3.5-flash-lite,success
+topik,Pengembangan teknologi infrastruktur pantai dan lepas pantai.,Development of coastal and offshore infrastructure technology.,gemini-3.5-flash-lite,success
+topik,"Integrasi kearifan lokal dalam pengembangan teknologi infrastruktur, komunikasi, dan wahana maritim.","Integration of local wisdom in the development of infrastructure, communication, and maritime platform technology.",gemini-3.5-flash-lite,success
+topik,"Revitalisasi kearifan lokal untuk ketahanan, keluarga dan pelestarian sumber daya kelautan.","Revitalization of local wisdom for resilience, family, and marine resource conservation.",gemini-3.5-flash-lite,success
+topik,"Partisipasi perempuan, kelompok minoritas, dan keluarga untuk ketahanan, dan diversifikasi produk pengolahan sumber daya kelautan.","Participation of women, minority groups, and families for resilience and diversification of marine resource processing products.",gemini-3.5-flash-lite,success
+topik,"Partisipasi perempuan, dan inklusi sosial dalam penerimaan dan pemanfaatan pariwisata bahari.",Women's participation and social inclusion in the acceptance and utilization of marine tourism.,gemini-3.5-flash-lite,success
+topik,Integrasi konservasi lingkungan maritim dalam kurikulum pendidikan yang berwawasan gender dan inklusi sosial.,Integration of maritime environmental conservation into gender-responsive and socially inclusive education curricula.,gemini-3.5-flash-lite,success
+topik,"Partisipasi perempuan dalam pengembangan, pemeliharaan, dan penguatan infrastruktur pantai dan lepas pantai.","Women's participation in the development, maintenance, and strengthening of coastal and offshore infrastructure.",gemini-3.5-flash-lite,success
+topik,Mitigasi pengurangan risiko bencana geologi.,Mitigation of geological disaster risk reduction,gemini-3.5-flash-lite,success
+topik,Pencegahan dan kesiapsiagaan tanggap darurat geologi.,Prevention and preparedness for geological emergency response.,gemini-3.5-flash-lite,success
+topik,Rehabilitasi dan rekonstruksi geologi.,Geological rehabilitation and reconstruction.,gemini-3.5-flash-lite,success
+topik,Regulasi dan budaya sadar bencana geologi.,Regulation and Geological Disaster Awareness Culture,gemini-3.5-flash-lite,success
+topik,Bahaya dan kerentanan geologi.,Geological hazards and vulnerability.,gemini-3.5-flash-lite,success
+topik,Teknologi dan aplikasi digital dalam manajemen bencana geologi.,Technology and digital applications in geological disaster management.,gemini-3.5-flash-lite,success
+topik,Eksplorasi dan adopsi kearifan lokal sebagai peringatan dini bencana geologi.,Exploration and adoption of local wisdom as an early warning for geological disasters.,gemini-3.5-flash-lite,success
+topik,Mitigasi pengurangan risiko bencana hidrometeorologi.,Mitigation and reduction of hydrometeorological disaster risk,gemini-3.5-flash-lite,success
+topik,"Pencegahan dan kesiapsiagaan, tanggap darurat hidrometeorologi.","Prevention and preparedness, hydrometeorological emergency response.",gemini-3.5-flash-lite,success
+topik,Rehabilitasi dan rekonstruksi hidrometeorologi.,Hydrometeorological rehabilitation and reconstruction.,gemini-3.5-flash-lite,success
+topik,Regulasi dan budaya sadar bencana hidrometeorologi.,Regulations and culture of hydrometeorological disaster awareness.,gemini-3.5-flash-lite,success
+topik,Bahaya dan kerentanan bencana hidrometeorologi.,Hazards and vulnerability of hydrometeorological disasters,gemini-3.5-flash-lite,success
+topik,Teknologi dan aplikasi digital dalam manajemen bencana hidrometeorologi.,Technology and digital applications in hydrometeorological disaster management.,gemini-3.5-flash-lite,success
+topik,Eksplorasi dan adopsi kearifan lokal sebagai peringatan dini bencana hidrometeorologi,Exploration and adoption of local wisdom as early warning for hydrometeorological disasters,gemini-3.5-flash-lite,success
+topik,Mitigasi pengurangan risiko bencana kebakaran lahan dan hutan.,Mitigation of land and forest fire disaster risk reduction.,gemini-3.5-flash-lite,success
+topik,Pencegahan dan kesiapsiagaan tanggap darurat kebakaran lahan dan hutan.,Prevention and emergency response preparedness for forest and land fires.,gemini-3.5-flash-lite,success
+topik,Rehabilitasi dan rekonstruksi kebakaran lahan dan hutan.,Rehabilitation and reconstruction of land and forest fires.,gemini-3.5-flash-lite,success
+topik,Regulasi dan budaya sadar bencana kebakaran lahan dan hutan.,Regulation and Disaster Awareness Culture of Land and Forest Fires,gemini-3.5-flash-lite,success
+topik,"Revitalisasi nilai budaya lokal dan partisipasi perempuan untuk pencegahan bencana kebakaran hutan, padang penggembalaan, dan lahan produktif.","Revitalization of local cultural values and women's participation for the prevention of forest, rangeland, and productive land fire disasters.",gemini-3.5-flash-lite,success
+topik,Bahaya dan kerentanan bencana kebakaran lahan dan hutan.,Hazard and vulnerability of land and forest fires.,gemini-3.5-flash-lite,success
+topik,Eksplorasi dan adopsi nilai kearifan lokal dalam pengelolaan lahan dan hutan untuk mencegah bencana kebakaran,Exploration and Adoption of Local Wisdom Values in Land and Forest Management to Prevent Fire Disasters,gemini-3.5-flash-lite,success
+topik,Pemberdayaan mitigasi berbasiskan komunitas.,Community-based mitigation empowerment,gemini-3.5-flash-lite,success
+topik,Teknologi peringatan dini bencana alam.,Natural disaster early warning technology.,gemini-3.5-flash-lite,success
+topik,"Recovery kehidupan sosial, ekonomi, dan budaya masyarakat pasca bencana.","Post-disaster recovery of the social, economic, and cultural life of the community.",gemini-3.5-flash-lite,success
+topik,Pengembangan model dan sistem informasi mitigasi bencana.,Development of disaster mitigation models and information systems.,gemini-3.5-flash-lite,success
+topik,Pemetaan bencana sebagai informasi tata ruang wilayah dan desain bangunan.,Disaster mapping as information for regional spatial planning and building design.,gemini-3.5-flash-lite,success
+topik,Eksplorasi dan adopsi kearifan lokal sebagai peringatan dini bencana alam.,Exploration and adoption of local wisdom as an early warning for natural disasters.,gemini-3.5-flash-lite,success
+topik,Mitigasi dampak perubahan iklim.,Mitigation of climate change impacts.,gemini-3.5-flash-lite,success
+topik,Perubahan tutupan lahan dan daya dukung lahan.,Land cover change and land carrying capacity.,gemini-3.5-flash-lite,success
+topik,Kontribusi dan peran hutan dalam perubahan iklim.,Contribution and role of forests in climate change,gemini-3.5-flash-lite,success
+topik,Proses pengelolaan lingkungan yang diakibatkan perubahan tutupan lahan dan perubahan iklim.,Environmental management processes resulting from land cover change and climate change.,gemini-3.5-flash-lite,success
+topik,Eksplorasi dan adopsi kearifan lokal dalam mengatasi perubahan iklim dan mengelola hutan.,Exploration and adoption of local wisdom in addressing climate change and managing forests.,gemini-3.5-flash-lite,success
+topik,Kajian pemetaan kesehatan lingkungan.,Environmental health mapping study.,gemini-3.5-flash-lite,success
+topik,Rehabilitasi ekosistem.,Ecosystem rehabilitation.,gemini-3.5-flash-lite,success
+topik,Eksplorasi ramah lingkungan.,Environmentally friendly exploration.,gemini-3.5-flash-lite,success
+topik,Regulasi dan budaya.,Regulation and culture.,gemini-3.5-flash-lite,success
+topik,Teknologi dan aplikasi digital dalam manajemen bencana kebakaran lahan dan hutan.,Technology and digital applications in land and forest fire disaster management.,gemini-3.5-flash-lite,success
+topik,"Bahaya, kerentanan, risiko dan manajemen bencana biologi (termasuk persebaran penyakit, ledakan serangga, ledakan populasi burung, ikan dll.).","Hazards, vulnerability, risk, and biological disaster management (including disease spread, insect outbreaks, bird and fish population explosions, etc.).",gemini-3.5-flash-lite,success
+topik,Bioteknologi lingkungan.,Environmental biotechnology.,gemini-3.5-flash-lite,success
+topik,Bioremediasi lingkungan.,Environmental bioremediation,gemini-3.5-flash-lite,success
+topik,Manajemen limbah berbahaya dan beracun.,Hazardous and toxic waste management.,gemini-3.5-flash-lite,success
+topik,Adaptasi lingkungan terhadap perubahan iklim dan/atau pencemaran.,Environmental adaptation to climate change and/or pollution.,gemini-3.5-flash-lite,success
+topik,Analisis resiko lingkungan.,Environmental risk analysis,gemini-3.5-flash-lite,success
+topik,Konservasi sumber daya alam.,Conservation of natural resources.,gemini-3.5-flash-lite,success
+topik,Valuasi sumber daya alam.,Natural resource valuation,gemini-3.5-flash-lite,success
+topik,Restorasi kerusakan lingkungan.,Restoration of environmental damage,gemini-3.5-flash-lite,success
+topik,"Teknologi pengolahan limbah padat, cair dan gas.","Solid, liquid, and gaseous waste treatment technology.",gemini-3.5-flash-lite,success
+topik,Sistem pengetahuan dan teknologi lokal dalam mengelola sumber daya alam untuk mencegah kerusakan lingkungan.,Local knowledge and technology systems in managing natural resources to prevent environmental degradation.,gemini-3.5-flash-lite,success
+topik,Pengembangan kebijakan atau peraturan tentang kegiatan produksi dan konsumsi yang pro lingkungan.,Development of policies or regulations concerning pro-environmental production and consumption activities.,gemini-3.5-flash-lite,success
+topik,"Bahaya, kerentanan dan risiko kegagalan teknologi","Hazards, vulnerability, and risks of technological failure",gemini-3.5-flash-lite,success
+topik,"Manajemen bencana kegagalan teknologi (termasuk nuklir, konstruksi modern, dll.).","Management of technological failure disasters (including nuclear, modern construction, etc.).",gemini-3.5-flash-lite,success
+topik,"Bahaya, kerentanan dan risiko bencana sosial (termasuk kerusakan sosial).","Hazard, vulnerability, and risk of social disasters (including social damage).",gemini-3.5-flash-lite,success
+topik,Manajemen bencana sosial.,Social disaster management,gemini-3.5-flash-lite,success
+topik,Kearifan lokal untuk mencegah dan mengatasi bencana sosial.,Local wisdom for preventing and addressing social disasters.,gemini-3.5-flash-lite,success
+topik,Wilayah dengan kerentanan tinggi terhadap bencana alam.,Regions with high vulnerability to natural disasters.,gemini-3.5-flash-lite,success
+topik,Penilaian cerdas terhadap fasilitas umum yang/telah terbangun (smart assessment on existing public facilities).,Smart assessment of existing public facilities,gemini-3.5-flash-lite,success
+topik,Kesiapsiagaan masyarakat menghadapi bencana alam.,Community preparedness for natural disasters.,gemini-3.5-flash-lite,success
+topik,Bencana dan kearifan lokal.,Disasters and local wisdom,gemini-3.5-flash-lite,success
+topik,Mitigasi bencana alam berbasis kearifan lokal.,Local wisdom-based natural disaster mitigation,gemini-3.5-flash-lite,success
+topik,Indigenous studies,Indigenous studies,gemini-3.5-flash-lite,success
+topik,Global village,Global village,gemini-3.5-flash-lite,success
+topik,"Identitas, mobilitas, diversity, dan multikulturalism","Identity, mobility, diversity, and multiculturalism",gemini-3.5-flash-lite,success
+topik,"Budaya dalam upaya mencegah dan menangani akibat dari kekerasan, radikalisme, kekerasan berbasis gender, anak, etnisitas, agama, dan identitas lainnya, serta dalam upaya mengembangkan kesejahteraan dan keunggulan prestasi.","Culture in efforts to prevent and address the consequences of violence, radicalism, gender-based violence, children, ethnicity, religion, and other identities, as well as in efforts to develop well-being and achievement excellence.",gemini-3.5-flash-lite,success
+topik,Soft power diplomacy.,Soft power diplomacy.,gemini-3.5-flash-lite,success
+topik,Komunikasi publik di era revolusi teknologi informasi dan komunikasi.,Public communication in the era of the information and communication technology revolution.,gemini-3.5-flash-lite,success
+topik,Tata kelola dan pemerintahan.,Governance and government.,gemini-3.5-flash-lite,success
+topik,"Demokrasi, politik, dan pemilihan umum.","Democracy, politics, and general elections.",gemini-3.5-flash-lite,success
+topik,Hubungan internasional.,International relations.,gemini-3.5-flash-lite,success
+topik,Corporate Social Responsibility (CSR),Corporate Social Responsibility (CSR),gemini-3.5-flash-lite,success
+topik,Perempuan dalam penguatan sistem sosial- budaya untuk pembangunan inklusi dan berkelanjutan.,Women in strengthening the socio-cultural system for inclusive and sustainable development.,gemini-3.5-flash-lite,success
+topik,Urban planning,Urban planning,gemini-3.5-flash-lite,success
+topik,Urban transportation,Urban transportation,gemini-3.5-flash-lite,success
+topik,Mobilitas berbasis pengetahuan lokal dan pekerja keluarga untuk industri.,Local knowledge-based mobility and family workers for industry.,gemini-3.5-flash-lite,success
+topik,"Mobilitas orang, nilai, dan barang serta implikasinya pada transformasi nilai budaya dan perilaku konsumtif dalam era global.","The mobility of people, values, and goods and its implications for the transformation of cultural values and consumptive behavior in the global era.",gemini-3.5-flash-lite,success
+topik,Mobilitas pada masyarakat lokal dan strategi memelihara lingkungan asal dan tujuan.,Mobility among local communities and strategies for maintaining the origin and destination environments.,gemini-3.5-flash-lite,success
+topik,Mobilitas pada perempuan dan kelompok rentan sebagai resiliensi dalam sistem dan struktur masyarakat dalam era global.,Mobility of women and vulnerable groups as resilience within social systems and structures in the global era.,gemini-3.5-flash-lite,success
+topik,Reforma agraria.,Agrarian reform,gemini-3.5-flash-lite,success
+topik,Pengentasan kemiskinan dan kemandirian pangan.,Poverty alleviation and food self-sufficiency.,gemini-3.5-flash-lite,success
+topik,Rekayasa sosial dan pengembangan pedesaan.,Social engineering and rural development.,gemini-3.5-flash-lite,success
+topik,"Modal sosial budaya untuk pencegahan dan penanganan akibat dari kekerasan perempuan dan anak, ketahanan keluarga, dan komunitas minoritas.","Socio-cultural capital for the prevention and response to the impacts of violence against women and children, family resilience, and minority communities.",gemini-3.5-flash-lite,success
+topik,Menggali kearifan lokal sebagai modal sosial bagi ketahanan bangsa.,Exploring local wisdom as social capital for national resilience.,gemini-3.5-flash-lite,success
+topik,"Modal sosial perempuan dalam ketahanan keluarga, komunitas, dan masyarakat yang berwawasan keadilan gender, perlindungan anak, inklusi sosial, dan berkelanjutan.","Women's social capital in family, community, and societal resilience with a perspective on gender justice, child protection, social inclusion, and sustainability.",gemini-3.5-flash-lite,success
+topik,"Kewirausahaan, koperasi, dan UMKM.","Entrepreneurship, cooperatives, and MSMEs.",gemini-3.5-flash-lite,success
+topik,"Perempuan dalam wirausaha, koperasi, dan UMKM berbasis pengetahuan khas perempuan.","Women in entrepreneurship, cooperatives, and women-specific knowledge-based MSMEs.",gemini-3.5-flash-lite,success
+topik,Seni-budaya pendukung pariwisata.,Arts and Culture Supporting Tourism,gemini-3.5-flash-lite,success
+topik,"Grand design kekayaan intelektual lokal, peninggalan sejarah, dan pelestariannya dalam mendukung karakter bangsa dan pariwisata yang berkesinambungan.","Grand design of local intellectual property, historical heritage, and its preservation in supporting national character and sustainable tourism.",gemini-3.5-flash-lite,success
+topik,Sumber daya manusia dalam lingkup organisasi industri.,Human resources within the scope of industrial organizations.,gemini-3.5-flash-lite,success
+topik,"Perempuan sebagai kekuatan sumber daya manusia dalam pembangunan ekonomi yang berorientasi pada keadilan gender, inklusi sosial, & berkelanjutan.","Women as a human resource force in economic development oriented toward gender equality, social inclusion, and sustainability.",gemini-3.5-flash-lite,success
+topik,"Penguatan kapasitas sumber daya manusia yang yang berorientasi pada keadilan gender, inklusi sosial, dan berkelanjutan.","Strengthening human resource capacity oriented toward gender equality, social inclusion, and sustainability.",gemini-3.5-flash-lite,success
+topik,Patriarki dan dominasi sosial dalam pembangunan.,Patriarchy and social dominance in development.,gemini-3.5-flash-lite,success
+topik,"Grand design pengetahuan lokal dan berbasis pengetahuan lokal perempuan, laki-laki, anak, komunitas minoritas, komunitas berkebutuhan khusus untuk penciptaan daya saing bangsa.","Grand design of local knowledge and local-knowledge-based approaches of women, men, children, minority communities, and special needs communities for the creation of national competitiveness.",gemini-3.5-flash-lite,success
+topik,"Pemetaan, revitalisasi, dan transformasi pengetahuan dan keterampilan berbasis pengetahuan lokal untuk peningkatan daya saing ekonomi bangsa berwawasan gender, inklusi sosial, dan berkelanjutan.","Mapping, revitalization, and transformation of knowledge and skills based on local knowledge to enhance national economic competitiveness with a gender-responsive, socially inclusive, and sustainable approach.",gemini-3.5-flash-lite,success
+topik,"Pembangunan sistem sosial yang mendorong peningkatan, pendistribusian, dan penciptaan sumber daya manusia yang kreatif menghadapi pembangunan berkelanjutan.","Development of a social system that promotes the enhancement, distribution, and creation of creative human resources facing sustainable development.",gemini-3.5-flash-lite,success
+topik,"Pendidikan berkarakter dan berdaya saing berwawasan keadilan gender, anak, inklusi sosial yang berkelanjutan.","Character-based and competitive education with a sustainable perspective on gender justice, children, and social inclusion.",gemini-3.5-flash-lite,success
+topik,Eksplorasi kearifan lokal tentang peran perempuan dalam keluarga dan masyarakat.,Exploration of local wisdom concerning the role of women in the family and society.,gemini-3.5-flash-lite,success
+topik,"Rekayasa sosial dan tata kelola dalam pembangunan yang adil gender, inklusi sosial, dan berkelanjutan.","Social engineering and governance in gender-equitable, socially inclusive, and sustainable development.",gemini-3.5-flash-lite,success
+topik,Kepemimpinan dan transformasi dalam tata kelola pengarusutamaan gender dalam pembangunan berkelanjutan.,Leadership and transformation in gender mainstreaming governance for sustainable development.,gemini-3.5-flash-lite,success
+topik,Seni tradisi dan pewarisan.,Traditional arts and transmission.,gemini-3.5-flash-lite,success
+topik,Seni ritual.,Ritual art.,gemini-3.5-flash-lite,success
+topik,Konservasi seni.,Art conservation,gemini-3.5-flash-lite,success
+topik,Revitalisasi seni.,Revitalization of art.,gemini-3.5-flash-lite,success
+topik,Seni dan daya saing bangsa.,The arts and national competitiveness.,gemini-3.5-flash-lite,success
+topik,Seni dan kesetaraan gender.,Art and gender equality.,gemini-3.5-flash-lite,success
+topik,Seni dan ideologi bangsa.,Art and National Ideology,gemini-3.5-flash-lite,success
+topik,Digital ekonomi/smart ekonomi/ekonomi kreatif.,Digital economy / smart economy / creative economy,gemini-3.5-flash-lite,success
+topik,Diaspora dan tenaga kerja migran internasional Indonesia.,Indonesian diaspora and international migrant workers.,gemini-3.5-flash-lite,success
+topik,Pembudayaan nilai-nilai karakter utama.,The cultivation of core character values.,gemini-3.5-flash-lite,success
+topik,Peningkatan kualitas guru dalam penguatan pendidikan karakter.,Enhancing Teacher Quality in Strengthening Character Education,gemini-3.5-flash-lite,success
+topik,Integrasi karakter bangsa dalam proses pembelajaran.,Integration of national character into the learning process.,gemini-3.5-flash-lite,success
+topik,Jejaring kemitraan lembaga penyelenggara pendidikan.,Partnership network of educational institutions.,gemini-3.5-flash-lite,success
+topik,Pembentukan identitas melalui eksplorasi sejarah lokal di perbatasan.,Identity formation through the exploration of local history at the border.,gemini-3.5-flash-lite,success
+topik,Eksplorasi dan difusi teknologi seni.,Exploration and diffusion of art technology.,gemini-3.5-flash-lite,success
+topik,Seni dan lingkungan.,Art and the Environment,gemini-3.5-flash-lite,success
+topik,Seni dan pendidikan.,Art and Education,gemini-3.5-flash-lite,success
+topik,Seni dan kehidupan masyarakat.,Art and Societal Life,gemini-3.5-flash-lite,success
+topik,Seni dan pengembangan ekonomi.,Art and economic development,gemini-3.5-flash-lite,success
+topik,Teknologi dan media seni.,Technology and Art Media,gemini-3.5-flash-lite,success
+topik,Pengembangan seni berbasis kearifan lokal.,Development of art based on local wisdom.,gemini-3.5-flash-lite,success
+topik,Teknologi pendidikan dan pembelajaran.,Educational technology and learning,gemini-3.5-flash-lite,success
+topik,Manajemen pendidikan.,Educational management.,gemini-3.5-flash-lite,success
+topik,Sumber daya pendidikan (tenaga pendidik dan kependidikan).,Educational resources (educators and education personnel).,gemini-3.5-flash-lite,success
+topik,Kesetaraan gender dan inklusi sosial dalam pendidikan.,Gender equality and social inclusion in education.,gemini-3.5-flash-lite,success
+topik,Hasil pendidikan dan pembentukan karakter bangsa.,Educational outcomes and the formation of national character.,gemini-3.5-flash-lite,success
+topik,Internalisasi nilai-nilai kearifan lokal dalam pembelajaran.,Internalization of local wisdom values in learning.,gemini-3.5-flash-lite,success
+topik,Pengembangan manajemen sekolah berbasis kearifan lokal.,Development of Local Wisdom-Based School Management,gemini-3.5-flash-lite,success
+topik,Kurikulum pendidikan karakter berbasis kearifan lokal.,Local wisdom-based character education curriculum.,gemini-3.5-flash-lite,success
+topik,Eksplorasi kearifan lokal di Nusantara.,Exploration of local wisdom in Nusantara.,gemini-3.5-flash-lite,success
+topik,Strategi pelestarian kearifan lokal.,Strategies for local wisdom preservation,gemini-3.5-flash-lite,success
+topik,Eksplorasi sistem pemerintahan lokal sebagai dasar pengembangan tata kelola pemerintahan modern.,Exploration of local government systems as the basis for the development of modern governance.,gemini-3.5-flash-lite,success
+topik,Nilai-nilai demokrasi berbasis kearifan lokal.,Democratic Values Based on Local Wisdom,gemini-3.5-flash-lite,success
+topik,"Rekayasa sosial dan tata kelola kearifan lokal dalam ketahanan dan daya saing bangsa yang adil gender, inklusi sosial, dan keberlanjutan","Social engineering and governance of local wisdom in gender-equitable, socially inclusive, and sustainable national resilience and competitiveness",gemini-3.5-flash-lite,success
+topik,"Kearifan lokal, karya kreatif dan daya saing bangsa daya saing bangsa yang adil gender, inklusi sosial, dan keberlanjutan.","Local wisdom, creative works, and national competitiveness that are gender-equitable, socially inclusive, and sustainable.",gemini-3.5-flash-lite,success
+topik,"Perempuan, kearifan lokal, dan karya kreatif dan daya saing bangsa daya saing bangsa yang adil gender, inklusi sosial, dan keberlanjutan.","Women, local wisdom, creative works, and national competitiveness that are gender-equitable, socially inclusive, and sustainable.",gemini-3.5-flash-lite,success
+topik,Pengembangan pariwisata dan ekonomi kreatif berbasis kearifan lokal.,Development of local wisdom-based tourism and creative economy.,gemini-3.5-flash-lite,success
+topik,Pengembangan ekowisata berbasis kearifan lokal.,Development of Ecotourism Based on Local Wisdom,gemini-3.5-flash-lite,success
+topik,Pengembangan pariwisata berkelanjutan.,Sustainable tourism development.,gemini-3.5-flash-lite,success
+topik,Pariwisata virtual: kesiapan teknologi dan masa depan.,Virtual tourism: technology readiness and the future.,gemini-3.5-flash-lite,success
+topik,Pengembangan pariwisata kreatif.,Creative tourism development,gemini-3.5-flash-lite,success
+topik,Ekonomi kreatif dalam mendukung pembangunan berkelanjutan.,Creative Economy in Supporting Sustainable Development,gemini-3.5-flash-lite,success
+topik,Kebijakan dalam mendorong ekonomi kreatif.,Policies to Promote the Creative Economy,gemini-3.5-flash-lite,success
+topik,"Pengembangan pariwisata dan ekonomi kreatif berbasis kearifan lokal yang adil gender, inklusi sosial, dan keberlanjutan","Development of tourism and creative economy based on local wisdom that is gender-equitable, socially inclusive, and sustainable",gemini-3.5-flash-lite,success

@@ -1,0 +1,22 @@
+{
+ "no": 6,
+ "hash_input": "0c4da380f0a1dbc489bde56ee2884103",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:05:04",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Sustainable Tropical Forest Management Research Consortium\",\n  \"bidang_fokus_en\": \"This research initiative focuses on the sustainable management of tropical rainforests and the optimization of forest products, encompassing both timber and non-timber resources. Core investigative activities address forest cultivation technologies, seedling development, plant species selection, and innovative silvicultural practices such as gap-cutting systems. Additionally, studies explore specialized planting media and forest fire mitigation technologies. Through comprehensive scientific investigations and applied technological packages, the initiative aims to enhance ecological preservation, improve forest productivity, and support the long-term viability of forestry resources in tropical regions.\",\n  \"kata_kunci_en\": \"tropical forest management; forest products; timber; plant development technology; wood and non-wood products; seedling development\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"pengelolaan hutan tropis dan produk hasil hutan\",\n    \"produk kayu dan non kayu\",\n    \"teknologi pengembangan tanaman, pemilihan jenis tanaman\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Sustainable Tropical Forest Management Research Consortium",
+  "bidang_fokus_en": "This research initiative focuses on the sustainable management of tropical rainforests and the optimization of forest products, encompassing both timber and non-timber resources. Core investigative activities address forest cultivation technologies, seedling development, plant species selection, and innovative silvicultural practices such as gap-cutting systems. Additionally, studies explore specialized planting media and forest fire mitigation technologies. Through comprehensive scientific investigations and applied technological packages, the initiative aims to enhance ecological preservation, improve forest productivity, and support the long-term viability of forestry resources in tropical regions.",
+  "kata_kunci_en": "tropical forest management; forest products; timber; plant development technology; wood and non-wood products; seedling development",
+  "cukup_informasi": true,
+  "bukti": [
+   "pengelolaan hutan tropis dan produk hasil hutan",
+   "produk kayu dan non kayu",
+   "teknologi pengembangan tanaman, pemilihan jenis tanaman"
+  ]
+ }
+}

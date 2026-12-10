@@ -1,0 +1,22 @@
+{
+ "no": 36,
+ "hash_input": "3e67be35348246417601977c40859fed",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:09:35",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"ARC PUI Nilam\",\n  \"bidang_fokus_en\": \"Research focuses on the comprehensive chemical characterization, active compound analysis, and pharmacological studies of Acehnese patchouli, specifically targeting high concentrations of Patchouli Alcohol. Advanced analytical methods including NIRS and GC-MS are utilized to ensure authenticity and detect adulteration. Investigations also cover thermal fractionation techniques to optimize purity, alongside bioactivity studies for therapeutic applications. Furthermore, the scope extends to the formulation of natural derivative products such as pharmaceuticals, perfumes, flavors, aromatherapies, and high-grade essential oils, alongside cultivation research to improve plant quality.\",\n  \"kata_kunci_en\": \"essential oil; patchouli alcohol; thermal fractionation; NIRS; GC-MS; bioactivity; pharmaceutical\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"analisis senyawa aktif, dan studi farmakologi nilam Aceh\",\n    \"teknik fraksinasi termal untuk menghasilkan patchouli oil\",\n    \"Metode analitik NIRS & GC-MS untuk mendeteksi pemalsuan\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "ARC PUI Nilam",
+  "bidang_fokus_en": "Research focuses on the comprehensive chemical characterization, active compound analysis, and pharmacological studies of Acehnese patchouli, specifically targeting high concentrations of Patchouli Alcohol. Advanced analytical methods including NIRS and GC-MS are utilized to ensure authenticity and detect adulteration. Investigations also cover thermal fractionation techniques to optimize purity, alongside bioactivity studies for therapeutic applications. Furthermore, the scope extends to the formulation of natural derivative products such as pharmaceuticals, perfumes, flavors, aromatherapies, and high-grade essential oils, alongside cultivation research to improve plant quality.",
+  "kata_kunci_en": "essential oil; patchouli alcohol; thermal fractionation; NIRS; GC-MS; bioactivity; pharmaceutical",
+  "cukup_informasi": true,
+  "bukti": [
+   "analisis senyawa aktif, dan studi farmakologi nilam Aceh",
+   "teknik fraksinasi termal untuk menghasilkan patchouli oil",
+   "Metode analitik NIRS & GC-MS untuk mendeteksi pemalsuan"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "no": 46,
+ "hash_input": "324bb4d3823514e97e611c83ca8fe17a",
+ "model": "gemini-3.5-flash-lite",
+ "thinking_level": "medium",
+ "versi_prompt": "v2-2026-11-08",
+ "waktu": "2026-11-08T15:11:12",
+ "terpotong": false,
+ "jawaban_mentah": "{\n  \"nama_en\": \"Artificial Intelligence for Vision Natural Language Processing & Big Data Analytics\",\n  \"bidang_fokus_en\": \"Research centers on three core technologies: computer vision, natural language processing including speech systems, and big data analytics. Computer vision initiatives involve image classification, enhancement, and object recognition deployed in autonomous transport and security. Natural language processing and speech research develop foundational models, large language models, and regional language datasets for inclusive communication. Furthermore, big data analytics processes diverse data structures to support applications across healthcare, finance, retail, and energy sectors, advancing practical machine intelligence.\",\n  \"kata_kunci_en\": \"computer vision; natural language processing; large language model; image classification; big data analytics\",\n  \"cukup_informasi\": true,\n  \"bukti\": [\n    \"Computer Vision\",\n    \"Natural Language Processing\",\n    \"Large Language Model (LLM)\",\n    \"Analitik Big Data\"\n  ]\n}",
+ "status_gemini": "sukses",
+ "hasil": {
+  "nama_en": "Artificial Intelligence for Vision Natural Language Processing & Big Data Analytics",
+  "bidang_fokus_en": "Research centers on three core technologies: computer vision, natural language processing including speech systems, and big data analytics. Computer vision initiatives involve image classification, enhancement, and object recognition deployed in autonomous transport and security. Natural language processing and speech research develop foundational models, large language models, and regional language datasets for inclusive communication. Furthermore, big data analytics processes diverse data structures to support applications across healthcare, finance, retail, and energy sectors, advancing practical machine intelligence.",
+  "kata_kunci_en": "computer vision; natural language processing; large language model; image classification; big data analytics",
+  "cukup_informasi": true,
+  "bukti": [
+   "Computer Vision",
+   "Natural Language Processing",
+   "Large Language Model (LLM)",
+   "Analitik Big Data"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "no": 64,
+ "hash_spesifikasi": "f9213710b89b1321238b1264ae2adee0",
+ "status_akses": "ok",
+ "kata_total": 334,
+ "sumber": [
+  {
+   "sumber": "https://uni-goettingen.de/en/412128.html",
+   "jenis": "url",
+   "http": 200,
+   "kata": 326,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:25"
+}

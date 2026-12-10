@@ -1,0 +1,15 @@
+{
+ "no": 11,
+ "hash_spesifikasi": "070fe45133585f14e2f3e77cde4168a9",
+ "status_akses": "ok",
+ "kata_total": 123,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/011_IPB_Pusat Kajian Hortikultura Tropika.txt",
+   "jenis": "file_lokal",
+   "kata": 114,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:34:29"
+}

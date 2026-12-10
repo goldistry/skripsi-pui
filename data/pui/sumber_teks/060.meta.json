@@ -1,0 +1,15 @@
+{
+ "no": 60,
+ "hash_spesifikasi": "ef74ec06e5f0104d73e7f93debba2c74",
+ "status_akses": "ok",
+ "kata_total": 834,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/060_Universitas Pendidikan Indonesia_Pusat Kajian Pendidikan dan Pelatihan Teknik dan Vokasi (TVET RC).txt",
+   "jenis": "file_lokal",
+   "kata": 817,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:37:12"
+}

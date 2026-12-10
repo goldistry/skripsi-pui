@@ -1,0 +1,35 @@
+﻿bidang,topik,nama,jumlah_paper,campuran,cos_ke_pusat_bidang
+B1,1,Perilaku Konsumen dan Keputusan Pembelian,139,tidak,0.9883
+B1,13,Intensi dan Orientasi Kewirausahaan,48,tidak,0.9858
+B1,6,Literasi Keuangan dan Keputusan Investasi,86,tidak,0.9835
+B1,4,Perilaku Organisasi dan Kinerja Karyawan,98,tidak,0.9829
+B1,24,Adopsi Teknologi dan Perilaku Konsumen,34,tidak,0.9804
+B1,22,Kepatuhan Pajak dan Administrasi Perpajakan,35,tidak,0.9784
+B1,15,Manajemen Pariwisata dan Perilaku Wisatawan,44,tidak,0.9777
+B1,0,"Keuangan Korporat, Tata Kelola, dan ESG",192,tidak,0.975
+B2,20,Desain Fasad Bangunan dan Ventilasi Alami,44,tidak,0.9889
+B2,3,"Arsitektur Vernakular, Pusaka, dan Ruang Kota",115,tidak,0.9871
+B2,31,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti,25,ya,0.9849
+B2,16,Desain Interior dan Produk Furnitur,50,tidak,0.9834
+B2,17,Desain Interior Ruang Publik dan Komersial,50,tidak,0.9828
+B2,25,Pencahayaan Alami dan Sistem Peneduh Bangunan,27,tidak,0.9702
+B2,32,Rekayasa Air Pesisir dan Potensi Energi Terbarukan,27,ya,0.9692
+B3,18,"Perbaikan Proses, Kualitas, dan Logistik Industri",53,tidak,0.988
+B3,11,Penerapan Machine Learning untuk Deteksi dan Prediksi,70,tidak,0.9776
+B3,12,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3",56,tidak,0.977
+B3,5,"Sistem Kendali, Robotika, dan Otomasi",83,tidak,0.9759
+B3,21,Optimisasi Metaheuristik dalam Rekayasa,36,tidak,0.9715
+B3,2,Manajemen Rantai Pasok dan Kinerja Perusahaan,103,tidak,0.9713
+B4,9,Komunikasi Digital dan Media Sosial,77,tidak,0.9872
+B4,7,Teknologi Digital dan Inovasi Pembelajaran,105,tidak,0.9852
+B4,10,Analisis Semiotika dan Budaya Visual,58,tidak,0.9824
+B4,27,Perancangan Media Edukasi dan Komunikasi Visual,27,tidak,0.9792
+B4,8,Pendidikan Kristen dan Pembelajaran Sekolah Dasar,77,tidak,0.9786
+B4,30,Bahasa dan Budaya Tionghoa Indonesia,19,tidak,0.9771
+B5,23,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur,43,tidak,0.9871
+B5,19,Komposit Serat Alam dan Bahan Bakar Biomassa,37,tidak,0.9866
+B5,26,Teknologi Beton dan Campuran Aspal,32,tidak,0.9796
+B5,29,Pembakaran dan Kinerja Mesin Pembakaran Dalam,20,tidak,0.9761
+B6,33,Efektivitas Brand Ambassador dalam Pemasaran,16,tidak,1.0
+B7,14,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur,46,tidak,1.0
+B8,28,Kedokteran Gigi dan Kedokteran Klinis,25,ya,1.0

@@ -1,0 +1,15 @@
+{
+ "no": 24,
+ "hash_spesifikasi": "fd445750b83ea3d2535b4f579e36520f",
+ "status_akses": "ok",
+ "kata_total": 1123,
+ "sumber": [
+  {
+   "sumber": "sumber_pdf/024_Pusat Penelitian Teknologi Reklamasi Lahan_Universitas Jambi.pdf",
+   "jenis": "file_lokal",
+   "kata": 1109,
+   "status": "ok"
+  }
+ ],
+ "waktu_ambil": "2026-11-08T14:35:13"
+}

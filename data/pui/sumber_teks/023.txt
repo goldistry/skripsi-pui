@@ -1,0 +1,38 @@
+=== SUMBER: https://www.its.ac.id/drpm/pusat/pui-moi/ ===
+PUI-PT MIA-RC ITS (Pusat Unggulan IPTEK Mekatronik dan Pusat Penelitian Otomasi Industri ITS), jelas dikenal sebagai Pusat Keunggulan untuk Mekatronik dan Otomasi Industri menekankan pada 3 bidang fokus, yaitu Peralatan Mesin dan CNC, Robotika Industri dan Perusahaan Otomasi , dan Intelligent Unmanned Systems and IoT, yang bekerja sama dengan 18 Departemen (dari 7 fakultas) di ITS, dengan banyak mitra.
+Visi dan Misi
+Visi
+menjadi lembaga riset dan pengembangan nomort satu di indonesia dalam bidang mekatronika dan otomasi industri
+Misi :
+- Selalu menghasilkan produk riset dan pengembagan yang berkualitas terbaikutnuk kepentingan nasional
+- Selalumenyediakan pelayanan terbaik untuk kebutuhan industri di indonesia dan dunia
+- Selaluberusaha keras untuk mencapai kualitas terbaik dalam pengembangan SDM
+Kepala Pusat Unggulan IPTEK (PUI) Mekatronika dan Otomasi Industri Hendro Nurhadi, Dipl., Ing., Ph.D. No HP : 081 357 797 871 Alamat Kantor : Gedung Pusat Robotika, Kampus ITS, Surabaya 60111, Indonesia Kontak : Email : puimiarc.its@gmail.com Email 2 : mechatronics@its.ac.id Website : mia.its.ac.id Telp : 031 – 5825356 / 031 - 599425
+| Autonomous Car (iCar) | 
+| Autonomous Boat (iBoat) | 
+| Security Automation (ASTEROID) | 
+| Topik Pendukung Unggulan ITS IoT Module | 
+| Robofarming | 
+| Command Center | 
+| 3D Printer Concrete House | 
+| Roboexpo | 
+| EcoCampus with Smart Renewable Energy | 
+| DigiCampus and Instrumentation | 
+- IoT modul
+- Supporting Product ( I-Boat and I-car)
+- Security Automation System
+- 3D Print Development
+- Spin off industri
+- Navigation and Autonomous System
+- Optimalisasi I-boat and I-Car
+- Pengembangan Sensor dan Instrumentasi untuk Energy Consumtion, Pollution and Laboratory Utility
+- Simulator untuk Monitoring Energy Consumtion, Pollution and Laboratory Utility
+- Spin off industri : Menjual produk modula navigator dan Automation System
+- Command Center : Monitoring Energy Consumtion, Pollution and Laboratory Utility
+- Machine Learning Development : Berbasis AI untuk Analisis dan optimasi sistem monitoring
+- Robot Exhibitor
+- Automation Enterprice Development
+AKTIVITAS TERBARU
+KERJASAMA RISET
+KEGIATAN
+HASIL RISET
