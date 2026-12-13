@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/uji_sinta_lookup.py
-
 Uji lookup SINTA versi baru pada 7 jurnal yang tadinya 'tak ditemukan' padahal Garuda
 mencatatnya terakreditasi. Tidak mengubah data/cache. Taruh di folder yang sama dengan
 enrich_tier_corpus.py.

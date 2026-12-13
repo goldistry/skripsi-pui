@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/tandai_atribusi.py
-
 Menerapkan hasil cek manual atribusi penulis (data/review/keputusan_atribusi.csv) ke corpus_siap_topik.csv.
 Prinsip: TANDAI, jangan hapus baris.
 

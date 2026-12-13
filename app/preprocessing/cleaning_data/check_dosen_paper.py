@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/cek_paper_dosen.py   (HANYA MEMBACA, tidak mengubah apa pun)
-
 Menampilkan SEMUA paper milik dosen tertentu (bukan hanya yang tertangkap cek_atribusi_penulis.py), supaya
 kasus homonim bisa dicek tuntas per dosen. Contoh: kalau 3 paper Garuda 'Meilinda' ternyata milik Meilinda
 dari kampus lain, paper Garuda Meilinda lainnya kemungkinan juga salah, walau tidak tertangkap sinyal.

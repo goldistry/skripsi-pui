@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/check_pubType.py   (HANYA MEMBACA, tidak mengubah apa pun)
-
 Hitung tipe publikasi di corpus_siap_topik.csv dan tampilkan bahan untuk memutuskan:
   1. jumlah per tipe asli & per tipe dinormalisasi (huruf kecil, spasi -> '-')
   2. per tipe: berapa yang layak_topik_final, berapa punya tier (kolom *tier*/*quartile*), sumber data

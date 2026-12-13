@@ -1,7 +1,6 @@
 """
-cari_topik_terbesar.py  (HANYA MEMBACA)
-Mencari angka "Topik Terbesar" (sebelum penempelan) untuk Tabel 4.4, E5 euclidean dan cosine.
-Jalankan dari folder analysis:  python cari_topik_terbesar.py
+cari_topik_terbesar.py  (READ)
+Mencari angka "Topik Terbesar" (sebelum penempelan), E5 euclidean dan cosine.
 """
 from pathlib import Path
 import pandas as pd
@@ -28,8 +27,6 @@ if f.exists():
             vc = s.value_counts()
             print(f"  [{c}] anggota inti {len(s)} paper (harus 1.654); "
                   f"topik terbesar T{int(vc.index[0])} = {vc.iloc[0]} paper = {vc.iloc[0] / N_PEMBENTUK:.1%} dari {N_PEMBENTUK}")
-    if not kandidat:
-        print("  Tidak ketemu otomatis. Kirim baris 'Kolom:' di atas ke Claude.")
 else:
     print("  File tidak ada:", f)
 

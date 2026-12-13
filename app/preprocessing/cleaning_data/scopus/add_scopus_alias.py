@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/tambah_scopus_alias.py
-
 Baris Scopus yang dulu BUANG karena nama dosennya tidak dikenali (dosen nama 1 kata yang ternyata menulis dengan
 nama lengkap, mis. 'Yulia Kendengis'), diubah jadi PETRA KALAU paper yang sama (DOI sama) sudah dikonfirmasi
 lewat OpenAlex dengan alias baru (file data_publikasi_petra_*_plusalias.csv dari tambah_openalex_alias.py).

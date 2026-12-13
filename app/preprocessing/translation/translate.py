@@ -1,6 +1,4 @@
 """
-app/preprocessing/translation/translate.py
-
 Translasi + ekstraksi bagian Inggris dari abstrak bilingual, berdasar hasil lang_detection.py
 (+ cek_bilingual.py). Baris layak_topik=True diproses penuh (judul + abstrak).
 Baris layak_topik=False (tanpa abstrak) yang punya judul: HANYA judulnya diterjemahkan (status
@@ -90,9 +88,7 @@ SAMPAH_RE = re.compile(r"mso-[a-z-]+\s*:|WordSection\d|font-family\s*:|<[a-z/][^
                        r"|\{[^{}]{0,200}:[^{}]{0,200}\}", re.I)
 
 
-# ─────────────────────────────────────────────
 # 0. KUMPULAN API KEY + ROTASI
-# ─────────────────────────────────────────────
 class SemuaKeyHabis(Exception):
     pass
 
@@ -210,23 +206,21 @@ def panggil_gemini(pool: KeyPool, contents: str, system_prompt: str, temperature
                 if sibuk > MAKS_SIBUK:
                     raise ServerSibuk(es[:200])
                 jeda = min(30 * (2 ** (sibuk - 1)), 240)
-                print(f"  [x] server sibuk (503) -> tunggu {jeda} dtk")
+                print(f"  server sibuk (503) -> tunggu {jeda} dtk")
                 time.sleep(jeda)
                 continue
             if "thinking" in es.lower() and THINKING_LEVEL:
-                print("  [!] model menolak thinking_config -> dimatikan")
+                print("  model menolak thinking_config -> dimatikan")
                 THINKING_LEVEL = None
                 continue
             error_lain += 1
-            print(f"  [x] Error: {es[:150]}")
+            print(f"  Error: {es[:150]}")
             if error_lain >= 2:
                 return None
             time.sleep(5)
 
 
-# ─────────────────────────────────────────────
 # 1. FUNGSI GEMINI
-# ─────────────────────────────────────────────
 def translate_single_field(pool, text, field_type):
     prompt = (f"Translate the following academic {field_type} from its original language into English.\n\n"
               f"{field_type.upper()}:\n{text}\n\nTRANSLATION:")
@@ -264,9 +258,7 @@ def extract_english_duplicate(pool, text):
     return panggil_gemini(pool, prompt, EXTRACT_SYSTEM_PROMPT, 0.0, pakai_thinking=False)
 
 
-# ─────────────────────────────────────────────
 # 2. UTILITAS & ROUTING
-# ─────────────────────────────────────────────
 def is_true(v) -> bool:
     return v is True or str(v).strip().lower() == "true"
 
@@ -321,9 +313,7 @@ def decide_abstract_action(row, abstrak: str):
     return ("translate" if str(row.get("bahasa_abstrak_asli", "")) != "en" else "skip"), None
 
 
-# ─────────────────────────────────────────────
 # 3. MAIN
-# ─────────────────────────────────────────────
 def load_data() -> pd.DataFrame:
     if not INPUT_CSV.exists():
         raise SystemExit(f"{INPUT_CSV} belum ada -> jalankan lang_detection.py dulu.")

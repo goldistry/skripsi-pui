@@ -1,6 +1,5 @@
 """
 Analisis Distribusi Paper & LLM Domain Classification
-======================================================
 Tujuan:
   1. Match paper Bahasa Indonesia ke dosen Petra → assign ke fakultas
   2. Jalankan LLM classification (Gemini) untuk SEMUA paper Indo:
@@ -26,7 +25,7 @@ from rapidfuzz import fuzz, process
 from google import genai
 from google.genai import types
 
-# ── CONFIG ────────────────────────────────────────────────────────────────────
+# CONFIG
 BASE_DIR       = r"C:\KULIAH\SKRIPSI\pcu-research-topic-mapping\data"
 
 PUBLIKASI_PATH = os.path.join(BASE_DIR, "publikasi", "data_publikasi_petra_20260529_1646.csv")
@@ -42,7 +41,7 @@ MODEL_NAME = "gemini-3.1-flash-lite"
 # Delay antar request LLM (detik) — sesuaikan kalau kena rate limit
 LLM_DELAY  = 1.0
 
-# ── FAKULTAS MAPPING ──────────────────────────────────────────────────────────
+# FAKULTAS MAPPING
 FAKULTAS_MAP = {
     # Civil Engineering & Planning
     "Civil Engineering":                                        "Civil Engineering & Planning",
@@ -128,15 +127,13 @@ VALID_FAKULTAS = [
 ]
 
 
-# ══════════════════════════════════════════════════════════════════════════════
 # BAGIAN 1: MATCHING NAMA PENULIS → DOSEN PETRA
-# ══════════════════════════════════════════════════════════════════════════════
 
-# ── LOAD DATA ─────────────────────────────────────────────────────────────────
+# LOAD DATA
 df_pub   = pd.read_csv(PUBLIKASI_PATH)
 df_dosen = pd.read_csv(DOSEN_PATH)
 
-# ── BUILD DOSEN LOOKUP ────────────────────────────────────────────────────────
+# BUILD DOSEN LOOKUP
 df_dosen["jurusan_list"] = (
     df_dosen["jurusan"]
     .str.replace("\n", " ", regex=False)
@@ -156,7 +153,7 @@ dosen_fakultas_map = (
 dosen_exact = {k.strip().lower(): v for k, v in dosen_fakultas_map.items()}
 
 
-# ── NORMALIZE HELPER ──────────────────────────────────────────────────────────
+# NORMALIZE HELPER
 def normalize_author(name: str) -> str:
     """
     1. Strip & lowercase
@@ -180,7 +177,7 @@ dosen_exact_norm = {normalize_author(k): v for k, v in dosen_exact.items()}
 dosen_names_norm = list(dosen_exact_norm.keys())
 
 
-# ── MATCHING FUNCTIONS ────────────────────────────────────────────────────────
+# MATCHING FUNCTIONS
 def exact_match(penulis_str: str) -> str | None:
     if pd.isna(penulis_str):
         return None
@@ -221,7 +218,7 @@ def fuzzy_match(penulis_str: str) -> tuple[str | None, str | None, int]:
     return None, None, 0
 
 
-# ── APPLY MATCHING ────────────────────────────────────────────────────────────
+# APPLY MATCHING
 indo = df_pub[df_pub["category_bahasa"] == "Murni Indo"].copy()
 indo["fakultas_exact"] = indo["penulis"].apply(exact_match)
 
@@ -242,7 +239,7 @@ indo["match_method"] = indo.apply(
     axis=1
 )
 
-# ── RINGKASAN MATCHING ────────────────────────────────────────────────────────
+# RINGKASAN MATCHING
 print("=" * 60)
 print("RINGKASAN HASIL MATCHING")
 print("=" * 60)
@@ -264,7 +261,7 @@ for fak, count in dist.items():
 print(f"  {'[Unmatched]':<40} {n_unmatched:>4}  ({n_unmatched/total*100:4.1f}%)")
 
 
-# ── DISTRIBUSI UNMATCHED PER TAHUN + VERDICT ─────────────────────────────────
+# DISTRIBUSI UNMATCHED PER TAHUN + VERDICT
 print()
 print("=" * 60)
 print("DISTRIBUSI UNMATCHED PER TAHUN")
@@ -284,9 +281,7 @@ if len(yr_dist) > 1:
         print(f"\n  PERLU HATI-HATI ✗  (CV={cv:.2f}) — variasi tinggi, cek apakah terkonsentrasi satu bidang.")
 
 
-# ══════════════════════════════════════════════════════════════════════════════
 # BAGIAN 2: LLM CLASSIFICATION (GEMINI)
-# ══════════════════════════════════════════════════════════════════════════════
 
 print()
 print("=" * 60)
@@ -342,16 +337,16 @@ def classify_domain(title: str, abstract: str, max_retries: int = 3) -> str:
             error_str = str(e)
             if "429" in error_str or "RESOURCE_EXHAUSTED" in error_str:
                 wait = 20 * (attempt + 1)
-                print(f"  [!] Rate limit. Retry {attempt+1}/{max_retries} dalam {wait}s...")
+                print(f"  Rate limit. Retry {attempt+1}/{max_retries} dalam {wait}s...")
                 time.sleep(wait)
             else:
-                print(f"  [!] Error: {error_str[:80]}")
+                print(f"  Error: {error_str[:80]}")
                 return "ERROR"
 
     return "ERROR"
 
 
-# ── JALANKAN CLASSIFICATION UNTUK SEMUA PAPER ────────────────────────────────
+# JALANKAN CLASSIFICATION UNTUK SEMUA PAPER
 print(f"  Memproses {total} paper... (estimasi ~{total * LLM_DELAY / 60:.0f} menit)")
 print()
 
@@ -376,7 +371,7 @@ for i, (_, row) in enumerate(indo.iterrows(), 1):
 indo["fakultas_llm"] = llm_results
 
 
-# ── CONFLICT DETECTION ────────────────────────────────────────────────────────
+# CONFLICT DETECTION
 # Flag paper di mana LLM classify berbeda dari hasil matching dosen
 # Hanya relevan untuk paper yang ter-match (exact/fuzzy) — unmatched tidak punya baseline
 def flag_conflict(row):
@@ -389,7 +384,7 @@ def flag_conflict(row):
 indo["conflict_flag"] = indo.apply(flag_conflict, axis=1)
 
 
-# ── TENTUKAN FAKULTAS FINAL ───────────────────────────────────────────────────
+# TENTUKAN FAKULTAS FINAL
 # Logika:
 # - Kalau unmatched → pakai LLM
 # - Kalau matched tapi ada conflict → pakai LLM (konten lebih relevan dari afiliasi penulis)
@@ -413,7 +408,7 @@ def get_final_fakultas(row):
 indo["fakultas_final"] = indo.apply(get_final_fakultas, axis=1)
 
 
-# ── RINGKASAN LLM ─────────────────────────────────────────────────────────────
+# RINGKASAN LLM
 n_conflict = indo["conflict_flag"].sum()
 n_errors   = (indo["fakultas_llm"] == "ERROR").sum()
 
@@ -447,7 +442,7 @@ n_still_unknown = indo["fakultas_final"].isna().sum() + (indo["fakultas_final"] 
 print(f"  {'[Other/Error/Unknown]':<40} {n_still_unknown:>4}  ({n_still_unknown/total*100:4.1f}%)")
 
 
-# ── EXPORT ────────────────────────────────────────────────────────────────────
+# EXPORT
 indo[[
     "paper_id", "judul", "penulis", "tahun", "category_bahasa", "abstract_status",
     "fakultas_final",    # ← kolom utama yang dipakai untuk sampling

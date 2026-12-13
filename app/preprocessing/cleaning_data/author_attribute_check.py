@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/cek_atribusi_penulis.py   (HANYA MEMBACA, tidak mengubah apa pun)
-
 Mencari paper yang MUNGKIN bukan karya dosen Petra (salah cocok nama penulis / homonim).
 Skrip ini hanya MENDETEKSI kandidat; keputusan tetap lewat cek manual.
 
@@ -59,7 +57,7 @@ def main():
     df = df.reset_index(drop=True)
     print(f"Korpus: {n_awal} paper | dicek (tanpa yang dikecualikan): {len(df)}")
 
-    # ── kolom yang tersedia ──
+    # kolom yang tersedia
     kol_afil = [c for c in df.columns if re.search(r"affil|afil|institu", c, re.I)]
     kol_prodi = next((c for c in ("prodi", "prodi_dosen", "program_studi") if c in df.columns), None)
     kol_dosen = next((c for c in ("dosen_cocok", "dosen", "nama_dosen", "penulis_petra") if c in df.columns), None)
@@ -67,7 +65,7 @@ def main():
     print(f"Kolom afiliasi : {kol_afil or '(tidak ada)'}")
     print(f"Kolom prodi    : {kol_prodi or '(tidak ada)'} | dosen: {kol_dosen or '-'} | jurnal: {kol_venue or '-'}")
 
-    # ── S1: afiliasi ──
+    # S1: afiliasi
     if kol_afil:
         gabung = df[kol_afil].apply(lambda r: " | ".join(x for x in r if x.strip()), axis=1)
         ada_afil = gabung.str.strip() != ""
@@ -80,7 +78,7 @@ def main():
         df["S1_afiliasi_tanpa_petra"] = False
         df["afiliasi_ringkas"] = ""
 
-    # ── S2: jauh dari prodi sendiri (di ruang SPECTER2) ──
+    # S2: jauh dari prodi sendiri (di ruang SPECTER2)
     df["sim_ke_prodi"] = np.nan
     df["S2_jauh_dari_prodi"] = False
     if kol_prodi and EMB_NPY.exists():
@@ -116,7 +114,7 @@ def main():
         print(f"S2: kemiripan ke prodi sendiri median {np.nanmedian(sims):.3f} | batas persentil {PERSENTIL_JAUH} "
               f"= {batas:.3f} | di bawah batas: {int(df['S2_jauh_dari_prodi'].sum())}")
 
-    # ── S3: istilah luar bidang di judul ──
+    # S3: istilah luar bidang di judul
     ada_kata = df["judul"].str.contains(KATA_LUAR_BIDANG, case=False, regex=True) | \
         df.get("title_en", pd.Series("", index=df.index)).str.contains(KATA_LUAR_BIDANG, case=False, regex=True)
     prodi_sehat = df[kol_prodi].str.contains(PRODI_KESEHATAN, case=False, regex=True) if kol_prodi else False

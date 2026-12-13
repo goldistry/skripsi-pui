@@ -1,15 +1,8 @@
 """
-app/preprocessing/cleaning_data/scopus/saran_dosen_dari_garuda.py
-
 Bantu isi template data/review/scopus_manual_dosen.csv secara otomatis:
 untuk baris yang dosen_cocok-nya MASIH KOSONG, cari paper yang sama (paper_id Scopus)
 di file merge Scopus+Garuda lama. Kalau di sana ada kolom nama_dosen_petra
 (dosen yang profil Garuda-nya memuat paper itu), nama itu dipakai sebagai SARAN.
-
-- Baris yang sudah kamu isi TIDAK diubah.
-- Saran ditandai di kolom 'catatan', supaya kamu bisa cek sebelum menjalankan
-  fill_manual_dosen_scopus.py.
-- Template lama dibackup dulu.
 """
 
 from pathlib import Path

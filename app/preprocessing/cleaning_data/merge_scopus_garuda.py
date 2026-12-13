@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/merge_scopus_garuda.py
-
 Gabung Scopus (630) + Garuda (1610) yang sudah bersih & terverifikasi Petra.
 Dedup lintas-sumber: paper sama bisa ada di dua-duanya (Scopus by afiliasi,
 Garuda by nama dosen).

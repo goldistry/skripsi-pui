@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/apply_scopus_review.py
-
 Terapkan hasil cek manual 24 REVIEW_NOAUTHOR ke status Scopus:
   - dosen_aktif_ada == 'y' -> PETRA (ada dosen aktif Petra, terverifikasi GS manual)
   - dosen_aktif_ada == 'n' -> BUANG

@@ -1,12 +1,8 @@
 """
-app/preprocessing/translation/regenerate_bilingual_export.py
-
 Regenerasi ulang file audit Kumpulan_Abstrak_Bilingual_*.csv menggunakan
 categorize_language() versi terbaru (word-boundary fix), TANPA fetch ulang
 ke OpenAlex -- murni operasi lokal pada data yang sudah tersimpan.
 
-File lama (dari fetch_openalex.py sebelum patch) sudah tidak akurat dan
-boleh dihapus setelah file baru ini dibuat.
 """
 
 import sys

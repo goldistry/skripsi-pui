@@ -1,6 +1,4 @@
 """
-app/topic_modeling/embed_specter2.py
-
 Tahap 1: embedding dokumen dengan SPECTER2 (allenai/specter2_base + adapter 'proximity').
 
 Input : data/publikasi/final/corpus_siap_topik.csv   (hasil clean_text.py)
@@ -12,8 +10,6 @@ Teks yang di-embed (konvensi resmi SPECTER2: judul + [SEP] + abstrak):
   - lainnya (tanpa abstrak/abstrak rusak) -> judul saja                   (TIDAK ikut membentuk topik;
     nanti hanya ditempelkan ke topik terdekat supaya tetap terhitung di Kriteria 1)
 Cache: embedding lama dipakai ulang kalau teksnya sama (hash) -> aman dijalankan ulang / dilanjutkan.
-
-Butuh: pip install torch transformers adapters pandas numpy
 """
 
 import hashlib
@@ -135,7 +131,7 @@ def main():
     print(pd.Series(jenis).value_counts().to_string())
     n_asli = jenis.count("judul_asli")
     if n_asli:
-        print(f"[i] {n_asli} paper hanya punya judul BELUM diterjemahkan (mungkin bahasa Indonesia) -> "
+        print(f"{n_asli} paper hanya punya judul BELUM diterjemahkan (mungkin bahasa Indonesia) -> "
               "penempelan topiknya kurang andal (ditandai di tahap topic modeling).")
 
 

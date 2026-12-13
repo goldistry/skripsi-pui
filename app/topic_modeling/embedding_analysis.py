@@ -1,6 +1,5 @@
 """
-app/topic_modeling/analisis_embedding.py   v3.10 (11 Nov 2026: MODE stabil; v3.9: MODE metrik; v3.8 10 Nov 2026: MODE mcs; v3.7 9 Nov 2026: tuning per embedding + MODE dosen; v3.6: tahap B di 20 ruang UMAP; v3.5: MODE dimensi; v3.4: grid tahap B = kombinasi penuh HDBSCAN + sensitivitas epsilon; v3.3: MODE tuning, penilai AI)
-(sefolder dengan grid_embedding.py & compare_embedding.py; jalankan SETELAH grid_embedding.py)
+jalankan SETELAH grid_embedding.py
 
 TAHAP 2 uji embedding: membaca hasil grid, mengambil keputusan dengan aturan yang ditetapkan di depan, dan menyiapkan
 penilaian manual buta. Satu alur, lima MODE:
@@ -19,7 +18,7 @@ MODE = "seleksi"    (UTAMA) memilih embedding secara setara:
                  karena 6 model berbagi setting yang sama (pengamatan tidak independen).
     Kandidat   : setting terpilih tiap model manual + versi 'setara' model manual kedua (jumlah topik terdekat
                  dengan acuan, diambil dari grid; konfigurasinya bisa beda -> dicatat di kunci).
-    Pengaman   : sidik embedding + konfigurasi dicatat di <folder>/sidik.json; kalau berubah, hasil tahap A & label
+    Pengaman   : hash embedding + konfigurasi dicatat di <folder>/sidik.json; kalau berubah, hasil tahap A & label
                  seed lama diarsipkan dan dihitung ulang.
     KONFIG_A lain (uji kekokohan) tanpa menyunting file:  python analisis_embedding.py seleksi mcs=20 ms=5
     -> folder seleksi_mcs20ms5.
@@ -107,9 +106,7 @@ import compare_embedding as ce
 import grid_embedding as ge
 import topic_modeling as tm_mod
 
-# ─────────────────────────────────────────────
 # PENGATURAN
-# ─────────────────────────────────────────────
 MODE = "seleksi"                    # "seleksi" -> (nilai manual) -> "cek" -> "rekap"; "eksplorasi", "kurva_k" = pelengkap
 SYARAT = dict(outlier_maks=30.0, topik_terbesar_maks=20.0, topik_min=10, topik_maks=80)
 KONFIG_A = dict(metode="hdbscan", min_cluster_size=10, min_samples=None)   # HDBSCAN bawaan BERTopic
@@ -127,7 +124,7 @@ PILIH_SETTING = "stabil"             # "stabil" (AMI antar-seed, DBCV penentu ke
 TOL_STABIL = 0.01                    # selisih AMI rata-rata < ini dianggap sama stabil -> DBCV yang menentukan
 JACCARD_STABIL = ce.JACCARD_STABIL   # 0,5: topik dianggap muncul ulang
 
-# aturan keputusan penilaian manual (DITETAPKAN SEBELUM PENILAIAN; jangan diubah setelah melihat hasil)
+# aturan keputusan penilaian manual (DITETAPKAN SEBELUM PENILAIAN; tidak diubah setelah melihat hasil)
 SERI_RATA2 = 0.20                    # |selisih nilai rata-rata terbobot| (skala 1-3) di bawah ini = seri
 SERI_PCT1 = 5.0                      # |selisih % topik bernilai 1| (poin persen) di bawah ini = seri
 TIMPA_PENILAIAN = False              # True = boleh membuat ulang kandidat walaupun sudah ada penilaian (diarsipkan)
@@ -146,7 +143,7 @@ N_ULANG = None                       # None = sesi 2 menilai ulang SEMUA topik (
 
 N_BOOTSTRAP = 1000                   # ulangan bootstrap atas setting UMAP untuk selang regresi
 # Uji kekokohan (MODE "kekokohan"): ubah SATU parameter setiap kali dari bawaan, plus konfigurasi yang dulu dipakai.
-# Ditetapkan sebelum melihat hasil; tidak ada yang disetel untuk model tertentu (kecuali FINAL lama, dicatat begitu).
+# Ditetapkan sebelum melihat hasil; tidak ada yang disetel untuk model tertentu
 KONFIG_KEKOKOHAN = [
     dict(min_cluster_size=20, min_samples=None),     # ubah mcs saja (granularitas)
     dict(min_cluster_size=10, min_samples=5),        # ubah ms saja (syarat kepadatan)
@@ -161,7 +158,7 @@ ACUAN_B = [(15, 5, dict(metode="hdbscan", min_cluster_size=20, min_samples=5)), 
            (10, 50, dict(metode="hdbscan", min_cluster_size=10, min_samples=None))]  # kandidat seleksi (B)
 MIN_SEED_LOLOS = 4                   # calon harus lolos SYARAT di >= sekian dari 5 seed (seed 42 wajib)
 TOL_AMI_B = 0.02                     # selisih AMI rata-rata < ini dianggap sama stabil (aturan butir 4c)
-# v3.6 (8 Nov 2026): tahap B diperluas dari 6 ke SEMUA 20 ruang UMAP grid tahap A (ge.UMAP_NN x ge.UMAP_DIM).
+# tahap B diperluas dari 6 ke SEMUA 20 ruang UMAP grid tahap A (ge.UMAP_NN x ge.UMAP_DIM).
 # Hasil 6 ruang lama dipakai ulang (tidak dihitung ulang). False = perilaku lama (6 ruang).
 UMAP_B_PENUH = True
 PILIHAN_B = (15, 50, dict(metode="hdbscan", min_cluster_size=10, min_samples=5))   # keputusan_tahapB.txt (3 Nov)
@@ -200,9 +197,7 @@ METRIK_TEKS = ("c_v", "c_npmi", "diversity")      # sebanding antar-model (teks 
 NAMA_LAMA = {"dosbing1": "eksplorasi", "dosbing2": "seleksi"}   # folder versi lama -> nama baru
 
 
-# ─────────────────────────────────────────────
-# BANTUAN
-# ─────────────────────────────────────────────
+# HELPER
 def lolos(g: pd.DataFrame) -> pd.Series:
     return ((g["outlier_pct"] <= SYARAT["outlier_maks"]) & (g["topik_terbesar_pct"] <= SYARAT["topik_terbesar_maks"])
             & (g["n_topik"] >= SYARAT["topik_min"]) & (g["n_topik"] <= SYARAT["topik_maks"]))
@@ -266,9 +261,7 @@ def baris_metrik(m) -> dict:
                                   "dbcv")}
 
 
-# ─────────────────────────────────────────────
 # FILE PENILAIAN BUTA
-# ─────────────────────────────────────────────
 PETUNJUK = """PETUNJUK PENILAI (baca dulu sebelum membuka file intip)
 
 Tujuan: menilai apakah topik-topik riset hasil pengelompokan otomatis masuk akal. Setiap file intip_<huruf>
@@ -435,7 +428,7 @@ def file_intip(fold) -> dict:
         x, c = fold / f"intip_{k}.xlsx", fold / f"intip_{k}.csv"
         isi = [f for f in (x, c) if f.exists() and ada_nilai(f)]
         if len(isi) == 2:
-            print(f"[!] {fold.name}/intip_{k}: .xlsx DAN .csv sama-sama diisi -> dipakai .xlsx")
+            print(f"{fold.name}/intip_{k}: .xlsx DAN .csv sama-sama diisi -> dipakai .xlsx")
         hasil[k] = isi[0] if isi else (x if x.exists() else c)
     return hasil
 
@@ -457,7 +450,7 @@ def arsipkan(d):
     tujuan.mkdir(parents=True, exist_ok=True)
     for p in lama:
         shutil.move(str(p), str(tujuan / p.name))
-    print(f"[i] Kandidat lama dipindah ke {tujuan} (tidak dihapus).")
+    print(f"Kandidat lama dipindah ke {tujuan} (tidak dihapus).")
 
 
 def tulis_aturan(d, mode):
@@ -527,7 +520,7 @@ def tulis_buta(mode: str, ktx: Konteks, kandidat: list):
         print(oto[["model", "asal", "umap_nn", "umap_dim", "konfigurasi", "n_topik", "outlier_pct", "c_v", "c_npmi",
                    "diversity", "dbcv"]].to_string(index=False))
     if not ada_xlsx:
-        print("\n[!] openpyxl tidak terpasang -> hanya CSV yang dibuat. Disarankan: pip install openpyxl, lalu "
+        print("\nopenpyxl tidak terpasang -> hanya CSV yang dibuat. Disarankan: pip install openpyxl, lalu "
               "jalankan ulang supaya penilai mendapat versi .xlsx.")
     print(f"\nBerikan ke penilai HANYA folder: {d / 'buta'}  (file intip .xlsx/.csv, penilaian_menyeluruh, PETUNJUK, "
           f"urutan_penilaian.txt)")
@@ -574,7 +567,7 @@ def eksplorasi(grid: pd.DataFrame):
     for kode in ge.semua_model():
         g = grid[grid["model"] == kode]
         if g.empty:
-            print(f"[!] {kode} tidak ada di grid_semua.csv -> jalankan grid_embedding.py dulu")
+            print(f"{kode} tidak ada di grid_semua.csv -> jalankan grid_embedding.py dulu")
             continue
         km = g[(g["metode"] == "kmeans") & g["kandidat_kmeans"].astype(bool)].copy()
         km = km[lolos(km)] if lolos(km).any() else km
@@ -624,7 +617,7 @@ def jaga_sidik(ktx: Konteks, d) -> None:
     if not f.exists():
         f.write_text(json.dumps(sekarang, indent=2), encoding="utf-8")
         if (d / "tahapA_semua.csv").exists():
-            print("[i] sidik.json dicatat pertama kali; hasil tahap A yang sudah ada dianggap cocok.")
+            print("sidik.json dicatat pertama kali; hasil tahap A yang sudah ada dianggap cocok.")
         return
     lama = json.loads(f.read_text(encoding="utf-8"))
     beda = [k for k in sekarang["model"] if lama.get("model", {}).get(k) not in (None, sekarang["model"][k])]
@@ -637,7 +630,7 @@ def jaga_sidik(ktx: Konteks, d) -> None:
         for p in list(d.glob("tahapA_*.csv")) + [d / "_label", f]:
             if p.exists():
                 shutil.move(str(p), str(tujuan / p.name))
-        print(f"[!] Embedding/korpus/konfigurasi berubah ({beda or 'korpus/konfigurasi'}) -> hasil lama dipindah ke "
+        print(f"Embedding/korpus/konfigurasi berubah ({beda or 'korpus/konfigurasi'}) -> hasil lama dipindah ke "
               f"{tujuan}; tahap A dihitung ulang.")
         f.write_text(json.dumps(sekarang, indent=2), encoding="utf-8")
     else:
@@ -674,7 +667,7 @@ def teratas_dbcv(a: pd.DataFrame, kode, n) -> pd.DataFrame:
     s = a[a["model"] == kode]
     s_ok = s[lolos(s) & s["dbcv"].notna()]
     if s_ok.empty:
-        print(f"[!] {kode}: tidak ada setting yang lolos SYARAT -> dipakai DBCV tertinggi tanpa syarat (catat di laporan)")
+        print(f"{kode}: tidak ada setting yang lolos SYARAT -> dipakai DBCV tertinggi tanpa syarat (catat di laporan)")
         s_ok = s[s["dbcv"].notna()]
     return s_ok.sort_values("dbcv", ascending=False).head(n)
 
@@ -871,7 +864,7 @@ def seleksi(grid: pd.DataFrame):
             kandidat.append(dict(model=m2, umap_nn=int(b["umap_nn"]), umap_dim=int(b["umap_dim"]), cfg=cfg_dari(b),
                                  asal=f"tahap A: {m2} disetarakan ke ~{target} topik ({m1})"))
     else:
-        print(f"[!] {m2} belum ada di grid_semua.csv -> versi setara dilewati (jalankan grid_embedding.py dulu)")
+        print(f"{m2} belum ada di grid_semua.csv -> versi setara dilewati (jalankan grid_embedding.py dulu)")
     print()
     if nama != "seleksi":
         # uji kekokohan dgn konfigurasi lain: TIDAK membuat file penilai (penilaian manual hanya untuk folder utama)
@@ -932,7 +925,7 @@ def _file_nilai(fold):
     x, c = fold / "nilai_topik.xlsx", fold / "nilai_topik.csv"
     isi = [f for f in (x, c) if f.exists() and ada_nilai(f)]
     if len(isi) == 2:
-        print(f"[!] {fold}: .xlsx DAN .csv sama-sama diisi -> dipakai .xlsx")
+        print(f"{fold}: .xlsx DAN .csv sama-sama diisi -> dipakai .xlsx")
     return isi[0] if isi else (x if x.exists() else c if c.exists() else None)
 
 
@@ -1170,7 +1163,7 @@ def kalah_otomatis():
     """Aturan 4 (definisi tambahan 27 Okt): kalah bila C_v/NPMI < -(2 x noise) di SEMUA konfigurasi kekokohan."""
     f = DIR_GRID / "kekokohan_regresi.csv"
     if not f.exists():
-        print("\n[!] kekokohan_regresi.csv belum ada -> aturan 4 (tidak kalah otomatis) belum bisa dicek; "
+        print("\nkekokohan_regresi.csv belum ada -> aturan 4 (tidak kalah otomatis) belum bisa dicek; "
               "jalankan MODE 'kekokohan'.")
         return None
     t = pd.read_csv(f)
@@ -1430,7 +1423,7 @@ def rekap(paksa=False):
               "(alpha ordinal / kappa berbobot: >= 0,667 baik; 0,4-0,667 sedang; < 0,4 lemah):")
         print(sep.to_string(index=False))
     else:
-        print("\n[!] Baru 1 penilai -> kesepakatan tidak bisa dihitung; selisih kecil antar-kandidat belum bisa "
+        print("\nBaru 1 penilai -> kesepakatan tidak bisa dihitung; selisih kecil antar-kandidat belum bisa "
               "dibedakan dari noise penilaian.")
     print("\nGABUNGAN (kunci dibuka):")
     print(g.to_string(index=False))
@@ -1613,7 +1606,6 @@ def tulis_tambahan_b(d, configs):
             f"   (seed {tm_mod.SEED}; jumlah topik, outlier, AMI terhadap epsilon 0). Tidak dipakai memilih kecuali\n"
             f"   peneliti mencatat alasannya di keputusan_tahapB.txt.\n")
     f.write_text(teks, encoding="utf-8")
-    print(f"[i] Grid tahap B diperluas -> tambahan aturan dicatat: {f}")
 
 
 def uji_epsilon(ktx: Konteks, d, pendek: pd.DataFrame, model: str = None) -> pd.DataFrame:
@@ -1659,7 +1651,7 @@ def _jaga_sidik_b(ktx: Konteks, d, model: str = None):
         for p in list(d.glob("tahapB_*.csv")) + [d / "_label", d / "intip", f]:
             if p.exists():
                 shutil.move(str(p), str(tujuan / p.name))
-        print(f"[!] Embedding/korpus berubah -> hasil tahap B lama dipindah ke {tujuan}; dihitung ulang.")
+        print(f"Embedding/korpus berubah -> hasil tahap B lama dipindah ke {tujuan}; dihitung ulang.")
     f.write_text(json.dumps(sekarang, indent=2), encoding="utf-8")
 
 
@@ -1682,7 +1674,6 @@ def tulis_tambahan_umap_b(d, settings_baru, n_lama):
             f"   Daftar pendek ukuran topik lain (15, 20, 30, 40) boleh berubah; bila ada yang menjadi lebih baik daripada\n"
             f"   pilihan menurut butir 4, alasannya ditulis di keputusan_tahapB.txt (tambahan bertanggal).\n")
     f.write_text(teks, encoding="utf-8")
-    print(f"[i] Ruang UMAP tahap B diperluas -> tambahan aturan dicatat: {f}")
 
 
 def banding_pilihan_b(hasil: pd.DataFrame, cetak: bool = True):
@@ -1691,7 +1682,7 @@ def banding_pilihan_b(hasil: pd.DataFrame, cetak: bool = True):
     nama = _nama_b(nn, dim, cfg)
     if nama not in set(hasil["nama"]):
         if cetak:
-            print(f"\n[!] Pilihan tahap B ({nama}) tidak ada di hasil -> perbandingan butir 9 dilewati.")
+            print(f"\nPilihan tahap B ({nama}) tidak ada di hasil -> perbandingan butir 9 dilewati.")
         return None
     p = hasil[hasil["nama"] == nama].iloc[0]
     sama = hasil[hasil["calon"] & (hasil["min_cluster_size"] == cfg["min_cluster_size"])].sort_values(
@@ -1832,7 +1823,7 @@ def tuning(model: str = None):
         tujuan.mkdir(parents=True, exist_ok=True)
         for f_ in lama:
             shutil.move(str(f_), str(tujuan / f_.name))
-        print(f"[i] {len(lama)} file intip lama dipindah ke {tujuan}")
+        print(f"{len(lama)} file intip lama dipindah ke {tujuan}")
     (d / "intip").mkdir(exist_ok=True)
     perlu = set()
     if UMAP_B_PENUH and utama:                               # butir 9: pilihan + penantangnya ikut dibuat intip
@@ -1920,7 +1911,7 @@ def uji_dimensi():
     d = DIR_GRID / "tuning" / "dimensi"
     d.mkdir(parents=True, exist_ok=True)
     if getattr(tm_mod, "FINAL", None) != KONFIG_DIM:
-        print(f"[!] FINAL di topic_modeling.py ({getattr(tm_mod, 'FINAL', None)}) beda dengan KONFIG_DIM {KONFIG_DIM}. "
+        print(f"FINAL di topic_modeling.py ({getattr(tm_mod, 'FINAL', None)}) beda dengan KONFIG_DIM {KONFIG_DIM}. "
               f"Pastikan topic_modeling.py versi terbaru (3 Nov) sudah dipakai.")
     tulis_aturan_dimensi(d)
     ktx = Konteks()
@@ -2532,10 +2523,10 @@ def pindahkan_nama_lama():
             if p.name == lama or p.name.startswith(lama + "_"):
                 tujuan = DIR_GRID / (baru + p.name[len(lama):])
                 if tujuan.exists():
-                    print(f"[!] {p.name} dan {tujuan.name} sama-sama ada -> {p.name} dibiarkan; periksa manual.")
+                    print(f"{p.name} dan {tujuan.name} sama-sama ada -> {p.name} dibiarkan; periksa manual.")
                 else:
                     shutil.move(str(p), str(tujuan))
-                    print(f"[i] Folder versi lama {p.name} dipindah ke {tujuan.name}.")
+                    print(f"Folder versi lama {p.name} dipindah ke {tujuan.name}.")
 
 
 def baca_argumen():

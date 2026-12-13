@@ -1,8 +1,5 @@
 """
-app/utils/specter2_embedder.py
-
-Wrapper pemuatan model SPECTER2 (base + adapter proximity) sesuai proposal
-7.5.1.1. Dipakai bersama oleh:
+Wrapper pemuatan model SPECTER2 (base + adapter proximity). Dipakai bersama oleh:
   - app/preprocessing/translation/validate_translation.py (jalur translate
     genuine saja -- baris hasil ekstraksi/split TIDAK melalui modul ini,
     lihat validate_translation.py untuk pemisahannya)

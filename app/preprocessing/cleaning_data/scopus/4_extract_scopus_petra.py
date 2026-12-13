@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/extract_scopus_petra.py
-
 Ambil Scopus yang _status_final == 'PETRA' (jalankan SETELAH apply review manual
 dan reclassify_scopus_final.py). Buang kolom kerja, TAPI pertahankan
 dosen_cocok / penulis_cocok / cocok_via / prodi / n_prodi.

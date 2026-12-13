@@ -23,14 +23,13 @@ Input :
   data/publikasi/final/corpus_siap_topik.csv   (judul, abstrak, jurnal)
   data/topik/dokumen_topik.csv                 (topik tiap paper; hasil topic_modeling.py MODE "final")
   data/topik/topik_info.csv                    (kata kunci topik; opsional)
-  data/review/jurnal_pkm_manual.csv            (OPSIONAL: kolom 'jurnal' -> jurnal yang kamu pastikan jurnal PkM;
+  data/review/jurnal_pkm_manual.csv            (OPSIONAL: kolom 'jurnal' -> jurnal yang dipastikan jurnal PkM;
                                                 cocok tanpa peduli huruf besar/tanda baca)
 Output:
   data/review/cek_pkm.csv            1 baris = 1 paper yang bertanda (kuat/mungkin) + kolom keputusan_manual kosong
   data/review/cek_pkm_per_topik.csv  porsi PkM per topik
   data/review/cek_pkm_jurnal.csv     jurnal yang paling sering bertanda (bahan daftar jurnal PkM manual)
 
-Jalankan dari folder app\:  python analysis/cek_pkm.py
 """
 
 import re
@@ -54,12 +53,13 @@ KONFIG_JSON = BASE_DIR / "data" / "topik" / "konfigurasi_final.json"
 MANUAL_JURNAL_CSV = BASE_DIR / "data" / "review" / "jurnal_pkm_manual.csv"
 OUT_DIR = BASE_DIR / "data" / "review"
 
-# ── Pola sinyal (huruf kecil; boleh ditambah setelah melihat hasil) ──
+# Pola sinyal
 POLA_JURNAL = re.compile(
     r"pengabdian|abdimas|\babdi\b|community (service|engagement|empowerment|development)|"
     r"pemberdayaan|\bpkm\b|\bppm\b|service learning|dedication|devotion|"
     r"jurnal (aplikasi|penerapan) ipteks|ipteks bagi masyarakat|\bibm\b"
 )
+
 # Judul dibagi dua (revisi 6 Okt 2026, setelah cek manual hasil run pertama):
 #   KUAT  = kata yang hampir selalu berarti kegiatan PkM
 #   LEMAH = kata yang juga sering muncul di judul riset biasa ("financial socialization", "empowering leadership",
@@ -90,7 +90,6 @@ POLA_ABSTRAK = re.compile(
 )
 # Catatan: kata 'village/desa' sengaja TIDAK dipakai di pola abstrak, karena riset yang lokasinya
 # di desa (mis. survei air bersih) akan ikut tertandai 'kuat'. Di judul, kata itu hanya memberi status 'mungkin'.
-
 
 def teks(r, *kolom) -> str:
     return " ".join(str(r.get(k, "") or "") for k in kolom).lower()
@@ -158,16 +157,16 @@ def main():
         if "jurnal" not in jm.columns:
             raise SystemExit(f"{MANUAL_JURNAL_CSV} tidak punya kolom 'jurnal' (kolom yang terbaca: {list(jm.columns)})")
         jurnal_manual = {norm_jurnal(j) for j in jm["jurnal"] if j.strip()}
-        print(f"[i] Daftar jurnal PkM manual dipakai: {len(jurnal_manual)} jurnal")
+        print(f"Daftar jurnal PkM manual dipakai: {len(jurnal_manual)} jurnal")
     else:
-        print(f"[!] {MANUAL_JURNAL_CSV} TIDAK DITEMUKAN -> jurnal PkM tambahan tidak dipakai")
+        print(f"{MANUAL_JURNAL_CSV} TIDAK DITEMUKAN -> jurnal PkM tambahan tidak dipakai")
 
     df["_indeks"] = [kategori_indeks(q, t) for q, t in zip(df.get("scopus_tier_akhir", pd.Series("", index=df.index)),
                                                             df.get("sinta_tier_historis", pd.Series("", index=df.index)))]
     hasil = df.apply(lambda r: nilai_sinyal(r, jurnal_manual), axis=1, result_type="expand")
     df["pkm_status"], df["pkm_sinyal"], df["pkm_cuplikan"] = hasil[0], hasil[1], hasil[2]
 
-    # ── gabung dengan topik (kalau topic_modeling MODE final sudah dijalankan) ──
+    # gabung dengan topik (kalau topic_modeling MODE final sudah dijalankan) ──
     ada_topik = DOKTOPIK_CSV.exists()
     if ada_topik:
         dt = pd.read_csv(DOKTOPIK_CSV, dtype=str, keep_default_na=False)[["paper_id", "topik", "topik_via"]]
@@ -175,11 +174,11 @@ def main():
         if KONFIG_JSON.exists():
             import json
             with open(KONFIG_JSON, encoding="utf-8") as f:
-                print(f"[i] dokumen_topik.csv dari konfigurasi: {json.load(f).get('FINAL')}")
-        print("[!] Pastikan dokumen_topik.csv berasal dari run MODE 'final' TERBARU (nomor topik bisa bergeser).")
+                print(f"dokumen_topik.csv dari konfigurasi: {json.load(f).get('FINAL')}")
+        print("Pastikan dokumen_topik.csv berasal dari run MODE 'final' TERBARU (nomor topik bisa bergeser).")
     else:
         df["topik"], df["topik_via"] = "", ""
-        print("[!] dokumen_topik.csv belum ada -> jalankan topic_modeling.py MODE 'final' dulu untuk porsi per topik."
+        print("dokumen_topik.csv belum ada -> jalankan topic_modeling.py MODE 'final' dulu untuk porsi per topik."
               " Sekarang hanya ringkasan korpus.")
 
     # paper yang dikecualikan (tipe, jurnal mahasiswa, atribusi) tidak dihitung
@@ -190,7 +189,7 @@ def main():
                 dikecualikan |= df[k].str.lower().eq("true")
     analisis = df[~dikecualikan].copy()
 
-    # ── ringkasan korpus ──
+    # ringkasan korpus
     print("\n" + "=" * 80 + "\nRINGKASAN KORPUS ANALISIS (tanpa paper yang dikecualikan)\n" + "=" * 80)
     print(f"Paper: {len(analisis)}")
     print(analisis["pkm_status"].value_counts().to_string())
@@ -203,7 +202,7 @@ def main():
         print("\nProdi dengan paper bertanda terbanyak (kuat + mungkin):")
         print(pr[pr != ""].value_counts().head(10).to_string())
 
-    # ── per topik ──
+    # per topik
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     if ada_topik:
         bertopik = analisis[analisis["topik"].ne("") & analisis["topik"].ne("-1")]
@@ -236,7 +235,7 @@ def main():
         print(pt[kol].to_string(index=False))
         print(f"\nTopik dengan porsi PkM 'kuat' >= 30%: {int((pt['pct_kuat'] >= 30).sum())} dari {len(pt)}")
 
-    # ── jurnal yang paling sering bertanda ──
+    # jurnal yang paling sering bertanda
     jt = analisis[analisis["pkm_status"] != "tidak"].groupby("jurnal").agg(
         n=("paper_id", "size"),
         n_kuat=("pkm_status", lambda s: int((s == "kuat").sum())),
@@ -246,7 +245,7 @@ def main():
     print("\nJurnal dengan paper bertanda terbanyak (cek: apakah ini jurnal PkM?):")
     print(jt.head(15).to_string(index=False))
 
-    # ── daftar paper untuk ditinjau manual ──
+    # daftar paper untuk ditinjau manual
     kol_out = [c for c in ["paper_id", "pkm_status", "pkm_sinyal", "judul", "title_en", "jurnal", "tahun",
                            "prodi", "topik", "topik_via", "pkm_cuplikan"] if c in analisis.columns]
     tinjau = analisis[analisis["pkm_status"] != "tidak"][kol_out].copy()
@@ -255,9 +254,8 @@ def main():
     tinjau.to_csv(OUT_DIR / "cek_pkm.csv", index=False, encoding="utf-8-sig")
     print(f"\nOutput:\n  {OUT_DIR / 'cek_pkm.csv'}  ({len(tinjau)} paper bertanda, kolom keputusan_manual kosong)"
           f"\n  {OUT_DIR / 'cek_pkm_per_topik.csv'}\n  {OUT_DIR / 'cek_pkm_jurnal.csv'}")
-    print("\nCatatan: pola kata bisa salah tangkap (mis. riset tentang 'training' karyawan atau 'village' sebagai lokasi"
-          " studi). Cek sampel status 'kuat' dan semua 'mungkin' sebelum mengambil keputusan.")
-
+    print("\nCatatan: pola kata bisa aja salah tangkap (mis. riset tentang 'training' karyawan atau 'village' sebagai lokasi"
+          " studi). Perlu cek sampel status 'kuat' dan semua 'mungkin' sebelum ambil keputusan.")
 
 if __name__ == "__main__":
     main()

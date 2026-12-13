@@ -6,7 +6,7 @@ from urllib3.util.retry import Retry
 import numpy as np
 from pathlib import Path
 
-# ── 1. Setup Direktori File & API Scopus ──────────────────────────────────────
+# 1. Setup Direktori File & API Scopus
 BASE_DIR   = Path(__file__).resolve().parents[3]
 INPUT_FILE = BASE_DIR / "data" / "publikasi" / "data_publikasi_petra_20260927_1725.csv"
 OUTPUT_FILE = BASE_DIR / "data" / "publikasi" / "data_publikasi_petra_enriched_scopus.csv"
@@ -24,7 +24,7 @@ session.headers.update({
 
 journal_metrics_cache = {}
 
-# ── 2. Fungsi Utilitas ────────────────────────────────────────────────────────
+# 2. Fungsi Utilitas
 def percentile_to_quartile(percentile_val) -> str:
     """Mengubah persentil Scopus menjadi Kuartil."""
     try:
@@ -37,7 +37,7 @@ def percentile_to_quartile(percentile_val) -> str:
     except (ValueError, TypeError):
         return "Unranked"
 
-# ── 3. Fungsi Pencari Metrik Historis (Sesuai Tahun Terbit) ───────────────────
+# 3. Fungsi Pencari Metrik Historis (Sesuai Tahun Terbit)
 def fetch_historical_journal_metric(issn: str, target_year: str) -> dict:
     """
     Menarik data dari Scopus berdasarkan ISSN.
@@ -116,7 +116,7 @@ def fetch_historical_journal_metric(issn: str, target_year: str) -> dict:
     except Exception as e:
         return {"tier_tertinggi": "Unranked", "rata_rata_q": "0", "detail_bidang": f"Koneksi gagal: {str(e)}"}
 
-# ── 4. main executor
+# 4. main
 if __name__ == "__main__":
     print(f"Membaca file OpenAlex: {INPUT_FILE}")
     try:
@@ -134,7 +134,7 @@ if __name__ == "__main__":
     rata_rata_q_list = []
     detail_bidang_list = []
     
-    # [BARU] Menambahkan variabel counter untuk menghitung jumlah yang berhasil
+    # Menambahkan variabel counter untuk menghitung jumlah yang berhasil
     total_berhasil_ditemukan = 0 
 
     # Iterasi setiap baris di CSV
@@ -160,7 +160,7 @@ if __name__ == "__main__":
             journal_metrics_cache[cache_key] = metric
             time.sleep(0.5) 
             
-        # [BARU] Logika Pengecekan Keberhasilan
+        # Logika Pengecekan Keberhasilan
         # Jika tier_tertinggi BUKAN "Unranked", berarti jurnal berhasil ditemukan di Scopus pada tahun tersebut
         if metric["tier_tertinggi"] != "Unranked":
             total_berhasil_ditemukan += 1
@@ -181,7 +181,7 @@ if __name__ == "__main__":
     # Menyimpan file baru
     df.to_csv(OUTPUT_FILE, index=False, encoding="utf-8")
     
-    # [BARU] Cetak Laporan Keberhasilan di Akhir Eksekusi
+    # Print Laporan Keberhasilan di Akhir Eksekusi
     print("\n" + "=" * 60)
     print("RINGKASAN EKSEKUSI:")
     print(f"    - Total Data Awal        : {len(df)} publikasi")

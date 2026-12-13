@@ -1,10 +1,9 @@
 """
-cek_mutu_publikasi.py  (HANYA MEMBACA)
-Mutu tempat terbit per topik: porsi Scopus Q1–Q2, porsi Scopus (semua kuartil), porsi jurnal internal UKP.
+cek_mutu_publikasi.py  (READ)
+Mutu tempat terbit per topik: porsi Scopus Q1-Q2, porsi Scopus (semua kuartil), porsi jurnal internal UKP.
 Tujuan: menguji apakah rekomendasi (T1, T4, T6, T7, T0) juga unggul dari sisi mutu publikasi,
-bukan hanya dari jumlah dosen. Dasar: paper riset 2021–2025 yang bertopik (sama dengan skor).
+bukan hanya dari jumlah dosen. Dasar: paper riset 2021-2025 yang bertopik (sama dengan skor).
 
-Jalankan dari folder analysis:  python cek_mutu_publikasi.py
 Output: data/review/bab5/mutu_publikasi_per_topik.csv
 """
 from pathlib import Path
@@ -53,4 +52,3 @@ print(t[t["topik"].isin(SOROT)][["topik", "nama", "peringkat", "n_paper", "pct_q
 OUT.mkdir(parents=True, exist_ok=True)
 t.to_csv(OUT / "mutu_publikasi_per_topik.csv", index=False, encoding="utf-8-sig")
 print("\nTersimpan:", OUT / "mutu_publikasi_per_topik.csv")
-print("Cek: T0 harus sekitar 14,0% Q1–Q2 dan T1 sekitar 58,1% internal (angka di draf lama).")

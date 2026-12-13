@@ -1,6 +1,4 @@
 """
-app/data_collection/try_crossref_abstract.py
-
 UJI: coba ambil abstract dari Crossref untuk publikasi Scopus ber-DOI yang
 abstract-nya tidak ada di OpenAlex. Crossref kadang punya abstract yg OpenAlex
 tak simpan. Ini cuma UJI hit-rate -- belum menyimpan; kalau hasilnya banyak,

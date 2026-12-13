@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/patch_garuda_abstract.py
-
 Patch abstract Garuda yang kosong/sampah ('-----', '-', dll) dari OpenAlex.
 Hanya untuk Garuda yg sudah Petra (garuda_petra_only.csv) -> hemat API.
 

@@ -18,9 +18,7 @@ def is_empty_abstract(t):
     if s in ("", "none", "null", "na", "n/a", "nan"): return True
     return (len(re.sub(r"[^a-z]", "", s)) + len(re.findall(r"[\u4e00-\u9fff]", s))) < 10
 
-# =========================================================
 # BAGIAN 1: OpenAlex MURNI (2077 yg cocok dosen)
-# =========================================================
 oa_matched = pd.read_csv(DATA_DIR / "openalex_matched_dosen.csv")
 oa_matched["_cit"] = oa_matched["total_kutipan"].apply(to_int)
 
@@ -33,9 +31,7 @@ print(f"  citation = 0 : {(oa_matched['_cit']==0).sum()}")
 print(f"  abstract KOSONG : {oa_matched['abstract'].apply(is_empty_abstract).sum()}")
 print(f"  abstract ADA    : {(~oa_matched['abstract'].apply(is_empty_abstract)).sum()}")
 
-# =========================================================
 # BAGIAN 2: SCOPUS+GARUDA (2185) -- citation Scopus vs OpenAlex
-# =========================================================
 merged = pd.read_csv(DATA_DIR / "data_publikasi_merged.csv")
 oa_full = pd.read_csv(DATA_DIR / "data_publikasi_petra_20260828_1453.csv")
 

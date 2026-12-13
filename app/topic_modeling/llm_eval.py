@@ -1,7 +1,5 @@
 """
-app/topic_modeling/nilai_ai.py   v1.3 (10 Nov 2026: + folder=tahapC_e5 (tahap C di ruang E5); v1.2: + folder=tahapE;
-                                  v1.1 3 Nov 2026)
-(sefolder dengan analisis_embedding.py; jalankan SETELAH  python analisis_embedding.py sendiri)
+jalankan SETELAH  python analisis_embedding.py
 
 v1.1: argumen folder=tahapC -> menilai file buta tahap C (HDBSCAN vs K-Means; dibuat  python tahap_c.py jalankan).
       Tanpa argumen folder = uji embedding seperti v1.0 (tidak berubah).
@@ -110,9 +108,7 @@ Kasus khusus:
 Jawab HANYA dengan JSON: {"nilai": <1|2|3>, "catatan": "<usulan nama topik singkat, atau apa yang tercampur>"}"""
 
 
-# ─────────────────────────────────────────────
 # 0. KUMPULAN API KEY + ROTASI (sama dengan translate.py)
-# ─────────────────────────────────────────────
 class SemuaKeyHabis(Exception):
     pass
 
@@ -233,7 +229,7 @@ def panggil_gemini(pool: KeyPool, contents: str):
                 time.sleep(jeda)
                 continue
             if "thinking" in es.lower() and THINKING_LEVEL:
-                print("  [!] model menolak thinking_config -> dimatikan (dicatat di info.json)")
+                print("  model menolak thinking_config -> dimatikan (dicatat di info.json)")
                 THINKING_LEVEL = None
                 continue
             error_lain += 1
@@ -243,9 +239,7 @@ def panggil_gemini(pool: KeyPool, contents: str):
             time.sleep(5)
 
 
-# ─────────────────────────────────────────────
 # 1. PROMPT & PARSING
-# ─────────────────────────────────────────────
 def teks_topik(r) -> str:
     def daftar(s):
         return "\n".join(f"  - {x.strip()}" for x in str(s).split("|") if x.strip()) or "  (tidak ada)"
@@ -272,9 +266,7 @@ def urai(teks):
         return (int(m.group(1)) if m else None), (c.group(1) if c else "")
 
 
-# ─────────────────────────────────────────────
 # 2. FILE
-# ─────────────────────────────────────────────
 def baca_input() -> pd.DataFrame:
     for f in (DIR_SESI1 / "nilai_topik.xlsx", DIR_SESI1 / "nilai_topik.csv"):
         if f.exists():
@@ -338,9 +330,7 @@ def simpan(hasil: pd.DataFrame, f_out: Path):
     hasil.to_csv(f_out, index=False, encoding="utf-8-sig")
 
 
-# ─────────────────────────────────────────────
 # 3. MAIN
-# ─────────────────────────────────────────────
 def baca_argumen():
     global MODEL_NAME, FOLDER, DIR_SENDIRI, DIR_SESI1
     for x in sys.argv[1:]:

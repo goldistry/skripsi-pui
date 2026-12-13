@@ -9,7 +9,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 from pathlib import Path
 
-# ── 1. Setup Direktori File & API Scopus ──────────────────────────────────────
+# 1. Setup Direktori File & API Scopus
 BASE_DIR   = Path(__file__).resolve().parents[3]
 INPUT_FILE = BASE_DIR / "data" / "publikasi" / "data_publikasi_petra_enriched_scopus.csv"
 OUTPUT_FILE = BASE_DIR / "data" / "publikasi" / "data_publikasi_petra_enriched_scopus_sinta.csv"
@@ -23,7 +23,7 @@ session.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 # Cache agar jurnal yang sama tidak di-scrape berulang kali dari web Sinta
 sinta_history_cache = {}
 
-# ── 2. Fungsi Scraping Sinta (Historis Berdasarkan Tahun) ─────────────────────
+# 2. Fungsi Scraping Sinta (Historis Berdasarkan Tahun)
 def fetch_historical_sinta_tier(journal_name: str, target_year: str) -> str:
     """
     Fungsi ini mengambil nama jurnal dan tahun publikasi.
@@ -40,7 +40,7 @@ def fetch_historical_sinta_tier(journal_name: str, target_year: str) -> str:
         cached_data = sinta_history_cache[full_clean_name]
         return cached_data.get("tiers", {}).get(str(target_year), "Unranked")
         
-    # Membuang teks di dalam kurung atau setelah titik dua agar pencarian lebih akurat
+    # Membuang teks di dalam kurung atau setelah titik dua spy pencarian lebih akurat
     primary_name = re.split(r'[:(]', journal_name)[0].strip().lower()
     search_url = f"https://sinta.kemdiktisaintek.go.id/journals?q={quote(primary_name)}"
     
@@ -68,7 +68,7 @@ def fetch_historical_sinta_tier(journal_name: str, target_year: str) -> str:
             sinta_history_cache[full_clean_name] = {"tiers": {}}
             return "Unranked"
             
-        time.sleep(1) # Delay krusial agar IP tidak diblokir Kemdikbud
+        time.sleep(1) # Delay spy IP tidak diblokir Kemdikbud
         
         # 3. Akses Halaman Profil Jurnal
         prof_res = session.get(profile_url, timeout=15)
@@ -100,16 +100,16 @@ def fetch_historical_sinta_tier(journal_name: str, target_year: str) -> str:
     except Exception as e:
         return "Unranked"
 
-# ── 3. Eksekutor Utama & Penghitung Irisan (Venn) ─────────────────────────────
+# 3. Main & Penghitung Irisan (Venn)
 if __name__ == "__main__":
-    print(f"[*] Membaca file gabungan Scopus: {INPUT_FILE}")
+    print(f"Membaca file gabungan Scopus: {INPUT_FILE}")
     try:
         df = pd.read_csv(INPUT_FILE)
     except FileNotFoundError:
-        print("[!] File tidak ditemukan. Pastikan file output dari Scopus sudah ada.")
+        print("File tidak ditemukan. Pastikan file output dari Scopus sudah ada.")
         exit()
 
-    print(f"[*] Ditemukan {len(df)} baris publikasi. Memulai Web Scraping Sinta...")
+    print(f"Ditemukan {len(df)} baris publikasi. Memulai Web Scraping Sinta...")
     
     # List penampung data Sinta
     sinta_tier_list = []
@@ -159,7 +159,7 @@ if __name__ == "__main__":
     # Menyimpan file baru
     df.to_csv(OUTPUT_FILE, index=False, encoding="utf-8")
     
-    # Cetak Laporan Irisan (Dashboard)
+    # Print laporan irisan
     print("\n" + "=" * 65)
     print("RINGKASAN IRISAN INDEKS PUBLIKASI (SCOPUS vs SINTA)")
     print("=" * 65)
@@ -178,4 +178,4 @@ if __name__ == "__main__":
     print(f" Total Jurnal Punya Q (Scopus)     : {total_scopus_absolut} publikasi")
     print(f" Total Jurnal Punya S (Sinta)      : {total_sinta_absolut} publikasi")
     print("=" * 65)
-    print(f"[*] File hasil disimpan di:\n{OUTPUT_FILE}")
+    print(f"File hasil disimpan di:\n{OUTPUT_FILE}")

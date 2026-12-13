@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/cek_agora_detail.py
-
 Detail untuk 2 kasus tabrakan nama jurnal (tidak mengubah data):
   1. 26 paper 'Agora' dari Garuda (tanpa DOI): Agora Trisakti (arsitektur) atau Agora Petra (manajemen)?
   2. GRD_a8193e327c3a (JTI Universitas Pelita Bangsa): apakah salah ditandai jurnal internal Petra?

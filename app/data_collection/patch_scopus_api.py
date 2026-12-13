@@ -7,7 +7,7 @@ from pathlib import Path
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-# ── 1. Setup Kredensial & Direktori ───────────────────────────────────────────
+# 1. Setup Kredensial & Direktori
 BASE_DIR = Path(__file__).resolve().parents[2]
 OUTPUT_DIR = BASE_DIR / "data" / "publikasi"
 
@@ -21,7 +21,7 @@ retries = Retry(total=3, backoff_factor=2, status_forcelist=[429, 500, 502, 503,
 session.mount("https://", HTTPAdapter(max_retries=retries))
 session.headers.update({"X-ELS-APIKey": API_KEY, "Accept": "application/json"})
 
-# ── 2. Logika Patcher Terintegrasi Gemini ─────────────────────────────────────
+# 2. Logika Patcher Terintegrasi Gemini
 def patch_scopus(doi: str, issn_gabungan: str, judul: str, bahasa_judul: str) -> dict:
     query = ""
     tipe = ""
@@ -57,7 +57,7 @@ def patch_scopus(doi: str, issn_gabungan: str, judul: str, bahasa_judul: str) ->
     except Exception: pass
     return {}
 
-# ── 3. Eksekutor Patching ─────────────────────────────────────────────────────
+# 3. Eksekutor Patching
 if __name__ == "__main__":
     df = pd.read_csv(FILE_INPUT)
     

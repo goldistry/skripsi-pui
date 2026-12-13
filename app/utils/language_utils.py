@@ -1,16 +1,11 @@
 """
-utils/language_utils.py
 Utilitas deteksi dan pemrosesan bahasa abstrak akademik.
 """
 
 import re
 import pandas as pd
 
-
-# ─────────────────────────────────────────────
-# DETEKSI MARKER ABSTRAK/ABSTRACT (dipakai bersama, konsisten)
-# ─────────────────────────────────────────────
-
+# DETEKSI MARKER ABSTRAK/ABSTRACT
 def find_abstract_markers(text: str) -> list[tuple[int, str]]:
     """
     Cari marker 'abstrak'/'abstract' yang GENUINELY berfungsi sbg header
@@ -24,10 +19,8 @@ def find_abstract_markers(text: str) -> list[tuple[int, str]]:
     Kata biasa dalam kalimat nyaris tidak pernah diikuti titik dua persis
     setelah kata itu, jadi ini disambiguator yang murah dan cukup andal.
 
-    PENTING: dicek pada teks ASLI (bukan di-lowercase dulu) -- supaya sinyal
-    huruf kapital tidak hilang. Ini titik yang sebelumnya jadi sumber bug:
-    categorize_language() melakukan .lower() lebih dulu sehingga tidak bisa
-    membedakan "Abstrak" (header valid) dari "abstrak" (kata biasa).
+    PENTING: dicek pada teks ASLI (bukan di-lowercase dulu), spy sinyal
+    huruf kapital tidak hilang.
 
     Return: list of (posisi_mulai, "id"/"en"), terurut berdasarkan posisi.
     """
@@ -50,10 +43,7 @@ def find_abstract_markers(text: str) -> list[tuple[int, str]]:
     return sorted(markers, key=lambda x: x[0])
 
 
-# ─────────────────────────────────────────────
 # CATEGORY BAHASA
-# ─────────────────────────────────────────────
-
 def categorize_language(text: str | None) -> str:
     """
     Mengategorikan bahasa sebuah abstrak:
@@ -100,7 +90,7 @@ def language_distribution_analysis(df: pd.DataFrame, kolom: str = "abstract") ->
     inggris    = distribusi.get("Inggris/Lainnya", 0)
     kosong     = distribusi.get("Kosong", 0)
 
-    print("📊 DISTRIBUSI BAHASA ABSTRAK:")
+    print("DISTRIBUSI BAHASA ABSTRAK:")
     print(f"  Total abstrak tersedia       : {total}")
     print("-" * 48)
     print(f"  Murni Indo  (wajib translate) : {murni_indo:>5}  ({murni_indo/total*100:.1f}%)")
@@ -118,16 +108,13 @@ def filter_by_category(df: pd.DataFrame, category: str, kolom: str = "abstract")
     return df[df["category_bahasa"] == category].copy()
 
 
-# ─────────────────────────────────────────────
 # SPLIT BILINGUAL
-# ─────────────────────────────────────────────
-
 def split_bilingual(text: str) -> dict[str, str]:
     if not isinstance(text, str):
         return {"indo": "", "english": ""}
 
     text_clean = text.strip()
-    all_markers = find_abstract_markers(text_clean)  # <-- sekarang pakai helper yg SAMA
+    all_markers = find_abstract_markers(text_clean)
 
     _clean = lambda s: re.sub(
         r"^(ABSTRACT|Abstract|abstract|ABSTRAK|Abstrak|abstrak)\s*[:\-–—\.]?\s*",
@@ -179,16 +166,16 @@ def clean_abstract_text(text):
     # 1. Buang blok CSS Microsoft Word (@font-face{...}, p.MsoNormal{...}, dll)
     #    Pola: apapun yang mengandung deklarasi CSS dalam kurung kurawal.
     text = re.sub(r"@font-face\s*\{[^}]*\}", " ", text)
-    text = re.sub(r"[.\w]+\s*\{[^}]*mso-[^}]*\}", " ", text)   # aturan CSS ber-'mso-'
-    text = re.sub(r"\{[^}]*mso-[^}]*\}", " ", text)            # sisa blok ber-'mso-'
+    text = re.sub(r"[.\w]+\s*\{[^}]*mso-[^}]*\}", " ", text)    # aturan CSS ber-'mso-'
+    text = re.sub(r"\{[^}]*mso-[^}]*\}", " ", text)             # sisa blok ber-'mso-'
     # Buang sisa properti mso- / panose yang mungkin lepas dari kurung
     text = re.sub(r"mso-[\w-]+:[^;]+;?", " ", text)
     text = re.sub(r"panose-1:[^;]+;?", " ", text)
 
     # 2. Buang tag HTML & entitas
-    text = re.sub(r"<[^>]+>", " ", text)                       # <p>, <br>, dll
-    text = re.sub(r"&[a-zA-Z]+;", " ", text)                   # &amp;, &lt;, &nbsp;
-    text = re.sub(r"&#\d+;", " ", text)                        # &#123;
+    text = re.sub(r"<[^>]+>", " ", text)                        # <p>, <br>, dll
+    text = re.sub(r"&[a-zA-Z]+;", " ", text)                    # &amp;, &lt;, &nbsp;
+    text = re.sub(r"&#\d+;", " ", text)                         # &#123;
 
     # 3. Rapikan whitespace (\n, \t, spasi ganda -> satu spasi)
     text = re.sub(r"\s+", " ", text)
@@ -206,7 +193,7 @@ def remove_duplicated_half(text):
     jadi teks normal (dua paruh beda) tidak akan terpotong.
     """
     if not isinstance(text, str) or len(text) < 200:
-        return text  # terlalu pendek utk dianggap dobel
+        return text # terlalu pendek utk dianggap dobel
 
     import difflib
     text = text.strip()

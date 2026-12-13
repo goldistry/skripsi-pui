@@ -1,8 +1,6 @@
 """
-app/preprocessing/cleaning_data/clean_corpus.py
-
-Pembersihan corpus terpadu SEBELUM deteksi bahasa & translate. Semua
-keputusan pembersihan dikodekan sebagai daftar eksplisit / file CSV --
+Pembersihan corpus SEBELUM deteksi bahasa & translate. Semua
+keputusan pembersihan dikodekan sebagai daftar eksplisit / file CSV
 reprodusibel & auditable, bukan edit CSV manual.
 
 Langkah:
@@ -40,7 +38,7 @@ LOG_DIR.mkdir(parents=True, exist_ok=True)
 DUP_AUTO_CSV = REVIEW_DIR / "duplicate_removal_auto.csv"
 DUP_MANUAL_CSV = REVIEW_DIR / "duplicate_removal_manual.csv"
 
-# --- Langkah 1: tipe publikasi non-artikel-riset ---
+# Langkah 1: tipe publikasi non-artikel-riset
 TYPES_TO_REMOVE = [
     # "conference-abstract",
     # "peer-review",
@@ -50,14 +48,14 @@ TYPES_TO_REMOVE = [
     # "paratext",
 ]
 
-# --- Langkah 2: preprint duplikat (verifikasi manual) ---
+# Langkah 2: preprint duplikat (verifikasi manual)
 PREPRINTS_TO_REMOVE = {
     # "W4310905342": "duplikat article W4319758749 (versi published, DOI beda total)",
     # "W3130942144": "duplikat article W3132498017 (versi published, DOI beda total)",
     # "W4200372869": "duplikat preprint W4255899644 (DOI base sama, versi tanpa .v1, sitasi 0)",
 }
 
-# --- Langkah 3: abstract sampah / bukan abstract asli (verifikasi manual) ---
+# Langkah 3: abstract sampah / bukan abstract asli (verifikasi manual)
 GARBAGE_ABSTRACT_TO_REMOVE = {
     # "W4393107618": "abstract = teks navigasi web ('Views Icon Views Article contents...')",
     # "W4393107634": "abstract = teks navigasi web ('Views Icon Views Article contents...')",
@@ -65,7 +63,7 @@ GARBAGE_ABSTRACT_TO_REMOVE = {
     # "W4411840212": "abstract = daftar sitasi/penulis, bukan abstract",
 }
 
-# --- Langkah 5: prioritas source utk dedup DOI identik ---
+# Langkah 5: prioritas source utk dedup DOI identik
 SOURCE_PRIORITY = {
     # "journal": 4, "conference": 3, "book series": 2, "ebook platform": 2, "repository": 1,
 }
@@ -77,9 +75,7 @@ def source_priority_score(source_type) -> int:
     return SOURCE_PRIORITY.get(source_type, 0)
 
 
-# ─────────────────────────────────────────────
 # BACA DAFTAR DUPLIKAT KONTEN DARI CSV
-# ─────────────────────────────────────────────
 
 def load_content_duplicate_ids() -> dict:
     """
@@ -113,9 +109,7 @@ def load_content_duplicate_ids() -> dict:
     return to_remove
 
 
-# ─────────────────────────────────────────────
 # LANGKAH-LANGKAH
-# ─────────────────────────────────────────────
 
 def _remove_by_dict(df, mapping, step_name, log_filename):
     """Helper: hapus baris by paper_id dari dict {pid: alasan}, catat audit."""

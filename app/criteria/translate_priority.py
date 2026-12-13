@@ -1,7 +1,4 @@
 """
-translate_priority.py   v1.0 (11 Nov 2026)
-Taruh di: app/criteria/translate_priority.py
-
 Terjemahkan bidang, tema, dan topik prioritas nasional (data/prioritas_nasional/prioritas_nasional.csv) ke
 Inggris dengan Gemini, memakai fungsi yang SAMA dengan korpus (import langsung dari
 app/preprocessing/translation/translate.py: model, prompt sistem, temperature 0.1, thinking, rotasi key).
@@ -17,9 +14,6 @@ ALUR
       translate_model                -> model Gemini
   - Di akhir dicetak topik yang hasil Gemini-nya paling berbeda dari terjemahan lama -> cek manual itu saja.
 
-PAKAI
-  python translate_priority.py
-Lalu: python embed_reference.py
 """
 
 import re
@@ -42,7 +36,7 @@ BASE_DIR = find_base_dir(Path(__file__).resolve())
 sys.path.insert(0, str(BASE_DIR / "app" / "preprocessing" / "translation"))
 import translate as tr  # noqa: E402   (fungsi & pengaturan Gemini yang sama dengan korpus)
 
-tr.MAKS_SIBUK = 8                       # lebih sabar terhadap 503; tidak mengubah cara menerjemahkan
+tr.MAKS_SIBUK = 8
 CSV = BASE_DIR / "data" / "prioritas_nasional" / "prioritas_nasional.csv"
 CACHE = BASE_DIR / "data" / "prioritas_nasional" / "terjemahan_gemini.csv"
 JENIS = {"bidang": "research field", "tema": "research theme", "topik": "research topic"}

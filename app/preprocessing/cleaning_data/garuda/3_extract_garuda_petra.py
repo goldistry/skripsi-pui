@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/extract_garuda_petra.py
-
 Ambil HANYA publikasi Garuda yang status finalnya Petra (PETRA atau
 PETRA_OPENALEX) dari hasil verifikasi. Buang kolom kerja (_status dll),
 TAPI pertahankan dosen_cocok / penulis_cocok / cocok_via / prodi / n_prodi
@@ -27,7 +25,7 @@ BASE_DIR = find_base_dir(Path(__file__).resolve())
 DATA_DIR = BASE_DIR / "data" / "publikasi" / "garuda"
 
 INPUT_CSV = DATA_DIR / "garuda_openalex_verified.csv"
-OUTPUT_CSV = DATA_DIR / "garuda_petra_only_2.csv"   # nama sama dgn yg dipakai tahap merge-mu
+OUTPUT_CSV = DATA_DIR / "garuda_petra_only_2.csv"
 
 KEEP_STATUS = ["PETRA", "PETRA_OPENALEX"]
 DROP_COLS = ["_status", "_alasan", "_status_final", "openalex_petra", "_openalex_note",
@@ -75,7 +73,7 @@ def main():
         filled = lambda c: df_petra[c].fillna("").astype(str).str.strip().ne("") if c in df_petra.columns else False
         df_petra["_rank"] = (filled("abstract").astype(int) * 4 + filled("doi").astype(int) * 2
                              + df_petra.get("n_prodi", 0))
-        print(f"\n[i] {int(dup.sum())} baris punya paper_id kembar (paper sama dari 2 profil):")
+        print(f"\n{int(dup.sum())} baris punya paper_id kembar (paper sama dari 2 profil):")
         for pid, g in df_petra[dup].groupby("paper_id"):
             print(f"    {pid}: {str(g['judul'].iloc[0])[:70]}")
         df_petra = (df_petra.sort_values("_rank", ascending=False, kind="stable")

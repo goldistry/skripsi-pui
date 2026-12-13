@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/cek_issn_campur.py
-
 Seberapa besar masalah 'ISSN tercampur' (satu paper punya >2 ISSN karena ISSN dari
 beberapa sumber digabung) dan apakah itu memengaruhi tier Scopus/SINTA.
 Tidak mengubah data. Taruh di folder yang sama dengan enrich_tier_corpus.py.

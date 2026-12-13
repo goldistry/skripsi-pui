@@ -1,6 +1,4 @@
 """
-app/preprocessing/translation/evaluasi_terjemahan.py
-
 Evaluasi OTOMATIS kualitas terjemahan Gemini (ID -> EN), tanpa terjemahan referensi:
   1. COMET-Kiwi (Unbabel/wmt22-cometkiwi-da)  : quality estimation (QE) per kalimat
   2. LaBSE cosine similarity (multibahasa)     : apakah makna sumber & terjemahan tetap sama
@@ -86,9 +84,7 @@ def rapikan(s) -> str:
     return re.sub(r"\s+", " ", str(s or "")).strip()
 
 
-# ─────────────────────────────────────────────
 # 1. PEMECAH KALIMAT (ID & EN), paham singkatan
-# ─────────────────────────────────────────────
 SINGKATAN = {"no", "vol", "pt", "cv", "tbk", "al", "dll", "dsb", "dkk", "tsb", "yth", "sdr", "fig", "tab", "eq",
              "e.g", "i.e", "etc", "vs", "dr", "prof", "ir", "st", "mr", "mrs", "ms", "jl", "hal", "ed", "eds",
              "approx", "ca", "cf", "resp", "min", "max", "kg", "km", "mm", "cm", "sec", "jan", "feb", "mar",
@@ -120,9 +116,7 @@ def pecah_kalimat(teks: str) -> list:
     return hasil
 
 
-# ─────────────────────────────────────────────
 # 2. PILIH TEKS YANG DIEVALUASI
-# ─────────────────────────────────────────────
 def pilih_dokumen(df: pd.DataFrame) -> tuple:
     dok, lewat = [], []
     kol_prodi = "prodi" if "prodi" in df.columns else None
@@ -148,9 +142,7 @@ def pilih_dokumen(df: pd.DataFrame) -> tuple:
     return dok.reset_index(drop=True), pd.DataFrame(lewat)
 
 
-# ─────────────────────────────────────────────
 # 3. LaBSE (dgn cache)
-# ─────────────────────────────────────────────
 class Labse:
     def __init__(self):
         from sentence_transformers import SentenceTransformer
@@ -177,9 +169,7 @@ class Labse:
         return float(self.cache[md5(a)] @ self.cache[md5(b)])
 
 
-# ─────────────────────────────────────────────
 # 4. PENYELARASAN KALIMAT (monoton, DP)
-# ─────────────────────────────────────────────
 LANGKAH = [(1, 1), (1, 2), (2, 1), (2, 2)]
 
 
@@ -221,9 +211,7 @@ def selaraskan(src: list, mt: list, labse: Labse) -> tuple:
     return pasangan[::-1], "diselaraskan"
 
 
-# ─────────────────────────────────────────────
 # 5. COMET-Kiwi (dgn cache)
-# ─────────────────────────────────────────────
 def muat_cache_kiwi() -> dict:
     if CACHE_KIWI.exists():
         c = pd.read_csv(CACHE_KIWI, dtype={"kunci": str})
@@ -291,9 +279,7 @@ def jalankan_kiwi(seg: pd.DataFrame) -> list:
     return [cache[k] for k in kunci]
 
 
-# ─────────────────────────────────────────────
 # MAIN
-# ─────────────────────────────────────────────
 def main():
     df = pd.read_csv(INPUT_CSV, dtype=str, keep_default_na=False)
     dok, lewat = pilih_dokumen(df)

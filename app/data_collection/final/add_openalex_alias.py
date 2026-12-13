@@ -1,6 +1,4 @@
 """
-tambah_openalex_alias.py   (taruh di folder YANG SAMA dengan fetch_openalex.py)
-
 Menambahkan paper OpenAlex untuk dosen yang ALIAS-nya baru ditambahkan ke dosen_alias.csv
 (mis. Yulia -> 'Yulia Kendengis', Amelia -> 'Amelia Sugondo'), TANPA mengganti seluruh data OpenAlex lama.
 
@@ -26,8 +24,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fetch_openalex as fo   # noqa: E402  (fungsi fetch & transform yang sama persis)
 
 # Nama PERSIS seperti di Dosen.csv untuk dosen yang aliasnya BARU ditambahkan
-ALIAS_BARU_DOSEN = ["Yulia", "Amelia"]          # tambahkan "Amelia" kalau Amelia Sugondo sudah dipastikan orang yang sama
-BATAS_TANGGAL = None    # None = tanggal 'scraped_at' terbaru di file lama; atau isi mis. "2026-06-30"
+ALIAS_BARU_DOSEN = ["Yulia", "Amelia"]
+BATAS_TANGGAL = None    # None = tanggal 'scraped_at' terbaru di file lama
 
 KOLOM_DOSEN = ["dosen_cocok", "penulis_cocok", "cocok_via", "prodi", "n_prodi"]
 

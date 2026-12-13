@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/enrich_tier_corpus.py
-
 Pengayaan tier SERAGAM untuk seluruh korpus gabungan (satu aturan untuk semua sumber).
 
 Input : data/publikasi/final/corpus_gabungan.csv
@@ -102,7 +100,7 @@ N_SAMPEL_KONSISTENSI = 60
 ULANG_YANG_KOSONG = True         # entri cache {} (tak ditemukan) dicari ulang dgn strategi kueri baru
 
 
-# ── Utilitas ──────────────────────────────────────────────────────────────
+# Utilitas
 def blank(v) -> bool:
     return v is None or str(v).strip().lower() in ("", "nan", "none")
 
@@ -148,7 +146,7 @@ def save_cache(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
 
-# ── A. Scopus CiteScore ───────────────────────────────────────────────────
+# A. Scopus CiteScore
 def fetch_citescore(issn: str, api_key: str):
     """Return dict {'tahun': [[kode_bidang, persentil], ...], ...} ; {} kalau ISSN tak dikenal;
     None kalau gagal koneksi (jangan disimpan ke cache)."""
@@ -221,7 +219,7 @@ def scopus_tier(row, cache, api_key):
             "scopus_catatan": f"belum/tidak terindeks Scopus pada {tahun}" if dikenal else "ISSN tidak dikenal Scopus"}
 
 
-# ── B. SINTA ──────────────────────────────────────────────────────────────
+# B. SINTA
 def norm_nama_jurnal(s: str, buang_kurung: bool = True) -> str:
     """Huruf kecil, (opsional) buang isi kurung, tanda baca -> spasi."""
     s = str(s).lower()
@@ -400,7 +398,7 @@ def main():
         if c not in df.columns:
             df[c] = ""
 
-    # ── A ──
+    # A
     if DO_SCOPUS:
         load_env_file(ENV_FILE)
         api_key = os.environ.get("SCOPUS_API_KEY", "").strip()
@@ -417,12 +415,12 @@ def main():
                 save_cache(SCOPUS_CACHE, cache)
         save_cache(SCOPUS_CACHE, cache)
 
-    # ── B ──
+    # B
     if DO_SINTA:
         cache = load_cache(SINTA_CACHE)
         # Buang entri cache kosong dari run lama yang diblokir 403 (bukan 'tidak ditemukan' sungguhan)
         if cache and all(not v for v in cache.values()):
-            print(f"[!] Cache SINTA berisi {len(cache)} entri kosong semua (sisa run yang diblokir) -> dikosongkan.")
+            print(f"Cache SINTA berisi {len(cache)} entri kosong semua (sisa run yang diblokir) -> dikosongkan.")
             cache = {}
         perlu = df[df["sinta_tier_historis"].apply(blank) & df["jurnal"].apply(lambda x: not blank(x))]
         print(f"\n[B] Tier SINTA untuk {len(perlu)} baris yang belum punya | cache jurnal: {len(cache)}")
@@ -453,7 +451,7 @@ def main():
                 save_cache(SINTA_CACHE, cache)
         save_cache(SINTA_CACHE, cache)
 
-        # ── C. Cek konsistensi: tier warisan Garuda vs lookup SINTA (aturan tahun terbit) ──
+        # C. Cek konsistensi: tier warisan Garuda vs lookup SINTA (aturan tahun terbit)
         if CEK_KONSISTENSI_GARUDA:
             waris = df[(df["sinta_sumber"] == "garuda")
                        & df["sinta_tier_historis"].astype(str).str.upper().str.match(r"^S[1-6]$")
@@ -488,7 +486,7 @@ def main():
 
     df.to_csv(OUTPUT_CSV, index=False, encoding="utf-8")
 
-    # ── Ringkasan ──
+    # Ringkasan
     print("\n" + "=" * 60)
     print("RINGKASAN TIER")
     print("=" * 60)

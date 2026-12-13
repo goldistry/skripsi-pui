@@ -1,6 +1,5 @@
 """
-app/topic_modeling/topic_group.py   v1.0 (11 Nov 2026)
-(sefolder dengan topic_modeling.py; jalankan SETELAH nama_topik.csv diisi peneliti)
+jalankan SETELAH nama_topik.csv diisi MANUAL
 
 Pengelompokan topik ke BIDANG (dua tingkat: bidang -> topik) secara otomatis dari kemiripan centroid topik.
 Topik TIDAK dipecah/digabung; topik tetap unit peringkat AHP, bidang = konteks pembacaan kandidat PUI.
@@ -40,9 +39,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import topic_modeling as tm_mod  # noqa: E402  dir_hasil(), MODEL_FINAL
 
-# ─────────────────────────────────────────────
-# ATURAN (jangan diubah setelah hasil dilihat)
-# ─────────────────────────────────────────────
+# ATURAN (tidak diubah setelah hasil dilihat)
 K_MIN, K_MAX = 5, 12          # rentang pemilihan k
 K_KURVA = (2, 15)             # kurva yang dilaporkan
 LINKAGE = "average"
@@ -50,9 +47,7 @@ DESIMAL_SERI = 4
 N_PRODI = 3
 
 
-# ─────────────────────────────────────────────
 # BACA DATA
-# ─────────────────────────────────────────────
 def baca_csv(p: Path) -> pd.DataFrame:
     """Tahan pemisah koma/titik koma dan BOM (file bisa disimpan ulang dari Excel)."""
     return pd.read_csv(p, sep=None, engine="python", encoding="utf-8-sig", dtype=str, keep_default_na=False)
@@ -92,7 +87,7 @@ def muat(model: str):
         raise SystemExit(f"Nama kosong untuk topik {kosong}.")
     camp = nm["campuran_final"].str.strip().str.lower() if "campuran_final" in nm else pd.Series("", index=nm.index)
     if camp.eq("").any():
-        print(f"[!] campuran_final kosong untuk topik {nm.loc[camp.eq(''), 'topik'].tolist()} -> dianggap 'tidak'")
+        print(f"campuran_final kosong untuk topik {nm.loc[camp.eq(''), 'topik'].tolist()} -> dianggap 'tidak'")
     nm["campuran"] = camp.replace("", "tidak")
     nm = nm.set_index("topik").loc[ids]
 
@@ -110,9 +105,7 @@ def prodi_teratas(dok_bidang: pd.DataFrame) -> str:
     return "; ".join(f"{p} ({n / tot:.0%})" for p, n in vc.head(N_PRODI).items())
 
 
-# ─────────────────────────────────────────────
 # KLASTER
-# ─────────────────────────────────────────────
 def kelompokkan(C: np.ndarray):
     from scipy.cluster.hierarchy import cophenet, fcluster, linkage
     from scipy.spatial.distance import squareform
@@ -155,9 +148,7 @@ def label_bidang(Z, k: int) -> np.ndarray:
     return np.array([peta[c] for c in lab])
 
 
-# ─────────────────────────────────────────────
 # OUTPUT
-# ─────────────────────────────────────────────
 def dendrogram(Z, k: int, label: list, f: Path, judul: str):
     import matplotlib
     matplotlib.use("Agg")
@@ -196,7 +187,7 @@ def main():
     k_aturan = pilih_k(kurva)
     k = int(arg["k"]) if "k" in arg else k_aturan
     if k != k_aturan:
-        print(f"[!] k={k} dipaksa lewat argumen (aturan memilih k={k_aturan}) -> HANYA uji sensitivitas.")
+        print(f"k={k} dipaksa lewat argumen (aturan memilih k={k_aturan}) -> HANYA uji sensitivitas.")
     kurva["terpilih"] = np.where(kurva["k"] == k_aturan, "aturan", "")
     kurva.round(4).to_csv(d / "bidang_silhouette.csv", index=False, encoding="utf-8-sig")
 
@@ -208,7 +199,7 @@ def main():
         print(f"  {tanda} k={r.k:>2}  silhouette {r.silhouette:.4f}  bidang 1 topik: {r.bidang_1_topik}{pilih}")
     k_global = int(kurva.loc[kurva["silhouette"].idxmax(), "k"])
     if not (K_MIN <= k_global <= K_MAX):
-        print(f"[i] silhouette tertinggi di seluruh kurva ada di k={k_global} (di luar rentang) -> laporkan apa adanya.")
+        print(f"silhouette tertinggi di seluruh kurva ada di k={k_global} (di luar rentang) -> laporkan apa adanya.")
 
     lab = label_bidang(Z, k)
     jml = dok.groupby(dok["topik"].str.strip().astype(int)).size()

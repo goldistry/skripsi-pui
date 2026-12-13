@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/perbaiki_sinta_garuda.py
-
 MASALAH: scraper Garuda (retrieve_garudaData.fetch_historical_sinta_tier) mengisi ISSN DAN tier
 SINTA dengan mencari NAMA jurnal di SINTA lalu mengambil hasil PERTAMA yang namanya memuat kata
 itu, tanpa cek ISSN. Nama umum bertabrakan:

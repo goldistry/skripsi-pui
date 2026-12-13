@@ -6,7 +6,7 @@ from pathlib import Path
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-# ── 1. Setup Direktori & Sesi ─────────────────────────────────────────────────
+# 1. Setup Direktori & Sesi
 BASE_DIR = Path(__file__).resolve().parents[2]
 LOG_DIR  = BASE_DIR / "data" / "logs"
 LOG_DIR.mkdir(parents=True, exist_ok=True)
@@ -24,7 +24,7 @@ session.headers.update({
     "Accept": "application/json"
 })
 
-# ── 2. Fungsi Konversi Matematis (Persentil ke Kuartil) ───────────────────────
+# 2. Fungsi Konversi Matematis (Persentil ke Kuartil)
 def percentile_to_quartile(percentile_val) -> str:
     """Mengonversi nilai persentil Scopus (0-99) menjadi format Kuartil (Q1-Q4)."""
     try:
@@ -49,7 +49,7 @@ def clean_issn_scopus(issn_str: str) -> set:
     # Perintah .replace("-", "") TELAH DIHAPUS agar format asli OpenAlex terjaga
     return {x.strip() for x in str(issn_str).split(";") if x.strip()}
 
-# ── 3. Fungsi Inti Ekstraksi API Scopus ───────────────────────────────────────
+# 3. Fungsi Inti Ekstraksi API Scopus
 def get_scopus_quartile_by_issn(issn_target: str) -> dict:
     """Menembak Scopus Serial API menggunakan satu ISSN murni."""
     params = {
@@ -59,7 +59,7 @@ def get_scopus_quartile_by_issn(issn_target: str) -> dict:
     
     try:
         response = session.get(SCOPUS_SERIAL_URL, params=params, timeout=15)
-        # --- BLOK PELACAKAN LIMITASI API ---
+        # BLOK PELACAKAN LIMITASI API
         sisa_kuota = response.headers.get('X-RateLimit-Remaining')
         batas_kuota = response.headers.get('X-RateLimit-Limit')
         
@@ -132,7 +132,7 @@ def get_scopus_quartile_by_issn(issn_target: str) -> dict:
     except requests.exceptions.RequestException as e:
         return {"status": "error", "tier": None, "reason": f"Koneksi gagal: {str(e)}"}
 
-# ── 4. Alur Integrasi (Fallback Ganda P-ISSN & E-ISSN) ────────────────────────
+# 4. Alur Integrasi (Fallback Ganda P-ISSN & E-ISSN)
 def process_scopus_tier(row) -> dict:
     issn_all_str = str(row['issn_all'])
     # Panggil fungsi yang baru (tanpa menghapus tanda hubung)
@@ -161,7 +161,7 @@ def process_scopus_tier(row) -> dict:
     # Jika loop habis (semua ISSN gagal), cetak alasan aslinya, bukan teks default
     return {"status": "not_found", "tier": "0", "reason": last_reason}
 
-# ── 5. Eksekutor Utama (Penghitungan & Audit Trail) ───────────────────────────
+# 5. Eksekutor Utama (Penghitungan & Audit Trail)
 if __name__ == "__main__":
     DATA_PATH = BASE_DIR / "data" / "publikasi" / "data_publikasi_petra_20260828_0950.csv"
     df = pd.read_csv(DATA_PATH, encoding="utf-8")
@@ -208,7 +208,7 @@ if __name__ == "__main__":
             
         time.sleep(1) 
         
-    # ── Pencetakan Laporan CSV ────────────────────────────────────────────────
+    # Pencetakan Laporan CSV
     df_scopus_results = pd.DataFrame(results_all)
     output_log_master = LOG_DIR / "hasil_pemetaan_scopus_lengkap.csv"
     df_scopus_results.to_csv(output_log_master, index=False)
@@ -218,7 +218,7 @@ if __name__ == "__main__":
         output_log_failed = LOG_DIR / "audit_jurnal_tidak_terindeks_scopus.csv"
         df_scopus_failed.to_csv(output_log_failed, index=False)
     
-    # ── Rangkuman Terminal (Audit Trail Ringkas) ──────────────────────────────
+    # Rangkuman Terminal (Audit Trail Ringkas)
     print("\n" + "=" * 60)
     print("REKAPITULASI PENARIKAN DATA SCOPUS")
     print("=" * 60)

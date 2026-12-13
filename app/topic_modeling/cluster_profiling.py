@@ -1,5 +1,5 @@
 """
-app/topic_modeling/profil_klaster.py   (hanya membaca hasil topic_modeling.py MODE "final" + uji_stabilitas.py)
+hanya membaca hasil topic_modeling.py MODE "final" + uji_stabilitas.py
 
 Profil "klaster dengan karakteristiknya" di DUA tingkat:
   - TOPIK  : hasil HDBSCAN final (spesifik, mis. 'struktur tahan gempa')
@@ -36,8 +36,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-N_BIDANG = 10                 # jumlah bidang OTOMATIS (dipakai hanya kalau bidang_manual.csv belum ada)
-TAHUN_TREN = list(range(2021, 2026))   # 2026 belum setahun penuh -> tidak dipakai utk tren
+N_BIDANG = 10                           # jumlah bidang OTOMATIS (dipakai hanya kalau bidang_manual.csv belum ada)
+TAHUN_TREN = list(range(2021, 2026))    # 2026 belum setahun penuh -> tidak dipakai utk tren
 
 
 def find_base_dir(start: Path) -> Path:
@@ -126,7 +126,7 @@ def main():
     print(f"Paper bertopik: {len(d)} | topik: {d['topik'].nunique()} | "
           f"tidak bertopik/dikecualikan: {len(dok) - len(d)}")
 
-    # ── TOPIK ──
+    # TOPIK
     kata = dict(zip(info["topik"].astype(int), info["kata_kunci"]))
     contoh = dict(zip(info["topik"].astype(int), info.get("contoh_judul", pd.Series([""] * len(info)))))
     rows = []
@@ -145,13 +145,13 @@ def main():
             kol = "pct_stabil_umap_seed" if "pct_stabil_umap_seed" in stab.columns else "pct_varian_stabil"
             pt = pt.merge(stab[["topik", kol]].rename(columns={kol: "stabilitas_pct"}), on="topik", how="left")
         else:
-            print("[!] Penomoran topik di stabilitas_topik.csv tidak cocok dgn model final -> jalankan ulang "
+            print("Penomoran topik di stabilitas_topik.csv tidak cocok dgn model final -> jalankan ulang "
                   "uji_stabilitas.py setelah final. Kolom stabilitas dikosongkan.")
             pt["stabilitas_pct"] = np.nan
     else:
         pt["stabilitas_pct"] = np.nan
 
-    # ── BIDANG OTOMATIS (selalu dihitung, sebagai usulan & pembanding) ──
+    # BIDANG OTOMATIS (selalu dihitung, sebagai usulan & pembanding)
     from scipy.cluster.hierarchy import fcluster, linkage
     from sklearn.metrics import adjusted_rand_score
     pos = {t: i for i, t in enumerate(ids)}
@@ -176,7 +176,7 @@ def main():
     usulan.insert(2, "kata_cek", usulan["kata_kunci"].str.split(", ").str[0])
     usulan.to_csv(TOPIK_DIR / "bidang_usulan.csv", index=False, encoding="utf-8-sig")
 
-    # ── BIDANG yang DIPAKAI: manual kalau ada, kalau tidak otomatis ──
+    # BIDANG yang DIPAKAI: manual kalau ada, kalau tidak otomatis
     if F_MANUAL.exists():
         mode_bidang = "MANUAL"
         m = pd.read_csv(F_MANUAL, dtype=str, keep_default_na=False)
@@ -184,16 +184,16 @@ def main():
         m["bidang_nama"] = m["bidang_nama"].str.strip()
         hilang = sorted(set(tp) - set(m.loc[m["bidang_nama"] != "", "topik"]))
         if hilang:
-            raise SystemExit(f"[!] bidang_manual.csv: topik belum diberi bidang_nama: {hilang}")
+            raise SystemExit(f"bidang_manual.csv: topik belum diberi bidang_nama: {hilang}")
         lebih = sorted(set(m["topik"]) - set(tp))
         if lebih:
-            print(f"[!] bidang_manual.csv berisi topik yang tidak ada di model final (diabaikan): {lebih}")
+            print(f"bidang_manual.csv berisi topik yang tidak ada di model final (diabaikan): {lebih}")
         if "kata_cek" in m.columns:
             kk = dict(zip(pt["topik"], pt["kata_kunci"].str.lower()))
             salah = [(int(r.topik), r.kata_cek) for r in m.itertuples()
                      if r.topik in kk and r.kata_cek.strip() and r.kata_cek.strip().lower() not in kk[r.topik]]
             if salah:
-                raise SystemExit(f"[!] kata_cek tidak cocok (penomoran topik berubah?): {salah}\n"
+                raise SystemExit(f"kata_cek tidak cocok (penomoran topik berubah?): {salah}\n"
                                  f"    Cek ulang bidang_manual.csv terhadap bidang_usulan.csv terbaru.")
         nama_of = dict(zip(m["topik"], m["bidang_nama"]))
         # nomor bidang: urut dari jumlah paper terbesar
@@ -239,7 +239,7 @@ def main():
     pt.to_csv(TOPIK_DIR / "profil_topik.csv", index=False, encoding="utf-8-sig")
     pb.to_csv(TOPIK_DIR / "profil_bidang.csv", index=False, encoding="utf-8-sig")
 
-    # ── ringkasan teks ──
+    # ringkasan teks
     out = []
     pr = out.append
     pr(f"PROFIL {len(pb)} BIDANG / {len(pt)} TOPIK | pengelompokan bidang: {mode_bidang}")

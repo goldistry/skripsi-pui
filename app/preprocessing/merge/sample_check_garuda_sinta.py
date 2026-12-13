@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/sampel_cek_garuda_sinta.py
-
 Estimasi tingkat kesalahan tier SINTA pada paper GARUDA-SAJA yang terakreditasi (S1-S6) dan
 hanya bisa diverifikasi lewat NAMA jurnal (tidak ada ISSN dari OpenAlex/Scopus) -> jenis kasus 'Agora'.
 

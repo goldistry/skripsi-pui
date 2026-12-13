@@ -1,12 +1,10 @@
 """
-pasangan_specter2_euclidean.py  (HANYA MEMBACA)
+pasangan_specter2_euclidean.py  (READ ONLY)
 Uji sensitivitas subbab 4.8: pemasangan topik E5 dengan SPECTER2 EUCLIDEAN (arsip),
-dibandingkan dengan SPECTER2 COSINE (yang dipakai di buku). Belum menghitung skor, hanya pasangan.
+dibandingkan dengan SPECTER2 COSINE (yang dipakai di buku). Belum hitung skor, hanya pasangan.
 
 Cara: Jaccard anggota paper antar-topik -> Hungarian (satu-satu) -> berpasangan bila Jaccard >= batas.
-Kalau hasil versi COSINE di sini sama dengan buku (18 pasangan pada batas 0,5), cara hitungnya cocok.
 
-Jalankan dari folder analysis:  python pasangan_specter2_euclidean.py
 Output: data/review/bab4/pasangan_specter2_euclidean.csv
 """
 from pathlib import Path

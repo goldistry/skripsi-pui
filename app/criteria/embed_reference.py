@@ -1,6 +1,6 @@
 """
-embed_reference.py   v2.0 (11 Nov 2026: embed_pui.py digabung ke sini)
-Taruh di: app/criteria/embed_reference.py   (embed_pui.py boleh dihapus)
+embed_reference.py
+Taruh di: app/criteria/embed_reference.py
 
 Embedding TEKS ACUAN dua kriteria AHP dengan DUA model sekaligus (SPECTER2 dan E5), supaya skor
 langsung bisa dihitung dengan model FINAL tanpa embed ulang.
@@ -32,7 +32,7 @@ OUTPUT
                      pasangan_pui_terdekat_{model}.csv   (cek kewajaran: pasangan PUI paling mirip)
   {model} = specter2 | e5q
 
-PAKAI
+CARA RUN
   python embed_reference.py                      -> semua acuan, dua model
   python embed_reference.py acuan=pui            -> PUI saja       (acuan= pui | prioritas | semua)
   python embed_reference.py model=e5q            -> satu model     (model= specter2 | e5q | semua)
@@ -47,20 +47,19 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "topic_modeling"))
-from embed_specter2 import (ADAPTER_NAME, MAX_LENGTH, MODEL_NAME, Specter2Embedder,  # noqa: E402
+from embed_specter2 import (ADAPTER_NAME, MAX_LENGTH, MODEL_NAME, Specter2Embedder,
                             find_base_dir, hash_teks, is_true, rapikan)
 
-# ─────────────────────────────────────────────
-# PENGATURAN
-# ─────────────────────────────────────────────
+# SETTING
 CEK_N = 5
 AMBANG = 0.999
 SEED_CEK = 42
-N_PASANGAN = 10           # pasangan PUI terdekat yang dicetak per model
+N_PASANGAN = 10         # pasangan PUI terdekat yang diprint per model
 E5 = dict(hf="intfloat/e5-base-v2", awalan="query: ", maks=512, batch=16)
 SIDIK = {"specter2": f"{MODEL_NAME}|{ADAPTER_NAME}|{MAX_LENGTH}",
          "e5q": f"{E5['hf']}|{E5['awalan'].strip()}|{E5['maks']}"}
 
+# DIR
 BASE_DIR = find_base_dir(Path(__file__).resolve())
 PRIO_CSV = BASE_DIR / "data" / "prioritas_nasional" / "prioritas_nasional.csv"
 PRIO_DIR = BASE_DIR / "data" / "prioritas_nasional" / "embedding"
@@ -82,10 +81,7 @@ def hash_acuan(model: str, judul: str, abstrak: str) -> str:
     """Sidik teks + model (untuk SPECTER2 sama dengan hash_pui lama di embed_pui.py)."""
     return hash_teks(f"{SIDIK[model]}\n{judul}\n{abstrak}")
 
-
-# ─────────────────────────────────────────────
 # MODEL
-# ─────────────────────────────────────────────
 class E5Embedder:
     """Sama dengan hitung_embedding() + teks_model() di compare_embedding.py untuk kode e5q."""
 
@@ -119,9 +115,7 @@ def muat(model: str):
     return Specter2Embedder() if model == "specter2" else E5Embedder()
 
 
-# ─────────────────────────────────────────────
 # CEK KONSISTENSI
-# ─────────────────────────────────────────────
 def cek_konsistensi(emb, model: str):
     df = pd.read_csv(KORPUS_CSV, dtype=str, keep_default_na=False)
     calon = df[df["layak_topik_final"].apply(is_true)].sample(frac=1, random_state=SEED_CEK)
@@ -168,9 +162,7 @@ def embed_teks(emb, pasangan: list, label: str) -> np.ndarray:
     return E
 
 
-# ─────────────────────────────────────────────
 # DATA ACUAN
-# ─────────────────────────────────────────────
 def data_prioritas() -> pd.DataFrame:
     if not PRIO_CSV.exists():
         raise SystemExit(f"{PRIO_CSV} belum ada.")
@@ -202,7 +194,7 @@ def data_pui() -> pd.DataFrame:
     if "perlu_dicek" in df:
         dicek = df[df["perlu_dicek"].map(rapikan) != ""]
         if len(dicek):
-            print("[i] perlu_dicek terisi (pastikan sudah direview): "
+            print("perlu_dicek terisi (pastikan sudah direview): "
                   + ", ".join(f"{r.no} ({r.perlu_dicek})" for r in dicek.itertuples()))
 
     df["nama_en_gemini"] = df["nama_en"].map(rapikan)
@@ -227,13 +219,11 @@ def data_pui() -> pd.DataFrame:
             df.loc[i, "nama_en"] = baru
             df.loc[i, "alasan_koreksi_nama"] = rapikan(r.alasan)
     else:
-        print(f"[i] {KOREKSI_CSV.name} tidak ada -> nama_en dari Gemini dipakai apa adanya.")
+        print(f"{KOREKSI_CSV.name} tidak ada -> nama_en dari Gemini dipakai apa adanya.")
     return df
 
 
-# ─────────────────────────────────────────────
-# SIMPAN
-# ─────────────────────────────────────────────
+# SAVE
 def simpan_pui(model: str, pui: pd.DataFrame, Ep: np.ndarray, En: np.ndarray):
     PUI_DIR.mkdir(parents=True, exist_ok=True)
     np.save(PUI_DIR / f"pui_{model}_profil.npy", Ep)

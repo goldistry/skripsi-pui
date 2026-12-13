@@ -1,13 +1,12 @@
 """
-app/topic_modeling/hitung_skenario.py   v1.0 (18 Nov 2026)
-(letakkan di folder mana saja di dalam proyek; membaca skor_topik.csv dan mutu_publikasi_per_topik.csv)
+membaca skor_topik.csv dan mutu_publikasi_per_topik.csv
 
 Skenario sensitivitas untuk subkriteria Angka Kredit Publikasi (subbab 4.7), dihitung dari persentil yang sudah ada:
   dasar : skor utama (harus cocok dengan skor_ahp; selisih maksimum dicetak sebagai pemeriksaan)
   a     : angka kredit RATA-RATA PER PAPER (kum / n_paper_riset_2021_2025) menggantikan jumlah angka kredit
   b     : porsi paper Scopus Q1-Q2 (pct_q1q2) menggantikan angka kredit
   c     : tanpa jurnal internal Petra (sdm, kum, sitasi versi *_tanpa_internal)
-Bobot angka kredit dapat diubah:  python hitung_skenario.py bobot_ak=0.15
+Bobot angka kredit dapat diubah:  python count_scenarios.py bobot_ak=0.15
   -> bobot lain diskalakan proporsional: bobot_lain x (1 - bobot_ak) / (1 - 0.113).
      Ini PENYESUAIAN PROPORSIONAL, bukan hasil AHP baru; labelkan demikian di buku.
 
@@ -15,9 +14,9 @@ PERHATIAN: ini perhitungan ulang di luar pipeline skor. Bobot di bawah dibulatka
 bisa meleset <= 0,001 dari skor_ahp dan dua topik berskor hampir sama bisa tertukar urutannya. Untuk angka final di
 buku, pindahkan logika yang sama ke skrip skor pipeline (yang memakai bobot dengan presisi penuh).
 
-Jalankan:  python hitung_skenario.py
-           python hitung_skenario.py bobot_ak=0.15 tandai=1,4,6
-           python hitung_skenario.py skor=<path skor_topik.csv> mutu=<path mutu_publikasi_per_topik.csv>
+Jalankan:  python count_scenarios.py
+           python count_scenarios.py bobot_ak=0.15 tandai=1,4,6
+           python count_scenarios.py skor=<path skor_topik.csv> mutu=<path mutu_publikasi_per_topik.csv>
 Output: <folder skor_topik.csv>/skenario/skenario[_bobotXX].csv  (+ ringkasan di layar)
 """
 
@@ -94,7 +93,7 @@ def main():
     # pemeriksaan: skor dasar dengan bobot ASLI harus cocok dengan skor_ahp
     selisih = (skor(s, BOBOT) - s["skor_ahp"]).abs().max()
     print(f"Pemeriksaan: selisih maksimum skor dasar vs skor_ahp = {selisih:.4f}"
-          + ("  [!] terlalu besar -> cek bobot/kolom" if selisih > 0.001 else "  (wajar: pembulatan bobot)"))
+          + ("  terlalu besar -> cek bobot/kolom" if selisih > 0.001 else "  (wajar: pembulatan bobot)"))
 
     out = s[["topik", "nama", "peringkat", "skor_ahp"]].copy()
     out["skor_dasar"] = skor(s, w)

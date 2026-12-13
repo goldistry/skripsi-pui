@@ -1,9 +1,6 @@
 """
-app/utils/dosen_matcher.py
-
-SATU-SATUNYA tempat logika pencocokan nama penulis -> dosen aktif.
-Semua script (fetch_openalex, filter_scopus, filter_garuda, verify_openalex, patch)
-sebaiknya memakai modul ini, supaya aturannya tidak beda-beda lagi.
+logika pencocokan nama penulis -> dosen aktif.
+Semua script (fetch_openalex, filter_scopus, filter_garuda, verify_openalex, patch) pakai ini.
 
 Aturan:
   1. Gelar (Prof, Dr, Ir, ...) dan huruf tunggal (inisial) dibuang dulu.
@@ -64,8 +61,8 @@ class DosenMatcher:
         df["Unit"] = df["Unit"].astype(str).str.strip() if "Unit" in df.columns else ""
         unit_of = dict(zip(df["Nama"], df["Unit"]))
 
-        self.multi = []    # (tokens, nama_dosen, unit, via)
-        self.single = {}   # token -> [(nama_dosen, unit)]
+        self.multi = []     # (tokens, nama_dosen, unit, via)
+        self.single = {}    # token -> [(nama_dosen, unit)]
         for nama, unit in zip(df["Nama"], df["Unit"]):
             t = name_tokens(nama)
             if len(t) >= 2:

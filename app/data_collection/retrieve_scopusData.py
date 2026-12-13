@@ -6,7 +6,7 @@ from pathlib import Path
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-# ── 1. Setup Direktori & Konfigurasi Dasar ────────────────────────────────────
+# 1. Setup Direktori & Konfigurasi Dasar
 BASE_DIR = Path(__file__).resolve().parents[2] # Menyesuaikan struktur folder Anda
 OUTPUT_DIR = BASE_DIR / "data" / "publikasi"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -34,7 +34,7 @@ session.headers.update({
 # Format: { ("ISSN", "Tahun"): {"tier_tertinggi": "Q1", "rata_rata_q": "1.5", "detail_bidang": "..."} }
 journal_metrics_cache = {}
 
-# ── 2. Fungsi Utilitas Dasar ──────────────────────────────────────────────────
+# 2. Fungsi Utilitas Dasar
 def percentile_to_quartile(percentile_val) -> str:
     """Konversi Persentil ke Kuartil Standar"""
     try:
@@ -62,7 +62,7 @@ def gabung_issn(print_issn, e_issn) -> str:
     if e_issn: issns.append(str(e_issn).strip())
     return ";".join(issns)
 
-# ── 3. Fungsi Kalkulator Metrik Jurnal (Historis & Rata-Rata) ─────────────────
+# 3. Fungsi Kalkulator Metrik Jurnal (Historis & Rata-Rata)
 def fetch_historical_journal_metric(issn: str, target_year: str) -> dict:
     """Mencari kuartil historis, membedah multi-bidang, dan menghitung rata-rata Q."""
     if not issn or pd.isna(issn):
@@ -133,7 +133,7 @@ def fetch_historical_journal_metric(issn: str, target_year: str) -> dict:
     except Exception as e:
         return {"tier_tertinggi": "Unranked", "rata_rata_q": "0", "detail_bidang": f"Koneksi gagal: {str(e)}"}
 
-# ── 4. Fungsi Utama Scraping Dokumen ──────────────────────────────────────────
+# 4. Fungsi Utama Scraping Dokumen
 def fetch_scopus_by_year(year: int) -> list:
     """Mengumpulkan dokumen tahunan dan menginjeksikan metrik ke setiap baris."""
     all_entries = []
@@ -170,7 +170,7 @@ def fetch_scopus_by_year(year: int) -> list:
                 issn_gabungan = gabung_issn(entry.get("prism:issn"), entry.get("prism:eIssn"))
                 tipe_dokumen = entry.get("subtypeDescription", "")
                 
-                # ── INJEKSI FILTER DOKUMEN NON-VALID ──────────────────────────
+                # INJEKSI FILTER DOKUMEN NON-VALID
                 tipe_sampah = [
                     "erratum", 
                     "note", 
@@ -239,7 +239,7 @@ def fetch_scopus_by_year(year: int) -> list:
             
     return all_entries
 
-# ── 5. Eksekutor Utama ────────────────────────────────────────────────────────
+# 5. Main
 if __name__ == "__main__":
     print(f"MEMULAI DATA COLLECTION (SCOPUS MASTER) | AF-ID: {AF_ID}")
     print("=" * 60)

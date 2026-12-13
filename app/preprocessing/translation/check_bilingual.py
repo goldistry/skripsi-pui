@@ -1,6 +1,4 @@
 """
-app/preprocessing/translation/cek_bilingual.py
-
 Cek ulang label bilingual hasil lang_detection.py dengan cara INDEPENDEN (fastText per kalimat,
 lokal, tanpa API): abstrak dianggap bilingual kalau berisi dua BLOK bahasa berbeda yang masing-
 masing cukup besar (>= MIN_PORSI panjang teks) dan tersusun berurutan (bukan istilah asing yang

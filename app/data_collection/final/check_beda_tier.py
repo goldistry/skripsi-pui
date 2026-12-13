@@ -1,6 +1,4 @@
 """
-cek_tier_beda.py
-
 Untuk paper yang beririsan tapi tier Scopus-nya BEDA antara:
   A = data_publikasi_petra_enriched_scopus_sinta.csv  (enrich pakai issn_l + tahun OpenAlex)
   B = data_publikasi_merged.csv                        (fetch Scopus pakai prism:issn + PUBYEAR)

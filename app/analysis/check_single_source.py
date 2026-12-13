@@ -64,7 +64,7 @@ def main():
     tipe_kol = "tipe_norm" if "tipe_norm" in df.columns else "tipe_publikasi"
     pd.set_option("display.width", 200)
 
-    # ── A. PROFIL SUMBER TUNGGAL ──
+    # PROFIL SUMBER TUNGGAL
     print("=" * 90 + "\nA. PROFIL PAPER YANG HANYA ADA DI 1 SUMBER\n" + "=" * 90)
     for s in ("garuda", "openalex", "scopus"):
         g = df[df["set_sumber"] == frozenset([s])]
@@ -80,7 +80,7 @@ def main():
             for j, n in g[kol_j].replace("", "(kosong)").value_counts().head(10).items():
                 print(f"    {n:4d}  {j[:80]}")
 
-    # ── B. DUPLIKAT LINTAS SUMBER YANG LOLOS MERGE ──
+    # B. DUPLIKAT LINTAS SUMBER YANG LOLOS MERGE ──
     print("\n" + "=" * 90 + "\nB. KEMUNGKINAN DUPLIKAT LINTAS SUMBER (lolos merge)\n" + "=" * 90)
     E = np.load(EMB_NPY)
     meta = pd.read_csv(META_CSV, dtype=str, keep_default_na=False)

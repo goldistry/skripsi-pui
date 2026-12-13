@@ -1,6 +1,5 @@
 """
-app/topic_modeling/topic_pair.py   v1.0 (11 Nov 2026)
-(sefolder dengan topic_modeling.py; jalankan SETELAH FINAL kedua model + nama_topik.csv diisi)
+jalankan SETELAH FINAL kedua model + nama_topik.csv diisi
 
 Memasangkan topik E5 (utama) dengan topik SPECTER2 (pembanding) berdasarkan KESAMAAN ANGGOTA PAPER.
 Dipakai nanti untuk uji kekokohan kandidat PUI lintas embedding (kandidat kokoh = masuk N besar di kedua model).
@@ -35,9 +34,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import topic_modeling as tm_mod  # noqa: E402  dir_hasil()
 
-# ─────────────────────────────────────────────
-# ATURAN (jangan diubah setelah hasil dilihat)
-# ─────────────────────────────────────────────
+# ATURAN (tidak diubah setelah hasil dilihat)
 MODEL_A, MODEL_B = "e5q", "specter2"     # A = utama, B = pembanding
 BATAS = 0.5
 BATAS_SENS = (0.4, 0.5, 0.6)
@@ -96,7 +93,7 @@ def main():
     ta, tb = muat(MODEL_A), muat(MODEL_B)
     semesta = ta.index.intersection(tb.index)
     if len(semesta) < 0.9 * min(len(ta), len(tb)):
-        print(f"[!] irisan paper kedua model hanya {len(semesta)} dari {len(ta)}/{len(tb)} -> cek file.")
+        print(f"irisan paper kedua model hanya {len(semesta)} dari {len(ta)}/{len(tb)} -> cek file.")
     ta, tb = ta.loc[semesta], tb.loc[semesta]
     na, nb = nama_topik(MODEL_A), nama_topik(MODEL_B)
 

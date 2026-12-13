@@ -1,7 +1,4 @@
 """
-app/topic_modeling/grid_embedding.py   v3.0 (26 Okt 2026)
-(sefolder dengan topic_modeling.py & compare_embedding.py; hanya membaca + menulis laporan, korpus TIDAK diubah)
-
 TAHAP 1 uji embedding: HITUNG SEMUA KOMBINASI SEKALI dan simpan. Tidak ada keputusan di skrip ini;
 pembacaan hasilnya ada di analisis_embedding.py (MODE "seleksi", "eksplorasi", "kurva_k").
 
@@ -31,17 +28,16 @@ Per model (khusus embedding, tanpa klaster):
                    yang sama untuk pasangan ACAK (patokan). Rasio keduanya = seberapa jauh di atas kebetulan.
   sebaran cosine pasangan acak (ruang 'padat' atau tidak).
 
-Pengaman cache (v3.0): setiap model dicatat SIDIK embedding-nya (md5 isi matriks) di _cache/sidik_embedding.json.
+Pengaman cache (v3.0): setiap model dicatat CACHE(sidik) embedding-nya (md5 isi matriks) di _cache/sidik_embedding.json.
   Kalau embedding berubah (teks/korpus/awalan berubah, walau jumlah dokumen sama), cache grid & UMAP model itu
   dipindah ke _cache/_usang/<waktu>/ (tidak dihapus) dan dihitung ulang.
 
 Output: data/topik/grid_embedding/
   grid_semua.csv       1 baris = model x UMAP x konfigurasi klaster (K-Means: semua k, kandidat ditandai)
-  model_info.csv       knn_prodi_sama, knn_prodi_acak, cosine acak, jumlah dokumen, sidik per model
+  model_info.csv       knn_prodi_sama, knn_prodi_acak, cosine acak, jumlah dokumen, cache per model
   plot/elbow_<model>.png  kurva elbow 20 setting UMAP (titik siku ditandai; hanya K-Means, HDBSCAN tidak punya k)
   _cache/              hasil per ruang (jalan ulang melewati yang sudah ada)
   log_grid.txt         semua yang tercetak + versi pustaka
-Jalankan dari folder app\\topic_modeling\\:  python grid_embedding.py
 """
 
 import hashlib
@@ -59,9 +55,7 @@ from sklearn.neighbors import NearestNeighbors
 import compare_embedding as ce
 import topic_modeling as tm_mod
 
-# ─────────────────────────────────────────────
-# PENGATURAN
-# ─────────────────────────────────────────────
+# SETTINGS
 MODEL_MANUAL = ["specter2", "e5q"]
 MODEL_OTOMATIS = ["mpnet", "bge", "scincl", "e5"]   # [] kalau tidak mau; e5 = awalan passage (pembanding)
 UMAP_NN = [10, 15, 30, 50]
@@ -81,8 +75,8 @@ def semua_model():
     return MODEL_MANUAL + [m for m in MODEL_OTOMATIS if m not in MODEL_MANUAL]
 
 
-def sidik_embedding(E: np.ndarray) -> str:
-    """Sidik isi embedding (md5 dari bytes matriks float32). Berubah kalau teks, korpus, atau model berubah."""
+def cache_embedding(E: np.ndarray) -> str:
+    """Cache isi embedding (md5 dari bytes matriks float32). Berubah kalau teks, korpus, atau model berubah."""
     return hashlib.md5(np.ascontiguousarray(E, dtype=np.float32).tobytes()).hexdigest()[:16]
 
 
@@ -112,20 +106,18 @@ def cek_sidik(kode: str, E: np.ndarray) -> str:
         pindah = list(DIR_CACHE.glob(f"grid_{kode}_nn*.csv")) + list(ce.DIR_EMB.glob(f"umap_{kode}_nn*.npy"))
         for p in pindah:
             shutil.move(str(p), str(tujuan / p.name))
-        print(f"  [!] embedding {kode} BERUBAH sejak run sebelumnya -> {len(pindah)} file cache dipindah ke {tujuan}")
+        print(f"  embedding {kode} BERUBAH sejak run sebelumnya -> {len(pindah)} file cache dipindah ke {tujuan}")
         if kode == "specter2":
-            print("  [!] cache UMAP utama topic_modeling (data/embedding/umap_dok_*.npy) juga basi -> hapus/pindahkan "
+            print("  cache UMAP utama topic_modeling (data/embedding/umap_dok_*.npy) juga basi -> hapus/pindahkan "
                   "manual sebelum menjalankan topic_modeling.py.")
     elif lama is None:
-        print(f"  [i] sidik embedding {kode} dicatat pertama kali ({sd}); cache yang sudah ada dianggap cocok.")
+        print(f"  cache embedding {kode} dicatat pertama kali ({sd}); cache yang sudah ada dianggap cocok.")
     catatan[kode] = {"sidik": sd, "n_dokumen": int(len(E)), "dicatat": datetime.now().strftime("%Y-%m-%d %H:%M")}
     f.write_text(json.dumps(catatan, indent=2), encoding="utf-8")
     return sd
 
 
-# ─────────────────────────────────────────────
 # DATA & RUANG
-# ─────────────────────────────────────────────
 def siapkan():
     df, E_spec, layak, docs = tm_mod.muat_data()
     df_l = df.loc[layak].reset_index(drop=True)
@@ -159,9 +151,7 @@ def umap_ruang(E: np.ndarray, kode: str, nn: int, dim: int, seed: int = None) ->
     return R
 
 
-# ─────────────────────────────────────────────
 # UKURAN
-# ─────────────────────────────────────────────
 def skor_internal(X, lab, metric):
     ada = lab != -1
     if len(set(lab[ada])) < 2:

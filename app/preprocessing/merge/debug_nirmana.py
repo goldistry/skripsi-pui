@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/debug_nirmana.py
-
 Kenapa 9 paper 'Nirmana' masih RAGU? Tampilkan ISSN tebakan Garuda, jurnal SINTA hasil lookup
 (nama + ISSN), dan isi daftar jurnal Petra untuk Nirmana. Tidak mengubah data/cache.
 """

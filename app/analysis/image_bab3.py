@@ -1,15 +1,14 @@
 """
 app/analysis/image_bab3.py   (HANYA MEMBACA, tidak mengubah data apa pun)
-v1.5 (13 Nov 2026): istilah "rumpun" di tabel diganti "kelompok prodi" (sheet kelompok_prodi);
-  gambar dibuat "terbaca dalam 5 detik" (pesan utama ditulis langsung di gambar)
+v1.5 (13 Nov 2026):
   - panjang abstrak: satu histogram (abstrak bersih), garis median dan batas token berlabel
   - paper per prodi: batang = rasio representasi, garis di 1, jumlah paper & dosen di label
   - Lorenz: anotasi porsi kredit 20% dosen terproduktif dan 50% dosen terbawah; legenda bahasa awam
   - bahasa: persen di atas batang; 1 abstrak "tidak_diproses" masuk "tidak dideteksi", bukan "bahasa lain"
   - paper per tahun: "2026 (s.d. Sept.)" di sumbu; heatmap: "tiap baris = 100%"; hanya-Garuda: "(n paper)"
-v1.4 (13 Nov 2026): tampilan siap cetak hitam-putih
+v1.4 (13 Nov 2026):
   - desimal koma dan pemisah ribuan titik (EYD)
-  - arsiran (hatch) agar kategori tetap terbedakan saat dicetak hitam-putih (pedoman 2.7 b)
+  - arsiran (hatch) agar kategori tetap terbedakan saat diprint hitam-putih (pedoman 2.7 b)
   - "OpenAlex", "Finance and Investment"
   - heatmap diurutkan menurut n yang tertulis di label
   - bahasa judul: judul yang tidak dideteksi dipisah dari "Lainnya"
@@ -26,9 +25,6 @@ Korpus analisis = semua paper KECUALI tipe_dikecualikan, jurnal_mahasiswa, atrib
 Output:
   data/review/bab3/gambar/*.png
   data/review/bab3/tabel_bab3.xlsx   (kalau openpyxl tidak ada -> data/review/bab3/tabel/*.csv)
-
-Butuh: pip install pandas numpy matplotlib openpyxl
-Jalankan dari folder app:  python analysis/image_bab3.py   (atau dari folder analysis: python image_bab3.py)
 """
 
 import re
@@ -38,11 +34,11 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import numpy as np  # noqa: E402
-import pandas as pd  # noqa: E402
-from matplotlib.patches import Patch  # noqa: E402
-from matplotlib.ticker import FuncFormatter  # noqa: E402
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from matplotlib.patches import Patch
+from matplotlib.ticker import FuncFormatter
 
 DPI = 300
 JUDUL = False   # False = gambar tanpa judul (judul ditulis di caption Word)
@@ -56,7 +52,6 @@ GAYA_KATEGORI = {"scopus_q1q2": (ABU[0], None), "scopus_q3q4": (ABU[1], "xx"), "
                  "tidak_terindeks": (ABU[4], "..")}
 MIN_PAPER = 10   # prodi dengan < 10 paper tidak ditampilkan pada heatmap dan hanya-Garuda
 
-# Rumpun prodi untuk KOLABORASI (sama dengan app/criteria/recommendation_report.py).
 RUMPUN = {**{u: "Manajemen" for u in ("Business Management", "Finance And Investment", "Branding and Digital Marketing",
                                       "International Business Management", "Hotel Management", "Creative Tourism",
                                       "Magister Manajemen", "Doktor Ilmu Manajemen")},
@@ -84,10 +79,7 @@ OUT = BASE_DIR / "data" / "review" / "bab3"
 OUT_GBR = OUT / "gambar"
 OUT_XLSX = OUT / "tabel_bab3.xlsx"
 
-
-# ─────────────────────────────────────────────
 # helper (aturan sama dengan eda_korpus.py)
-# ─────────────────────────────────────────────
 def is_true(v) -> bool:
     return str(v).strip().lower() == "true"
 
@@ -174,10 +166,7 @@ def simpan(fig, nama: str):
     plt.close(fig)
     print(f"  gambar: {f.name}")
 
-
-# ─────────────────────────────────────────────
 # DATA
-# ─────────────────────────────────────────────
 def muat():
     full = pd.read_csv(CORPUS, dtype=str, keep_default_na=False)
     dosen = pd.read_csv(DOSEN, dtype=str, keep_default_na=False)
@@ -193,7 +182,7 @@ def muat():
             alur.append((ket, -int(m.sum()), kol))
             df = df[~m].copy()
         else:
-            print(f"[!] kolom {kol} tidak ada -> jalankan penandanya dulu (angka akan beda dgn EDA)")
+            print(f"kolom {kol} tidak ada -> jalankan penandanya dulu (angka akan beda dgn EDA)")
     alur.append(("Korpus analisis", len(df), ""))
     layak = df["layak_topik_final"].map(is_true)
     pkm = df["pkm"].map(is_true) if "pkm" in df.columns else pd.Series(False, index=df.index)
@@ -223,9 +212,7 @@ def muat():
     return full, df, dosen, pd.DataFrame(alur, columns=["tahap", "jumlah_paper", "kolom_penanda"])
 
 
-# ─────────────────────────────────────────────
 # GAMBAR
-# ─────────────────────────────────────────────
 def g_irisan_sumber(df) -> pd.DataFrame:
     nama = {"openalex": "OpenAlex", "garuda": "Garuda", "scopus": "Scopus",
             "openalex+garuda": "OpenAlex + Garuda", "scopus+openalex": "Scopus + OpenAlex",
@@ -340,7 +327,6 @@ def g_lorenz(df, dosen) -> pd.DataFrame:
     ax.plot([0, 1], [0, 1], color=ABU[2], linestyle="--", linewidth=1, label="Bila semua dosen sama produktif")
     ax.plot(pop, kum, color=ABU[0], linewidth=1.6, label=f"Kondisi UKP (Gini = {koma(g, 3)})")
     ax.fill_between(pop, kum, pop, color=ABU[4])
-    # v1.5: pesan utama langsung di gambar -> porsi kredit 20% dosen terproduktif dan 50% dosen terbawah
     y80 = float(np.interp(0.8, pop, kum))
     y50 = float(np.interp(0.5, pop, kum))
     for xv, yv in ((0.8, y80), (0.5, y50)):
@@ -425,7 +411,6 @@ def g_bahasa(df) -> pd.DataFrame:
     for bars in (b1, b2):
         for b in bars:
             v = b.get_height()
-            # v1.5: persen ditulis langsung (teks 3.3.2 memakai persen); batang kecil cukup jumlahnya
             lab = f"{ribuan(v)}\n({koma(100 * v / n)}%)" if v >= 0.01 * n else (ribuan(v) if v > 0 else "")
             if lab:
                 ax.text(b.get_x() + b.get_width() / 2, v + max(a + j) * 0.012, lab, ha="center", fontsize=7)
@@ -495,7 +480,7 @@ def g_kolaborasi(df):
 def g_sitasi(df):
     kol = next((c for c in df.columns if re.search(r"kutip|cited|citation", c, re.I)), None)
     if not kol:
-        print("  [i] kolom sitasi tidak ada -> gambar sitasi dilewati")
+        print("  kolom sitasi tidak ada -> gambar sitasi dilewati")
         return pd.DataFrame()
     s = pd.to_numeric(df[kol], errors="coerce").mask(df["sumber"] == "garuda")
     bins = [("tidak tersedia", s.isna()), ("0", s == 0), ("1–2", s.between(1, 2)), ("3–5", s.between(3, 5)),
@@ -520,9 +505,7 @@ def g_sitasi(df):
     return t, per
 
 
-# ─────────────────────────────────────────────
 # TABEL TANPA GAMBAR
-# ─────────────────────────────────────────────
 def t_indeks(df) -> pd.DataFrame:
     vc = df["indeks"].value_counts().reindex(KATEGORI, fill_value=0)
     t = pd.DataFrame({"kategori": [LABEL_KATEGORI[k] for k in KATEGORI], "jumlah_paper": vc.values})
@@ -592,7 +575,7 @@ def t_kamus(full) -> pd.DataFrame:
     rows = []
     for c in KETERANGAN:
         if c not in full.columns:
-            print(f"  [i] kamus data: kolom {c} tidak ada di korpus -> dilewati")
+            print(f"  kamus data: kolom {c} tidak ada di korpus -> dilewati")
             continue
         v = full[c].astype(str)
         isi = v[v.str.strip() != ""]
@@ -608,7 +591,6 @@ def t_kamus(full) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-# ─────────────────────────────────────────────
 def main():
     OUT_GBR.mkdir(parents=True, exist_ok=True)
     full, df, dosen, alur = muat()
@@ -636,7 +618,7 @@ def main():
     tabel["kamus_data"] = t_kamus(full)
 
     try:
-        import openpyxl  # noqa: F401
+        import openpyxl
         with pd.ExcelWriter(OUT_XLSX) as w:
             for nama, t in tabel.items():
                 if len(t):
@@ -647,7 +629,7 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         for nama, t in tabel.items():
             t.to_csv(d / f"{nama}.csv", index=False, encoding="utf-8-sig")
-        print(f"\n[i] openpyxl tidak ada -> tabel disimpan sebagai CSV di {d}")
+        print(f"\n openpyxl tidak ada -> tabel disimpan sebagai CSV di {d}")
     print(f"Gambar: {OUT_GBR}")
     print("\nKolaborasi (per kelompok prodi):")
     print(tabel["kolaborasi_ringkas"].to_string(index=False))

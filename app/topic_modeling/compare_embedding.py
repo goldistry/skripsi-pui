@@ -1,6 +1,5 @@
 """
-app/topic_modeling/compare_embedding.py   v3.0 (26 Okt 2026)
-(taruh SEFOLDER dengan topic_modeling.py; hanya membaca + menulis laporan, korpus TIDAK diubah)
+hanya membaca + menulis laporan, korpus TIDAK diubah
 
 Dua peran:
   1. PUSTAKA untuk grid_embedding.py & analisis_embedding.py: daftar model (MODEL), pembuatan embedding dengan cache
@@ -48,9 +47,7 @@ from sklearn.metrics import adjusted_mutual_info_score
 
 import topic_modeling as tm_mod
 
-# ─────────────────────────────────────────────
-# PENGATURAN
-# ─────────────────────────────────────────────
+# SETTINGS
 MODEL = [
     dict(kode="specter2", nama="SPECTER2 proximity (dipakai sekarang)", aktif=True),
     dict(kode="scincl", nama="SciNCL", hf="malteos/scincl", pooling="cls", gabung="sep", maks=512, aktif=True),
@@ -70,9 +67,9 @@ MODEL = [
 GRID = [dict(metode="hdbscan", min_cluster_size=m, min_samples=s) for m in (15, 20, 30) for s in (None, 5)]
 SEED_STAB = [7, 2024]
 JACCARD_STABIL = 0.5
-ISI_GABUNG = 0.6     # >= 60% paper satu topik masuk ke satu topik model lain -> dianggap 'tergabung' (utuh)
+ISI_GABUNG = 0.6        # >= 60% paper satu topik masuk ke satu topik model lain -> dianggap 'tergabung' (utuh)
 BATCH = 16
-PRODI_CEK = r"informatika"          # % outlier khusus paper prodi ini (dugaan: paper ML terapan terpencar)
+PRODI_CEK = r"informatika"  # % outlier khusus paper prodi ini (dugaan: paper ML terapan terpencar)
 N_PASANGAN_ACAK = 5000
 
 DIR_EMB = tm_mod.BASE_DIR / "data" / "embedding" / "banding"
@@ -80,7 +77,7 @@ DIR_OUT = tm_mod.OUT_DIR / "banding_embedding"
 
 
 class Tee:
-    """Cetak ke layar sekaligus simpan ke ringkasan.txt."""
+    """print terminal dan simpan ke ringkasan.txt."""
 
     def __init__(self, path):
         self.f = open(path, "w", encoding="utf-8")
@@ -99,9 +96,7 @@ def rapikan(s) -> str:
     return re.sub(r"\s+", " ", str(s or "")).strip()
 
 
-# ─────────────────────────────────────────────
 # EMBEDDING
-# ─────────────────────────────────────────────
 def teks_model(df_l: pd.DataFrame, m: dict) -> list:
     if m.get("teks") == "asli":
         pasangan = [(rapikan(j), rapikan(a)) for j, a in zip(df_l["judul"], df_l["abstract"])]
@@ -168,11 +163,11 @@ def nama_umap(kode: str, nn: int, dim: int, seed: int, n: int):
 def umap_model(E: np.ndarray, kode: str, seed: int) -> np.ndarray:
     nn, dim = tm_mod.UMAP_PARAMS["n_neighbors"], tm_mod.UMAP_PARAMS["n_components"]
     if kode == "specter2" and seed == tm_mod.SEED:
-        return tm_mod.umap_reduce(E, dim, "dok")      # cache yg sama dgn model final -> label identik dgn final
+        return tm_mod.umap_reduce(E, dim, "dok")        # cache yg sama dgn model final -> label identik dgn final
     from umap import UMAP
     DIR_EMB.mkdir(parents=True, exist_ok=True)
     f = nama_umap(kode, nn, dim, seed, len(E))
-    f_lama = DIR_EMB / f"umap_{kode}_{seed}_{len(E)}.npy"          # nama lama (sebelum v3.0)
+    f_lama = DIR_EMB / f"umap_{kode}_{seed}_{len(E)}.npy"
     for kand in (f, f_lama):
         if kand.exists():
             return np.load(kand)
@@ -183,9 +178,7 @@ def umap_model(E: np.ndarray, kode: str, seed: int) -> np.ndarray:
     return R
 
 
-# ─────────────────────────────────────────────
 # UKURAN
-# ─────────────────────────────────────────────
 def himpunan(lab: np.ndarray) -> dict:
     return {t: set(np.where(lab == t)[0]) for t in set(lab.tolist()) if t != -1}
 
@@ -215,9 +208,6 @@ def isi_topik(tm, topics: np.ndarray, judul: pd.Series) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-# ─────────────────────────────────────────────
-# UTAMA
-# ─────────────────────────────────────────────
 def stabilitas_seed(E, kode, cfg, topics):
     """% topik yang muncul ulang (Jaccard >= 0,5) dan AMI terhadap seed utama, rata-rata SEED_STAB."""
     top0, stab, ami = himpunan(topics), [], []
@@ -363,7 +353,7 @@ def main():
               f"{len(lintas)} | UTUH di semua: {int((lintas['n_model_utuh'] == len(lain)).sum())} | "
               f"terpecah di semua: {int((lintas['n_model_utuh'] == 0).sum())}")
     elif "specter2" not in label_final:
-        print("\n[i] specter2 tidak aktif -> perbandingan topik lintas model dilewati.")
+        print("\nspecter2 tidak aktif -> perbandingan topik lintas model dilewati.")
     print(f"\nOutput: {DIR_OUT}")
 
 

@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/cek_jti_agora.py
-
 Cek 2 hal (tidak mengubah data):
   1. 5 paper 'Jurnal Teknik Industri' ber-ISSN campur: JTI Petra atau JTI kampus lain?
   2. Jurnal 'Agora': milik Petra atau bukan?

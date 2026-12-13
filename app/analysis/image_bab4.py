@@ -1,33 +1,24 @@
 """
-app/analysis/image_bab4.py   (HANYA MEMBACA, tidak mengubah data apa pun)
-v1.4b (13 Nov 2026): label T5 dipindah ke kanan bawah (sebelumnya tertutup latar label T10);
-v1.4 (13 Nov 2026): label 4.2 diberi latar putih (tidak tertimpa garis batas); kotak legenda 4.1 diperbesar
-v1.3 (13 Nov 2026): Gambar 4.2 diberi garis batas lima besar + nama kuadran netral + garis penunjuk label;
-      Gambar 4.3 urut sesuai persentase lalu peringkat utama, nilai 0% ditulis; Gambar 4.4 nama skenario = Tabel 4.9
-v1.2 (13 Nov 2026): nama topik panjang dipecah dua baris (tidak dipotong); Monte Carlo < 0,5% ditulis "<1%"
-v1.1 (13 Nov 2026): menggantikan gambar_bab4.py
-  - gaya sama dengan image_bab3.py v1.5: abu-abu + arsiran (pedoman 2.7 b), desimal koma, tanpa judul di dalam gambar
+app/analysis/image_bab4.py (READ)
   - Gambar 4.1: tiap kriteria punya arsiran sendiri, bobot ditulis di legenda, garis batas lima rekomendasi
   - Gambar 4.2: rekomendasi utama diberi label tebal
   - Gambar 4.3: persentase ditulis di ujung batang, nama rekomendasi utama ditebalkan
   - Gambar 4.4: daerah "di luar lima besar" diarsir supaya langsung terlihat skenario yang menggeser kandidat
 
-Jalankan dari folder analysis:  python image_bab4.py
 Input : data/topik/skor_topik.csv (hasil score_topics.py, model E5, run 12 Nov 2026 18:43)
 Output: data/review/bab4/gambar/gambar_4_1.png ... gambar_4_4.png
 
-Gambar 4.4 memakai peringkat per skenario yang ditulis di bawah (sama dengan Tabel 4.9 / sheet T4.13).
-Kalau score_topics.py dijalankan ulang dan hasilnya berubah, perbarui PERINGKAT_SKENARIO.
+Kalau score_topics.py dijalankan ulang dan hasilnya berubah, perlu perbarui PERINGKAT_SKENARIO.
 """
 from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import numpy as np  # noqa: E402
-import pandas as pd  # noqa: E402
-from matplotlib.patches import Patch  # noqa: E402
-from matplotlib.ticker import FuncFormatter  # noqa: E402
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from matplotlib.patches import Patch
+from matplotlib.ticker import FuncFormatter
 
 
 def find_base_dir(start: Path) -> Path:
@@ -64,9 +55,7 @@ GAYA = {"p_sdm": (ABU[0], None), "p_kum": (ABU[1], "//"), "p_sitasi": (ABU[2], "
 def koma(x, d=1) -> str:
     return f"{x:,.{d}f}".replace(",", "X").replace(".", ",").replace("X", ".")
 
-
 KOMA = FuncFormatter(lambda v, _: f"{v:g}".replace(".", ","))
-
 
 def potong(t, n=46):
     return t if len(t) <= n else t[: n - 1] + "…"
@@ -80,13 +69,11 @@ def bungkus(t, n=48):
     baris = textwrap.wrap(t, len(t) // 2 + 6)
     return "\n".join(baris[:2]) if len(baris) <= 2 else baris[0] + "\n" + potong(" ".join(baris[1:]), n)
 
-
 def simpan(fig, nama):
     OUT.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT / nama, facecolor="white")
     plt.close(fig)
     print("  gambar:", nama)
-
 
 def muat() -> pd.DataFrame:
     d = pd.read_csv(SKOR).sort_values("peringkat").reset_index(drop=True)
@@ -94,14 +81,10 @@ def muat() -> pd.DataFrame:
     d["campuran"] = d["campuran"].astype(str).str.lower().isin(["ya", "true", "1"])
     return d
 
-
 def lima_rekomendasi(d) -> list:
     return d[~d["campuran"]].head(5)["topik"].tolist()
 
-
-# ─────────────────────────────────────────────
 # Gambar 4.1 Skor akhir dan komposisi kriteria sepuluh topik teratas
-# ─────────────────────────────────────────────
 def gambar_4_1(d):
     t10 = d.head(10).iloc[::-1].reset_index(drop=True)
     lima = lima_rekomendasi(d)
@@ -131,10 +114,7 @@ def gambar_4_1(d):
               handlelength=3.0, handleheight=1.5)   # kotak legenda besar supaya arsiran terbaca
     simpan(fig, "gambar_4_1.png")
 
-
-# ─────────────────────────────────────────────
 # Gambar 4.2 Peta kuadran
-# ─────────────────────────────────────────────
 GESER = {5: (6, -13), 22: (-26, -18), 17: (-24, 7), 16: (9, -15), 28: (-8, 8), 30: (9, -15)}   # diberi garis penunjuk   # hindari label bertumpuk
 
 
@@ -191,9 +171,7 @@ def gambar_4_2(d):
     simpan(fig, "gambar_4_2.png")
 
 
-# ─────────────────────────────────────────────
 # Gambar 4.3 Frekuensi masuk lima besar pada simulasi Monte Carlo
-# ─────────────────────────────────────────────
 def gambar_4_3(d):
     lima = lima_rekomendasi(d)
     m = d[(d["mc_top5_sekitar_pakar"] > 0.01) | (d["mc_top5_bobot_bebas"] > 0.10)].copy()
@@ -221,10 +199,7 @@ def gambar_4_3(d):
     ax.legend(frameon=False, loc="lower right", fontsize=7.5)
     simpan(fig, "gambar_4_3.png")
 
-
-# ─────────────────────────────────────────────
 # Gambar 4.4 Peringkat lima rekomendasi pada setiap skenario (run 12 Nov 2026 18:43, = Tabel 4.9)
-# ─────────────────────────────────────────────
 SKENARIO = ["Skor utama", "SDM ≥ 2 paper", "Prioritas cosine tertinggi", "Prioritas teks topik saja", "PUI nama saja",
             "Tanpa sitasi", "Tren Indonesia", "Dengan PkM", "Termasuk paper 2026", "Tanpa jurnal internal UKP",
             "Sitasi diganti h-index topik", "h-index ditambahkan",

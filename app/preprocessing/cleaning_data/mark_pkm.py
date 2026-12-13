@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/mark_pkm.py   (sefolder dengan mark_attribute.py)
-
 Menerapkan hasil cek artikel Pengabdian kepada Masyarakat (PkM) ke corpus_siap_topik.csv.
 Prinsip: TANDAI, jangan hapus baris.
 
@@ -9,7 +7,7 @@ sosialisasi, penerapan teknologi bagi mitra). Artikel yang menyajikan pertanyaan
 walaupun terbit di jurnal pengabdian atau datanya berasal dari kegiatan pengabdian.
 
 Input:
-  data/review/pkm_final.csv  = SALINAN cek_pkm.csv yang kolom keputusan_manual-nya sudah kamu isi.
+  data/review/pkm_final.csv  = SALINAN cek_pkm.csv yang kolom keputusan_manual-nya sudah diisi.
                                    (Dipisah dari cek_pkm.csv karena check_pkm.py menimpa cek_pkm.csv setiap dijalankan.)
 Aturan (per paper):
   keputusan_manual = pkm            -> PkM
@@ -53,7 +51,7 @@ CEK = BASE_DIR / "data" / "review" / "cek_pkm.csv"
 
 def main():
     if not KEPUTUSAN.exists():
-        saran = (f"\n  Salin dulu cek_pkm.csv yang sudah kamu isi:\n  Copy-Item \"{CEK}\" \"{KEPUTUSAN}\""
+        saran = (f"\n  Salin dulu cek_pkm.csv yang sudah diisi:\n  Copy-Item \"{CEK}\" \"{KEPUTUSAN}\""
                  if CEK.exists() else "")
         raise SystemExit(f"{KEPUTUSAN} tidak ada.{saran}")
     df = pd.read_csv(CORPUS, dtype=str, keep_default_na=False)
@@ -97,7 +95,7 @@ def main():
     df["pkm"] = [h[0] for h in hasil]
     df["pkm_catatan"] = [h[1] for h in hasil]
 
-    # ── laporan ──
+    # laporan
     pkm = df["pkm"]
     print(f"Korpus: {len(df)} paper | ditandai PkM: {int(pkm.sum())}")
     print("\nAsal keputusan (paper yang ada di pkm_final.csv):")

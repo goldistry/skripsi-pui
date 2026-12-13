@@ -1,6 +1,4 @@
 """
-compare_sources.py
-
 Bandingkan dua sumber corpus publikasi Petra untuk memutuskan:
 pilih salah satu, atau gabung keduanya.
 
@@ -24,15 +22,10 @@ import pandas as pd
 from pathlib import Path
 from datetime import datetime
 
-
-# ─────────────────────────────────────────────
-# BASE DIR (pathlib, naik cari folder data/publikasi)
-# ─────────────────────────────────────────────
 def find_base_dir(start: Path) -> Path:
     for p in [start] + list(start.parents):
         if (p / "data" / "publikasi").is_dir():
             return p
-    # fallback ala fetch_openalex.py -- sesuaikan angka kalau perlu
     return start.parents[3] if len(start.parents) >= 4 else start
 
 
@@ -45,10 +38,7 @@ LOG_DIR.mkdir(parents=True, exist_ok=True)
 SCOPUS_Q  = {"Q1", "Q2", "Q3", "Q4"}
 SINTA_ACC = {"S1", "S2", "S3", "S4", "S5", "S6"}
 
-
-# ─────────────────────────────────────────────
 # NORMALISASI
-# ─────────────────────────────────────────────
 def norm_doi(x):
     if not isinstance(x, str):
         return ""
@@ -91,10 +81,7 @@ def load(path, label):
     print(f"[{label}] {path.name}: {len(df)} baris")
     return df
 
-
-# ─────────────────────────────────────────────
 # PROFIL SATU FILE
-# ─────────────────────────────────────────────
 def profile(df, label, lines):
     n = len(df)
     ada_doi = int((df["_doi"] != "").sum())
@@ -141,10 +128,7 @@ def profile(df, label, lines):
     return {"n": n, "q1q2": q1q2, "q_any": q_any, "sinta_acc": sinta_acc,
             "ab_ada": ab_ada, "ab_kosong": ab_kosong}
 
-
-# ─────────────────────────────────────────────
 # IRISAN (matching DOI dulu, lalu judul)
-# ─────────────────────────────────────────────
 def match(o, m):
     doi_to_m, title_to_m = {}, {}
     for j, r in m.iterrows():
@@ -181,8 +165,8 @@ def main():
     stat_o = profile(o, "A) OpenAlex murni", lines)
     stat_m = profile(m, "B) Scopus + Garuda (merged)", lines)
 
-    # --- irisan ---
-    pairs, matched_m = match(o, m)
+    # irisan
+    pairs, matche = match(o, m)
     matched_o = {i for i, _, _ in pairs}
     by_doi = sum(1 for _, _, h in pairs if h == "doi")
     by_title = sum(1 for _, _, h in pairs if h == "judul")
@@ -208,7 +192,7 @@ def main():
         "",
     ]
 
-    # --- apa yg 'digain' kalau gabung ---
+    # apa yg 'digain' kalau gabung
     o_uniq_df = o.loc[list(set(o.index) - matched_o)]
     m_uniq_df = m.loc[list(set(m.index) - matched_m)]
 
@@ -229,12 +213,12 @@ def main():
         "",
         "Interpretasi:",
         "  - B unik biasanya = publikasi lokal (Garuda) yg ber-SINTA tapi tak ber-DOI/tak di OpenAlex.",
-        "  - A unik biasanya = publikasi ber-DOI internasional yg tak tertangkap Scopus-mu.",
+        "  - A unik biasanya = publikasi ber-DOI internasional yg tak tertangkap Scopus.",
         "  - Kalau gsi_m (SINTA tambahan dari B) besar, itu alasan kuat GABUNG (Panduan A4 pakai SINTA).",
         "",
     ]
 
-    # --- konsistensi tier scopus utk paper beririsan ---
+    # konsistensi tier scopus utk  beririsan
     setuju = beda = 0
     beda_rows = []
     for i, j, _ in pairs:
@@ -258,8 +242,8 @@ def main():
             lines.append(f"    {r['scopus_A']} vs {r['scopus_B']}  | {r['judul']}")
     lines.append("")
 
-    # --- ringkas keputusan ---
-    lines += [
+    # ringkas keputusan
+    li += [
         "=" * 64, "RINGKAS (bahan keputusan)", "=" * 64,
         f"{'':22}{'A(OpenAlex)':>14}{'B(Merged)':>14}{'UNION':>10}",
         f"{'Total paper':22}{stat_o['n']:>14}{stat_m['n']:>14}{union:>10}",

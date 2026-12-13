@@ -1,7 +1,5 @@
 """
-app/topic_modeling/topic_modeling.py
-
-Tahap 2: topic modeling ala BERTopic dengan embedding yang sudah dihitung:
+Tahap 2: topic modeling BERTopic dengan embedding yang sudah dihitung:
     EMBEDDING (768d) -> UMAP (cosine) -> HDBSCAN -> c-TF-IDF (lemmatisasi) -> label dirapikan
 
 UPDATE 11 Nov 2026 sore (dua model, uji kekokohan lintas embedding): SPECTER2 memakai HDBSCAN metric COSINE
@@ -58,9 +56,6 @@ tidak membentuk topik, tidak ditempel, topik kosong.
 Paper TANPA abstrak / abstrak rusak (layak_topik_final=False) TIDAK ikut membentuk topik; setelah topik jadi,
 mereka ditempelkan ke topik terdekat lewat embedding judul (cosine ke centroid topik) supaya tetap terhitung
 di Kriteria 1. Outlier HDBSCAN diperlakukan sama (opsional, REASSIGN_OUTLIER).
-
-Butuh: pip install bertopic umap-learn hdbscan gensim scikit-learn pandas numpy plotly nltk sentence-transformers
-      + data WordNet: python -c "import nltk; nltk.download('wordnet')"   (sekali saja)
 """
 
 import hashlib
@@ -100,7 +95,7 @@ INTIP = [
 FINAL = {"metode": "hdbscan", "min_cluster_size": 10, "min_samples": 5}   # tahap B (keputusan_tahapB.txt, Nov 2026)
 # lama (2 Okt 2026, ruang nn15 d5): {"metode": "hdbscan", "min_cluster_size": 20, "min_samples": 5}
 
-# ── Model FINAL (11 Nov 2026) ──
+# Model FINAL (11 Nov 2026)
 MODEL_UTAMA = "e5q"          # model utama -> output di data/topik/ (dipakai skrip lanjutan)
 MODEL_FINAL = "e5q"          # model yang dijalankan bila tanpa argumen; argumen: model=e5q | model=specter2
 KONFIG_MODEL = {
@@ -142,18 +137,18 @@ STOPWORDS_TAMBAHAN = [
     "university", "universitas", "et", "al", "etc", "i.e", "e.g",
 ]
 
-# ── Lemmatisasi label ──
+# Lemmatisasi label
 LEMMATISASI = True
 # Kata yang TIDAK dilemmatisasi karena WordNet mengubah maknanya (media -> medium, species -> specie, dst.).
 # Kata berakhiran -ics (economics, physics, statistics, ethics, graphics, logistics) otomatis tidak diubah.
 LEMMA_KECUALI = {"media", "multimedia", "species", "sales", "goods", "humanities", "customs", "means"}
 
-# ── MMR (Maximal Marginal Relevance) utk keberagaman kata kunci label ──
+# MMR (Maximal Marginal Relevance) utk keberagaman kata kunci label
 MMR_AKTIF = False            # diuji 4 Okt 2026: C_v turun rata-rata 0,19, NPMI jadi negatif, diversity naik <= 0,05
 MMR_DIVERSITY = 0.3          # 0 = murni relevansi (sama dgn c-TF-IDF), 1 = murni keberagaman. Tulis nilainya di Bab 3.
 MODEL_KATA_MMR = "sentence-transformers/all-mpnet-base-v2"   # sudah terunduh utk compare_embedding.py
 
-# ── Perapian label final (9 Nov 2026) ──
+# Perapian label final (9 Nov 2026)
 LABEL_RAPI = True            # True = kata tunggal yang tercakup frasa dua kata terpilih dibuang (hanya MODE final)
 # Kata yang rusak di teks korpus (karakter non-ASCII hilang saat pembersihan) -> dibetulkan saat tokenisasi.
 KOREKSI_KATA = {"faade": "facade", "faades": "facades"}
@@ -182,9 +177,7 @@ def is_true(v) -> bool:
     return str(v).strip().lower() == "true"
 
 
-# ─────────────────────────────────────────────
 # DATA
-# ─────────────────────────────────────────────
 def muat_data():
     df = pd.read_csv(CORPUS_CSV, dtype=str, keep_default_na=False)
     E = np.load(EMB_NPY)
@@ -217,7 +210,7 @@ def muat_data():
     else:
         df["_pkm"] = False
         if PKM_TIDAK_MEMBENTUK_TOPIK:
-            print("[!] Kolom pkm belum ada (mark_pkm.py belum dijalankan) -> PkM ikut membentuk topik.")
+            print("Kolom pkm belum ada (mark_pkm.py belum dijalankan) -> PkM ikut membentuk topik.")
     df["_abs_layak"] = df["layak_topik_final"].apply(is_true)
     df["_pkm_lepas"] = df["_pkm"] & ~df["_kecuali"] & PKM_TIDAK_MEMBENTUK_TOPIK   # PkM yang ditempel belakangan
     layak = (df["_abs_layak"] & ~df["_kecuali"] & ~df["_pkm_lepas"]).to_numpy()
@@ -528,9 +521,7 @@ def kata_ctfidf_murni(tm, t: int, n: int = TOP_N_WORDS):
     return [kata[i] for i in idx if v[i] > 0]
 
 
-# ─────────────────────────────────────────────
 # METRIK
-# ─────────────────────────────────────────────
 class Penilai:
     """Koherensi (gensim) memakai tokenisasi yang SAMA dengan vectorizer c-TF-IDF
     (stopword dibuang + lemmatisasi), jadi kata label dan teks pembanding sejalan."""
@@ -609,9 +600,7 @@ def label_dobel(tm, topics) -> dict:
     return {"topik_label_dobel": n_topik, "slot_dobel": slot}
 
 
-# ─────────────────────────────────────────────
 # MODE: BANDINGKAN
-# ─────────────────────────────────────────────
 def nama_cfg(cfg: dict) -> str:
     if cfg["metode"] == "hdbscan":
         sel = "-leaf" if cfg.get("seleksi") == "leaf" else ""
@@ -657,9 +646,7 @@ def bandingkan():
     print(f"\nTabel lengkap: {out}\nIsi FINAL di bagian atas skrip, lalu set MODE = \"final\".")
 
 
-# ─────────────────────────────────────────────
 # MODE: INTIP (lihat isi topik sebelum memilih)
-# ─────────────────────────────────────────────
 def intip():
     df, E, layak, docs = muat_data()
     R5 = umap_reduce(E[layak], 5, "dok")
@@ -700,9 +687,7 @@ def intip():
     print(f"\nRincian per konfigurasi (dgn contoh judul): {OUT_DIR}\\intip_*.csv")
 
 
-# ─────────────────────────────────────────────
 # MODE: FINAL
-# ─────────────────────────────────────────────
 def centroid(E: np.ndarray, labels: np.ndarray):
     ids = sorted(set(labels) - {-1})
     C = np.vstack([E[labels == t].mean(axis=0) for t in ids])
@@ -823,7 +808,7 @@ def final(model: str = MODEL_FINAL):
         if cek["batas"] is not None and abs(batas - cek["batas"]) > 0.0015:
             beda.append(f"batas P{PERSENTIL_AUTO} {batas:.3f} (acuan: {cek['batas']})")
         print("[cek] Sama dengan hasil uji sebelumnya (seed 42)." if not beda else
-              "[!] BERBEDA dari hasil uji sebelumnya: " + "; ".join(beda) + " -> jangan lanjut, kirim output ini.")
+              "BERBEDA dari hasil uji sebelumnya: " + "; ".join(beda) + " -> jangan lanjut, kirim output ini.")
     if REASSIGN_OUTLIER and (topics == -1).any():
         topics, via, sim = tempel_outlier(E_layak, topics, ids, C, batas)
         ids, C = centroid(E_layak, topics)
@@ -866,7 +851,7 @@ def final(model: str = MODEL_FINAL):
               f"di bawah batas (tanpa topik): {int((~ok_p).sum())}")
     df["sim_ke_topik"] = df["sim_ke_topik"].replace("nan", "")
 
-    # ── simpan ──
+    # simpan
     kol = [c for c in ["paper_id", "judul", "title_en", "tahun", "sumber", "jurnal", "prodi", "dosen_cocok",
                        "tipe_norm", "tipe_dikecualikan", "jurnal_mahasiswa", "atribusi_dikecualikan", "pkm", "layak_topik_final", "jenis_teks", "topik_awal", "topik", "topik_via", "sim_ke_topik",
                        "sinta_tier_historis", "scopus_tier_akhir", "jurnal_internal_petra"] if c in df.columns]
@@ -897,7 +882,7 @@ def final(model: str = MODEL_FINAL):
     pd.DataFrame({"topik": ids}).to_csv(out / f"centroid_topik_{model}_ids.csv", index=False)
     lain = [p.name for p in out.glob("centroid_topik_*.npy") if p.name != f"centroid_topik_{model}.npy"]
     if lain:
-        print(f"[!] Centroid model lain masih ada di data/topik/ ({', '.join(lain)}) -> bukan hasil run ini; "
+        print(f"Centroid model lain masih ada di data/topik/ ({', '.join(lain)}) -> bukan hasil run ini; "
               f"yang berlaku: centroid_topik_{model}.npy")
     with open(out / "konfigurasi_final.json", "w", encoding="utf-8") as f:
         json.dump({"MODEL": model, "FINAL": cfg,
@@ -921,14 +906,14 @@ def final(model: str = MODEL_FINAL):
             out / "peta_dokumen.html")
         tm.visualize_barchart(top_n_topics=min(30, len(ids)), n_words=8).write_html(out / "barchart_topik.html")
     except Exception as e:   # noqa: BLE001
-        print(f"[!] Visualisasi gagal: {str(e)[:150]}")
+        print(f"Visualisasi gagal: {str(e)[:150]}")
     try:
         if (out / "model_bertopic").is_dir():
             shutil.rmtree(out / "model_bertopic")          # model lama (sudah diarsipkan bila model lain)
         tm.save(out / "model_bertopic", serialization="safetensors", save_ctfidf=True, save_embedding_model=False)
     except Exception as e:   # noqa: BLE001
         # tokenizer lemmatisasi kustom bisa membuat simpan-config gagal; hasil CSV tetap lengkap, model hanya cadangan
-        print(f"[!] Simpan model gagal (tidak memengaruhi CSV hasil): {str(e)[:150]}")
+        print(f"Simpan model gagal (tidak memengaruhi CSV hasil): {str(e)[:150]}")
 
     print("\n" + "=" * 70)
     print(f"Model {model} | Topik: {len(ids)} | paper per jalur:")

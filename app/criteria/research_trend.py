@@ -23,7 +23,6 @@ URUTAN
 
 API KEY: OpenAlex mewajibkan API key sejak 13 Feb 2026 (mailto tidak dipakai lagi). Ambil gratis di
 openalex.org/settings/api, lalu tulis di file .env di folder proyek:  OPENALEX_API_KEY=xxxxx
-JANGAN menulis key di kode. Key tidak pernah dicetak oleh skrip ini.
 
 OUTPUT (data/tren_riset/)
   aturan_tren.txt               aturan (ditulis sebelum data diambil)
@@ -79,9 +78,7 @@ sesi.mount("https://", HTTPAdapter(max_retries=Retry(total=5, backoff_factor=2,
                                                      status_forcelist=[429, 500, 502, 503, 504])))
 
 
-# ─────────────────────────────────────────────
 # API
-# ─────────────────────────────────────────────
 def api_key() -> str:
     k = os.environ.get("OPENALEX_API_KEY", "").strip()
     if not k:
@@ -117,9 +114,7 @@ def per_tahun(filt: str) -> dict:
     return {t: out.get(t, 0) for t in TAHUN}
 
 
-# ─────────────────────────────────────────────
 # ATURAN
-# ─────────────────────────────────────────────
 def tulis_aturan():
     f = DIR_T / "aturan_tren.txt"
     if f.exists():
@@ -142,9 +137,7 @@ def tulis_aturan():
     print(f"Aturan ditulis: {f}")
 
 
-# ─────────────────────────────────────────────
 # LANGKAH 1: primary_topic paper UKP
-# ─────────────────────────────────────────────
 POLA_W = re.compile(r"(?:openalex\.org/)?(W\d{4,})$", re.I)
 
 
@@ -171,7 +164,7 @@ def kecuali(df: pd.DataFrame) -> pd.Series:
         if c in df.columns:
             m |= df[c].astype(str).str.strip().str.lower().isin(["true", "1", "ya", "yes"])
         else:
-            print(f"  [i] kolom {c} tidak ada di korpus -> tidak dipakai sebagai penyaring")
+            print(f"  kolom {c} tidak ada di korpus -> tidak dipakai sebagai penyaring")
     return m
 
 
@@ -236,9 +229,7 @@ def simpan_paper(lama, hasil):
     return t
 
 
-# ─────────────────────────────────────────────
 # LANGKAH 2: jumlah per tahun
-# ─────────────────────────────────────────────
 def ambil_hitung(paper: pd.DataFrame):
     if not F_TOTAL.exists():
         rows = []
@@ -269,9 +260,7 @@ def ambil_hitung(paper: pd.DataFrame):
     pd.DataFrame(rows).to_csv(F_HITUNG, index=False, encoding="utf-8-sig")
 
 
-# ─────────────────────────────────────────────
 # LANGKAH 3-4: pertumbuhan
-# ─────────────────────────────────────────────
 def kemiringan(y_tahun: dict, total: dict) -> float:
     x = np.array(TAHUN, dtype=float)
     y = np.log(np.array([(y_tahun.get(t, 0) + 0.5) / total[t] for t in TAHUN]))
@@ -335,7 +324,6 @@ def hitung():
     print(f"Disimpan: {DIR_T / 'tren_topik_ukp.csv'}")
 
 
-# ─────────────────────────────────────────────
 def uji():
     print("Uji 1: total publikasi global per tahun")
     print("  ", per_tahun("is_paratext:false"))

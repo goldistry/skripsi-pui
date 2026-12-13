@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/audit_sinta_lookup.py
-
 Audit hasil lookup SINTA (A4 naik 983 -> 1233): apakah jurnal yang 'ketemu' benar jurnal yang sama?
 Tidak mengubah data/cache. Taruh di folder yang sama dengan enrich_tier_corpus.py.
 

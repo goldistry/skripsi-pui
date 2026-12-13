@@ -1,8 +1,8 @@
 """
-app/analysis/eda_korpus.py   (HANYA MEMBACA, tidak mengubah apa pun)
+app/analysis/eda_korpus.py   (READ)
 
-EDA korpus sesuai proposal 7.3.4 (distribusi per dosen, tier, bahasa, temporal) + hal yang memengaruhi
-bias topik & skor. SATU skrip untuk semua EDA korpus (menggantikan distribusi_publikasi_prodi.py).
+EDA korpus (distribusi per dosen, tier, bahasa, temporal) + hal yang memengaruhi
+bias topik & skor.
 
 Bagian:
   0. PRODI        : jumlah paper per unit/prodi (hitung penuh & pecahan), porsi paper vs porsi dosen
@@ -47,7 +47,7 @@ DOSEN = BASE_DIR / "data" / "dosen" / "Dosen.csv"
 OUT_DIR = BASE_DIR / "data" / "review" / "eda"
 OUT_PRODI = OUT_DIR / "eda_distribusi_prodi.csv"
 OUT_TAHUN = OUT_DIR / "eda_distribusi_tahun.csv"
-F_SITASI_SCHOLAR = BASE_DIR / "data" / "sitasi" / "sitasi_scholar.csv"   # opsional (retrieve_scholar_citation.py)
+F_SITASI_SCHOLAR = BASE_DIR / "data" / "sitasi" / "sitasi_scholar.csv"
 
 
 def is_true(v) -> bool:
@@ -109,7 +109,7 @@ def bagian_prodi(df: pd.DataFrame, dosen: pd.DataFrame):
     df.loc[df["daftar_prodi"].map(len) == 0, "daftar_prodi"] = [["(prodi kosong)"]] * int((df["daftar_prodi"].map(len) == 0).sum())
     df["bobot"] = 1 / df["daftar_prodi"].map(len)
 
-    # ── ringkasan korpus ──
+    # ringkasan korpus
     print("\n--- Kategori indeks (seluruh korpus)")
     vc = df["indeks"].value_counts().reindex(KATEGORI, fill_value=0)
     for k, v in vc.items():
@@ -119,7 +119,7 @@ def bagian_prodi(df: pd.DataFrame, dosen: pd.DataFrame):
     print(f"  (terindeks Scopus DAN SINTA sekaligus: {int((q & s).sum())} -> dihitung di Scopus)")
     print(f"  paper multi-prodi: {int((df['daftar_prodi'].map(len) > 1).sum())}")
 
-    # ── per prodi ──
+    # per prodi
     ex = df.explode("daftar_prodi").rename(columns={"daftar_prodi": "unit"})
     g = ex.groupby("unit")
     tab = pd.DataFrame({
@@ -142,7 +142,7 @@ def bagian_prodi(df: pd.DataFrame, dosen: pd.DataFrame):
         tab = tab.join(dosen.groupby("Unit")["punya_paper"].sum().rename("n_dosen_berpublikasi"), how="left")
         tidak_ketemu = len(punya - set(dosen["nn"]))
         if tidak_ketemu:
-            print(f"  [i] {tidak_ketemu} nama di dosen_cocok tidak persis sama dgn Dosen.csv "
+            print(f"  {tidak_ketemu} nama di dosen_cocok tidak persis sama dgn Dosen.csv "
                   "(beda ejaan/alias) -> n_dosen_berpublikasi bisa sedikit kurang")
     tab = tab.fillna(0)
     for c in tab.columns:
@@ -176,7 +176,7 @@ def bagian_prodi(df: pd.DataFrame, dosen: pd.DataFrame):
     print(singkat[KATEGORI + ["pct_terindeks", "n_sinta_internal_petra", "n_konferensi", "n_layak_topik",
                               "pct_layak_topik"]].to_string())
 
-    # ── sinyal bias ──
+    # sinyal bias
     print("\n--- Sinyal bias")
     top5 = tab["n_paper_pecahan"].head(5)
     print(f"  5 unit terbesar menyumbang {100 * top5.sum() / total_paper:.1f}% paper: "
@@ -194,7 +194,7 @@ def bagian_prodi(df: pd.DataFrame, dosen: pd.DataFrame):
             for u, r in nol.iterrows():
                 print(f"    {re.sub(r'^Program (Studi )?', '', u)}: {r['n_dosen_berpublikasi']}/{r['n_dosen']} dosen")
 
-    # ── per tahun ──
+    # per tahun
     df["tahun_bersih"] = df["tahun"].str.extract(r"(\d{4})")[0] if "tahun" in df.columns else ""
     th = pd.crosstab(df["tahun_bersih"], df["indeks"]).reindex(columns=KATEGORI, fill_value=0)
     th["total"] = th.sum(axis=1)
@@ -268,11 +268,11 @@ def main():
     if "jurnal_mahasiswa" in df.columns:     # keputusan pembimbing: jurnal mahasiswa tidak dipakai
         n_mhs = int(df["jurnal_mahasiswa"].map(is_true).sum())
         df = df[~df["jurnal_mahasiswa"].map(is_true)].copy()
-        print(f"[i] {n_mhs} paper jurnal mahasiswa tidak dianalisis")
+        print(f"{n_mhs} paper jurnal mahasiswa tidak dianalisis")
     if "atribusi_dikecualikan" in df.columns:     # salah atribusi / duplikat (tandai_atribusi.py)
         n_atr = int(df["atribusi_dikecualikan"].map(is_true).sum())
         df = df[~df["atribusi_dikecualikan"].map(is_true)].copy()
-        print(f"[i] {n_atr} paper salah atribusi/duplikat tidak dianalisis")
+        print(f"{n_atr} paper salah atribusi/duplikat tidak dianalisis")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     pd.set_option("display.width", 220)
     print(f"Paper dianalisis: {len(df)} (tanpa tipe dikecualikan & jurnal mahasiswa) | dosen di Dosen.csv: {len(dosen)}")
@@ -282,7 +282,7 @@ def main():
     df["daftar_prodi"] = df["prodi"].map(pisah)
     df["daftar_dosen"] = df["dosen_cocok"].map(pisah) if "dosen_cocok" in df.columns else [[]] * len(df)
 
-    # ── 1. PER DOSEN ──
+    # 1. PER DOSEN
     judul("1. PER DOSEN")
     unit_of = dict(zip(dosen["Nama"].map(norm_nama), dosen["Unit"]))
     cnt = Counter(norm_nama(n) for ds in df["daftar_dosen"] for n in ds)
@@ -290,7 +290,7 @@ def main():
     per["n_paper"] = per["nama"].map(lambda n: cnt.get(norm_nama(n), 0))
     tak_dikenal = [n for n in cnt if n not in unit_of]
     if tak_dikenal:
-        print(f"[i] {len(tak_dikenal)} nama di dosen_cocok tidak persis sama dgn Dosen.csv (alias/ejaan), "
+        print(f"{len(tak_dikenal)} nama di dosen_cocok tidak persis sama dgn Dosen.csv (alias/ejaan), "
               f"mis.: {', '.join(tak_dikenal[:5])}")
     n = per["n_paper"]
     print(f"Dosen tanpa paper di korpus: {int((n == 0).sum())} dari {len(per)} ({100 * (n == 0).mean():.1f}%)")
@@ -320,7 +320,7 @@ def main():
         print("  -")
     per.sort_values("n_paper", ascending=False).to_csv(OUT_DIR / "eda_per_dosen.csv", index=False, encoding="utf-8-sig")
 
-    # ── 2. BAHASA ──
+    # 2. BAHASA
     judul("2. BAHASA ASLI (sebelum translasi)")
     if "bahasa_abstrak_asli" in df.columns:
         def kat_bahasa(r):
@@ -348,7 +348,7 @@ def main():
     else:
         print("(kolom bahasa_abstrak_asli tidak ada)")
 
-    # ── 3. PANJANG TEKS ──
+    # 3. PANJANG TEKS
     judul("3. PANJANG ABSTRAK BERSIH (input embedding)")
     kol_abs = "abstract_en_bersih" if "abstract_en_bersih" in df.columns else "abstract"
     layak = df["layak_topik_final"].map(is_true)
@@ -360,7 +360,7 @@ def main():
     # SPECTER2 memotong di 512 token (~ 350-400 kata Inggris, perkiraan kasar)
     print(f"Abstrak > 350 kata (kemungkinan terpotong di batas 512 token SPECTER2): {int((kata > 350).sum())}")
 
-    # ── 4. SITASI ──
+    # 4. SITASI
     judul("4. SITASI")
     kol_sit = next((c for c in df.columns if re.search(r"kutip|cited|sitasi|citation", c, re.I)), None)
     if kol_sit:
@@ -368,7 +368,7 @@ def main():
         if "sumber" in df.columns:
             hanya_g = df["sumber"].str.strip().str.lower() == "garuda"
             sit = sit.mask(hanya_g)      # Garuda tidak punya data sitasi -> 0 di sini artinya TIDAK TERSEDIA
-            print(f"[i] {int(hanya_g.sum())} paper hanya-Garuda: sitasinya TIDAK TERSEDIA (Garuda tidak menyediakan "
+            print(f"{int(hanya_g.sum())} paper hanya-Garuda: sitasinya TIDAK TERSEDIA (Garuda tidak menyediakan "
                   "data sitasi), bukan nol -> dihitung sbg kosong")
         print(f"Kolom: {kol_sit}")
         print(f"Kosong: {int(sit.isna().sum())} | nol: {int((sit == 0).sum())} | > 0: {int((sit > 0).sum())} "
@@ -382,10 +382,10 @@ def main():
     else:
         print("(kolom sitasi tidak ditemukan)")
 
-    # ── 4b. SITASI GOOGLE SCHOLAR (dari retrieve_scholar_citation.py tahap 'cocok') ──
+    # 4b. SITASI GOOGLE SCHOLAR (dari retrieve_scholar_citation.py tahap 'cocok')
     bagian_sitasi_scholar(df, kol_sit)
 
-    # ── 5. SUMBER PER PRODI ──
+    # 5. SUMBER PER PRODI
     judul("5. ASAL DATA PER PRODI")
     if "sumber" in df.columns:
         ex = df.explode("daftar_prodi").reset_index(drop=True)
@@ -401,7 +401,7 @@ def main():
         print(sp.to_string())
         sp.to_csv(OUT_DIR / "eda_sumber_per_prodi.csv", encoding="utf-8-sig")
 
-    # ── 6. KOLABORASI LINTAS PRODI ──
+    # 6. KOLABORASI LINTAS PRODI
     judul("6. KOLABORASI LINTAS PRODI")
     nprodi = df["daftar_prodi"].map(len)
     print(f"Paper 1 prodi: {int((nprodi == 1).sum())} | 2 prodi: {int((nprodi == 2).sum())} | "
@@ -416,7 +416,7 @@ def main():
     pd.DataFrame([{"prodi_a": a, "prodi_b": b, "n_paper": c} for (a, b), c in pas.most_common()]) \
         .to_csv(OUT_DIR / "eda_kolaborasi_prodi.csv", index=False, encoding="utf-8-sig")
 
-    # ── 7. JURNAL TIDAK TERINDEKS ──
+    # 7. JURNAL TIDAK TERINDEKS
     judul("7. JURNAL TIDAK TERINDEKS TERBANYAK (cek: memang tidak terakreditasi, atau SINTA-nya gagal ditemukan?)")
     df["indeks"] = df.apply(kategori_indeks, axis=1)
     kol_j = next((c for c in ("jurnal", "nama_jurnal", "venue", "sumber_publikasi") if c in df.columns), None)
@@ -446,7 +446,7 @@ def main():
 
 
 class Tee:
-    """Cetak ke terminal SEKALIGUS simpan ke data/review/eda/eda_ringkasan.txt (gampang dilampirkan)."""
+    """simpan ke data/review/eda/eda_ringkasan.txt"""
     def __init__(self, *aliran):
         self.aliran = aliran
 

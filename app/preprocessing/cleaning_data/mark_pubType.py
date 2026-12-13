@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/tandai_tipe_publikasi.py
-
 Normalisasi tipe publikasi + TANDAI (tidak menghapus) tipe yang bukan karya penelitian.
 Dijalankan SETELAH clean_text.py (clean_text menulis ulang corpus_siap_topik.csv -> tanda hilang ->
 topic_modeling.py akan menolak jalan sampai skrip ini dijalankan lagi).

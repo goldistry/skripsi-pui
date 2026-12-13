@@ -1,16 +1,11 @@
 """
-app/analysis/image_bab5.py   (HANYA MEMBACA, tidak mengubah data apa pun)
-v1.1 (13 Nov 2026): T33 diberi label karena dirujuk di 5.3.2
-v1.0 (13 Nov 2026)
-
-Gambar 5.1 Jumlah Dosen dan Keunikan Topik
-  Pesan 5 detik: rekomendasi utama ada di kanan garis median jumlah dosen (tim besar),
+app/analysis/image_bab5.py   (READ)
+Gambar 5.1 Jumlah Dosen dan Keunikan Topik: rekomendasi utama ada di kanan garis median jumlah dosen (tim besar),
   sedangkan semua topik teknik sipil dan arsitektur ada di kiri (tim kecil), walaupun
   sebagian termasuk yang paling unik.
   Gaya sama dengan image_bab4.py: abu-abu, penanda berbeda bentuk (pedoman 2.7 b), desimal koma,
   tanpa judul di dalam gambar.
 
-Jalankan dari folder analysis:  python image_bab5.py
 Input : data/topik/skor_topik.csv (run 12 Nov 2026 18:43)
 Output: data/review/bab5/gambar/gambar_5_1.png
 """
@@ -18,9 +13,9 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use("Agg")
-import matplotlib.pyplot as plt  # noqa: E402
-import pandas as pd  # noqa: E402
-from matplotlib.ticker import FuncFormatter  # noqa: E402
+import matplotlib.pyplot as plt
+import pandas as pd
+from matplotlib.ticker import FuncFormatter
 
 
 def find_base_dir(start: Path) -> Path:

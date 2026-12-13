@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/debug_sinta_4jurnal.py
-
 Lihat mentah apa yang dikembalikan SINTA untuk tiap kueri pada 4 jurnal yang gagal,
 supaya tahu penyebabnya: pencarian kosong, nama beda, atau ISSN beda.
 Tidak mengubah data/cache. Taruh di folder yang sama dengan enrich_tier_corpus.py.

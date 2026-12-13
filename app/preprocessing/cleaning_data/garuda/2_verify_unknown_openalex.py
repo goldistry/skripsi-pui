@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/verify_unknown_openalex.py
-
 Triangulasi afiliasi via OpenAlex untuk publikasi Garuda yang status-nya BUKAN
 'PETRA'. Konfirmasi Petra HANYA jika ada penulis yang (a) namanya cocok dosen
 aktif (Dosen.csv + alias, lewat dosen_matcher) DAN (b) penulis ITU SENDIRI
@@ -58,7 +56,7 @@ OA_COLS = ["openalex_petra", "_openalex_note", "_oa_dosen_cocok", "_oa_penulis_c
            "_oa_cocok_via", "_oa_prodi", "_oa_n_prodi"]
 
 
-# ── Utilitas ──────────────────────────────────────────────────────────────
+# Utilitas
 def is_true(v) -> bool:
     return v is True or str(v).strip().lower() == "true"
 
@@ -119,7 +117,7 @@ def check_work(work, matcher):
     return False, "tidak ada author yang namanya cocok dosen", {}
 
 
-# ── Main ──────────────────────────────────────────────────────────────────
+# Main
 def main():
     print(f"INPUT : {INPUT_CSV}")
     print(f"OUTPUT: {OUTPUT_CSV}\n")

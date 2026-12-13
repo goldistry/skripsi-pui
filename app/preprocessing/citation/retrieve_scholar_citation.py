@@ -1,6 +1,4 @@
 """
-app/preprocessing/sitasi/ambil_sitasi_scholar.py
-
 Mengambil jumlah sitasi Google Scholar untuk paper di korpus, lewat PROFIL Google Scholar dosen
 (bukan mencari judul satu per satu, dan bukan membuka halaman detail tiap paper):
   satu halaman profil (pagesize=100, urut terbaru) sudah memuat judul, penulis, venue, tahun, dan "Cited by".
@@ -60,9 +58,7 @@ import pandas as pd
 import requests
 from bs4 import BeautifulSoup
 
-# ─────────────────────────────────────────────
-# PENGATURAN
-# ─────────────────────────────────────────────
+# SETTINGS
 ORG_ID = "11284188005466151945"   # org Petra Christian University di Google Scholar
 TAHUN_MIN = 2021            # sama dgn periode korpus
 SCRAPEDO_SUPER = True       # proxy residensial (lebih tahan blokir; cek pemakaian credit di dashboard)
@@ -100,9 +96,7 @@ F_SITASI = OUT_DIR / "sitasi_scholar.csv"
 sys.path.insert(0, str(BASE_DIR / "app" / "utils"))
 
 
-# ─────────────────────────────────────────────
 # AMBIL HALAMAN (cache + Scrape.do)
-# ─────────────────────────────────────────────
 def baca_token() -> str:
     tok = os.environ.get("SCRAPEDO_TOKEN", "")
     env = BASE_DIR / ".env"
@@ -149,21 +143,21 @@ class Pengambil:
                     r = requests.get(api, timeout=90)
                 self.n_request += 1
             except requests.RequestException as e:
-                print(f"    [!] gagal ({coba}/3): {e}")
+                print(f"    gagal ({coba}/3): {e}")
                 time.sleep(5 * coba)
                 continue
             if r.status_code == 401:
                 raise SystemExit("Token Scrape.do tidak valid / credit habis (HTTP 401).")
             if r.status_code in (429, 502, 503):
-                print(f"    [!] HTTP {r.status_code}, tunggu ({coba}/3)")
+                print(f"    HTTP {r.status_code}, tunggu ({coba}/3)")
                 time.sleep(15 * coba)
                 continue
             if r.status_code != 200:
-                print(f"    [!] HTTP {r.status_code}: {r.text[:120]}")
+                print(f"    HTTP {r.status_code}: {r.text[:120]}")
                 return None
             blok = halaman_terblokir(r.text)
             if blok:
-                print(f"    [!] halaman {blok} ({coba}/3)")
+                print(f"    halaman {blok} ({coba}/3)")
                 time.sleep(20 * coba)
                 continue
             f.write_text(r.text, encoding="utf-8")
@@ -186,7 +180,7 @@ class PengambilSelenium:
         opt.add_argument("--window-size=1280,900")
         self.driver = uc.Chrome(options=opt, use_subprocess=True, version_main=VERSI_CHROME)
         self.driver.set_page_load_timeout(45)
-        print("  [i] Chrome dibuka. Jangan tutup jendelanya selama skrip berjalan.")
+        print("  Chrome dibuka. Jangan tutup jendelanya selama skrip berjalan.")
 
     def _ambil_html(self) -> str:
         time.sleep(random.uniform(2, 4))
@@ -205,12 +199,12 @@ class PengambilSelenium:
             self.driver.get(url)
             html = self._ambil_html()
         except WebDriverException as e:
-            print(f"    [!] gagal memuat: {str(e)[:120]}")
+            print(f"    gagal memuat: {str(e)[:120]}")
             return None
         self.n_request += 1
         blok = halaman_terblokir(html) or ("captcha" if "/sorry/" in self.driver.current_url else "")
         while blok:
-            print(f"\n    [!] Google menampilkan halaman {blok.upper()}.")
+            print(f"\n    Google menampilkan halaman {blok.upper()}.")
             jawab = input("    Selesaikan di jendela Chrome (biarkan halaman Scholar tampil), lalu tekan Enter. "
                           "Ketik 'lewati' untuk melewati halaman ini, 'stop' untuk berhenti: ").strip().lower()
             if jawab == "stop":
@@ -237,9 +231,7 @@ class PengambilSelenium:
             self.driver = None
 
 
-# ─────────────────────────────────────────────
 # PARSER
-# ─────────────────────────────────────────────
 def angka(s) -> int:
     m = re.search(r"\d+", str(s or "").replace(",", ""))
     return int(m.group()) if m else 0
@@ -292,9 +284,8 @@ def parse_profil(html: str) -> tuple[str, list]:
     return (nama.get_text(" ", strip=True) if nama else ""), rows
 
 
-# ─────────────────────────────────────────────
+
 # TAHAP 1: ORG
-# ─────────────────────────────────────────────
 def tahap_org(p, dari_html: str = "", dari_csv: str = ""):
     from dosen_matcher import DosenMatcher
     semua = []
@@ -320,7 +311,7 @@ def tahap_org(p, dari_html: str = "", dari_csv: str = ""):
     for i in range(0 if dari_html else MAKS_HALAMAN_ORG):
         html = p.get(url)
         if html is None:
-            print(f"[!] halaman org ke-{i + 1} gagal -> berhenti (jalankan ulang; halaman yg sudah ada dipakai dari cache)")
+            print(f"halaman org ke-{i + 1} gagal -> berhenti (jalankan ulang; halaman yg sudah ada dipakai dari cache)")
             break
         rows, url = parse_org(html)
         semua += rows
@@ -363,9 +354,8 @@ def tahap_org(p, dari_html: str = "", dari_csv: str = ""):
           f" bisa ditambah manual ke {F_MANUAL.name} (kolom Nama, scholar_id).")
 
 
-# ─────────────────────────────────────────────
+
 # TAHAP 2: PROFIL
-# ─────────────────────────────────────────────
 def baca_manual() -> pd.DataFrame:
     """scholar_id_manual.csv -> kolom nama_dosen, scholar_id. Toleran: BOM, pemisah ; (Excel), huruf besar/kecil."""
     man = pd.read_csv(F_MANUAL, dtype=str, keep_default_na=False, sep=None, engine="python", encoding="utf-8-sig")
@@ -392,7 +382,7 @@ def daftar_profil() -> pd.DataFrame:
     if F_MANUAL.exists():
         man = baca_manual()
         gs = pd.concat([gs[~gs["nama_dosen"].isin(man["nama_dosen"])], man])   # manual menimpa otomatis
-        print(f"[i] {len(man)} scholar_id dari {F_MANUAL.name}")
+        print(f"{len(man)} scholar_id dari {F_MANUAL.name}")
     return gs.drop_duplicates()
 
 
@@ -408,7 +398,7 @@ def tahap_profil(p: Pengambil, limit: int):
                    f"&pagesize=100&sortby=pubdate")
             html = p.get(url)
             if html is None:
-                print(f"  [!] {r.nama_dosen}: halaman {hal + 1} gagal")
+                print(f"  {r.nama_dosen}: halaman {hal + 1} gagal")
                 break
             nama, ps = parse_profil(html)
             for x in ps:
@@ -428,9 +418,8 @@ def tahap_profil(p: Pengambil, limit: int):
           f"profil | request baru: {p.n_request} | {F_PAPER}")
 
 
-# ─────────────────────────────────────────────
+
 # TAHAP 3: COCOKKAN KE KORPUS
-# ─────────────────────────────────────────────
 def norm(s) -> str:
     s = re.sub(r"[^a-z0-9 ]", " ", str(s or "").lower())
     return re.sub(r"\s+", " ", s).strip()
@@ -482,7 +471,7 @@ def tahap_cocok():
     out = pd.DataFrame(hasil.values())
     out.to_csv(F_SITASI, index=False, encoding="utf-8-sig")
 
-    # ── laporan cakupan ──
+    # laporan cakupan
     bisa = df["dosen_cocok"].map(lambda s: any(d in punya_profil for d in pisah(s)))
     print(f"Korpus analisis: {len(df)} paper | punya >= 1 dosen dgn profil Scholar terambil: {int(bisa.sum())}")
     print(f"Tercocokkan ke Scholar: {len(out)} ({100 * len(out) / len(df):.1f}% korpus; "
@@ -505,7 +494,7 @@ def tahap_cocok():
     print(f"Output: {F_SITASI}")
 
 
-# ─────────────────────────────────────────────
+
 def uji_html(path: str):
     html = Path(path).read_text(encoding="utf-8", errors="ignore")
     if "gsc_1usr" in html:

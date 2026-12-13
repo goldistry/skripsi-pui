@@ -50,9 +50,7 @@ import pandas as pd
 import requests
 from dotenv import load_dotenv
 
-# ─────────────────────────────────────────────
 # PENGATURAN
-# ─────────────────────────────────────────────
 MODE = "semua"                # "ambil" | "gemini" | "semua"
 HANYA_NO: list[int] = [10]      # mis. [33, 47, 62] untuk uji coba; [] = semua
 UNDUH_ULANG = False
@@ -121,10 +119,7 @@ Balas HANYA dengan JSON:
 TEKS SUMBER:
 {teks_sumber}"""
 
-
-# ─────────────────────────────────────────────
 # 0. API KEY + PEMANGGILAN GEMINI (logika sama dengan translate.py)
-# ─────────────────────────────────────────────
 class SemuaKeyHabis(Exception):
     pass
 
@@ -140,7 +135,7 @@ def _nomor_key(nama: str) -> int:
 
 class KeyPool:
     def __init__(self):
-        from google import genai  # impor di sini supaya MODE "ambil" tidak butuh google-genai
+        from google import genai  # impor di sini supaya MODE "ambil" ga butuh google-genai
         self._genai = genai
         found = {}
         for nama, nilai in os.environ.items():
@@ -255,9 +250,7 @@ def panggil_gemini(pool: KeyPool, contents: str):
             time.sleep(5)
 
 
-# ─────────────────────────────────────────────
 # 1. AMBIL TEKS SUMBER
-# ─────────────────────────────────────────────
 def pisah(s: str) -> list[str]:
     return [x.strip() for x in str(s or "").split(";") if x.strip()]
 
@@ -443,9 +436,7 @@ def ambil_sumber(row) -> dict:
     return meta
 
 
-# ─────────────────────────────────────────────
 # 2-3. GEMINI + CEK
-# ─────────────────────────────────────────────
 def norm(t: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", str(t).lower())).strip()
 
@@ -568,9 +559,7 @@ def baris_rekap(row, meta: dict, g: dict | None, teks_sumber: str) -> dict:
     return r
 
 
-# ─────────────────────────────────────────────
 # MAIN
-# ─────────────────────────────────────────────
 def main():
     if not INPUT_CSV.exists():
         raise SystemExit(f"{INPUT_CSV} belum ada.")
@@ -609,7 +598,7 @@ def main():
                 raise SystemExit(f"{f_meta} belum ada -> jalankan MODE 'ambil' dulu.")
             metas[row["no"]] = json.loads(f_meta.read_text(encoding="utf-8"))
 
-    # ── Langkah 2-3 ──
+    # Langkah 2-3
     hasil_g = {}
     berhenti = None
     if MODE in ("gemini", "semua"):
@@ -619,7 +608,7 @@ def main():
                 no = row["no"]
                 teks = (TEKS_DIR / f"{no:03d}.txt").read_text(encoding="utf-8")
                 if not teks.strip():
-                    if not (OUT_DIR / f"{no:03d}.json").exists():   # ada hasil lama -> biarkan rekap memakainya
+                    if not (OUT_DIR / f"{no:03d}.json").exists():   # ada hasil lama -> rekap pakai yg hasil lama
                         hasil_g[no] = {"status_gemini": "dilewati_tanpa_teks"}
                     print(f"[gemini {k}/{len(df)}] no.{no:>2} dilewati (tidak ada teks sumber)")
                     continue
@@ -639,7 +628,7 @@ def main():
         except KeyboardInterrupt:
             berhenti = "Dihentikan manual (Ctrl+C)."
 
-    # ── Rekap (selalu ditulis ulang dari semua file yang ada) ──
+    # Rekap (selalu ditulis ulang dari semua file yang ada)
     semua = pd.read_csv(INPUT_CSV, dtype=str, keep_default_na=False)
     semua["no"] = semua["no"].astype(int)
     rows = []

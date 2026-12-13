@@ -8,7 +8,7 @@ def verify_afid_reverse_check(api_key: str, af_id: str):
     """
     url = "https://api.elsevier.com/content/search/scopus"
     
-    # Kita perintahkan Scopus: "Carikan 1 dokumen yang diterbitkan oleh institusi dengan ID ini"
+    # Scopus carikan 1 dokumen yang diterbitkan oleh institusi dengan ID ini
     params = {
         "query": f"AF-ID({af_id})",
         "count": 1,
@@ -20,13 +20,13 @@ def verify_afid_reverse_check(api_key: str, af_id: str):
         "Accept": "application/json"
     }
     
-    print(f"[*] Melakukan Verifikasi Terbalik (Reverse Check) untuk AF-ID: {af_id}...\n")
+    print(f"Melakukan Verifikasi Terbalik (Reverse Check) untuk AF-ID: {af_id}...\n")
     
     try:
         response = requests.get(url, headers=headers, params=params, timeout=15)
         
         if response.status_code != 200:
-            print(f"[!] Akses Ditolak HTTP {response.status_code}: {response.text}")
+            print(f"Akses Ditolak HTTP {response.status_code}: {response.text}")
             return
             
         data = response.json()
@@ -36,7 +36,7 @@ def verify_afid_reverse_check(api_key: str, af_id: str):
         entries = data.get("search-results", {}).get("entry", [])
         
         if not entries:
-            print(f"[-] AF-ID {af_id} tidak valid atau tidak memiliki publikasi.")
+            print(f"AF-ID {af_id} tidak valid atau tidak memiliki publikasi.")
             return
             
         first_paper = entries[0]
@@ -51,7 +51,7 @@ def verify_afid_reverse_check(api_key: str, af_id: str):
         
         print("Mengekstrak Pemilik Artikel (Afiliasi):")
         
-        # Looping untuk membongkar institusi mana saja yang menulis paper ini
+        # Looping untuk bongkar institusi mana saja yang menulis paper ini
         for idx, affil in enumerate(affiliations, start=1):
             affil_name = affil.get("affilname", "Nama Tidak Terdeteksi")
             city = affil.get("affiliation-city", "Kota Kosong")
@@ -62,12 +62,12 @@ def verify_afid_reverse_check(api_key: str, af_id: str):
             print("-" * 60)
             
     except requests.exceptions.RequestException as e:
-        print(f"[!] Koneksi gagal: {str(e)}")
+        print(f"Koneksi gagal: {str(e)}")
 
 if __name__ == "__main__":
     API_KEY = "712ebe2e11321a3ffdbc162f8e71caad" 
     
-    # Kita tes ID yang sebelumnya saya berikan
+    # ID dpt dr google
     AF_ID_TEST = "60069404" 
     
     verify_afid_reverse_check(API_KEY, AF_ID_TEST)

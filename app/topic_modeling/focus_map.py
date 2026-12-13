@@ -1,7 +1,5 @@
 """
-app/topic_modeling/peta_fokus.py   v1.0 (18 Nov 2026)
-(sefolder dengan topic_name.py, nilai_ai.py/llm_eval.py, topic_modeling.py; jalankan SETELAH topic_name.py dan
- setelah nama_final di nama_topik.xlsx selesai diisi)
+jalankan SETELAH topic_name.py dan setelah nama_final di nama_topik.xlsx selesai diisi
 
 Memetakan setiap topik ke LIMA FOKUS RISET PCU 2024-2028 (multi-label: satu topik boleh terkait beberapa fokus, atau
 tidak satu pun). Penilaian oleh Gemini dari DESKRIPSI topik (nama, deskripsi_usulan, deskripsi_en, kata_kunci),
@@ -69,9 +67,7 @@ def dir_model(model: str) -> Path:
     return DIR_TOPIK / "peta_fokus" / ai.nama_folder(model)
 
 
-# ─────────────────────────────────────────────
 # 1. INPUT
-# ─────────────────────────────────────────────
 def baca_fokus() -> pd.DataFrame:
     if not F_FOKUS.exists():
         raise SystemExit(f"{F_FOKUS} belum ada. Salin fokus_riset_pcu.csv ke folder itu.")
@@ -131,9 +127,7 @@ def sidik(*bagian) -> str:
     return h.hexdigest()[:12]
 
 
-# ─────────────────────────────────────────────
 # 2. PROMPT & PARSING
-# ─────────────────────────────────────────────
 def buat_prompt(fokus: pd.DataFrame) -> str:
     daftar = "\n".join(f"{r.kode}. {r.nama_id}\n   Ruang lingkup: {r.deskripsi_id}" for r in fokus.itertuples())
     return f"""Kamu menilai keterkaitan SATU topik riset (hasil pengelompokan otomatis publikasi dosen sebuah universitas)
@@ -202,9 +196,7 @@ def urai(teks):
     return out
 
 
-# ─────────────────────────────────────────────
 # 3. TABEL HASIL
-# ─────────────────────────────────────────────
 def kolom_dasar():
     return (["topik", "nama"] + [f"skor_{k}" for k in KODE] + [f"alasan_{k}" for k in KODE]
             + [f"ulang_{k}" for k in KODE]
@@ -274,9 +266,7 @@ def catat_log(d: Path, topik, ulangan, mentah):
                                 topik=topik, ulangan=ulangan, mentah=mentah), ensure_ascii=False) + "\n")
 
 
-# ─────────────────────────────────────────────
 # 5. MAIN
-# ─────────────────────────────────────────────
 def main():
     global MODEL_NAME, EMBEDDING
     for x in sys.argv[1:]:

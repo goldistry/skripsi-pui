@@ -1,13 +1,10 @@
 """
-app/utils/multilingual_embedder.py
-
 Wrapper LaBSE (Language-Agnostic BERT Sentence Embedding, Feng et al. 2022)
 -- dipilih karena dirancang KHUSUS untuk perbandingan semantik lintas-bahasa
 (dilatih pada miliaran pasangan kalimat terjemahan, 109 bahasa termasuk
 Indonesia), berbeda dari SPECTER2 yang English-centric.
 
-Dipakai sbg analisis TAMBAHAN/pembanding terhadap validasi SPECTER2 utama
-(sesuai proposal 7.4.6) -- bukan pengganti, krn proposal sudah menetapkan
+Dipakai sbg analisis TAMBAHAN/pembanding terhadap validasi SPECTER2 utama -- bukan pengganti, krn proposal sudah menetapkan
 SPECTER2 sbg metode resmi. Kegunaan model ini murni utk memperkuat
 kepercayaan hasil validasi, terutama utk baris yg ditandai ambigu.
 """

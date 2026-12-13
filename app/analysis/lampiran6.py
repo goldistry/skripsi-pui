@@ -1,14 +1,12 @@
 """
-isi_lampiran6.py  (HANYA MEMBACA data; MENULIS salinan xlsx baru)
+isi_lampiran6.py  (READ data; MENULIS salinan xlsx baru)
 Mengisi sheet "Lampiran 6a" (34 topik) dan "Lampiran 6b" (bidang) di tabel_bab4_buku.xlsx.
 
-Taruh tabel_bab4_buku.xlsx di folder yang sama dengan skrip ini, lalu jalankan dari folder analysis:
-    python isi_lampiran6.py
-Output: tabel_bab4_buku_lampiran6.xlsx (file asli tidak ditimpa)
+Output: tabel_bab4_buku_lampiran6.xlsx (file asli ga di overwrite)
 
 Sumber:
 - data/topik/skor_topik.csv      -> nama topik, jumlah dosen (kolom sdm), campuran, peringkat
-- data/topik/dokumen_topik.csv   -> jumlah paper per topik (paper riset 2021–2025, sama dengan dasar skor)
+- data/topik/dokumen_topik.csv   -> jumlah paper per topik (paper riset 2021-2025, sama dengan dasar skor)
 - bidang_ringkas.csv (dicari di bawah data/) -> bidang tiap topik
 """
 import sys
@@ -44,7 +42,7 @@ def cari_kolom(df, *kata, wajib=True):
     return None
 
 
-# ---------- data ----------
+# data
 s = pd.read_csv(SKOR)
 s["topik"] = pd.to_numeric(s["topik"], errors="coerce").astype(int)
 s["campuran"] = ya(s["campuran"]) if "campuran" in s else False
@@ -92,7 +90,6 @@ s["n_riset"] = s["topik"].map(riset).fillna(0).astype(int)
 s["n_semua"] = s["topik"].map(semua).fillna(0).astype(int)
 s = s.sort_values("topik")
 
-# ---------- tulis ----------
 wb = openpyxl.load_workbook(XLSX)
 
 
@@ -112,8 +109,8 @@ ws.cell(3, 3).value = "Jumlah Paper Riset 2021–2025"
 isi(ws, 4, [[f"T{t.topik}", t.nama, t.n_riset, int(t.sdm), t.bidang, "Ya" if t.campuran else "Tidak"]
             for t in s.itertuples()])
 n = 4 + len(s)
-ws.cell(n, 1).value = ("Catatan: jumlah paper dihitung pada paper riset bertopik terbitan 2021–2025, "
-                       "sama dengan dasar skor; jumlah dosen sama dengan nilai Kriteria SDM. "
+ws.cell(n, 1).value = ("Catatan: jumlah paper dihitung pada paper riset bertopik terbitan 2021-2025, "
+                       "sama dengan dasar skor; jumlah dosen sama dengan nilai Kriteria SDM."
                        "Topik diurutkan menurut nomor.")
 ws.cell(n, 1).font = copy(ws.cell(4, 1).font)
 
@@ -129,5 +126,5 @@ isi(ws, 4, rows)
 
 wb.save(OUT)
 print(f"\nTersimpan: {OUT}")
-print(f"Total paper riset 2021–2025 bertopik: {s['n_riset'].sum()} | semua tahun: {s['n_semua'].sum()}")
+print(f"Total paper riset 2021-2025 bertopik: {s['n_riset'].sum()} | semua tahun: {s['n_semua'].sum()}")
 print(s[["topik", "nama", "n_riset", "n_semua", "sdm", "bidang"]].to_string(index=False))

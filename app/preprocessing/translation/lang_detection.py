@@ -1,6 +1,4 @@
 """
-app/preprocessing/translation/lang_detection.py
-
 Analisis bahasa judul & abstrak via Gemini, dengan AUTO-SAVE per-batch + resume +
 PRE-FILTER bilingual (fastText lokal). Abstrak berisiko bilingual diproses per-item
 dgn prompt fokus; sisanya batch normal.
@@ -117,9 +115,7 @@ Respond with ONLY a valid JSON object: {"lang": "xx", "bilingual_duplicate": boo
 """
 
 
-# ─────────────────────────────────────────────
 # UTILITAS
-# ─────────────────────────────────────────────
 def build_client() -> genai.Client:
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
@@ -146,9 +142,7 @@ def perlu_proses(v) -> bool:
     return blank(v) or str(v) == GAGAL
 
 
-# ─────────────────────────────────────────────
 # PRE-FILTER (fastText lokal)
-# ─────────────────────────────────────────────
 def _ft_lang(model, text: str) -> str:
     t = text.replace("\n", " ").strip()
     if not t:
@@ -176,9 +170,7 @@ def is_bilingual_suspect(model, text: str) -> bool:
     return _ft_lang(model, text[: n // 4]) != _ft_lang(model, text[-(n // 4):])
 
 
-# ─────────────────────────────────────────────
 # PARSING RESPONS
-# ─────────────────────────────────────────────
 def _strip_markdown_json(raw: str) -> str:
     raw = raw.strip()
     if raw.startswith("```"):
@@ -223,9 +215,7 @@ _gagal_beruntun = {"n": 0}
 MAKS_GAGAL_BERUNTUN = 3   # batch berturut-turut gagal krn server sibuk -> berhenti, jalankan ulang nanti
 
 
-# ─────────────────────────────────────────────
 # CORE
-# ─────────────────────────────────────────────
 def _call_batch(client, batch, system_prompt, validate_fn, max_retries=4):
     prompt_lines = [f'<item id="{pid}">{text}</item>' for pid, text in batch.items()]
     user_prompt = "Analyze each of the following:\n\n" + "\n".join(prompt_lines)
@@ -322,9 +312,7 @@ def _batch_with_fallback(client, batch, system_prompt, validate_fn, failure_valu
     return out
 
 
-# ─────────────────────────────────────────────
 # PROCESS
-# ─────────────────────────────────────────────
 def _write_abstract_result(df, idx, v):
     lang = v.get("lang", GAGAL)
     bil = v.get("bilingual_duplicate", False)
@@ -386,9 +374,7 @@ def process_abstracts(client, df, ft_model, target):
     return df
 
 
-# ─────────────────────────────────────────────
 # PERSIAPAN DATA + PAKAI ULANG HASIL LAMA
-# ─────────────────────────────────────────────
 def load_input() -> pd.DataFrame:
     df = pd.read_csv(INPUT_PATH, dtype=str, keep_default_na=False).astype(object)
     pd.crosstab(df["layak_topik"], df["abstract"].str.strip() == "")

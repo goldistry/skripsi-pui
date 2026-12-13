@@ -199,7 +199,7 @@ if __name__ == "__main__":
 
     report(PAPERS, emb)
 
-    # Simpan hasil translasi Indo untuk kamu cek kualitasnya manual
+    # Simpan hasil translasi Indo untuk dicek kualitasnya manual
     print("\n" + "=" * 70)
     print("HASIL TRANSLASI (cek manual kualitas istilah teknis):")
     print("=" * 70)

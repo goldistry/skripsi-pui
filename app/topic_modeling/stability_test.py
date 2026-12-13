@@ -1,6 +1,4 @@
 """
-app/topic_modeling/uji_stabilitas.py   (taruh SEFOLDER dengan topic_modeling.py; hanya membaca + menulis laporan)
-
 Uji sensitivitas & stabilitas konfigurasi topik FINAL (dari topic_modeling.py):
 "Kalau parameter UMAP / seed / min_cluster_size diubah, apakah topik-topiknya tetap muncul?"
 
@@ -19,7 +17,7 @@ Ukuran:
 Yang dibandingkan adalah hasil klaster MENTAH (sebelum outlier ditempel), supaya murni efek parameter.
 
 Output: data/topik/stabilitas_varian.csv, data/topik/stabilitas_topik.csv
-Waktu: ~7 kali UMAP (masing-masing ~30-60 dtk di laptop) -> ~10 menit. UMAP di-cache, jalan ulang lebih cepat.
+Waktu: ~7 kali UMAP -> ~10 menit. UMAP di-cache, jalan ulang lebih cepat.
 """
 
 import time

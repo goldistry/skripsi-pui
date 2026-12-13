@@ -1,6 +1,4 @@
 """
-app/preprocessing/translation/cek_hasil_translate.py   (hanya membaca, tidak mengubah apa pun)
-
 1. Tampilkan baris translate_status = failed / failed_judul (untuk dicek sebelum jalankan ulang).
 2. Cek judul 'success_judul' yang dicap "sudah EN": apakah masih mengandung kata Indonesia umum?
    (Gemini bisa saja mengembalikan judul Indonesia apa adanya -> tercatat "sudah EN" padahal bukan.)

@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/cek_profil_garuda.py   (HANYA MEMBACA, tidak mengubah apa pun)
-
 Mencari dosen yang profil Garuda-nya kemungkinan TERCAMPUR dengan orang lain bernama sama
 (kasus Rudy Setiawan & Meilinda: paper Garuda-nya ternyata milik orang dari kampus lain).
 
@@ -99,7 +97,7 @@ def main():
             for p in ps:
                 per_prodi.setdefault(p, []).append(i)
 
-    # ── batas 'jauh': leave-one-out paper terverifikasi ke paper terverifikasi lain milik dosen yang sama ──
+    # batas 'jauh': leave-one-out paper terverifikasi ke paper terverifikasi lain milik dosen yang sama
     loo = []
     for d, idx in per_dosen.items():
         v = [i for i in idx if terverif[i]]
@@ -112,7 +110,7 @@ def main():
     print(f"Batas 'jauh' (persentil {BATAS_PERSENTIL} dari {len(loo)} kemiripan leave-one-out): {batas:.3f} "
           f"| median {np.median(loo):.3f}")
 
-    # ── per dosen ──
+    # per dosen
     rows, kandidat = [], []
     c_prodi = {p: satuan(En[idx].sum(axis=0)) for p, idx in per_prodi.items() if len(idx) >= 5}
     for d, idx in per_dosen.items():

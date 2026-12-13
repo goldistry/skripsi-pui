@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/tandai_jurnal_internal.py
-
 Tambah kolom `jurnal_internal_petra` (True/False) ke corpus_gabungan_tier.csv, memakai
 daftar yang sama dengan filter Garuda: data/publikasi/jurnal_internal_petra.csv
 (kolom nama_jurnal, p_issn, e_issn).
@@ -13,7 +11,7 @@ Output: menimpa corpus_gabungan_tier.csv (backup .BAK_internal.csv)
         data/review/jurnal_internal_cek.csv
 
 Penanda internal: ISSN ada di daftar, ATAU nama sama dgn daftar, ATAU penerbit = Petra Christian University
-(yang terakhir untuk jurnal Petra yang belum masuk daftar; dicetak supaya daftarnya dilengkapi).
+(yang terakhir untuk jurnal Petra yang belum masuk daftar; di print supaya daftarnya dilengkapi).
 """
 
 import re
@@ -84,7 +82,7 @@ def main():
           f"via nama {vc.get('nama', 0)}, via penerbit {vc.get('penerbit', 0)})")
     lewat_pen = df[df["jurnal_internal_via"] == "penerbit"]
     if len(lewat_pen):
-        print("\n[!] Jurnal berpenerbit Petra yang BELUM ada di jurnal_internal_petra.csv (tambahkan ke daftar):")
+        print("\nJurnal berpenerbit Petra yang BELUM ada di jurnal_internal_petra.csv (tambahkan ke daftar):")
         for (jr, iss), g in lewat_pen.groupby(["jurnal", "issn_all"]):
             print(f"    [{len(g):3d}] {jr[:55]:55s} | ISSN {iss or '-'}")
         print()
@@ -107,7 +105,7 @@ def main():
         print(tab.sort_values("A4_total", ascending=False).head(10).to_string())
 
     if len(curiga):
-        print(f"\n[!] {len(curiga)} paper cocok via ISSN tapi nama jurnal beda jauh (cek manual di file cek):")
+        print(f"\n{len(curiga)} paper cocok via ISSN tapi nama jurnal beda jauh (cek manual di file cek):")
         for _, r in curiga.drop_duplicates("jurnal").head(10).iterrows():
             print(f"    {r['jurnal'][:50]}")
 

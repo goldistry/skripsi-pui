@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/filter_scopus_petra.py
-
 Filter Scopus: pertahankan hanya publikasi yang melibatkan DOSEN AKTIF Petra
 (nama author cocok Dosen.csv). Scopus ditarik by AF-ID Petra, jadi pasti
 afiliasi Petra -- TAPI authornya belum tentu dosen aktif (bisa yg sudah
@@ -138,15 +136,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-# import pandas as pd
-# from pathlib import Path
-# BASE_DIR = Path(__file__).resolve().parents[3]
-# df = pd.read_csv(BASE_DIR / "data" / "review" / "scopus_status_review.csv")
-# df["dosen_aktif_ada"] = ""   # isi manual: y/n
-# df["catatan"] = ""
-# df[["paper_id","judul","penulis","doi","jurnal","dosen_aktif_ada","catatan"]].to_csv(
-#     BASE_DIR / "data" / "review" / "scopus_review_manual.csv", index=False)
-# print(f"{len(df)} baris utk cek manual: scopus_review_manual.csv")
-# print("Buka tiap DOI/judul, lihat penulis lengkap, isi dosen_aktif_ada (y/n)")

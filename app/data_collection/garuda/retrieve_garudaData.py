@@ -8,7 +8,7 @@ from urllib.parse import quote
 from datetime import datetime
 from pathlib import Path
 
-# ── 1. Setup Direktori & Konfigurasi Dasar ────────────────────────────────────
+# 1. Setup Direktori & Konfigurasi Dasar
 def _find_base_dir(start: Path) -> Path:
     """Naik folder demi folder sampai ketemu data/dosen/Dosen.csv (root proyek).
     Tidak bergantung angka parents[N], jadi aman walau file dipindah ke subfolder."""
@@ -43,7 +43,7 @@ session = requests.Session()
 session.headers.update({"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
 sinta_history_cache = {}
 
-# ── FUNGSI PEMOTONG NAMA DOSEN (>2 KATA) ──────────────────────────────────────
+# FUNGSI PEMOTONG NAMA DOSEN (>2 KATA)
 def format_nama_pencarian(nama: str) -> str:
     """Jika nama > 2 kata, ambil kata pertama dan terakhir saja."""
     if not isinstance(nama, str): return ""
@@ -52,7 +52,7 @@ def format_nama_pencarian(nama: str) -> str:
         return f"{kata[0]} {kata[-1]}"
     return nama.strip()
 
-# ── 2. SINTA History Extraction ───────────────────────────────────────────────
+# 2. SINTA History Extraction
 def fetch_historical_sinta_tier(journal_name: str, target_year: str) -> tuple:
     if not journal_name: return "Unranked", ""
     
@@ -120,7 +120,7 @@ def fetch_historical_sinta_tier(journal_name: str, target_year: str) -> tuple:
     except Exception:
         return "Unranked", ""
 
-# ── 3. Garuda Broad Author ID Extraction (DENGAN SMART FILTER) ────────────────
+# 3. Garuda Broad Author ID Extraction (DENGAN SMART FILTER)
 def fetch_all_garuda_ids_broad(search_name: str, target_author: str) -> list:
     query_name = quote(search_name)
     author_profiles = []
@@ -149,13 +149,13 @@ def fetch_all_garuda_ids_broad(search_name: str, target_author: str) -> list:
                     nama_dosen = link_tag.text.strip()
                     nama_dosen_lower = nama_dosen.lower()
                     
-                    # --- FILTER 1: PROTEKSI NAMA TUNGGAL ---
+                    # FILTER 1: PROTEKSI NAMA TUNGGAL
                     # Dosen "Yulia": terima profil "Yulia", "Yulia Yulia", "Yulia ." (kata yg sama),
                     # tolak "Yulia Setia" / "Yulia Kendengis" (ada kata lain).
                     if is_single_word_name and name_tokens(nama_dosen) != target_tokens:
                         continue
                     
-                    # --- EKSTRAKSI TEKS AFILIASI ---
+                    # EKSTRAKSI TEKS AFILIASI
                     semua_teks = list(row.stripped_strings)
                     afiliasi_bersih = "Unknown Affiliation"
                     if len(semua_teks) > 1:
@@ -164,7 +164,7 @@ def fetch_all_garuda_ids_broad(search_name: str, target_author: str) -> list:
                                 afiliasi_bersih = teks
                                 break
                                 
-                    # --- FILTER 2: BLACKLIST INSTITUSI LAIN ---
+                    # FILTER 2: BLACKLIST INSTITUSI LAIN
                     af_low = afiliasi_bersih.lower()
                     is_petra = "petra" in af_low or "pcu" in af_low
                     is_unknown = "unknown" in af_low or af_low == "-" or af_low == ""
@@ -191,7 +191,7 @@ def fetch_all_garuda_ids_broad(search_name: str, target_author: str) -> list:
             
     return author_profiles
 
-# ── 4. Garuda Document Scraping ───────────────────────────────────────────────
+# 4. Garuda Document Scraping
 def fetch_garuda_documents(author_dict: dict) -> list:
     documents_per_id = []
     author_id = author_dict["id"]
@@ -282,19 +282,19 @@ def fetch_garuda_documents(author_dict: dict) -> list:
             
     return documents_per_id
 
-# ── 5. Main Execution (Auto-Save & Auto-Resume) ────────────────────────
+# 5. Main (Auto-Save & Auto-Resume)
 if __name__ == "__main__":
-    print(f"[*] Memeriksa file dosen di: {DOSEN_FILE_PATH}")
+    print(f"Memeriksa file dosen di: {DOSEN_FILE_PATH}")
         
     try:
         df_dosen = pd.read_csv(DOSEN_FILE_PATH)
         author_list = df_dosen['Nama'].dropna().tolist()
-        print(f"[*] Berhasil memuat {len(author_list)} nama dosen dari file.")
+        print(f"Berhasil memuat {len(author_list)} nama dosen dari file.")
     except Exception as e:
-        print(f"[!] ERROR saat membaca CSV: {e}")
+        print(f"ERROR saat membaca CSV: {e}")
         exit()
         
-    # --- SETUP AUTO-SAVE & RESUME ---
+    # SETUP AUTO-SAVE & RESUME
     LOG_FILE = OUTPUT_DIR / "log_dosen_garuda_terproses.txt"
     TEMP_CSV = OUTPUT_DIR / "master_garuda_temp.csv"
     
@@ -311,7 +311,6 @@ if __name__ == "__main__":
         "tipe_publikasi", "tipe_sumber", "issn_l", "issn_all", 
         "volume", "issue", "category_bahasa", "scraped_at"
     ]
-    # --------------------------------
     
     for urutan, target_author in enumerate(author_list, start=1):
         # Fitur Auto-Resume: Melewati dosen yang sudah ada di catatan log
@@ -347,7 +346,7 @@ if __name__ == "__main__":
         with open(LOG_FILE, "a", encoding="utf-8") as f:
             f.write(target_author + "\n")
             
-    # --- TAHAP FINALISASI & PEMBERSIHAN ---
+    # TAHAP FINALISASI & PEMBERSIHAN
     print("\n[*] Ekstraksi semua dosen selesai. Memulai pembersihan data final...")
     if TEMP_CSV.exists():
         df_raw = pd.read_csv(TEMP_CSV)

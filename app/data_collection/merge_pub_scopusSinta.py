@@ -1,7 +1,7 @@
 import pandas as pd
 from pathlib import Path
 
-# ── 1. Setup Jalur Direktori (Path) ───────────────────────────────────────────
+# 1. Setup Jalur Direktori (Path)
 BASE_DIR = Path(__file__).resolve().parents[2]
 DATA_PUBLIKASI = BASE_DIR / "data" / "publikasi" / "data_publikasi_petra_20260828_1453.csv"
 LOG_SCOPUS     = BASE_DIR / "data" / "logs" / "hasil_pemetaan_scopus_lengkap.csv"
@@ -12,26 +12,26 @@ OUTPUT_FILE    = BASE_DIR / "data" / "publikasi" / "data_publikasi_terindeks_fin
 def main():
     print("Membaca file data publikasi dan log indeks...")
     
-    # ── 2. Ekstraksi Data (Hanya Mengambil Kolom Esensial) ────────────────────
+    # 2. Ekstraksi Data (Hanya Mengambil Kolom Esensial)
     df_pub = pd.read_csv(DATA_PUBLIKASI, encoding="utf-8")
     
     # Membaca log, menyeleksi kolom, dan menghapus duplikat untuk mencegah ledakan baris
     df_scopus = pd.read_csv(LOG_SCOPUS, encoding="utf-8")[['jurnal', 'scopus_tier', 'scopus_status']].drop_duplicates(subset=['jurnal'])
     df_sinta = pd.read_csv(LOG_SINTA, encoding="utf-8")[['jurnal', 'sinta_tier', 'sinta_status']].drop_duplicates(subset=['jurnal'])
 
-    # ── 3. Penggabungan Himpunan (Left Join) ──────────────────────────────────
+    # 3. Penggabungan Himpunan (Left Join)
     print("Menggabungkan data metrik Scopus dan SINTA...")
     df_merge1 = pd.merge(df_pub, df_scopus, on='jurnal', how='left')
     df_final = pd.merge(df_merge1, df_sinta, on='jurnal', how='left')
 
-    # ── 4. Normalisasi Nilai Kosong (NaN) ─────────────────────────────────────
+    # 4. Normalisasi Nilai Kosong (NaN)
     df_final['scopus_tier'] = df_final['scopus_tier'].fillna("0")
     df_final['scopus_status'] = df_final['scopus_status'].fillna("tidak_dicek/kosong")
     
     df_final['sinta_tier'] = df_final['sinta_tier'].fillna("0")
     df_final['sinta_status'] = df_final['sinta_status'].fillna("tidak_dicek/kosong")
 
-    # ── 5. Logika Klasifikasi Status Akhir ────────────────────────────────────
+    # 5. Logika Klasifikasi Status Akhir
     def determine_index_category(row):
         scopus = str(row['scopus_tier']).strip().upper()
         sinta = str(row['sinta_tier']).strip().upper()
@@ -51,7 +51,7 @@ def main():
     # Terapkan fungsi ke setiap baris data untuk membentuk kolom ke-3
     df_final['status_indeks_akhir'] = df_final.apply(determine_index_category, axis=1)
 
-    # ── 6. Pencetakan dan Penyimpanan ─────────────────────────────────────────
+    # 6. Print dan Simpan
     df_final.to_csv(OUTPUT_FILE, index=False, encoding="utf-8")
     
     print("\n" + "=" * 60)

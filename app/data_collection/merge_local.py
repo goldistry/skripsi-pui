@@ -5,7 +5,7 @@ import hashlib
 from difflib import SequenceMatcher
 from pathlib import Path
 
-# ── 1. Directories & Inputs ───────────────────────────────────────────────────
+# 1. Directories & Inputs
 BASE_DIR = Path(__file__).resolve().parents[2]
 OUTPUT_DIR = BASE_DIR / "data" / "publikasi"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -13,7 +13,7 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 FILE_SCOPUS = OUTPUT_DIR / "scopus_master_pcu_20260921_2052.csv"
 FILE_GARUDA = OUTPUT_DIR / "MASTER_GARUDA_SINTA_FINAL_20260920_2052.csv"
 
-# ── 2. Utility Functions ──────────────────────────────────────────────────────
+# 2. Utility Functions
 def clean_text(text) -> str:
     """Membersihkan judul dari simbol & spasi utk fuzzy match."""
     if pd.isna(text):
@@ -52,7 +52,7 @@ def make_garuda_id(judul, tahun) -> str:
     basis = f"{judul_norm}_{tahun_str}"
     return "GRD_" + hashlib.md5(basis.encode("utf-8")).hexdigest()[:12]
 
-# ── 3. Main Merging Logic ─────────────────────────────────────────────────────
+# 3. Main Merging Logic
 def merge_local_datasets(df_scopus: pd.DataFrame, df_garuda: pd.DataFrame):
     merged_master = []
     processed_garuda_idx = set()
@@ -107,14 +107,14 @@ def merge_local_datasets(df_scopus: pd.DataFrame, df_garuda: pd.DataFrame):
 
     return pd.DataFrame(merged_master)
 
-# ── 4. Main Execution ─────────────────────────────────────────────────────────
+# 4. Main
 if __name__ == "__main__":
     print("=" * 60)
     print("MEMULAI PENGGABUNGAN LOKAL (SCOPUS + GARUDA)")
     print("=" * 60)
 
     if not FILE_SCOPUS.exists() or not FILE_GARUDA.exists():
-        print(f"[!] ERROR: Pastikan file Scopus & Garuda ada di:\n{OUTPUT_DIR}")
+        print(f"ERROR: Pastikan file Scopus & Garuda ada di:\n{OUTPUT_DIR}")
         exit()
 
     df_scopus_master = pd.read_csv(FILE_SCOPUS)
@@ -131,7 +131,7 @@ if __name__ == "__main__":
     ]
     df_final_merged = df_final_merged.reindex(columns=column_order)
 
-    # --- Pastikan SEMUA baris punya paper_id stabil (jaring pengaman) ---
+    # Pastikan SEMUA baris punya paper_id stabil (jaring pengaman)
     # Baris Scopus harusnya sudah punya paper_id; kalau ada yang kosong,
     # isi dengan hash stabil juga supaya tidak ada kunci kosong sama sekali.
     mask_id_kosong = df_final_merged["paper_id"].isna() | (df_final_merged["paper_id"].astype(str).str.strip() == "")
@@ -141,7 +141,7 @@ if __name__ == "__main__":
             lambda r: make_garuda_id(r["judul"], r["tahun"]), axis=1
         )
 
-    # --- Dedup akhir: berbasis paper_id (kunci stabil), bukan judul+tahun ---
+    # Dedup akhir: berbasis paper_id (kunci stabil), bukan judul+tahun
     # Merge stage 1 sudah menyatukan yang match fuzzy; dedup ini menangkap
     # sisa duplikat exact by paper_id (mis. dua yatim Garuda judul identik).
     sebelum = len(df_final_merged)

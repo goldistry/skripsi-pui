@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/ambil_institusi_sinta.py
-
 Tambah kolom `institusi_sinta` (institusi pengelola jurnal menurut profil SINTA) ke
 data/review/sampel_cek_garuda_sinta.csv, supaya bisa dibandingkan dengan `penerbit_di_garuda`.
 Isian manual yang sudah ada TIDAK diubah. ~30 jurnal x 2 request, jeda 1 detik (+-1-2 menit).

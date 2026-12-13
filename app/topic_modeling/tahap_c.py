@@ -1,9 +1,4 @@
 """
-app/topic_modeling/tahap_c.py   v1.5 (10 Nov 2026: + ruang=e5 -> tahap C diulang di ruang E5, folder tahapC_e5;
-                                v1.4: + banding=embedding -> SPECTER2 vs E5 dinilai buta, folder tahapE;
-                                v1.3: file validasi peneliti dicari otomatis; v1.1: tanpa keputusan_tahapB.txt)
-(sefolder dengan topic_modeling.py, embedding_analysis.py, grid_embedding.py, compare_embedding.py, nilai_ai.py)
-
 TAHAP C: HDBSCAN vs K-Means pada JUMLAH TOPIK YANG SAMA, di ruang yang SAMA (SPECTER2 -> UMAP nn15 d50, seed 42),
 pada kondisi AKHIR: outlier HDBSCAN sudah ditempel ke topik terdekat dengan batas P10 (sama dengan MODE final di
 topic_modeling.py), karena K-Means memang memasukkan semua paper ke topik.
@@ -69,9 +64,7 @@ import compare_embedding as ce
 import grid_embedding as ge
 import topic_modeling as tm
 
-# ─────────────────────────────────────────────
-# PENGATURAN
-# ─────────────────────────────────────────────
+# SETTINGS
 MODE = "jalankan"                    # "jalankan" -> nilai_ai.py folder=tahapC (+ Claude) -> "validasi" -> "cek" -> "rekap"
 N_VALIDASI_PER_METODE = 10           # sampel validasi peneliti: sekian topik per metode (berimbang)
 TIMPA = False                        # True = buat ulang file buta walau sudah ada (yang lama diarsipkan, tidak dihapus)
@@ -101,9 +94,7 @@ def nama_folder() -> str:
     return DIR_C.name
 
 
-# ─────────────────────────────────────────────
 # ATURAN (ditulis sebelum hasil)
-# ─────────────────────────────────────────────
 def tulis_aturan_embedding():
     f = DIR_C / "aturan_tahapE.txt"
     if f.exists():
@@ -206,9 +197,7 @@ def tulis_aturan_e5():
     print(f"Aturan ditulis: {f}")
 
 
-# ─────────────────────────────────────────────
 # UKURAN
-# ─────────────────────────────────────────────
 def ukur(model, lab, R, E, penilai) -> dict:
     """metrik() topic_modeling + ukuran topik terkecil, silhouette di ruang embedding asli E (cosine), dan kohesi
     (median kemiripan paper ke centroid topiknya sendiri, ruang E). Catatan: kolom bernama 'sil_specter2' karena
@@ -232,37 +221,37 @@ def cek_tahap_b(lab):
     nn, dim = tm.UMAP_FINAL
     f = ge.DIR_OUT / "tuning" / "_label" / f"{ea._nama_b(nn, dim, tm.FINAL)}_s{tm.SEED}.npy"
     if not f.exists():
-        print(f"[i] Label tahap B tidak ditemukan ({f.name}); pemeriksaan kesamaan dilewati.")
+        print(f"Label tahap B tidak ditemukan ({f.name}); pemeriksaan kesamaan dilewati.")
         return
     lama = np.load(f)
     if len(lama) != len(lab):
-        print(f"[!] Jumlah paper beda dengan tahap B ({len(lama)} vs {len(lab)}) -> korpus berubah? Cek dulu.")
+        print(f"Jumlah paper beda dengan tahap B ({len(lama)} vs {len(lab)}) -> korpus berubah? Cek dulu.")
         return
     ami = adjusted_mutual_info_score(lama, lab)
     if ami >= 0.999:
         print(f"Label HDBSCAN sama dengan tahap B (AMI {ami:.3f}).")
     else:
-        print(f"[!] Label HDBSCAN BERBEDA dengan tahap B (AMI {ami:.3f}). Cek versi pustaka / korpus sebelum lanjut.")
+        print(f"Label HDBSCAN BERBEDA dengan tahap B (AMI {ami:.3f}). Cek versi pustaka / korpus sebelum lanjut.")
 
 
 def cek_tahap_e(lab, paper_ids):
     """v1.5: pastikan label HDBSCAN-E5 seed 42 sama dengan label E5 yang dinilai di tahapE (sebelum tempel)."""
     f = tm.OUT_DIR / "tahapE" / "tahapE_label.csv"
     if not f.exists():
-        print(f"[i] {f} tidak ditemukan; pemeriksaan kesamaan dengan tahapE dilewati.")
+        print(f"{f} tidak ditemukan; pemeriksaan kesamaan dengan tahapE dilewati.")
         return
     t = pd.read_csv(f, dtype={"paper_id": str})
     if "e5_awal" not in t.columns or len(t) != len(lab):
-        print(f"[!] tahapE_label.csv tidak cocok (kolom/jumlah paper: {len(t)} vs {len(lab)}) -> korpus berubah? Cek dulu.")
+        print(f"tahapE_label.csv tidak cocok (kolom/jumlah paper: {len(t)} vs {len(lab)}) -> korpus berubah? Cek dulu.")
         return
     if not (t["paper_id"].astype(str).values == pd.Series(paper_ids).astype(str).values).all():
-        print("[!] Urutan paper_id beda dengan tahapE -> cek korpus sebelum lanjut.")
+        print("Urutan paper_id beda dengan tahapE -> cek korpus sebelum lanjut.")
         return
     ami = adjusted_mutual_info_score(t["e5_awal"].values, lab)
     if ami >= 0.999:
         print(f"Label HDBSCAN-E5 sama dengan yang dinilai di tahapE (AMI {ami:.3f}).")
     else:
-        print(f"[!] Label HDBSCAN-E5 BERBEDA dengan tahapE (AMI {ami:.3f}). Cek versi pustaka / korpus sebelum lanjut.")
+        print(f"Label HDBSCAN-E5 BERBEDA dengan tahapE (AMI {ami:.3f}). Cek versi pustaka / korpus sebelum lanjut.")
 
 
 def tempel_akhir(E, lab0, cetak=True):
@@ -304,9 +293,7 @@ def uji_seed(E, ref: dict, k: int, ruang_seed=None, cfg=None) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-# ─────────────────────────────────────────────
 # FILE BUTA
-# ─────────────────────────────────────────────
 PETUNJUK_C = """PETUNJUK PENILAIAN TAHAP C (baca dulu)
 
 File sesi1/nilai_topik (.xlsx disarankan; .csv kalau tidak punya Excel) berisi SEMUA topik dari DUA hasil
@@ -346,7 +333,7 @@ def arsipkan_buta():
     tujuan.mkdir(parents=True, exist_ok=True)
     for p in lama:
         shutil.move(str(p), str(tujuan / p.name))
-    print(f"[i] File buta & penilaian lama dipindah ke {tujuan} (tidak dihapus).")
+    print(f"File buta & penilaian lama dipindah ke {tujuan} (tidak dihapus).")
 
 
 def buat_file_buta(ktx, bagian: dict, sidik: str):
@@ -383,9 +370,7 @@ def buat_file_buta(ktx, bagian: dict, sidik: str):
     print(f"File buta dibuat: {DIR_C / 'sesi1'} ({len(tampil)} topik dari 2 hasil, dicampur acak).")
 
 
-# ─────────────────────────────────────────────
 # MODE: JALANKAN
-# ─────────────────────────────────────────────
 def jalankan():
     DIR_C.mkdir(parents=True, exist_ok=True)
     sys.stdout = ce.Tee(DIR_C / f"log_jalankan_{datetime.now():%Y%m%d_%H%M}.txt")
@@ -579,9 +564,7 @@ def jalankan_embedding():
           "  4. python tahap_c.py cek banding=embedding -> python tahap_c.py rekap banding=embedding")
 
 
-# ─────────────────────────────────────────────
 # MODE: VALIDASI, CEK, REKAP
-# ─────────────────────────────────────────────
 def validasi():
     if not DIR_KUNCI.exists():
         raise SystemExit("File buta belum dibuat -> python tahap_c.py jalankan dulu.")
@@ -645,7 +628,7 @@ def cek():
     print(f"STATUS FILE PENILAI ({nama_folder()}, metode masih buta):")
     print(pd.DataFrame(status).to_string(index=False))
     if not ea.folder_ai(DIR_C):
-        print(f"\n[!] Belum ada folder penilai_* (jalankan nilai_ai.py folder={nama_folder()} / simpan hasil Claude).")
+        print(f"\nBelum ada folder penilai_* (jalankan nilai_ai.py folder={nama_folder()} / simpan hasil Claude).")
     if masalah:
         print("\nMASALAH (perbaiki dulu sebelum rekap):")
         for m in masalah:
@@ -803,7 +786,6 @@ def rekap():
               "bahas dulu dengan pembimbing sebelum mengubah FINAL.")
 
 
-# ─────────────────────────────────────────────
 def baca_argumen():
     global MODE, PAKSA, BANDING, RUANG, DIR_C, DIR_KUNCI, METODE_ACUAN, METODE_LAWAN
     for x in sys.argv[1:]:

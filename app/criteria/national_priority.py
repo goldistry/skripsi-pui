@@ -1,11 +1,7 @@
 """
-national_priority.py   v1.0 (10 Nov 2026)
-Taruh di: app/criteria/national_priority.py
-
 KRITERIA KESELARASAN PRIORITAS NASIONAL - tahap data.
 Sumber: Panduan Penelitian dan Pengabdian kepada Masyarakat Tahun 2026 (-rev), lampiran topik prioritas
 (halaman PDF 201-219). Daftar topik sudah ada di data/prioritas_nasional/prioritas_nasional.csv
-(hasil OCR dari cetakan halaman itu, sudah dicek visual).
 
 MODE
   python national_priority.py cek
@@ -16,7 +12,6 @@ MODE
       -> ambil tabel langsung dari teks PDF, bandingkan dengan prioritas_nasional.csv (hasil OCR).
          Output: data/prioritas_nasional/banding_pdf_vs_ocr.csv (HANYA baris yang beda; file kecil).
 
-Butuh: pip install pdfplumber
 """
 
 import re
@@ -26,10 +21,8 @@ from pathlib import Path
 
 import pandas as pd
 
-# ─────────────────────────────────────────────
-# PENGATURAN
-# ─────────────────────────────────────────────
-HAL_DARI, HAL_SAMPAI = 201, 219          # nomor halaman PDF (bukan nomor tercetak), inklusif
+# SETTING
+HAL_DARI, HAL_SAMPAI = 201, 219          # nomor halaman PDF (bukan nomor tercetak)
 MIN_HURUF = 200                          # di bawah ini per halaman = dianggap gambar/scan
 
 
@@ -67,9 +60,7 @@ def norm(x) -> str:
     return re.sub(r"[^a-z0-9]", "", str(x or "").lower())
 
 
-# ─────────────────────────────────────────────
 # 1. cek
-# ─────────────────────────────────────────────
 def cek():
     with buka() as pdf:
         n = len(pdf.pages)
@@ -101,9 +92,7 @@ def cek():
             print(f"[!] Header 'Topik Riset' juga ada di halaman PDF {lain} -> cek apakah HAL_DARI/HAL_SAMPAI perlu digeser.")
 
 
-# ─────────────────────────────────────────────
 # 2. banding
-# ─────────────────────────────────────────────
 def ambil_tabel() -> pd.DataFrame:
     rows, b, t = [], "", ""
     with buka() as pdf:

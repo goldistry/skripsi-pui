@@ -1,7 +1,4 @@
 """
-app/criteria/score_topics.py   v1.6 (18 Nov 2026: + 2 skenario mutu publikasi setelah validasi pakar)
-                               v1.5 (12 Nov 2026: SDM utama >= 1 paper atas arahan pembimbing, >= 2 paper jadi sensitivitas)
-
 SKOR KRITERIA + AHP untuk setiap topik, lalu rekomendasi, insight kuadran, Monte Carlo bobot, sensitivitas,
 dan (mode banding) kekokohan lintas embedding E5 vs SPECTER2.
 Semua aturan di bawah DITETAPKAN 11 Nov 2026 SEBELUM skor dilihat (KEPUTUSAN_10NOV2026.md).
@@ -40,7 +37,7 @@ KEKOKOHAN LINTAS EMBEDDING (mode banding; butuh skor kedua model + data/topik/pa
   Status per topik E5: KOKOH = berpasangan + kuartil atas (ceil 25%) di kedua model; TIDAK KOKOH = berpasangan tapi
   tidak; TIDAK DAPAT DIBANDINGKAN 1:1 = tak berpasangan. Sensitivitas batas 10% / 25% / 50%.
 
-Jalankan (dari app/criteria/):
+CARA RUN (dari app/criteria/):
   python score_topics.py                  -> model FINAL (e5q)
   python score_topics.py model=specter2
   python score_topics.py banding          -> setelah kedua model diskor
@@ -59,11 +56,9 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "topic_modeling"))
 import topic_modeling as tm_mod  # noqa: E402  dir_hasil(), MODEL_FINAL, BASE_DIR
 
-# ─────────────────────────────────────────────
-# ATURAN (jangan diubah setelah skor dilihat)
-# ─────────────────────────────────────────────
+# ATURAN
 TAHUN = list(range(2021, 2026))
-MIN_PAPER_SDM, MIN_PAPER_SDM_SENS = 1, 2   # 12 Nov: diubah atas arahan pembimbing (semula 2, 1)
+MIN_PAPER_SDM, MIN_PAPER_SDM_SENS = 1, 2   # 12 Nov: diubah atas arahan pembimbing (awal 2, 1)
 TOP_PRIORITAS = 3
 SUSUT_SITASI = 10
 N_REKOM = 5
@@ -97,9 +92,6 @@ SITASI_CSV = BASE / "data" / "sitasi" / "sitasi_scholar.csv"
 TREN_DIR = BASE / "data" / "tren_riset"
 
 
-# ─────────────────────────────────────────────
-# ALAT
-# ─────────────────────────────────────────────
 def baca_csv(p: Path) -> pd.DataFrame:
     return pd.read_csv(p, sep=None, engine="python", encoding="utf-8-sig", dtype=str, keep_default_na=False)
 
@@ -135,7 +127,7 @@ def bobot_global() -> dict:
     print(f"Bobot AHP ({len(MATRIKS_PAKAR['kriteria'])} pakar): "
           + ", ".join(f"{NAMA_KRIT[k]} {w[k]:.4f}" for k in KRIT) + f" | CR {cr_a:.4f} / {cr_b:.4f}")
     if max(cr_a, cr_b) > 0.10:
-        print("[!] CR > 0,10 -> penilaian pakar tidak konsisten.")
+        print("CR > 0,10 -> penilaian pakar tidak konsisten.")
     return w
 
 
@@ -149,9 +141,7 @@ def nama_topik(d: Path) -> pd.DataFrame:
     return nm.set_index("topik")[["nama", "campuran"]]
 
 
-# ─────────────────────────────────────────────
 # KRITERIA
-# ─────────────────────────────────────────────
 def paper_riset(dok: pd.DataFrame, dengan_pkm: bool = False) -> pd.DataFrame:
     m = pd.Series(True, index=dok.index)
     for c in ("tipe_dikecualikan", "jurnal_mahasiswa", "atribusi_dikecualikan") + (() if dengan_pkm else ("pkm",)):
@@ -278,9 +268,7 @@ def kriteria_embedding(d: Path, model: str, topik: list) -> pd.DataFrame:
     return out
 
 
-# ─────────────────────────────────────────────
 # SKOR
-# ─────────────────────────────────────────────
 def skor(raw: pd.DataFrame, w: dict, kolom: dict | None = None) -> pd.Series:
     """kolom: pengganti kolom mentah per kriteria (utk sensitivitas)."""
     kolom = kolom or {}
@@ -304,7 +292,7 @@ def monte_carlo(P: pd.DataFrame, w: dict, campur: pd.Series):
     hasil = {}
     for nama, alpha in (("sekitar_pakar", MC_KONS * w0), ("bobot_bebas", np.ones(len(KRIT)))):
         W = rng.dirichlet(alpha, MC_N)
-        S = M @ W.T                                       # topik x simulasi
+        S = M @ W.T                             # topik x simulasi
         S[~boleh] = -np.inf
         urut = np.argsort(-S, axis=0)[:N_REKOM]
         frek = np.bincount(urut.ravel(), minlength=len(P)) / MC_N
@@ -316,14 +304,14 @@ def cek_mutu(raw: pd.DataFrame):
     """Porsi Q1-Q2 di sini harus sama dengan mutu_publikasi_per_topik.csv (angka di Tabel 4.11), selisih <= 0,06."""
     hit = [p for p in BASE.rglob("mutu_publikasi_per_topik.csv") if "_arsip" not in p.parts]
     if len(hit) != 1:
-        print(f"[i] pemeriksaan porsi Q1-Q2 dilewati (ditemukan {len(hit)} file mutu_publikasi_per_topik.csv)")
+        print(f"pemeriksaan porsi Q1-Q2 dilewati (ditemukan {len(hit)} file mutu_publikasi_per_topik.csv)")
         return
     m = baca_csv(hit[0])
     m.index = m["topik"].astype(float).astype(int)
     ref = pd.to_numeric(m["pct_q1q2"], errors="coerce").reindex(raw.index)
     selisih = (raw["porsi_q1q2"] - ref).abs().max()
     print(f"Pemeriksaan porsi Q1-Q2 vs {hit[0].name}: selisih maksimum {selisih:.3f} poin"
-          + ("" if selisih <= 0.06 else "  [!] terlalu besar -> definisi Q1-Q2 berbeda, cek sebelum dipakai"))
+          + ("" if selisih <= 0.06 else "  terlalu besar -> definisi Q1-Q2 berbeda, cek sebelum dipakai"))
 
 
 def jalankan(model: str):
@@ -361,7 +349,7 @@ def jalankan(model: str):
     cek_mutu(raw)
     for k in KRIT:
         if raw[k].isna().any():
-            print(f"[!] {k} kosong utk topik {raw.index[raw[k].isna()].tolist()} -> diisi median")
+            print(f"{k} kosong utk topik {raw.index[raw[k].isna()].tolist()} -> diisi median")
             raw[k] = raw[k].fillna(raw[k].median())
     raw["tren_ID"] = raw["tren_ID"].fillna(raw["tren_ID"].median())
 
@@ -396,7 +384,7 @@ def jalankan(model: str):
     hasil.to_csv(d / "skor_topik.csv", encoding="utf-8-sig")
     mc.round(4).to_csv(d / "skor_montecarlo.csv", encoding="utf-8-sig")
 
-    # ── sensitivitas ──
+    # sensitivitas
     varian = {
         "SDM >= 2 paper": dict(kolom={"sdm": "sdm_min2"}),
         "Prioritas cosine maks": dict(kolom={"prioritas": "prioritas_maks"}),
@@ -420,7 +408,7 @@ def jalankan(model: str):
     rows = []
     for nama, v in list(varian.items()):
         if any(c not in raw for c in v.get("kolom", {}).values()):
-            print(f"[i] skenario '{nama}' dilewati (kolom data tidak ada)")
+            print(f"skenario '{nama}' dilewati (kolom data tidak ada)")
             varian.pop(nama)
     for nama, v in varian.items():
         s2 = skor(raw, v.get("w", w), v.get("kolom"))
@@ -434,7 +422,7 @@ def jalankan(model: str):
     sens = pd.DataFrame(rows)
     sens.to_csv(d / "skor_sensitivitas.csv", index=False, encoding="utf-8-sig")
 
-    # ── cetak & rekomendasi ──
+    # cetak & rekomendasi
     lap = []
     p = lap.append
     p(f"REKOMENDASI {model} | dijalankan {datetime.now():%Y-%m-%d %H:%M} | {len(topik)} topik")
@@ -485,9 +473,7 @@ def jalankan(model: str):
     print(f"\nOutput: {d}\\skor_topik.csv, skor_sensitivitas.csv, skor_montecarlo.csv, rekomendasi.txt")
 
 
-# ─────────────────────────────────────────────
 # BANDING LINTAS EMBEDDING
-# ─────────────────────────────────────────────
 def banding():
     da, db = tm_mod.dir_hasil("e5q"), tm_mod.dir_hasil("specter2")
     A = baca_csv(da / "skor_topik.csv").set_index("topik")
@@ -531,9 +517,9 @@ def banding():
     for a in out.index:
         if a not in ct.index:
             continue
-        isi_b = ct.loc[a] / ct.sum(axis=0)                     # porsi anggota topik S2 yang berada di topik E5 ini
-        isi_a = ct.loc[a] / ct.loc[a].sum()               # porsi anggota topik E5 ini yang berada di topik S2
-        mitra = out.loc[a, "topik_s2"] if out.loc[a, "jaccard"] >= 0.5 else None   # pasangan sah tidak diulang
+        isi_b = ct.loc[a] / ct.sum(axis=0)              # porsi anggota topik S2 yang berada di topik E5 ini
+        isi_a = ct.loc[a] / ct.loc[a].sum()             # porsi anggota topik E5 ini yang berada di topik S2
+        mitra = out.loc[a, "topik_s2"] if out.loc[a, "jaccard"] >= 0.5 else None    # pasangan sah tidak diulang
         ak = [b for b in ct.columns if isi_b[b] >= 0.5 and isi_a[b] >= 0.05 and b != mitra]
         ak = sorted(ak, key=lambda b: B.loc[b, "peringkat"])
         anak[a] = " | ".join(f"S2 T{b} #{B.loc[b, 'peringkat']} ({isi_b[b]:.0%} di dalam)" for b in ak)

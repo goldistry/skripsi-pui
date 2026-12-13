@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/scopus/fill_manual_dosen_scopus.py
-
 Isi dosen/prodi untuk baris Scopus PETRA yang dosennya belum teridentifikasi
 (hasil review manual yang penulis lengkapnya tidak ada di OpenAlex).
 
@@ -93,7 +91,7 @@ def main():
     perlu = df[(df["_status_final"] == "PETRA") & df["dosen_cocok"].apply(_blank)]
     print(f"Baris PETRA tanpa dosen: {len(perlu)}")
 
-    # ── Jalan pertama: buat template ─────────────────────────────────────
+    # Jalan pertama: buat template
     if not TEMPLATE_CSV.exists():
         cols = [c for c in ["paper_id", "judul", "penulis", "penulis_openalex", "doi",
                             "link_external", "tahun", "jurnal"] if c in df.columns]
@@ -107,7 +105,7 @@ def main():
         print("lalu jalankan script ini lagi.")
         return
 
-    # ── Jalan kedua: terapkan isian ─────────────────────────────────────
+    # Jalan kedua: terapkan isian
     dosen = pd.read_csv(DOSEN_CSV)
     dosen["Nama"] = dosen["Nama"].astype(str).str.strip()
     unit_of = {n.lower(): (n, str(u).strip()) for n, u in zip(dosen["Nama"], dosen["Unit"])}
@@ -155,7 +153,7 @@ def main():
             print("  ", m)
 
     if salah:
-        print("\n[!] Ada isian yang salah, TIDAK ADA yang disimpan. Perbaiki dulu:")
+        print("\nAda isian yang salah, TIDAK ADA yang disimpan. Perbaiki dulu:")
         for s in salah:
             print("   -", s)
         return

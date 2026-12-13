@@ -5,7 +5,7 @@ import pandas as pd
 from bs4 import BeautifulSoup
 from pathlib import Path
 
-# ── 1. Setup Direktori Output ─────────────────────────────────────────────────
+# 1. Setup Direktori Output
 BASE_DIR = Path(__file__).resolve().parents[2]
 OUTPUT_CSV = BASE_DIR / "data" / "publikasi" / "jurnal_internal_petra.csv"
 
@@ -14,7 +14,7 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
-# ── 2. Fungsi Ekstraksi ISSN ──────────────────────────────────────────────────
+# 2. Fungsi Ekstraksi ISSN
 def bersihkan_issn(teks):
     """Menghapus tanda hubung dan spasi agar format seragam 8 digit."""
     if not teks: return ""
@@ -22,9 +22,9 @@ def bersihkan_issn(teks):
     if bersih == "0" or bersih == "": return ""
     return bersih
 
-# ── 3. Modul Scraper 1: SINTA ─────────────────────────────────────────────────
+# 3. Modul Scraper 1: SINTA
 def scrape_sinta(affiliation_id=408, max_pages=3):
-    print("\n[*] Memulai scraping dari SINTA...")
+    print("\nMemulai scraping dari SINTA...")
     hasil = []
 
     for page in range(1, max_pages + 1):
@@ -65,14 +65,14 @@ def scrape_sinta(affiliation_id=408, max_pages=3):
                     "link": link
                 })
         except Exception as e:
-            print(f"    [!] Gagal SINTA hal {page}: {e}")
+            print(f"    Gagal SINTA hal {page}: {e}")
             
     print(f"    -> Selesai SINTA. Didapat {len(hasil)} entri.")
     return hasil
 
-# ── 4. Modul Scraper 2: Garuda Publisher (Versi Anti-Timeout) ───────────────
+# 4. Modul Scraper 2: Garuda Publisher (Versi Anti-Timeout)
 def scrape_garuda(publisher_id=15, max_pages=10):
-    print("\n[*] Memulai scraping dari Garuda...")
+    print("\nMemulai scraping dari Garuda...")
     hasil = []
     
     for page in range(1, max_pages + 1):
@@ -121,15 +121,15 @@ def scrape_garuda(publisher_id=15, max_pages=10):
                     break # Berhasil! Keluar dari loop attempt
                     
                 else:
-                    print(f"       [!] HTTP {response.status_code}. Mencoba ulang...")
+                    print(f"       HTTP {response.status_code}. Mencoba ulang...")
                     time.sleep(2)
                     
             except Exception as e:
-                print(f"       [!] Timeout di percobaan {attempt+1}. Menghela napas sejenak...")
+                print(f"       Timeout di percobaan {attempt+1}. Menghela napas sejenak...")
                 time.sleep(3) # Istirahat 3 detik sebelum mencoba lagi
                 
         if not sukses_halaman_ini:
-            print(f"    [X] Gagal total di halaman {page} setelah 3 kali percobaan. Lewati.")
+            print(f"    Gagal total di halaman {page} setelah 3 kali percobaan. Lewati.")
             break # Jika sudah gagal 3 kali beruntun, hentikan scraping Garuda agar tidak stuck
             
         # Sopan santun kepada server Garuda (Istirahat 2 detik antar halaman)
@@ -138,9 +138,9 @@ def scrape_garuda(publisher_id=15, max_pages=10):
     print(f"    -> Selesai Garuda. Didapat {len(hasil)} entri.")
     return hasil
 
-# ── 5. Modul Scraper 3: Portal Publikasi Petra ───────────────────────────────
+# 5. Modul Scraper 3: Portal Publikasi Petra ───────────────────────────────
 def scrape_publication_petra():
-    print("\n[*] Memulai scraping dari publication.petra.ac.id...")
+    print("\nMemulai scraping dari publication.petra.ac.id...")
     url = "https://publication.petra.ac.id/"
     hasil = []
 
@@ -176,12 +176,12 @@ def scrape_publication_petra():
                     "link": link
                 })
     except Exception as e:
-        print(f"    [!] Gagal portal Petra: {e}")
+        print(f"    Gagal portal Petra: {e}")
 
     print(f"    -> Selesai Web Petra. Didapat {len(hasil)} entri.")
     return hasil
 
-# ── 6. Eksekusi & Smart Merge ────────────────────────────────────────────────
+# 6. Eksekusi & Smart Merge ────────────────────────────────────────────────
 if __name__ == "__main__":
     print("=" * 60)
     print("SCRAPER KAMUS MASTER JURNAL PETRA (SINTA + GARUDA + WEB)")

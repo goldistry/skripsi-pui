@@ -1,6 +1,4 @@
 """
-openalex/fetch_openalex.py
-
 Fetch publikasi Petra dari OpenAlex (by AF-ID), LANGSUNG difilter hanya yang
 melibatkan dosen aktif (Dosen.csv + dosen_alias.csv).
 
@@ -46,9 +44,7 @@ from dosen_matcher import DosenMatcher, is_petra_authorship  # noqa: E402
 EMAIL = "c14230250@john.petra.ac.id"
 
 
-# ─────────────────────────────────────────────
 # Pencocokan dosen aktif per paper
-# ─────────────────────────────────────────────
 def match_work_lecturers(authorships, matcher):
     """Return (diterima, ditolak_satu_kata).
     diterima: dict nama_dosen -> {unit, via, penulis}
@@ -68,9 +64,7 @@ def match_work_lecturers(authorships, matcher):
     return diterima, ditolak
 
 
-# ─────────────────────────────────────────────
 # UTILITAS
-# ─────────────────────────────────────────────
 def get_openalex_id_from_ror(ror_id: str):
     ror_only = ror_id.split("/")[-1]
     url = f"https://api.openalex.org/institutions?filter=ror:{ror_only}"
@@ -283,7 +277,7 @@ def main():
         INST_ID = resolved
 
     if not ALIAS_CSV.exists():
-        print(f"[!] {ALIAS_CSV} tidak ada -> jalan tanpa alias")
+        print(f"{ALIAS_CSV} tidak ada -> jalan tanpa alias")
     matcher = DosenMatcher(DOSEN_CSV, ALIAS_CSV)
 
     raw = fetch_all_publications(INST_ID, year_from=YEAR_FROM)

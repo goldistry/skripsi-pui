@@ -1,6 +1,4 @@
 """
-app/data_collection/enrich_citation_openalex.py
-
 Ambil jumlah sitasi (cited_by_count) dari OpenAlex untuk SEMUA publikasi
 (Scopus + Garuda) di corpus merged. Disimpan di kolom BARU 'citation_openalex'
 supaya konsisten satu sumber untuk semua (Garuda total_kutipan=0, Scopus pakai

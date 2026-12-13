@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/merge_three_sources.py
-
 Gabungkan 3 sumber publikasi Petra yang SUDAH bersih menjadi SATU korpus
 (satu baris = satu paper):
   - Scopus   : data/publikasi/scopus/scopus_petra_only.csv
@@ -45,7 +43,7 @@ from pathlib import Path
 
 import pandas as pd
 
-# ── Konfigurasi ────────────────────────────────────────────────────────────
+# Konfigurasi
 SCOPUS_CSV = None     # None = cari otomatis
 OPENALEX_CSV = None
 GARUDA_CSV = None
@@ -75,7 +73,7 @@ REVIEW_DIR = BASE_DIR / "data" / "review"
 DOSEN_CSV = BASE_DIR / "data" / "dosen" / "Dosen.csv"
 
 
-# ── Cari file input ────────────────────────────────────────────────────────
+# Cari file input
 def find_input(override, names=None, pattern=None, exclude=None):
     if override:
         p = Path(override)
@@ -94,7 +92,7 @@ def find_input(override, names=None, pattern=None, exclude=None):
     raise SystemExit(f"Tidak menemukan file input ({names or pattern}) di bawah {PUB_DIR}")
 
 
-# ── Normalisasi ────────────────────────────────────────────────────────────
+# Normalisasi
 def blank(v) -> bool:
     return v is None or str(v).strip().lower() in ("", "nan", "none", "nat")
 
@@ -146,7 +144,7 @@ def letters(s) -> int:
     return len(re.findall(r"[A-Za-z一-鿿]", str(s or "")))
 
 
-# ── Load ───────────────────────────────────────────────────────────────────
+# Load
 def load(path, src):
     df = pd.read_csv(path, dtype=str, keep_default_na=False, encoding="utf-8")
     df["_src"] = src
@@ -159,7 +157,7 @@ def full_authors(r) -> str:
     return r.get("penulis", "")
 
 
-# ── Union-Find ─────────────────────────────────────────────────────────────
+# Union-Find─
 class UF:
     def __init__(self, n):
         self.p = list(range(n))
@@ -281,7 +279,7 @@ def main():
     for i, j, r in reasons:
         how[uf.find(i)].add(r.split("(")[0])
 
-    # ── Konsolidasi per paper ─────────────────────────────────────────────
+    # Konsolidasi per paper
     dosen_ref = pd.read_csv(DOSEN_CSV)
     unit_of = {str(a).strip(): str(b).strip() for a, b in zip(dosen_ref["Nama"], dosen_ref["Unit"])}
 
@@ -364,7 +362,7 @@ def main():
 
     res = pd.DataFrame(out)
 
-    # ── Simpan ────────────────────────────────────────────────────────────
+    # Simpan
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     REVIEW_DIR.mkdir(parents=True, exist_ok=True)
     out_csv = OUT_DIR / "corpus_gabungan.csv"
@@ -376,7 +374,7 @@ def main():
     pd.DataFrame(review).to_csv(REVIEW_DIR / "merge_kandidat_review.csv", index=False, encoding="utf-8-sig")
     pd.DataFrame(doi_invalid).to_csv(REVIEW_DIR / "doi_tidak_valid.csv", index=False, encoding="utf-8-sig")
 
-    # ── Ringkasan ─────────────────────────────────────────────────────────
+    # Ringkasan
     def abs_ok(frame):
         return int((frame["abstract"].map(letters) >= MIN_ABSTRACT_LETTERS).sum())
 

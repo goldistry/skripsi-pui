@@ -3,11 +3,11 @@ tambah_skenario_mutu.py   (18 Nov 2026)
 Menambah dua skenario sensitivitas mutu publikasi ke app/criteria/score_topics.py (v1.5 -> v1.6):
   - "Mutu = rata-rata KUM per paper"  : kolom KUM diganti rata-rata angka kredit per paper, bobot tetap 0,113
   - "Mutu = porsi paper Q1-Q2"        : kolom KUM diganti porsi paper Scopus Q1-Q2, bobot tetap 0,113
-Kedua skenario ditambahkan SETELAH validasi pakar dan dilaporkan terbuka (seperti skenario 'termasuk 2026').
+Kedua skenario ditambahkan SETELAH validasi pakar
 Juga menambah kolom porsi_q1q2 dan kum_per_paper di skor_topik.csv, dan pemeriksaan porsi_q1q2 terhadap
 mutu_publikasi_per_topik.csv (harus selisih <= 0,06 poin karena pembulatan 1 desimal di file itu).
 
-Pakai (dari folder yang sama dengan skrip ini atau beri path):
+Cara run:
     python tambah_skenario_mutu.py app/criteria/score_topics.py
 Skrip membuat cadangan score_topics.py.bak_v1_5 dan berhenti tanpa mengubah apa pun bila ada bagian yang tidak cocok.
 """
@@ -45,7 +45,7 @@ EDIT.append(("fungsi cek_mutu",
  '    """Porsi Q1-Q2 di sini harus sama dengan mutu_publikasi_per_topik.csv (angka di Tabel 4.11), selisih <= 0,06."""\n'
  '    hit = [p for p in BASE.rglob("mutu_publikasi_per_topik.csv") if "_arsip" not in p.parts]\n'
  '    if len(hit) != 1:\n'
- '        print(f"[i] pemeriksaan porsi Q1-Q2 dilewati (ditemukan {len(hit)} file mutu_publikasi_per_topik.csv)")\n'
+ '        print(f"pemeriksaan porsi Q1-Q2 dilewati (ditemukan {len(hit)} file mutu_publikasi_per_topik.csv)")\n'
  '        return\n'
  '    m = baca_csv(hit[0])\n'
  '    m.index = m["topik"].astype(float).astype(int)\n'

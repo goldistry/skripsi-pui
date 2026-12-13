@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/cari_alias_di_data.py   (HANYA MEMBACA, tidak mengubah apa pun)
-
 Sebelum mengambil data baru: apakah paper atas nama lengkap dosen (mis. 'Yulia Kendengis') SEBENARNYA SUDAH ADA
 di data mentah yang dulu ditarik, tapi terbuang saat filter nama (aturan nama 1 kata)?
 

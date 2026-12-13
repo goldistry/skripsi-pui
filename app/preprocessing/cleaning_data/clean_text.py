@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_text/clean_text.py
-
 Pembersihan teks INGGRIS (hasil translate.py) sebelum embedding/topic modeling.
 Yang dibuang hanya "boilerplate" yang bukan isi riset, karena bisa membentuk topik palsu
 (mis. semua paper Elsevier mengumpul karena kalimat hak cipta yang sama):
@@ -212,7 +210,7 @@ FUNGSI_DEPAN_LAIN = ["with", "from", "that", "and", "for", "of", "in", "on", "to
 
 
 def _split_bawah(tok: str):
-    """tok huruf kecil semua. Return (hasil, ada_kata_fungsi) atau None. Memotong di SATU titik."""
+    """huruf kecil semua. Return (hasil, ada_kata_fungsi) atau None. Memotong di SATU titik."""
     # a. dua kata fungsi menempel: 'ofthe', 'thatthe', 'theon', 'inthe'
     for i in range(1, len(tok)):
         if tok[:i] in KATA_FUNGSI and tok[i:] in KATA_FUNGSI:

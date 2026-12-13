@@ -1,8 +1,4 @@
 """
-app/topic_modeling/topic_name.py   v1.2.1 (11 Nov 2026: prompt v3.1 - deskripsi akademik formal berbahasa Inggris 60-90 kata
-                                   + bidang ilmu; argumen embedding= untuk dua model; v1.1 9 Nov 2026: prompt v2)
-(sefolder dengan topic_modeling.py dan llm_eval.py; jalankan SETELAH  python topic_modeling.py [model=...])
-
 Usulan NAMA dan DESKRIPSI topik oleh Gemini, lalu diverifikasi peneliti. Kata kunci c-TF-IDF tetap label resmi untuk
 evaluasi; nama & deskripsi untuk dibaca orang (profil topik, Recommendation Card) dan sebagai teks pembanding
 (uji sensitivitas keunikan/prioritas nasional; skor utama tetap memakai centroid).

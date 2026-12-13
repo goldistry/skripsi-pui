@@ -1,6 +1,4 @@
 """
-preprocessing/cleaning_data/doi_duplicate_check.py
-
 Cek (read-only) baris dengan DOI duplikat pada corpus. Menormalkan DOI
 dengan membuang suffix versi (.v1, .v2, dst) sebelum membandingkan --
 supaya versi berbeda dari karya yang sama (mis. techrxiv.16649947 vs
@@ -17,11 +15,6 @@ from pathlib import Path
 
 import pandas as pd
 
-# preprocessing/cleaning_data/doi_duplicate_check.py
-#   .parents[0] = cleaning_data
-#   .parents[1] = preprocessing
-#   .parents[2] = app
-#   .parents[3] = project root
 BASE_DIR = Path(__file__).resolve().parents[3]
 
 INPUT_CSV = BASE_DIR / "data" / "publikasi" / "data_publikasi_dengan_deteksi_bahasa.csv"

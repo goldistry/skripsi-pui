@@ -8,7 +8,7 @@ from thefuzz import fuzz
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-# ── 1. Setup & Konfigurasi ────────────────────────────────────────────────────
+# 1. Setup & Konfigurasi
 BASE_DIR   = Path(__file__).resolve().parents[2]
 OUTPUT_DIR = BASE_DIR / "data" / "publikasi"
 LOG_DIR    = BASE_DIR / "data" / "logs"
@@ -20,7 +20,7 @@ session.headers.update({
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 })
 
-# ── 2. Fungsi Utilitas ────────────────────────────────────────────────────────
+# 2. Fungsi Utilitas
 def clean_issn(issn_str: str) -> set:
     """Membersihkan ISSN dari spasi dan tanda hubung, mengembalikan set."""
     if pd.isna(issn_str) or not issn_str:
@@ -32,7 +32,7 @@ def extract_tier_from_text(text: str) -> str:
     match = re.search(r'(S[1-6])', text, re.IGNORECASE)
     return match.group(1).upper() if match else None
 
-# ── 3. Fungsi Scraping Inti ───────────────────────────────────────────────────
+# 3. Fungsi Scraping Inti
 def scrape_sinta_single_query(keyword: str, target_issns: set, target_name: str, is_issn_search: bool) -> dict:
     """Melakukan satu kali request ke SINTA dan mem-parsing hasilnya."""
     # SINTA mewajibkan pencarian ISSN tanpa tanda hubung
@@ -84,7 +84,7 @@ def scrape_sinta_single_query(keyword: str, target_issns: set, target_name: str,
     except requests.exceptions.RequestException as e:
         return {"status": "error", "tier": None, "reason": "Request Timeout/Error"}
 
-# ── 4. Alur Utama ───────────────────────────────────────
+# 4. Alur Utama
 def process_journal_sinta(row) -> dict:
     """Mengeksekusi alur pencarian SINTA dengan fallback P-ISSN -> E-ISSN -> Nama."""
     target_name = str(row['jurnal'])
@@ -118,7 +118,7 @@ def process_journal_sinta(row) -> dict:
     # Langkah 5: Tetap tidak ketemu -> Tidak terakreditasi
     return {"status": "tidak_terakreditasi", "tier": "0", "reason": "Tidak ditemukan via ISSN & Nama"}
 
-# ── 5. Contoh Cara Memanggilnya ───────────────────────────────────────────────
+# 5. Main
 if __name__ == "__main__":
     DATA_PATH = OUTPUT_DIR / "data_publikasi_petra_20260828_0950.csv"
     df = pd.read_csv(DATA_PATH, encoding="utf-8")

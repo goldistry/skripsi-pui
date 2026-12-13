@@ -1,7 +1,4 @@
 """
-cek_cakupan.py   v1.0.1 (10 Nov 2026: tahan ID penulis kosong) -- kalau smpt sblm sidang
-(berdiri sendiri; taruh di folder yang sama dengan fetch_openalex.py atau subfolder app/ mana pun)
-
 PERKIRAAN CAKUPAN KORPUS: berapa paper dosen yang TERLEWAT karena OpenAlex diambil per institusi (Petra),
 Scopus per afiliasi Petra, dan Garuda per profil dosen.
 
@@ -14,14 +11,13 @@ CARA
   4. Cakupan per dosen = di korpus / (di korpus + terlewat yang dikonfirmasi).
 
 URUTAN
-  python cek_cakupan.py ambil   -> data/cek_cakupan/kandidat_terlewat.csv (+ .xlsx)
+  python check_scope_data.py ambil   -> data/cek_cakupan/kandidat_terlewat.csv (+ .xlsx)
   isi kolom cek_manual di kandidat_terlewat.xlsx/.csv:
      ya    = benar paper dosen itu, karya riset, dan memang tidak ada di korpus (TERLEWAT)
      bukan = bukan dosen itu (orang lain bernama sama)
      luar  = di luar cakupan korpus (preprint, erratum, editorial, dataset, abstrak konferensi, dll.)
-  python cek_cakupan.py rekap   -> cakupan per dosen + total
+  python check_scope_data.py rekap   -> cakupan per dosen + total
 
-API KEY: OPENALEX_API_KEY di .env (sama dengan research_trend.py).
 """
 
 import os
@@ -36,12 +32,10 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-# ─────────────────────────────────────────────
-# PENGATURAN
-# ─────────────────────────────────────────────
+# SETTINGS
 N_DOSEN = 10
 SEED = 42
-TAHUN_DARI, TAHUN_SAMPAI = 2021, 2026      # sama dengan rentang korpus (2021 s.d. Juni 2026)
+TAHUN_DARI, TAHUN_SAMPAI = 2021, 2026
 JEDA = 0.15
 
 
@@ -86,9 +80,7 @@ def norm_doi(d) -> str:
     return m.group(1).rstrip(".") if m else ""
 
 
-# ─────────────────────────────────────────────
 # 1. ID penulis OpenAlex per dosen
-# ─────────────────────────────────────────────
 def peta_id_penulis() -> pd.DataFrame:
     files = sorted(DIR_OA.glob("data_publikasi_petra_*.csv"))
     if not files:
@@ -114,9 +106,7 @@ def peta_id_penulis() -> pd.DataFrame:
     return p.groupby(["dosen", "author_id"]).size().rename("n_paper").reset_index()
 
 
-# ─────────────────────────────────────────────
 # 2. karya per ID penulis
-# ─────────────────────────────────────────────
 def karya(author_ids: list, key: str) -> list:
     hasil, cursor = [], "*"
     while cursor:
@@ -185,7 +175,7 @@ def ambil():
         pass
     print(f"\nSampel {len(sampel)} dosen (seed {SEED}) -> {F_SAMPEL}\n"
           f"Kandidat terlewat: {len(k)} -> {F_KAND.with_suffix('.xlsx')} (isi kolom cek_manual: ya / bukan / luar)\n"
-          f"Lalu: python cek_cakupan.py rekap")
+          f"Lalu: python check_scope_data.py rekap")
 
 
 def rekap():
@@ -196,7 +186,7 @@ def rekap():
     k["cek_manual"] = k["cek_manual"].str.strip().str.lower()
     belum = k[~k["cek_manual"].isin(["ya", "bukan", "luar"])]
     if len(belum):
-        print(f"[!] {len(belum)} baris cek_manual belum diisi (ya/bukan/luar) -> dihitung belum pasti.")
+        print(f"{len(belum)} baris cek_manual belum diisi (ya/bukan/luar) -> dihitung belum pasti.")
     ya = k[k["cek_manual"] == "ya"].groupby("dosen").size()
     s["terlewat_dikonfirmasi"] = s["dosen"].map(ya).fillna(0).astype(int)
     s["cakupan_pct"] = (100 * s["ada_di_korpus"] / (s["ada_di_korpus"] + s["terlewat_dikonfirmasi"])
@@ -219,4 +209,4 @@ if __name__ == "__main__":
     elif mode == "rekap":
         rekap()
     else:
-        raise SystemExit("pakai: python cek_cakupan.py ambil | rekap")
+        raise SystemExit("pakai: python check_scope_data.py ambil | rekap")

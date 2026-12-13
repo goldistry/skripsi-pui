@@ -1,6 +1,4 @@
 """
-retrieve_garuda_tambahan.py
-
 Scrape Garuda TAMBAHAN saja, tanpa mengulang 325 dosen:
   (a) alias nama publikasi dari data/dosen/dosen_alias.csv (mis. 'Willyanto Anggono')
   (b) [opsional] dosen bernama 1 kata, untuk menangkap profil bernama dobel
@@ -11,7 +9,7 @@ Scrape Garuda TAMBAHAN saja, tanpa mengulang 325 dosen:
 - Hasil baru digabung ke master lama -> file master BARU. Master lama tidak diubah.
 - Auto-resume: target yang sudah selesai dicatat di log, jadi aman kalau terputus.
 
-Profil yang terambil di sini masih luas(bs jd masih bkn dosene petra). Penentuan Petra/bukan tetap
+Profil yang terambil di sini masih luas(bs jd masih bkn dose petra). Penentuan Petra/bukan tetap
 dilakukan di filter_garuda_petra -> verify_unknown_openalex -> extract (seperti biasa).
 """
 

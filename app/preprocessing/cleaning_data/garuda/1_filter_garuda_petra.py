@@ -1,7 +1,5 @@
 """
-app/preprocessing/cleaning_data/filter_garuda_petra.py
-
-Filter publikasi Garuda untuk keterkaitan Petra (PENDING ACC pembimbing).
+Filter publikasi Garuda untuk keterkaitan Petra
 
 Pencocokan nama pakai modul bersama app/utils/dosen_matcher.py
 (Dosen.csv + dosen_alias.csv, gelar dibuang, aturan nama 1 kata konsisten).
@@ -55,14 +53,13 @@ JURNAL_PETRA_CSV = DATA_DIR / "jurnal_internal_petra.csv"
 OUTPUT_CSV = DATA_DIR / "garuda_filtered_status.csv"
 
 # None = otomatis pakai MASTER_GARUDA_SINTA_FINAL_*.csv TERBARU di data/publikasi
-# (jadi setelah scrape tambahan, tak perlu ganti nama file manual).
 GARUDA_CSV = None
 
 sys.path.insert(0, str(BASE_DIR / "app" / "utils"))
 from dosen_matcher import DosenMatcher, is_petra_affiliation_text  # noqa: E402
 
 
-# ── Utilitas ──────────────────────────────────────────────────────────────
+# Utilitas
 def latest_master() -> Path:
     files = sorted(DATA_DIR.glob("MASTER_GARUDA_SINTA_FINAL_*.csv"))
     if not files:
@@ -106,7 +103,7 @@ def journal_name_match(jurnal, petra_journal_names) -> bool:
     return len(j) >= 6 and j in petra_journal_names
 
 
-# ── Klasifikasi ───────────────────────────────────────────────────────────
+# Klasifikasi
 def classify(row, matcher, petra_issn, petra_journal_names):
     """Return (status, alasan, daftar_hit_yang_dikreditkan)."""
     afil = str(row.get("afiliasi_garuda", "") or "")
@@ -158,7 +155,7 @@ def hit_columns(hits) -> dict:
     }
 
 
-# ── Main ──────────────────────────────────────────────────────────────────
+# Main
 def main():
     garuda_csv = Path(GARUDA_CSV) if GARUDA_CSV else latest_master()
     print("=" * 60)

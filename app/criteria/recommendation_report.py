@@ -1,20 +1,8 @@
 """
-app/criteria/recommendation_report.py   v1.2.0
-(jalankan SETELAH score_topics.py untuk model yang sama; mode banding opsional tapi disarankan)
-
-Riwayat:
-  v1.1.5 (12 Nov 2026) kolaborasi lintas prodi dihitung per kelompok prodi; S1-S3 sejenis digabung.
-  v1.2.0 (13 Nov 2026) untuk Lampiran buku:
-    - nama kuadran netral (Kuat di kedua sisi / SDM kuat, peluang terbatas / Peluang tinggi, SDM terbatas /
-      Lemah di kedua sisi). Nama lama di skor_topik.csv diterjemahkan otomatis, jadi skor tidak perlu diulang;
-      urutan topik insight tidak lagi bergantung pada urutan abjad nama kuadran;
-    - porsi paper Scopus Q1-Q2 per topik + median semua topik (sama dengan Tabel 5.1, cek_mutu_publikasi.py);
-    - istilah buku: kelompok prodi (bukan rumpun), UKP, "minimal" (bukan >=), en dash, antartopik;
-    - judul "Laporan Rekomendasi", huruf Calibri 11 (pedoman), judul bagian 11 pt tebal;
-    - tidak ada halaman kosong setelah topik terakhir.
+jalankan SETELAH score_topics.py untuk model yang sama
 
 PROFIL TOPIK + LAPORAN REKOMENDASI + GAMBAR PENDAMPING.
-Semua isi laporan diambil dari data dengan templat tetap (tidak ada teks bebas), sehingga bisa dibuat ulang.
+Semua isi laporan diambil dari data dengan template tetap (tidak ada teks bebas), sehingga bisa dibuat ulang.
 
 Isi laporan per topik:
   1. Identitas      : nama, bidang, kata kunci c-TF-IDF, deskripsi (Gemini, ditinjau peneliti), 3 judul khas
@@ -34,9 +22,8 @@ Input : <folder topik>/skor_topik.csv, dokumen_topik.csv, nama_topik.csv, (kekok
 Output: <folder topik>/recommendation_report.docx, profil_topik.csv,
         gambar_kuadran.png, gambar_montecarlo.png, gambar_komponen_skor.png
         (gambar di buku tetap dari image_bab4.py; tiga gambar ini hanya pendamping)
-Perlu : pip install python-docx
 
-Jalankan:  python recommendation_report.py              (model FINAL, e5q)
+Cara RUN:  python recommendation_report.py              (model FINAL, e5q)
            python recommendation_report.py semua=1
            python recommendation_report.py model=specter2
 """
@@ -68,13 +55,11 @@ URUTAN_INSIGHT = {K_KUAT: 0, K_PELUANG: 1}   # topik insight: kuadran kuat dulu,
 
 
 def tampil(x) -> str:
-    """Rentang angka dengan en dash untuk teks laporan (Q1-Q2 -> Q1–Q2, 2021-2025 -> 2021–2025)."""
-    return re.sub(r"(?<=[\dQS])-(?=[\dQS])", "–", str(x))
+    """Rentang angka dengan en dash untuk teks laporan (Q1-Q2 -> Q1-Q2, 2021-2025 -> 2021-2025)."""
+    return re.sub(r"(?<=[\dQS])-(?=[\dQS])", "-", str(x))
 
 
-# ─────────────────────────────────────────────
 # PROFIL
-# ─────────────────────────────────────────────
 def kategori(r) -> str:
     tipe = r["tipe_norm"].strip().lower()
     q, s = r["scopus_tier_akhir"].strip(), r["sinta_tier_historis"].strip()
@@ -151,9 +136,6 @@ def profil(dok: pd.DataFrame, topik: list) -> pd.DataFrame:
     return pd.DataFrame(rows).set_index("topik")
 
 
-# ─────────────────────────────────────────────
-# GAMBAR (polos, pendamping; gambar buku dari image_bab4.py)
-# ─────────────────────────────────────────────
 def gambar(sk: pd.DataFrame, utama: list, d: Path, w: dict):
     import matplotlib
     matplotlib.use("Agg")
@@ -232,9 +214,7 @@ def gambar(sk: pd.DataFrame, utama: list, d: Path, w: dict):
     plt.close(fig)
 
 
-# ─────────────────────────────────────────────
 # DOCX
-# ─────────────────────────────────────────────
 def tabel(doc, baris: list, lebar=(5.0, 11.0)):
     from docx.shared import Cm
     tb = doc.add_table(rows=0, cols=2)
@@ -283,7 +263,7 @@ def bagian_topik(doc, t, r, p, nm, kk, catatan, w, n_topik, med_q12, halaman_bar
                   f"bobot bebas {100 * r['mc_top5_bobot_bebas']:.0f}%"))
     tabel(doc, baris)
 
-    doc.add_heading("3. Sumber daya dan publikasi (paper riset 2021–2025)", level=3)
+    doc.add_heading("3. Sumber daya dan publikasi (paper riset 2021-2025)", level=3)
     th = ", ".join(f"{y}: {int(p[f'paper_{y}'])}" for y in st.TAHUN)
     arah = "naik" if p["kemiringan_paper_per_tahun"] > 0.5 else ("turun" if p["kemiringan_paper_per_tahun"] < -0.5
                                                                  else "datar")
@@ -410,7 +390,7 @@ def main():
           + (f" | campuran di 5 besar: {', '.join(f'T{t}' for t in camp5)}" if camp5 else "")
           + f" | insight: {len(insight)} topik")
     print("Kuadran:", sk["kuadran"].value_counts().to_dict())
-    print(f"Cek Q1–Q2 (harus sama dengan Tabel 5.1; median {med_q12:.1f}%): "
+    print(f"Cek Q1-Q2 (harus sama dengan Tabel 5.1; median {med_q12:.1f}%): "
           + ", ".join(f"T{t} {prof.loc[t, 'q1q2_pct']:.1f}%" for t in utama))
 
 

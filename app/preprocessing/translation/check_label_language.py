@@ -1,6 +1,4 @@
 """
-app/preprocessing/translation/cek_label_bahasa.py
-
 Cek silang label bahasa hasil Gemini (lang_detection.py) dengan 2 penilai lokal:
   1. fastText untuk SELURUH teks (sangat andal utk en vs id pada teks panjang)
   2. category_bahasa (language_utils.categorize_language)
@@ -82,7 +80,7 @@ def main():
     rows = []
     n_abs = n_jud = 0
     for i in df.index[target]:
-        # ── ABSTRAK ──
+        # ABSTRAK
         gem = str(df.at[i, "bahasa_abstrak_asli"])
         bil = is_true(df.at[i, "bilingual_duplicate_abstrak"])
         f_lang, f_conf = ft(model, df.at[i, "abstract"])
@@ -99,7 +97,7 @@ def main():
                         df.at[i, "bahasa_abstrak_gemini"] = gem
                     df.at[i, "bahasa_abstrak_asli"] = f_lang
                     df.at[i, "bahasa_koreksi"] = (df.at[i, "bahasa_koreksi"] + f" abstrak {gem}->{f_lang};").strip()
-        # ── JUDUL: hanya lapor arah berbahaya (Gemini 'en', padahal Indonesia) ──
+        # JUDUL: hanya lapor arah berbahaya (Gemini 'en', padahal Indonesia)
         gj = str(df.at[i, "bahasa_judul_asli"])
         judul = str(df.at[i, "judul"])
         j_lang, j_conf = ft(model, judul, lower=True)
@@ -118,7 +116,7 @@ def main():
     print(pd.crosstab([out["bagian"], out["arah"]], out["dikoreksi"].map({True: "dikoreksi", False: "hanya lapor"}))
           .to_string())
     bahaya = out[(out["gemini"] == "en") & (out["fasttext"] != "en")]
-    print(f"\n[!] Berbahaya (dilabel 'en' padahal bukan -> tidak akan diterjemahkan): {len(bahaya)}")
+    print(f"\nBerbahaya (dilabel 'en' padahal bukan -> tidak akan diterjemahkan): {len(bahaya)}")
     for _, r in bahaya.head(10).iterrows():
         print(f"    {r['paper_id']} [{r['bagian']}] fastText {r['fasttext']} ({r['fasttext_conf']}): {r['teks'][:80]}")
     OUT_CSV.parent.mkdir(parents=True, exist_ok=True)

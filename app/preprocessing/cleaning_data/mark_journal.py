@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/tandai_jurnal.py
-
 Tandai paper berdasarkan daftar jurnal data/publikasi/jurnal_internal_petra.csv versi baru
 (kolom: nama_jurnal, p_issn, e_issn, ..., jurnal_mahasiswa (y/n), Petra (y/n)).
 

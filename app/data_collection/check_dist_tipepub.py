@@ -1,6 +1,4 @@
 """
-app/data_collection/cek_distribusi_tipe_publikasi.py
-
 Analisis distribusi tipe_publikasi di seluruh corpus + deteksi anomali
 klasifikasi (mis. conference-paper yang ke-link ke source jurnal, dataset/
 dissertation yang lolos ke tahap indexing, dsb).
@@ -11,7 +9,6 @@ Ini alat bantu keputusan cakupan Kriteria 1 -- bukan bagian pipeline utama.
 import pandas as pd
 from pathlib import Path
 
-# Pola path sama seperti fetch_openalex.py (file ini di app/data_collection/)
 BASE_DIR = Path(__file__).resolve().parents[2]
 CSV_PATH = BASE_DIR / "data" / "publikasi" / "data_publikasi_terindeks_final.csv"
 REVIEW_DIR = BASE_DIR / "data" / "review"
@@ -126,7 +123,7 @@ def cek_dampak_ke_status_indeks(df: pd.DataFrame) -> None:
     print(
         "Perhatikan kolom status_indeks_akhir di tabel ini -- kalau ada tipe yang "
         "seharusnya dikeluarkan dari corpus (dataset/dissertation/dll) tapi sudah "
-        "kadung dapat status seperti 'Terindeks Scopus'/'tidak_terakreditasi', "
+        "terlanjur dapat status seperti 'Terindeks Scopus'/'tidak_terakreditasi', "
         "berarti filter tipe publikasi perlu diterapkan SEBELUM tahap matching "
         "indeks jurnal, bukan sesudahnya."
     )

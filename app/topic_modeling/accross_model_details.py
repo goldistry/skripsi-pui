@@ -1,5 +1,5 @@
 """
-app/topic_modeling/rinci_lintas_model.py   (hanya membaca hasil compare_embedding.py)
+hanya membaca hasil compare_embedding.py
 
 Untuk topik SPECTER2 tertentu: ke mana paper-papernya pergi di model embedding lain?
 (konfigurasi sama dgn FINAL, kolom <model>_cfg_final di label_per_model.csv)
@@ -37,7 +37,7 @@ def main():
     for t in TOPIK:
         g = lab[lab["specter2_cfg_final"] == t]
         if g.empty:
-            pr(f"[!] Topik {t} tidak ada.")
+            pr(f"Topik {t} tidak ada.")
             continue
         pr("=" * 110)
         pr(f"TOPIK SPECTER2 T{t}: {len(g)} paper | contoh: " + " || ".join(g["judul"].astype(str).str[:70].head(3)))

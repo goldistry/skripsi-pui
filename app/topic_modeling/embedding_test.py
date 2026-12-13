@@ -1,7 +1,4 @@
 """
-app/topic_modeling/uji_embedding.py   (taruh SEFOLDER dengan topic_modeling.py & compare_embedding.py;
-                                       hanya membaca + menulis laporan, korpus TIDAK diubah)
-
 Uji kualitas embedding (arahan pembimbing, 11 Okt 2026): SPECTER2 vs satu model umum (all-mpnet-base-v2),
 klasterisasi HDBSCAN dengan parameter yang SAMA untuk kedua model.
 
@@ -27,7 +24,6 @@ Output: data/topik/uji_embedding/
   hasil.csv, ringkasan.txt (berisi nama model -> buka setelah menilai intip, kalau mau benar-benar buta)
   intip_<A|B>_<ruang>_<konfigurasi>.csv   (kata kunci, prodi teratas, 3 judul terdekat centroid)
   kunci_model.txt
-Jalankan dari folder app\\topic_modeling\\:  python uji_embedding.py
 """
 
 import random
@@ -80,7 +76,7 @@ def dbcv(X: np.ndarray, lab: np.ndarray) -> float:
     try:
         return round(float(validity_index(X.astype(np.float64), lab, metric="euclidean")), 4)
     except Exception as e:          # mis. titik kembar persis -> pembagian nol
-        print(f"    [!] DBCV gagal: {e}")
+        print(f"    DBCV gagal: {e}")
         return np.nan
 
 

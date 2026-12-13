@@ -1,6 +1,4 @@
 """
-app/preprocessing/merge/cek_tier_corpus.py
-
 Cek cepat hasil enrich_tier_corpus.py (TIDAK mengubah data):
   1. 31 baris SINTA '(kosong)': karena jurnal kosong atau gagal koneksi?
   2. Scopus Unranked: rincian alasannya (scopus_catatan).

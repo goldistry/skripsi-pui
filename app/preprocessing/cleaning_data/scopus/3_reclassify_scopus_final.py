@@ -1,6 +1,4 @@
 """
-app/preprocessing/cleaning_data/reclassify_scopus_final.py
-
 Terapkan aturan pencocokan dosen VERSI BARU (dosen_matcher: alias, gelar dibuang,
 nama 1 kata wajib berafiliasi Petra) ke hasil Scopus yang SUDAH final
 (scopus_final_status.csv), TANPA mengulang filter dan TANPA mengulang review manual.
