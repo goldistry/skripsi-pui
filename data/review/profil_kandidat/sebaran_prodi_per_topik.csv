@@ -1,0 +1,265 @@
+﻿topik,prodi,paper,pecahan,dosen,porsi_pct,nama_topik
+0,Business Accounting,67,54.2,5,31.7,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,Tax Accounting,39,33.7,8,19.7,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,Finance And Investment,28,26.0,6,15.2,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,Doktor Ilmu Manajemen,34,23.5,5,13.7,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,Magister Manajemen,17,12.5,2,7.3,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,International Business Management,9,9.0,3,5.3,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,Business Management,6,5.0,3,2.9,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,Teknik Industri,4,4.0,2,2.3,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,International Business Accounting,6,2.7,1,1.6,"Keuangan Korporat, Tata Kelola, dan ESG"
+0,Kedokteran,1,0.5,1,0.3,"Keuangan Korporat, Tata Kelola, dan ESG"
+1,Hotel Management,44,40.3,12,32.5,Perilaku Konsumen dan Keputusan Pembelian
+1,Branding and Digital Marketing,27,21.0,5,16.9,Perilaku Konsumen dan Keputusan Pembelian
+1,International Business Management,12,12.0,4,9.7,Perilaku Konsumen dan Keputusan Pembelian
+1,Magister Manajemen,17,11.3,3,9.1,Perilaku Konsumen dan Keputusan Pembelian
+1,Business Management,10,9.5,7,7.7,Perilaku Konsumen dan Keputusan Pembelian
+1,Doktor Ilmu Manajemen,9,8.5,3,6.9,Perilaku Konsumen dan Keputusan Pembelian
+1,Creative Tourism,5,4.3,3,3.5,Perilaku Konsumen dan Keputusan Pembelian
+1,Ilmu Komunikasi,5,4.2,5,3.4,Perilaku Konsumen dan Keputusan Pembelian
+1,Informatika,4,3.5,3,2.8,Perilaku Konsumen dan Keputusan Pembelian
+1,Teknik Industri,5,3.0,6,2.4,Perilaku Konsumen dan Keputusan Pembelian
+1,Teknik Mesin,2,1.5,1,1.2,Perilaku Konsumen dan Keputusan Pembelian
+1,Teknik Sipil,2,1.5,1,1.2,Perilaku Konsumen dan Keputusan Pembelian
+1,Desain Interior,2,1.2,2,1.0,Perilaku Konsumen dan Keputusan Pembelian
+1,Desain Komunikasi Visual,1,1.0,1,0.8,Perilaku Konsumen dan Keputusan Pembelian
+1,Arsitektur ,2,0.8,2,0.6,Perilaku Konsumen dan Keputusan Pembelian
+1,Sastra Inggris ,1,0.2,1,0.2,Perilaku Konsumen dan Keputusan Pembelian
+2,Doktor Ilmu Manajemen,64,36.3,4,42.7,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Magister Manajemen,48,26.0,2,30.6,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Teknik Industri,10,8.3,6,9.8,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Finance And Investment,9,4.2,3,4.9,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Hotel Management,4,2.5,2,2.9,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Teknik Sipil,2,2.0,2,2.4,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Informatika,2,1.5,3,1.8,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Desain Komunikasi Visual,1,1.0,1,1.2,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,International Business Management,3,1.0,2,1.2,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Teknik Mesin,2,1.0,2,1.2,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Business Accounting,1,0.5,2,0.6,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Business Management,1,0.3,1,0.4,Manajemen Rantai Pasok dan Kinerja Perusahaan
+2,Sastra Inggris ,1,0.3,1,0.4,Manajemen Rantai Pasok dan Kinerja Perusahaan
+3,Arsitektur ,84,83.0,12,92.2,"Arsitektur Vernakular, Pusaka, dan Ruang Kota"
+3,Desain Interior,5,4.5,4,5.0,"Arsitektur Vernakular, Pusaka, dan Ruang Kota"
+3,Ilmu Komunikasi,1,1.0,1,1.1,"Arsitektur Vernakular, Pusaka, dan Ruang Kota"
+3,Business Accounting,2,0.8,2,0.9,"Arsitektur Vernakular, Pusaka, dan Ruang Kota"
+3,Doktor Ilmu Manajemen,1,0.3,1,0.4,"Arsitektur Vernakular, Pusaka, dan Ruang Kota"
+3,Tax Accounting,1,0.3,1,0.4,"Arsitektur Vernakular, Pusaka, dan Ruang Kota"
+4,Business Management,56,55.5,8,63.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Hotel Management,10,8.3,6,9.5,Perilaku Organisasi dan Kinerja Karyawan
+4,Doktor Ilmu Manajemen,8,5.3,5,6.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Teknik Industri,6,4.5,2,5.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Teknik Sipil,6,4.5,1,5.1,Perilaku Organisasi dan Kinerja Karyawan
+4,International Business Management,2,2.0,1,2.3,Perilaku Organisasi dan Kinerja Karyawan
+4,Business Accounting,3,1.8,2,2.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Magister Manajemen,3,1.5,2,1.7,Perilaku Organisasi dan Kinerja Karyawan
+4,Creative Tourism,2,1.0,1,1.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Desain Interior,1,1.0,1,1.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Ilmu Komunikasi,1,1.0,2,1.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Tax Accounting,1,1.0,1,1.1,Perilaku Organisasi dan Kinerja Karyawan
+4,Arsitektur ,1,0.5,1,0.6,Perilaku Organisasi dan Kinerja Karyawan
+5,Teknik Elektro,53,50.3,10,65.4,"Sistem Kendali, Robotika, dan Otomasi"
+5,Teknik Mesin,20,18.3,9,23.8,"Sistem Kendali, Robotika, dan Otomasi"
+5,Informatika,6,4.0,7,5.2,"Sistem Kendali, Robotika, dan Otomasi"
+5,Business Management,2,2.0,1,2.6,"Sistem Kendali, Robotika, dan Otomasi"
+5,Teknik Industri,3,1.3,3,1.7,"Sistem Kendali, Robotika, dan Otomasi"
+5,Desain Komunikasi Visual,1,1.0,2,1.3,"Sistem Kendali, Robotika, dan Otomasi"
+6,Finance And Investment,40,36.3,6,51.2,Literasi Keuangan dan Keputusan Investasi
+6,Magister Manajemen,20,17.0,3,23.9,Literasi Keuangan dan Keputusan Investasi
+6,Doktor Ilmu Manajemen,9,6.2,3,8.7,Literasi Keuangan dan Keputusan Investasi
+6,Tax Accounting,6,3.7,3,5.2,Literasi Keuangan dan Keputusan Investasi
+6,Business Accounting,5,3.2,2,4.5,Literasi Keuangan dan Keputusan Investasi
+6,International Business Management,2,1.3,2,1.9,Literasi Keuangan dan Keputusan Investasi
+6,Teknik Industri,1,1.0,1,1.4,Literasi Keuangan dan Keputusan Investasi
+6,Business Management,2,0.8,2,1.2,Literasi Keuangan dan Keputusan Investasi
+6,International Business Accounting,1,0.5,1,0.7,Literasi Keuangan dan Keputusan Investasi
+6,Kedokteran,1,0.5,1,0.7,Literasi Keuangan dan Keputusan Investasi
+6,Kedokteran Gigi,1,0.5,1,0.7,Literasi Keuangan dan Keputusan Investasi
+7,Teknik Industri,14,12.0,6,15.4,Teknologi Digital dan Inovasi Pembelajaran
+7,Informatika,10,9.5,8,12.2,Teknologi Digital dan Inovasi Pembelajaran
+7,Sastra Inggris ,9,9.0,5,11.5,Teknologi Digital dan Inovasi Pembelajaran
+7,Arsitektur ,8,8.0,5,10.3,Teknologi Digital dan Inovasi Pembelajaran
+7,Business Management,6,6.0,2,7.7,Teknologi Digital dan Inovasi Pembelajaran
+7,Ilmu Komunikasi,6,5.5,7,7.1,Teknologi Digital dan Inovasi Pembelajaran
+7,Desain Interior,5,5.0,6,6.4,Teknologi Digital dan Inovasi Pembelajaran
+7,Pendidikan Guru Sekolah Dasar,6,5.0,2,6.4,Teknologi Digital dan Inovasi Pembelajaran
+7,Teknik Elektro,4,4.0,4,5.1,Teknologi Digital dan Inovasi Pembelajaran
+7,Desain Komunikasi Visual,4,3.5,3,4.5,Teknologi Digital dan Inovasi Pembelajaran
+7,Magister Manajemen,3,2.0,2,2.6,Teknologi Digital dan Inovasi Pembelajaran
+7,Teknik Mesin,4,2.0,1,2.6,Teknologi Digital dan Inovasi Pembelajaran
+7,Bahasa Mandarin,1,1.0,1,1.3,Teknologi Digital dan Inovasi Pembelajaran
+7,Business Accounting,1,1.0,1,1.3,Teknologi Digital dan Inovasi Pembelajaran
+7,Departemen Mata Kuliah Umum,2,1.0,1,1.3,Teknologi Digital dan Inovasi Pembelajaran
+7,Doktor Ilmu Manajemen,2,1.0,1,1.3,Teknologi Digital dan Inovasi Pembelajaran
+7,Hotel Management,2,1.0,2,1.3,Teknologi Digital dan Inovasi Pembelajaran
+7,Magister Teknik Industri,1,1.0,1,1.3,Teknologi Digital dan Inovasi Pembelajaran
+7,Textile and Fashion Design,1,0.5,1,0.6,Teknologi Digital dan Inovasi Pembelajaran
+8,Pendidikan Guru Sekolah Dasar,35,33.5,6,54.0,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Pendidikan Guru Pendidikan Anak Usia Dini,11,9.0,3,14.5,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,International Business Management,7,5.5,1,8.9,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Departemen Mata Kuliah Umum,4,4.0,3,6.5,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Sastra Inggris ,2,2.0,1,3.2,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Business Management,2,1.5,2,2.4,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Doktor Ilmu Manajemen,3,1.5,1,2.4,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Informatika,2,1.5,2,2.4,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Bahasa Mandarin,1,1.0,1,1.6,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Desain Interior,1,1.0,3,1.6,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Ilmu Komunikasi,1,1.0,2,1.6,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+8,Desain Komunikasi Visual,1,0.5,1,0.8,Pendidikan Kristen dan Pembelajaran Sekolah Dasar
+9,Ilmu Komunikasi,47,45.2,12,63.7,Komunikasi Digital dan Media Sosial
+9,Desain Komunikasi Visual,11,10.5,8,14.8,Komunikasi Digital dan Media Sosial
+9,Informatika,3,3.0,4,4.2,Komunikasi Digital dan Media Sosial
+9,Arsitektur ,3,2.2,2,3.2,Komunikasi Digital dan Media Sosial
+9,Sastra Inggris ,3,2.2,5,3.2,Komunikasi Digital dan Media Sosial
+9,Hotel Management,2,2.0,2,2.8,Komunikasi Digital dan Media Sosial
+9,Teknik Elektro,2,1.5,2,2.1,Komunikasi Digital dan Media Sosial
+9,Business Management,1,1.0,1,1.4,Komunikasi Digital dan Media Sosial
+9,Teknik Industri,1,1.0,1,1.4,Komunikasi Digital dan Media Sosial
+9,Teknik Mesin,1,1.0,1,1.4,Komunikasi Digital dan Media Sosial
+9,Branding and Digital Marketing,1,0.5,1,0.7,Komunikasi Digital dan Media Sosial
+9,Magister Manajemen,1,0.5,1,0.7,Komunikasi Digital dan Media Sosial
+9,Desain Interior,1,0.2,1,0.4,Komunikasi Digital dan Media Sosial
+10,Desain Komunikasi Visual,25,24.5,12,48.0,Analisis Semiotika dan Budaya Visual
+10,Ilmu Komunikasi,12,12.0,5,23.5,Analisis Semiotika dan Budaya Visual
+10,Sastra Inggris ,7,7.0,5,13.7,Analisis Semiotika dan Budaya Visual
+10,Bahasa Mandarin,3,3.0,2,5.9,Analisis Semiotika dan Budaya Visual
+10,Arsitektur ,1,1.0,1,2.0,Analisis Semiotika dan Budaya Visual
+10,Departemen Mata Kuliah Umum,1,1.0,2,2.0,Analisis Semiotika dan Budaya Visual
+10,Magister Sastra,1,1.0,1,2.0,Analisis Semiotika dan Budaya Visual
+10,Teknik Sipil,1,1.0,2,2.0,Analisis Semiotika dan Budaya Visual
+10,Textile and Fashion Design,1,0.5,1,1.0,Analisis Semiotika dan Budaya Visual
+11,Informatika,22,20.8,14,36.4,Penerapan Machine Learning untuk Deteksi dan Prediksi
+11,Teknik Elektro,21,18.2,7,32.0,Penerapan Machine Learning untuk Deteksi dan Prediksi
+11,Teknik Sipil,10,8.2,5,14.5,Penerapan Machine Learning untuk Deteksi dan Prediksi
+11,Teknik Industri,6,4.8,5,8.3,Penerapan Machine Learning untuk Deteksi dan Prediksi
+11,Business Management,3,3.0,1,5.3,Penerapan Machine Learning untuk Deteksi dan Prediksi
+11,Ilmu Komunikasi,2,1.0,1,1.8,Penerapan Machine Learning untuk Deteksi dan Prediksi
+11,Magister Manajemen,2,1.0,1,1.8,Penerapan Machine Learning untuk Deteksi dan Prediksi
+12,Teknik Sipil,22,20.5,7,48.8,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3"
+12,Teknik Industri,13,12.0,4,28.6,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3"
+12,Teknik Elektro,4,3.5,1,8.3,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3"
+12,Arsitektur ,3,3.0,2,7.1,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3"
+12,Teknik Mesin,2,2.0,2,4.8,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3"
+12,Business Management,1,0.5,1,1.2,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3"
+12,Magister Manajemen,1,0.5,1,1.2,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3"
+13,Business Management,29,28.5,7,62.0,Intensi dan Orientasi Kewirausahaan
+13,Doktor Ilmu Manajemen,10,6.3,4,13.8,Intensi dan Orientasi Kewirausahaan
+13,Hotel Management,5,4.5,2,9.8,Intensi dan Orientasi Kewirausahaan
+13,Teknik Industri,2,2.0,2,4.3,Intensi dan Orientasi Kewirausahaan
+13,Business Accounting,3,1.2,1,2.5,Intensi dan Orientasi Kewirausahaan
+13,Informatika,1,1.0,1,2.2,Intensi dan Orientasi Kewirausahaan
+13,Finance And Investment,2,0.8,2,1.8,Intensi dan Orientasi Kewirausahaan
+13,Tax Accounting,2,0.7,1,1.4,Intensi dan Orientasi Kewirausahaan
+13,Branding and Digital Marketing,1,0.3,1,0.7,Intensi dan Orientasi Kewirausahaan
+13,Magister Manajemen,1,0.3,1,0.7,Intensi dan Orientasi Kewirausahaan
+13,Magister Teknik Industri,1,0.3,1,0.7,Intensi dan Orientasi Kewirausahaan
+14,Teknik Sipil,37,36.5,8,89.0,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur
+14,Teknik Industri,3,3.0,1,7.3,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur
+14,Teknik Elektro,2,1.5,2,3.7,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur
+15,Hotel Management,22,17.3,8,48.1,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Magister Manajemen,12,6.3,2,17.6,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Doktor Ilmu Manajemen,6,2.5,2,6.9,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Business Accounting,2,2.0,1,5.6,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Business Management,2,1.5,2,4.2,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Teknik Industri,2,1.5,2,4.2,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Branding and Digital Marketing,3,1.3,2,3.7,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Desain Komunikasi Visual,1,1.0,1,2.8,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Teknik Sipil,1,1.0,1,2.8,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Creative Tourism,2,0.8,2,2.3,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Arsitektur ,1,0.3,1,0.9,Manajemen Pariwisata dan Perilaku Wisatawan
+15,Sastra Inggris ,1,0.3,1,0.9,Manajemen Pariwisata dan Perilaku Wisatawan
+16,Desain Interior,34,32.2,12,68.6,Desain Interior dan Produk Furnitur
+16,Arsitektur ,9,6.5,5,13.8,Desain Interior dan Produk Furnitur
+16,Magister Manajemen,2,1.5,1,3.2,Desain Interior dan Produk Furnitur
+16,Desain Komunikasi Visual,2,1.2,2,2.7,Desain Interior dan Produk Furnitur
+16,Ilmu Komunikasi,2,1.2,2,2.7,Desain Interior dan Produk Furnitur
+16,Business Accounting,2,1.0,1,2.1,Desain Interior dan Produk Furnitur
+16,Finance And Investment,1,1.0,1,2.1,Desain Interior dan Produk Furnitur
+16,Teknik Industri,2,1.0,1,2.1,Desain Interior dan Produk Furnitur
+16,Teknik Sipil,1,1.0,1,2.1,Desain Interior dan Produk Furnitur
+16,International Business Management,1,0.2,1,0.5,Desain Interior dan Produk Furnitur
+17,Desain Interior,28,27.5,13,67.1,Desain Interior Ruang Publik dan Komersial
+17,Arsitektur ,9,8.5,8,20.7,Desain Interior Ruang Publik dan Komersial
+17,Desain Komunikasi Visual,2,2.0,4,4.9,Desain Interior Ruang Publik dan Komersial
+17,Informatika,1,1.0,2,2.4,Desain Interior Ruang Publik dan Komersial
+17,Teknik Industri,1,1.0,2,2.4,Desain Interior Ruang Publik dan Komersial
+17,Teknik Sipil,1,1.0,1,2.4,Desain Interior Ruang Publik dan Komersial
+18,Teknik Industri,33,32.0,11,66.7,"Perbaikan Proses, Kualitas, dan Logistik Industri"
+18,Teknik Mesin,6,5.5,5,11.5,"Perbaikan Proses, Kualitas, dan Logistik Industri"
+18,Informatika,4,3.0,2,6.2,"Perbaikan Proses, Kualitas, dan Logistik Industri"
+18,Teknik Sipil,3,3.0,2,6.2,"Perbaikan Proses, Kualitas, dan Logistik Industri"
+18,Doktor Ilmu Manajemen,2,2.0,1,4.2,"Perbaikan Proses, Kualitas, dan Logistik Industri"
+18,Teknik Elektro,2,1.5,2,3.1,"Perbaikan Proses, Kualitas, dan Logistik Industri"
+18,Business Management,1,1.0,1,2.1,"Perbaikan Proses, Kualitas, dan Logistik Industri"
+19,Teknik Mesin,22,20.3,9,70.1,Komposit Serat Alam dan Bahan Bakar Biomassa
+19,Teknik Elektro,5,3.8,3,13.2,Komposit Serat Alam dan Bahan Bakar Biomassa
+19,Teknologi Pangan,3,3.0,2,10.3,Komposit Serat Alam dan Bahan Bakar Biomassa
+19,Kedokteran,1,1.0,1,3.4,Komposit Serat Alam dan Bahan Bakar Biomassa
+19,Teknik Sipil,1,0.5,1,1.7,Komposit Serat Alam dan Bahan Bakar Biomassa
+19,Teknik Industri,1,0.3,1,1.1,Komposit Serat Alam dan Bahan Bakar Biomassa
+20,Arsitektur ,33,31.5,14,82.9,Desain Fasad Bangunan dan Ventilasi Alami
+20,Teknik Mesin,4,2.5,4,6.6,Desain Fasad Bangunan dan Ventilasi Alami
+20,Desain Interior,2,1.5,2,3.9,Desain Fasad Bangunan dan Ventilasi Alami
+20,Teknik Elektro,2,1.5,2,3.9,Desain Fasad Bangunan dan Ventilasi Alami
+20,Teknik Sipil,1,1.0,1,2.6,Desain Fasad Bangunan dan Ventilasi Alami
+21,Teknik Sipil,24,21.7,6,61.9,Optimisasi Metaheuristik dalam Rekayasa
+21,Teknik Industri,6,4.5,3,12.9,Optimisasi Metaheuristik dalam Rekayasa
+21,Informatika,5,3.2,4,9.0,Optimisasi Metaheuristik dalam Rekayasa
+21,Teknik Elektro,4,2.7,2,7.6,Optimisasi Metaheuristik dalam Rekayasa
+21,Business Management,2,2.0,1,5.7,Optimisasi Metaheuristik dalam Rekayasa
+21,Arsitektur ,1,1.0,1,2.9,Optimisasi Metaheuristik dalam Rekayasa
+22,Tax Accounting,28,27.0,8,84.4,Kepatuhan Pajak dan Administrasi Perpajakan
+22,Business Accounting,5,2.5,3,7.8,Kepatuhan Pajak dan Administrasi Perpajakan
+22,Doktor Ilmu Manajemen,2,1.0,2,3.1,Kepatuhan Pajak dan Administrasi Perpajakan
+22,Ilmu Komunikasi,1,1.0,1,3.1,Kepatuhan Pajak dan Administrasi Perpajakan
+22,International Business Accounting,1,0.5,1,1.6,Kepatuhan Pajak dan Administrasi Perpajakan
+23,Teknik Mesin,27,27.0,14,67.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+23,Teknik Industri,5,5.0,3,12.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+23,Teknik Elektro,3,3.0,4,7.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+23,Arsitektur ,1,1.0,1,2.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+23,Business Management,1,1.0,1,2.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+23,Desain Interior,1,1.0,1,2.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+23,Desain Komunikasi Visual,1,1.0,1,2.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+23,Kedokteran,1,1.0,1,2.5,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur
+24,Doktor Ilmu Manajemen,11,7.0,3,23.3,Adopsi Teknologi dan Perilaku Konsumen
+24,Branding and Digital Marketing,6,5.5,3,18.3,Adopsi Teknologi dan Perilaku Konsumen
+24,Business Management,5,5.0,4,16.7,Adopsi Teknologi dan Perilaku Konsumen
+24,Teknik Industri,4,3.5,4,11.7,Adopsi Teknologi dan Perilaku Konsumen
+24,Hotel Management,3,3.0,3,10.0,Adopsi Teknologi dan Perilaku Konsumen
+24,Magister Manajemen,7,3.0,2,10.0,Adopsi Teknologi dan Perilaku Konsumen
+24,Finance And Investment,2,1.5,2,5.0,Adopsi Teknologi dan Perilaku Konsumen
+24,Sastra Inggris ,3,1.0,4,3.3,Adopsi Teknologi dan Perilaku Konsumen
+24,Teknik Mesin,1,0.5,1,1.7,Adopsi Teknologi dan Perilaku Konsumen
+25,Arsitektur ,19,19.0,7,82.6,Pencahayaan Alami dan Sistem Peneduh Bangunan
+25,Teknik Elektro,2,2.0,2,8.7,Pencahayaan Alami dan Sistem Peneduh Bangunan
+25,Teknik Mesin,2,2.0,1,8.7,Pencahayaan Alami dan Sistem Peneduh Bangunan
+26,Teknik Sipil,28,28.0,9,93.3,Teknologi Beton dan Campuran Aspal
+26,Teknik Elektro,1,1.0,1,3.3,Teknologi Beton dan Campuran Aspal
+26,Teknik Mesin,1,1.0,1,3.3,Teknologi Beton dan Campuran Aspal
+27,Desain Komunikasi Visual,23,22.5,17,93.8,Perancangan Media Edukasi dan Komunikasi Visual
+27,Teknik Industri,1,1.0,1,4.2,Perancangan Media Edukasi dan Komunikasi Visual
+27,Hotel Management,1,0.5,2,2.1,Perancangan Media Edukasi dan Komunikasi Visual
+28,Kedokteran,3,3.0,2,37.5,Kedokteran Gigi dan Kedokteran Klinis
+28,Kedokteran Gigi,2,2.0,2,25.0,Kedokteran Gigi dan Kedokteran Klinis
+28,Teknik Industri,2,2.0,2,25.0,Kedokteran Gigi dan Kedokteran Klinis
+28,Doktor Ilmu Manajemen,1,1.0,1,12.5,Kedokteran Gigi dan Kedokteran Klinis
+29,Teknik Mesin,18,17.5,7,97.2,Pembakaran dan Kinerja Mesin Pembakaran Dalam
+29,Teknik Elektro,1,0.5,1,2.8,Pembakaran dan Kinerja Mesin Pembakaran Dalam
+30,Bahasa Mandarin,13,12.5,5,73.5,Bahasa dan Budaya Tionghoa Indonesia
+30,Ilmu Komunikasi,2,2.0,3,11.8,Bahasa dan Budaya Tionghoa Indonesia
+30,Magister Sastra,2,1.5,1,8.8,Bahasa dan Budaya Tionghoa Indonesia
+30,Departemen Mata Kuliah Umum,1,1.0,1,5.9,Bahasa dan Budaya Tionghoa Indonesia
+31,Arsitektur ,12,8.5,7,37.0,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti
+31,Teknik Sipil,5,5.0,5,21.7,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti
+31,Magister Manajemen,5,4.0,1,17.4,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti
+31,Desain Interior,3,2.0,2,8.7,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti
+31,Teknik Industri,4,2.0,1,8.7,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti
+31,Informatika,1,1.0,1,4.3,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti
+31,Doktor Ilmu Manajemen,1,0.5,1,2.2,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti
+32,Teknik Sipil,11,11.0,3,57.9,Rekayasa Air Pesisir dan Potensi Energi Terbarukan
+32,Teknik Elektro,5,4.0,4,21.1,Rekayasa Air Pesisir dan Potensi Energi Terbarukan
+32,Teknik Industri,2,2.0,1,10.5,Rekayasa Air Pesisir dan Potensi Energi Terbarukan
+32,Doktor Ilmu Manajemen,1,1.0,1,5.3,Rekayasa Air Pesisir dan Potensi Energi Terbarukan
+32,Informatika,2,1.0,2,5.3,Rekayasa Air Pesisir dan Potensi Energi Terbarukan
+33,Ilmu Komunikasi,12,12.0,8,85.7,Efektivitas Brand Ambassador dalam Pemasaran
+33,Hotel Management,1,1.0,1,7.1,Efektivitas Brand Ambassador dalam Pemasaran
+33,International Business Management,1,1.0,1,7.1,Efektivitas Brand Ambassador dalam Pemasaran

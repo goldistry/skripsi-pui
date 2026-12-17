@@ -1,0 +1,6 @@
+﻿kelompok,paper,profil,sudah_di_korpus,jurnal_mahasiswa,kandidat_hilang,nama_1_kata,dosen_tanpa_paper
+"A1 kuat: profil sama, mayoritas lolos",34,13,0,7,27,0,0
+"A2 curiga: profil sama, sedikit lolos / nama 1 kata",140,7,1,3,136,112,0
+B sedang: dosen punya profil lain yang lolos,1095,379,2,61,1032,516,3
+C lemah: dosen tidak punya profil yang lolos,112,41,0,0,112,26,86
+TOTAL,1381,439,3,71,1307,654,89

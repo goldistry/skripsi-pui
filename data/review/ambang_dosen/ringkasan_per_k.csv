@@ -1,0 +1,6 @@
+﻿k,spearman_vs_k1,irisan_5_besar,5_besar,peringkat_rekomendasi,spearman_sdm_vs_jumlah_paper,topik_dengan_sdm_0
+1,1.0,5,"T1, T4, T6, T7, T0","T1 #1, T4 #2, T6 #3, T7 #4, T0 #5",0.841,0
+2,0.936,5,"T1, T4, T6, T0, T7","T1 #1, T4 #2, T6 #3, T7 #5, T0 #4",0.829,0
+3,0.89,4,"T1, T6, T4, T0, T13","T1 #1, T4 #3, T6 #2, T7 #8, T0 #4",0.88,1
+4,0.895,4,"T1, T6, T4, T0, T18","T1 #1, T4 #3, T6 #2, T7 #9, T0 #4",0.895,1
+5,0.798,4,"T1, T6, T0, T4, T18","T1 #1, T4 #4, T6 #2, T7 #10, T0 #3",0.877,1

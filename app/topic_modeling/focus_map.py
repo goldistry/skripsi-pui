@@ -7,11 +7,11 @@ bukan dari judul paper dan bukan dari prodi. Definisi fokus (teks asli berbahasa
 data/referensi/fokus_riset_pcu.csv, kolom deskripsi_id.
 Hasil hanya untuk PENYAJIAN (pengelompokan rekomendasi); tidak masuk skor.
 
-DESAIN (ditetapkan sebelum hasil pertama keluar; mengikuti pola nilai_ai.py)
+DESAIN (ditetapkan sebelum hasil pertama keluar; mengikuti pola llm_eval.py)
   - Satu panggilan per topik; model hanya melihat satu topik.
   - Skor 0-3 per fokus. Fokus "terkait" bila skor >= BATAS_TERKAIT (=2). Batas ini tidak diubah setelah melihat hasil.
   - Setiap topik dinilai ULANGAN kali. Nilai yang dipakai = ulangan 1; ulangan 2 hanya untuk mengukur konsistensi.
-  - Temperature & thinking: bawaan nilai_ai.py (Gemini 3 disarankan temperature 1.0) -> hasil tidak identik bila
+  - Temperature & thinking: bawaan llm_eval.py (Gemini 3 disarankan temperature 1.0) -> hasil tidak identik bila
     diulang; konsistensi diukur, bukan diasumsikan. Jawaban mentah semua panggilan disimpan di log_respons.jsonl.
   - Satu penilai (Gemini); hasilnya DICEK MANUAL oleh peneliti, terutama topik perlu_dicek = ya. Tulis di buku bahwa
     pemetaan fokus adalah usulan Gemini yang diverifikasi peneliti, bukan hasil independen.
@@ -36,12 +36,7 @@ from datetime import datetime
 from pathlib import Path
 
 import pandas as pd
-
-try:
-    import nilai_ai as ai
-except ImportError:                     # nama lokal file penilai AI
-    import llm_eval as ai
-import topic_modeling as tm_mod         # dir_hasil(), MODEL_UTAMA, KONFIG_MODEL
+import llm_eval as ai
 
 MODEL_NAME = "gemini-3.5-flash-lite"
 EMBEDDING = tm_mod.MODEL_UTAMA          # diganti lewat argumen embedding=...

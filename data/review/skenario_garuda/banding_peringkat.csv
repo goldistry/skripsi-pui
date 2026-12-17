@@ -1,0 +1,35 @@
+﻿topik,nama,skor_utama,skor_plus_garuda,peringkat_utama,peringkat_plus_garuda,paper_riset_utama,paper_riset_plus,sdm_utama,sdm_plus,mc_pakar_utama,mc_pakar_plus,mc_bebas_utama,mc_bebas_plus
+1,Perilaku Konsumen dan Keputusan Pembelian,0.9028,0.8962,1,1,124,127,59,59,1.0,1.0,0.916,0.916
+4,Perilaku Organisasi dan Kinerja Karyawan,0.7628,0.7628,2,2,88,90,33,33,1.0,1.0,0.512,0.498
+6,Literasi Keuangan dan Keputusan Investasi,0.7288,0.762,3,3,71,72,25,27,0.802,0.934,0.605,0.655
+7,Teknologi Digital dan Inovasi Pembelajaran,0.6932,0.6998,4,4,78,79,59,60,0.652,0.743,0.64,0.646
+0,"Keuangan Korporat, Tata Kelola, dan ESG",0.6886,0.6886,5,5,171,171,36,36,0.653,0.653,0.335,0.326
+11,Penerapan Machine Learning untuk Deteksi dan Prediksi,0.6704,0.6704,6,6,57,58,34,34,0.054,0.013,0.093,0.078
+2,Manajemen Rantai Pasok dan Kinerja Perusahaan,0.6682,0.6682,8,7,85,85,31,31,0.289,0.256,0.302,0.295
+9,Komunikasi Digital dan Media Sosial,0.6623,0.6623,9,8,71,71,41,41,0.191,0.159,0.336,0.332
+24,Adopsi Teknologi dan Perilaku Konsumen,0.6684,0.6484,7,9,30,30,26,26,0.352,0.234,0.438,0.405
+8,Pendidikan Kristen dan Pembelajaran Sekolah Dasar,0.5822,0.6087,12,10,62,64,26,29,0.0,0.001,0.333,0.364
+5,"Sistem Kendali, Robotika, dan Otomasi",0.5988,0.5988,10,11,77,79,32,32,0.0,0.0,0.0,0.0
+10,Analisis Semiotika dan Budaya Visual,0.5871,0.5871,11,12,51,51,31,31,0.002,0.001,0.159,0.156
+13,Intensi dan Orientasi Kewirausahaan,0.5695,0.5729,13,13,46,47,23,23,0.003,0.004,0.045,0.057
+18,"Perbaikan Proses, Kualitas, dan Logistik Industri",0.5563,0.5529,15,14,48,48,24,24,0.002,0.001,0.017,0.012
+23,Manufaktur Aditif (Cetak 3D) dan Proses Manufaktur,0.5675,0.5476,14,15,40,40,26,26,0.0,0.0,0.024,0.019
+17,Desain Interior Ruang Publik dan Komersial,0.5043,0.5043,17,16,41,41,30,30,0.0,0.0,0.0,0.0
+16,Desain Interior dan Produk Furnitur,0.5172,0.5039,16,17,47,48,27,28,0.0,0.0,0.01,0.008
+27,Perancangan Media Edukasi dan Komunikasi Visual,0.4614,0.4614,18,18,24,24,20,20,0.0,0.0,0.023,0.024
+20,Desain Fasad Bangunan dan Ventilasi Alami,0.4535,0.4535,19,19,38,38,23,23,0.0,0.0,0.001,0.001
+12,"Manajemen Proyek Konstruksi: Profesionalisme, Etika, dan K3",0.4472,0.4472,20,20,42,44,18,18,0.0,0.0,0.016,0.016
+22,Kepatuhan Pajak dan Administrasi Perpajakan,0.4405,0.4405,22,21,32,32,15,15,0.0,0.0,0.008,0.008
+15,Manajemen Pariwisata dan Perilaku Wisatawan,0.4462,0.4396,21,22,36,36,25,25,0.0,0.0,0.006,0.006
+21,Optimisasi Metaheuristik dalam Rekayasa,0.4382,0.4382,23,23,35,35,17,17,0.0,0.0,0.014,0.014
+26,Teknologi Beton dan Campuran Aspal,0.4178,0.4178,24,24,30,30,11,11,0.0,0.0,0.002,0.002
+33,Efektivitas Brand Ambassador dalam Pemasaran,0.4115,0.4115,25,25,14,14,10,10,0.001,0.001,0.064,0.064
+14,Struktur Beton Tahan Gempa dan Pemodelan Numerik Struktur,0.3929,0.3929,26,26,41,41,11,11,0.0,0.0,0.012,0.011
+3,"Arsitektur Vernakular, Pusaka, dan Ruang Kota",0.389,0.389,27,27,90,92,21,21,0.0,0.0,0.085,0.086
+25,Pencahayaan Alami dan Sistem Peneduh Bangunan,0.3408,0.3408,28,28,23,23,10,10,0.0,0.0,0.001,0.001
+31,Hunian Vertikal: Kinerja Bangunan dan Manajemen Properti,0.3371,0.3371,29,29,23,23,18,18,0.0,0.0,0.0,0.0
+19,Komposit Serat Alam dan Bahan Bakar Biomassa,0.2543,0.2543,30,30,29,29,17,17,0.0,0.0,0.0,0.0
+32,Rekayasa Air Pesisir dan Potensi Energi Terbarukan,0.2394,0.2394,31,31,19,19,11,11,0.0,0.0,0.0,0.0
+29,Pembakaran dan Kinerja Mesin Pembakaran Dalam,0.2072,0.2072,32,32,18,18,8,8,0.0,0.0,0.0,0.0
+30,Bahasa dan Budaya Tionghoa Indonesia,0.204,0.204,33,33,17,18,10,10,0.0,0.0,0.002,0.002
+28,Kedokteran Gigi dan Kedokteran Klinis,0.1905,0.1905,34,34,8,8,7,7,0.0,0.0,0.0,0.0

@@ -1,0 +1,76 @@
+A. SEBARAN PRODI (paper riset 2021-2025; porsi = paper dibagi rata ke prodi penulis)
+  T4 Perilaku Organisasi dan Kinerja Karyawan | peringkat 2 | 88 paper | 13 prodi, 1 prodi dengan porsi >= 10%
+      Business Management                     63.1%  (56 paper, 8 dosen)
+      Hotel Management                         9.5%  (10 paper, 6 dosen)
+      Doktor Ilmu Manajemen                    6.1%  (8 paper, 5 dosen)
+      Teknik Industri                          5.1%  (6 paper, 2 dosen)
+      Teknik Sipil                             5.1%  (6 paper, 1 dosen)
+  T1 Perilaku Konsumen dan Keputusan Pembelian | peringkat 1 | 124 paper | 16 prodi, 2 prodi dengan porsi >= 10%
+      Hotel Management                        32.5%  (44 paper, 12 dosen)
+      Branding and Digital Marketing          16.9%  (27 paper, 5 dosen)
+      International Business Management        9.7%  (12 paper, 4 dosen)
+      Magister Manajemen                       9.1%  (17 paper, 3 dosen)
+      Business Management                      7.7%  (10 paper, 7 dosen)
+  T6 Literasi Keuangan dan Keputusan Investasi | peringkat 3 | 71 paper | 11 prodi, 2 prodi dengan porsi >= 10%
+      Finance And Investment                  51.2%  (40 paper, 6 dosen)
+      Magister Manajemen                      23.9%  (20 paper, 3 dosen)
+      Doktor Ilmu Manajemen                    8.7%  (9 paper, 3 dosen)
+      Tax Accounting                           5.2%  (6 paper, 3 dosen)
+      Business Accounting                      4.5%  (5 paper, 2 dosen)
+  T7 Teknologi Digital dan Inovasi Pembelajaran | peringkat 4 | 78 paper | 19 prodi, 4 prodi dengan porsi >= 10%
+      Teknik Industri                         15.4%  (14 paper, 6 dosen)
+      Informatika                             12.2%  (10 paper, 8 dosen)
+      Sastra Inggris                          11.5%  (9 paper, 5 dosen)
+      Arsitektur                              10.3%  (8 paper, 5 dosen)
+      Business Management                      7.7%  (6 paper, 2 dosen)
+  T0 Keuangan Korporat, Tata Kelola, dan ESG | peringkat 5 | 171 paper | 10 prodi, 4 prodi dengan porsi >= 10%
+      Business Accounting                     31.7%  (67 paper, 5 dosen)
+      Tax Accounting                          19.7%  (39 paper, 8 dosen)
+      Finance And Investment                  15.2%  (28 paper, 6 dosen)
+      Doktor Ilmu Manajemen                   13.7%  (34 paper, 5 dosen)
+      Magister Manajemen                       7.3%  (17 paper, 2 dosen)
+
+B. TIM INTI (jumlah dosen dengan >= k paper riset 2021-2025 di topik; nama di tim_inti.csv)
+  topik                                          >=1   >=2   >=3   >=5   prodi tim inti (>=3)
+  T4  Perilaku Organisasi dan Kinerja Karyawan     33    21    13     5   Business Management 5, Hotel Management 4, Teknik Industri 2, Teknik Sipil 1, Doktor Ilmu Manajemen 1
+  T1  Perilaku Konsumen dan Keputusan Pembelia     59    34    22    14   Hotel Management 8, Branding and Digital Marketing 5, International Business Management 3, Magister Manajemen 3, Doktor Ilmu Manajemen 2, Business Management 1
+  T6  Literasi Keuangan dan Keputusan Investas     25    12    10     6   Finance And Investment 5, Tax Accounting 2, Magister Manajemen 1, Business Accounting 1, Doktor Ilmu Manajemen 1
+  T7  Teknologi Digital dan Inovasi Pembelajar     59    25    11     5   Arsitektur  3, Teknik Industri 3, Pendidikan Guru Sekolah Dasar 1, Sastra Inggris  1, Teknik Mesin 1, Informatika 1, Business Management 1
+  T0  Keuangan Korporat, Tata Kelola, dan ESG      36    30    27    17   Tax Accounting 7, Doktor Ilmu Manajemen 5, Business Accounting 5, Finance And Investment 4, International Business Management 2, Magister Manajemen 2, International Business Accounting 1, Business Management 1
+
+C. SKENARIO MUTU PUBLIKASI (skor_sensitivitas.csv)
+  Mutu = rata-rata KUM per paper: 5 besar T1, T24, T4, T11, T2 | irisan 2/5 | Spearman 0.967
+      peringkat rekomendasi utama: T1 #1, T4 #3, T6 #7, T7 #6, T0 #8
+  Mutu = porsi paper Q1-Q2: 5 besar T1, T24, T4, T7, T11 | irisan 3/5 | Spearman 0.973
+      peringkat rekomendasi utama: T1 #1, T4 #3, T6 #7, T7 #4, T0 #8
+  porsi Q1-Q2 dan KUM per paper (median 34 topik: 12.9% / 4.3):
+      T4  Perilaku Organisasi dan Kinerja Karyawan  Q1-Q2   6.8%  KUM/paper   3.9
+      T1  Perilaku Konsumen dan Keputusan Pembelia  Q1-Q2   8.1%  KUM/paper   3.8
+      T6  Literasi Keuangan dan Keputusan Investas  Q1-Q2   4.2%  KUM/paper   3.9
+      T7  Teknologi Digital dan Inovasi Pembelajar  Q1-Q2  20.5%  KUM/paper   4.7
+      T0  Keuangan Korporat, Tata Kelola, dan ESG   Q1-Q2  14.0%  KUM/paper   4.3
+
+D. KEKOKOHAN LINTAS MODEL (kekokohan.csv)
+  T4  Perilaku Organisasi dan Kinerja Karyawan  status kokoh | pasangan S2 T1 (Jaccard 0.65, peringkat 3.0)
+       pecahan (anak) di SPECTER2: S2 T47 #45 (93% di dalam)
+  T1  Perilaku Konsumen dan Keputusan Pembelia  status tidak dapat dibandingkan 1:1 | terpecah ke T8 (38%), T12 (32%)
+       pecahan (anak) di SPECTER2: S2 T12 #1 (79% di dalam) | S2 T8 #5 (84% di dalam)
+  T6  Literasi Keuangan dan Keputusan Investas  status kokoh | pasangan S2 T15 (Jaccard 0.57, peringkat 11.0)
+       pecahan (anak) di SPECTER2: S2 T32 #14 (100% di dalam)
+  T7  Teknologi Digital dan Inovasi Pembelajar  status tidak dapat dibandingkan 1:1 | tidak ada padanan (terbanyak ke T10, 36%)
+       pecahan (anak) di SPECTER2: S2 T10 #8 (63% di dalam) | S2 T23 #22 (60% di dalam)
+  T0  Keuangan Korporat, Tata Kelola, dan ESG   status tidak dapat dibandingkan 1:1 | tidak ada padanan (terbanyak ke T6, 33%)
+       pecahan (anak) di SPECTER2: S2 T6 #16 (95% di dalam) | S2 T21 #23 (100% di dalam) | S2 T42 #26 (100% di dalam) | S2 T25 #31 (100% di dalam) | S2 T44 #38 (94% di dalam) | S2 T45 #47 (83% di dalam)
+
+E. PETA FOKUS RISET LPPM (penilai_gemini-3.5-flash-lite; fokus_final peneliti: 0 topik)
+  F1 Pendidikan Kristen Seutuhnya dan Pengembangan Masy: 2 topik -> T7 (#4), T8 (#12)
+  F2 Teknologi dan Rekayasa Pintar untuk Pembangunan Be: 9 topik -> T5 (#10), T23 (#14), T20 (#19), T12 (#20), T14 (#26), T25 (#28), T19 (#30), T32 (#31), T29 (#32)
+  F3 Ekonomi Kreatif dan Pelestarian Budaya untuk Perub: 6 topik -> T16 (#16), T17 (#17), T27 (#18), T15 (#21), T3 (#27), T30 (#33)
+  F4 Bisnis dan Tata Kelola Berkelanjutan: 5 topik -> T4 (#2), T6 (#3), T0 (#5), T2 (#8), T22 (#22)
+  F5 Layanan Kesehatan dan Kesejahteraan Masyarakat: 1 topik -> T28 (#34)
+  tanpa fokus: 11 topik -> T1 (#1), T11 (#6), T24 (#7), T9 (#9), T10 (#11), T13 (#13), T18 (#15), T21 (#23), T26 (#24), T33 (#25), T31 (#29)
+  T4: fokus F4 (utama F4, usulan Gemini)
+  T1: fokus - (utama -, usulan Gemini)
+  T6: fokus F4 (utama F4, usulan Gemini)
+  T7: fokus F1 (utama F1, usulan Gemini)
+  T0: fokus F4 (utama F4, usulan Gemini)

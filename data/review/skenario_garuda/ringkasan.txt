@@ -1,0 +1,20 @@
+SKENARIO 14: + paper Garuda terverifikasi manual | batas tempel 0.897
+Paper 'ya': 43 | ditempel: 28 | dihitung di skor (riset, bukan PkM, 2021-2025, ditempel): 19
+  per topik: T1 3, T3 2, T4 2, T5 2, T6 1, T7 1, T8 2, T11 1, T12 2, T13 1, T16 1, T30 1
+Spearman skor utama vs + Garuda: 0.997
+5 besar utama : T1, T4, T6, T7, T0
+5 besar + Garuda: T1, T4, T6, T7, T0   (SAMA)
+
+topik                                                 skor   peringkat     paper     SDM      MC pakar
+T1  Perilaku Konsumen dan Keputusan Pembelia  0.903->0.896    1->1     124->127  59->59   100%->100% 
+T4  Perilaku Organisasi dan Kinerja Karyawan  0.763->0.763    2->2      88->90   33->33   100%->100% 
+T6  Literasi Keuangan dan Keputusan Investas  0.729->0.762    3->3      71->72   25->27    80%->93%  
+T7  Teknologi Digital dan Inovasi Pembelajar  0.693->0.700    4->4      78->79   59->60    65%->74%  
+T0  Keuangan Korporat, Tata Kelola, dan ESG   0.689->0.689    5->5     171->171  36->36    65%->65%  
+T11 Penerapan Machine Learning untuk Deteksi  0.670->0.670    6->6      57->58   34->34     5%->1%   
+T2  Manajemen Rantai Pasok dan Kinerja Perus  0.668->0.668    8->7      85->85   31->31    29%->26%  
+T9  Komunikasi Digital dan Media Sosial       0.662->0.662    9->8      71->71   41->41    19%->16%  
+T24 Adopsi Teknologi dan Perilaku Konsumen    0.668->0.648    7->9      30->30   26->26    35%->23%  
+T8  Pendidikan Kristen dan Pembelajaran Seko  0.582->0.609   12->10     62->64   26->29     0%->0%   
+T5  Sistem Kendali, Robotika, dan Otomasi     0.599->0.599   10->11     77->79   32->32     0%->0%   
+T10 Analisis Semiotika dan Budaya Visual      0.587->0.587   11->12     51->51   31->31     0%->0%   

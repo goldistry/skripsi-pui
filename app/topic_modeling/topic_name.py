@@ -36,10 +36,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-try:
-    import nilai_ai as ai
-except ImportError:                     # nama lokal file penilai AI
-    import llm_eval as ai
+import llm_eval as ai
 import topic_modeling as tm_mod         # dir_hasil(), MODEL_UTAMA (folder output per embedding)
 
 MODEL_NAME = "gemini-3.5-flash-lite"

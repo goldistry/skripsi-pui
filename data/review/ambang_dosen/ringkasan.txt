@@ -1,0 +1,26 @@
+AMBANG KEKUATAN SDM: dosen dihitung bila punya >= k paper riset di topik (2021-2025)
+
+k = 1: 5 besar T1, T4, T6, T7, T0 | irisan 5/5 | Spearman vs k=1 1.000 | Spearman SDM vs jumlah paper 0.841 | topik SDM 0: 0
+        T1 #1, T4 #2, T6 #3, T7 #4, T0 #5
+k = 2: 5 besar T1, T4, T6, T0, T7 | irisan 5/5 | Spearman vs k=1 0.936 | Spearman SDM vs jumlah paper 0.829 | topik SDM 0: 0
+        T1 #1, T4 #2, T6 #3, T7 #5, T0 #4
+k = 3: 5 besar T1, T6, T4, T0, T13 | irisan 4/5 | Spearman vs k=1 0.890 | Spearman SDM vs jumlah paper 0.880 | topik SDM 0: 1
+        T1 #1, T4 #3, T6 #2, T7 #8, T0 #4
+k = 4: 5 besar T1, T6, T4, T0, T18 | irisan 4/5 | Spearman vs k=1 0.895 | Spearman SDM vs jumlah paper 0.895 | topik SDM 0: 1
+        T1 #1, T4 #3, T6 #2, T7 #9, T0 #4
+k = 5: 5 besar T1, T6, T0, T4, T18 | irisan 4/5 | Spearman vs k=1 0.798 | Spearman SDM vs jumlah paper 0.877 | topik SDM 0: 1
+        T1 #1, T4 #4, T6 #2, T7 #10, T0 #3
+
+Jumlah dosen per topik (10 teratas menurut k = 1):
+  topik                                          paper   k1   k2   k3   k4   k5
+  T1  Perilaku Konsumen dan Keputusan Pembelian     124   59   34   22   16   14
+  T7  Teknologi Digital dan Inovasi Pembelajaran     78   59   25   11    8    5
+  T9  Komunikasi Digital dan Media Sosial            71   41   18   12   12    9
+  T0  Keuangan Korporat, Tata Kelola, dan ESG       171   36   30   27   21   17
+  T11 Penerapan Machine Learning untuk Deteksi d     57   34   15    9    6    4
+  T4  Perilaku Organisasi dan Kinerja Karyawan       88   33   21   13    7    5
+  T5  Sistem Kendali, Robotika, dan Otomasi          77   32   19   12   11   10
+  T2  Manajemen Rantai Pasok dan Kinerja Perusah     85   31   10    8    6    4
+  T10 Analisis Semiotika dan Budaya Visual           51   31   14    7    5    3
+  T17 Desain Interior Ruang Publik dan Komersial     41   30   10    6    4    3
+  T6  Literasi Keuangan dan Keputusan Investasi      71   25   12   10    9    6

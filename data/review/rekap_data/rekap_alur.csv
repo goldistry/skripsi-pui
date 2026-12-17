@@ -1,0 +1,43 @@
+﻿tahap,langkah,jumlah,keterangan
+OpenAlex,Total ditarik,2754,
+OpenAlex,  dibuang: tidak ada penulis yang cocok dengan dosen aktif,-562,
+OpenAlex,  dibuang: paper ditarik (retracted),-5,
+OpenAlex,"  dibuang: nama dosen 1 kata cocok, tetapi penulisnya tidak berafiliasi Petra",-4,
+OpenAlex,Bersih (28 Sep 2026),2183,
+OpenAlex,Setelah tambahan alias dosen (3 Okt 2026),2187,+4 paper
+Garuda,Total hasil scraping (file master),3709,
+Garuda,Total yang diverifikasi,3712,
+Garuda,  status awal REVIEW_UNKNOWN,1515,
+Garuda,  status awal PETRA,1483,
+Garuda,  status awal BUANG,456,
+Garuda,  status awal REVIEW_LAIN,258,
+Garuda,  dikonfirmasi Petra lewat OpenAlex (PETRA_OPENALEX),139,
+Garuda,"  dibuang: nama cocok, afiliasi tidak diketahui, tidak terkonfirmasi Petra di OpenAlex",-1381,
+Garuda,  dibuang: nama penulis tidak cocok dengan dosen aktif,-455,
+Garuda,"  dibuang: nama cocok, afiliasi bukan Petra, tidak terkonfirmasi Petra di OpenAlex",-254,
+Garuda,Lolos (PETRA + PETRA_OPENALEX),1622,
+Garuda,Setelah paper kembar antar profil dibuang,1620,-2
+Scopus,Total ditarik,679,
+Scopus,  status filter otomatis PETRA,607,
+Scopus,  status filter otomatis BUANG,48,
+Scopus,  status filter otomatis REVIEW_NOAUTHOR,24,
+Scopus,  status final PETRA,624,"setelah review manual, aturan nama baru, dan alias"
+Scopus,  status final BUANG,55,"setelah review manual, aturan nama baru, dan alias"
+Scopus,  dibuang: tidak ada penulis yang cocok dengan dosen aktif,-48,
+Scopus,"  dibuang: nama 1 kata cocok, penulis tidak berafiliasi Petra (aturan nama baru)",-6,
+Scopus,  dibuang: daftar penulis tidak tersedia; review manual: bukan dosen aktif,-1,
+Scopus,Lolos (file scopus_petra_only),624,
+Merge,Jumlah baris dari 3 sumber,4431,
+Merge,Paper unik setelah deduplikasi,2869,-1562 baris ganda
+Merge,  digabung karena paper sama di sumber berbeda,1513,
+Merge,  digabung karena ganda di dalam satu sumber,49,perkiraan = selisih total - lintas sumber
+Merge,  ditemukan di lebih dari satu sumber,1456,50.7% dari 2869
+Korpus,Paper unik,2869,
+Korpus,"  dikecualikan: bukan karya riset (peer review, erratum, dataset, dll.)",-7,
+Korpus,  dikecualikan: terbit di jurnal tugas akhir mahasiswa,-553,
+Korpus,  dikecualikan: salah atribusi / entri ganda,-62,
+Korpus,Korpus analisis,2247,
+Korpus,  paper riset,2077,
+Korpus,"  artikel PkM (tidak membentuk topik, tidak diskor)",170,
+Korpus,    riset dengan abstrak layak (membentuk topik),1960,
+Korpus,    riset tanpa abstrak layak (ditempel lewat judul),117,

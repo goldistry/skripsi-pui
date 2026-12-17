@@ -12,7 +12,7 @@ OUTPUT_DIR = BASE_DIR / "data" / "publikasi"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Kredensial & Parameter Scopus
-API_KEY = "712ebe2e11321a3ffdbc162f8e71caad"  
+# API_KEY = "712ebe2e11321a3ffdbc162f8e71caad"  
 AF_ID = "60069404"  # Universitas Kristen Petra                          
 SCOPUS_SEARCH_URL = "https://api.elsevier.com/content/search/scopus"
 SCOPUS_SERIAL_URL = "https://api.elsevier.com/content/serial/title"
